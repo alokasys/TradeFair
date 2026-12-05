@@ -1,0 +1,71 @@
+{
+  "skillId": "ela-7-text-structure-analysis",
+  "subject": "ela",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_5e41e2d8ddf63bc2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two authors write about electric cars. Author A focuses on how electric cars reduce air pollution and fight climate change, citing environmental studies. Author B focuses on the cost of electric cars and how battery technology is still improving, citing economic data. How do their presentations differ?"},
+      "options": [
+        {"id":"a","content":{"text":"A stresses cost with economic data; B stresses the environment with science"},"isCorrect":false},
+        {"id":"b","content":{"text":"Both stress the environment, but just A cites evidence"},"isCorrect":false},
+        {"id":"c","content":{"text":"A stresses the environment with science; B stresses cost with economic data"},"isCorrect":true},
+        {"id":"d","content":{"text":"Both focus on battery technology, using different studies"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Author A writes about pollution and climate, citing environmental studies; Author B writes about cost and batteries, citing economic data."},
+      "difficultyTier": "medium",
+      "tags": ["text-structure-analysis","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_79252a5cf6b79641",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two authors write about homework in schools. Author A argues homework reinforces learning and builds responsibility, citing studies on retention. Author B argues homework causes stress and reduces family time, citing surveys of student wellbeing. How do their presentations differ?"},
+      "options": [
+        {"id":"a","content":{"text":"A sees homework as harmful, using surveys; B sees it as helpful, using research"},"isCorrect":false},
+        {"id":"b","content":{"text":"Both see homework as helpful, but they cite different studies"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both see homework as harmful, and neither cites evidence"},"isCorrect":false},
+        {"id":"d","content":{"text":"A sees homework as helpful, using research; B sees it as harmful, using surveys"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Author A argues homework helps learning, citing retention studies; Author B argues it causes stress, citing wellbeing surveys."},
+      "difficultyTier": "medium",
+      "tags": ["text-structure-analysis","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_327ec13fb4b97d73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two authors write about social media use among teenagers. Author A argues social media helps teens stay connected and build community, citing examples of online support groups. Author B argues social media increases anxiety and disrupts sleep, citing clinical studies on screen time. How do their presentations differ?"},
+      "options": [
+        {"id":"a","content":{"text":"A presents social media as a health risk, with studies; B as connecting, with examples"},"isCorrect":false},
+        {"id":"b","content":{"text":"Both present social media as a health risk, citing clinical studies"},"isCorrect":false},
+        {"id":"c","content":{"text":"A presents social media as connecting, with examples; B as a health risk, with studies"},"isCorrect":true},
+        {"id":"d","content":{"text":"Both present social media as connecting, citing support groups"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Author A argues social media builds community, citing support groups; Author B argues it harms sleep and raises anxiety, citing clinical studies."},
+      "difficultyTier": "medium",
+      "tags": ["text-structure-analysis","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eb2a1f421dacd1ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two authors write about space exploration funding. Author A argues space exploration drives valuable scientific and technological innovation, citing inventions that came from space programs. Author B argues the money would be better spent solving problems on Earth, citing the cost of missions compared to social programs. How do their presentations differ?"},
+      "options": [
+        {"id":"a","content":{"text":"A stresses inventions from space programs; B stresses what the money could do on Earth"},"isCorrect":true},
+        {"id":"b","content":{"text":"A stresses what the money could do on Earth; B stresses inventions from space programs"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both stress the inventions that came from space programs"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both argue that space missions cost too much money"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Author A points to inventions that came from space programs; Author B compares mission costs with social programs on Earth."},
+      "difficultyTier": "hard",
+      "tags": ["text-structure-analysis","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

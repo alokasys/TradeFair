@@ -1,0 +1,103 @@
+{
+  "skillId": "sci-8-human-impact-climate",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_195c7907b3abcc73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The greenhouse effect refers to:"},
+      "options": [
+        {"id":"a","content":{"text":"A cooling effect caused by oceans"},"isCorrect":false},
+        {"id":"b","content":{"text":"Plants growing in greenhouses"},"isCorrect":false},
+        {"id":"c","content":{"text":"The ozone layer blocking all sunlight"},"isCorrect":false},
+        {"id":"d","content":{"text":"Gases in the air trapping the Sun's heat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Gases like carbon dioxide let sunlight in but trap some of the heat Earth gives off, like a greenhouse's glass, keeping Earth warm."},
+      "difficultyTier": "hard",
+      "tags": ["human-impact-climate","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a7da5e979e615499",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Burning fossil fuels (coal, oil, gas) releases large amounts of:"},
+      "options": [
+        {"id":"a","content":{"text":"Oxygen, which cools the planet"},"isCorrect":false},
+        {"id":"b","content":{"text":"Carbon dioxide, a greenhouse gas"},"isCorrect":true},
+        {"id":"c","content":{"text":"Water vapor, which cools the air"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nothing that affects climate"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fossil fuels are made mostly of carbon. Burning them combines that carbon with oxygen, releasing carbon dioxide, which traps heat."},
+      "difficultyTier": "hard",
+      "tags": ["human-impact-climate","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a6bfc4ad8024e396",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Rising global temperatures over the past century are linked most strongly to:"},
+      "options": [
+        {"id":"a","content":{"text":"Increased greenhouse gases from human activity"},"isCorrect":true},
+        {"id":"b","content":{"text":"A decrease in the Sun’s output"},"isCorrect":false},
+        {"id":"c","content":{"text":"Natural cycles with no human cause at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"A thicker ozone layer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Measurements show that carbon dioxide from burning fossil fuels has risen sharply, while the Sun's output hasn't increased to match the warming."},
+      "difficultyTier": "hard",
+      "tags": ["human-impact-climate","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f49e8eb1296573c2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One effect of climate change is:"},
+      "options": [
+        {"id":"a","content":{"text":"The oceans growing colder and freezing"},"isCorrect":false},
+        {"id":"b","content":{"text":"Melting polar ice and rising sea levels"},"isCorrect":true},
+        {"id":"c","content":{"text":"No change to sea levels at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"Less extreme weather overall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Warming melts glaciers and polar ice, and warmer water expands, so sea levels rise."},
+      "difficultyTier": "hard",
+      "tags": ["human-impact-climate","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_480cb404ebf89f64",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A carbon footprint refers to:"},
+      "options": [
+        {"id":"a","content":{"text":"The amount of coal a power plant burns each day"},"isCorrect":false},
+        {"id":"b","content":{"text":"The greenhouse gases a person or activity produces"},"isCorrect":true},
+        {"id":"c","content":{"text":"A measurement of the air temperature"},"isCorrect":false},
+        {"id":"d","content":{"text":"The amount of carbon in your body"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A carbon footprint adds up the greenhouse gases released by what a person or business does, like driving, flying, or using electricity."},
+      "difficultyTier": "hard",
+      "tags": ["human-impact-climate","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3dd6b1c86218244a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Switching to renewable energy sources, like solar or wind, helps address climate change mainly by:"},
+      "options": [
+        {"id":"a","content":{"text":"Working at night when demand is low"},"isCorrect":false},
+        {"id":"b","content":{"text":"Increasing the amount of coal burned"},"isCorrect":false},
+        {"id":"c","content":{"text":"Having no effect on emissions at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"Making electricity with far fewer emissions"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Solar panels and wind turbines make electricity without burning fuel, so they release far less carbon dioxide than coal or gas plants."},
+      "difficultyTier": "hard",
+      "tags": ["human-impact-climate","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,951 @@
+{
+  "skillId": "sci-4-waves",
+  "subject": "science",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_66b4790945588518",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the crest of a wave? 🌊"},
+      "options": [
+        {"id":"a","content":{"text":"the lowest point of the wave"},"isCorrect":false},
+        {"id":"b","content":{"text":"the highest point of the wave"},"isCorrect":true},
+        {"id":"c","content":{"text":"the flat water far from shore"},"isCorrect":false},
+        {"id":"d","content":{"text":"the sand under the wave"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The crest is the top of a wave. The trough is the bottom."},
+      "difficultyTier": "easy",
+      "tags": ["parts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"Think of the top of a hill."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bcd493ae47809cf5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the trough of a wave?"},
+      "options": [
+        {"id":"a","content":{"text":"the lowest point of the wave"},"isCorrect":true},
+        {"id":"b","content":{"text":"the highest point of the wave"},"isCorrect":false},
+        {"id":"c","content":{"text":"the white foam at the top"},"isCorrect":false},
+        {"id":"d","content":{"text":"the boat riding the wave"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The trough is the low part between two crests."},
+      "difficultyTier": "easy",
+      "tags": ["parts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"Think of the bottom of a valley."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2e2b861d45734d47",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the amplitude of a wave?"},
+      "options": [
+        {"id":"a","content":{"text":"how high the wave rises from its middle level"},"isCorrect":true},
+        {"id":"b","content":{"text":"the distance from one crest to the next crest"},"isCorrect":false},
+        {"id":"c","content":{"text":"how many waves pass by in an hour"},"isCorrect":false},
+        {"id":"d","content":{"text":"the color of the water in the wave"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Amplitude is the height of a wave from its resting middle to its crest."},
+      "difficultyTier": "medium",
+      "tags": ["amplitude"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"Think of how tall the wave is."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_21c068d80a2806b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the wavelength of a wave?"},
+      "options": [
+        {"id":"a","content":{"text":"the distance from one crest to the next"},"isCorrect":true},
+        {"id":"b","content":{"text":"how high the crest is above the middle"},"isCorrect":false},
+        {"id":"c","content":{"text":"how loud the wave sounds on the beach"},"isCorrect":false},
+        {"id":"d","content":{"text":"how warm the water in the wave feels"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wavelength is the length of one whole wave, crest to crest."},
+      "difficultyTier": "medium",
+      "tags": ["wavelength"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"It is a length along the wave."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c5165d759f86c825",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cork floats on a pond. Waves pass by. What does the cork do?"},
+      "options": [
+        {"id":"a","content":{"text":"It rides all the way to the shore at once."},"isCorrect":false},
+        {"id":"b","content":{"text":"It bobs up and down in about the same place."},"isCorrect":true},
+        {"id":"c","content":{"text":"It sinks to the bottom of the pond."},"isCorrect":false},
+        {"id":"d","content":{"text":"It stays perfectly still the whole time."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Waves move energy, not the water itself very far. The cork goes up and down as each wave passes."},
+      "difficultyTier": "medium",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Does the water travel with the wave?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_985cd994e9e76659",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which wave has more energy?"},
+      "options": [
+        {"id":"a","content":{"text":"a wave with a smaller amplitude"},"isCorrect":false},
+        {"id":"b","content":{"text":"a wave with no crest at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"a wave with a bigger amplitude"},"isCorrect":true},
+        {"id":"d","content":{"text":"a wave that is perfectly flat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Taller waves (bigger amplitude) carry more energy."},
+      "difficultyTier": "medium",
+      "tags": ["amplitude"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which waves knock you over at the beach?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_213915adda52bb3b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Big ocean waves during a storm knock over sand castles and move rocks. Why can they do this?"},
+      "options": [
+        {"id":"a","content":{"text":"Big waves carry less energy."},"isCorrect":false},
+        {"id":"b","content":{"text":"Big waves have no energy."},"isCorrect":false},
+        {"id":"c","content":{"text":"Small waves are stronger."},"isCorrect":false},
+        {"id":"d","content":{"text":"Big waves carry more energy."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Waves with large amplitude carry more energy, so they can move more things."},
+      "difficultyTier": "medium",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"How does wave size relate to energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_377a67fbddda8063",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ella shakes one end of a rope up and down slowly, then fast. When she shakes it fast, what happens to the wavelength?"},
+      "options": [
+        {"id":"a","content":{"text":"It gets longer."},"isCorrect":false},
+        {"id":"b","content":{"text":"It gets shorter."},"isCorrect":true},
+        {"id":"c","content":{"text":"It stays the same."},"isCorrect":false},
+        {"id":"d","content":{"text":"The rope stops moving."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Faster shaking makes more waves in the same length of rope, so each wave is shorter."},
+      "difficultyTier": "hard",
+      "tags": ["wavelength"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"More waves in the same rope means each one is..."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0ae816f19b8cbb5b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ella shakes a rope with small up-and-down motions, then big ones. What changes?"},
+      "options": [
+        {"id":"a","content":{"text":"the color"},"isCorrect":false},
+        {"id":"b","content":{"text":"the amplitude"},"isCorrect":true},
+        {"id":"c","content":{"text":"the rope's length"},"isCorrect":false},
+        {"id":"d","content":{"text":"just the wavelength"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bigger up-and-down motions make taller waves: larger amplitude."},
+      "difficultyTier": "medium",
+      "tags": ["amplitude"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"What does bigger shaking change?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0f77713fc2d58582",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A boat bobs up and down in waves. Which waves would make it bob the most?"},
+      "options": [
+        {"id":"a","content":{"text":"waves with a small amplitude"},"isCorrect":false},
+        {"id":"b","content":{"text":"waves with a large amplitude"},"isCorrect":true},
+        {"id":"c","content":{"text":"waves with no amplitude"},"isCorrect":false},
+        {"id":"d","content":{"text":"flat, still water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Taller waves lift and drop the boat more."},
+      "difficultyTier": "easy",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"Which waves are tallest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c72425fe63096c3b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a wave carry from one place to another?"},
+      "options": [
+        {"id":"a","content":{"text":"energy"},"isCorrect":true},
+        {"id":"b","content":{"text":"all of the water"},"isCorrect":false},
+        {"id":"c","content":{"text":"the sand on the bottom"},"isCorrect":false},
+        {"id":"d","content":{"text":"the fish in the sea"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Waves carry energy. The water mostly moves up and down in place."},
+      "difficultyTier": "medium",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"What makes a cork bob far from where the wave began?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_99ce8cd3e991abcd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pebble is dropped into a still pond. What forms?"},
+      "options": [
+        {"id":"a","content":{"text":"a straight wave that goes one way"},"isCorrect":false},
+        {"id":"b","content":{"text":"a hole that stays in the water"},"isCorrect":false},
+        {"id":"c","content":{"text":"a wave that goes up into the sky"},"isCorrect":false},
+        {"id":"d","content":{"text":"ripples that spread out in circles"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The pebble starts waves that spread out in circles from where it landed."},
+      "difficultyTier": "easy",
+      "tags": ["parts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"Think of what you see when you toss a stone in a pond."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_097717797976a295",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two waves have the same wavelength. Wave A has a crest 2 cm high. Wave B has a crest 6 cm high. Which statement is true?"},
+      "options": [
+        {"id":"a","content":{"text":"Wave A has a larger amplitude."},"isCorrect":false},
+        {"id":"b","content":{"text":"They have the same amplitude."},"isCorrect":false},
+        {"id":"c","content":{"text":"Wave B has a longer wavelength."},"isCorrect":false},
+        {"id":"d","content":{"text":"Wave B has a larger amplitude."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Amplitude is height, so the 6 cm wave has the larger amplitude."},
+      "difficultyTier": "medium",
+      "tags": ["amplitude"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Compare the heights."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5dae07ab519331db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Wave A has crests 4 m apart. Wave B has crests 1 m apart. Which has the longer wavelength?"},
+      "options": [
+        {"id":"a","content":{"text":"Wave A"},"isCorrect":true},
+        {"id":"b","content":{"text":"Wave B"},"isCorrect":false},
+        {"id":"c","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither has one"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wavelength is the distance between crests, so 4 m is longer."},
+      "difficultyTier": "medium",
+      "tags": ["wavelength"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Compare the distances between crests."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1ca53d2279e6be49",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A model wave is drawn as a line that goes up and down like hills and valleys. What do the hills stand for?"},
+      "options": [
+        {"id":"a","content":{"text":"troughs"},"isCorrect":false},
+        {"id":"b","content":{"text":"the shore"},"isCorrect":false},
+        {"id":"c","content":{"text":"crests"},"isCorrect":true},
+        {"id":"d","content":{"text":"the wind"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a wave model, hills are crests and valleys are troughs."},
+      "difficultyTier": "easy",
+      "tags": ["parts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"Hills are the high parts."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_87be72f5d6a71157",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A wave model shows the hills getting taller but staying the same distance apart. What changed?"},
+      "options": [
+        {"id":"a","content":{"text":"the wavelength"},"isCorrect":false},
+        {"id":"b","content":{"text":"the number of waves"},"isCorrect":false},
+        {"id":"c","content":{"text":"nothing at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"the amplitude"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Taller hills mean bigger amplitude. The same spacing means the wavelength didn't change."},
+      "difficultyTier": "hard",
+      "tags": ["amplitude"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 3,
+      "hint": {"text":"Height changed, spacing did not."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_696b31751997cce6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A wave model shows the hills getting closer together but staying the same height. What changed?"},
+      "options": [
+        {"id":"a","content":{"text":"the wavelength"},"isCorrect":true},
+        {"id":"b","content":{"text":"the amplitude"},"isCorrect":false},
+        {"id":"c","content":{"text":"the crest height"},"isCorrect":false},
+        {"id":"d","content":{"text":"nothing at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Closer hills mean shorter wavelength. Same height means the amplitude didn't change."},
+      "difficultyTier": "hard",
+      "tags": ["wavelength"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 3,
+      "hint": {"text":"Spacing changed, height did not."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dea4352fb515b80c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do surfers like waves with a big amplitude? 🏄"},
+      "options": [
+        {"id":"a","content":{"text":"Big waves have less energy and are calm."},"isCorrect":false},
+        {"id":"b","content":{"text":"Big waves have more energy to push the board."},"isCorrect":true},
+        {"id":"c","content":{"text":"Big waves have a very short wavelength."},"isCorrect":false},
+        {"id":"d","content":{"text":"Big waves have no crest to ride on."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Taller waves carry more energy, which can push a surfboard."},
+      "difficultyTier": "medium",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"What does amplitude tell about energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fbeb8ce8868c3359",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A slinky is stretched on a table. One end is pushed in and out. What kind of wave travels along it?"},
+      "options": [
+        {"id":"a","content":{"text":"a wave that goes up and down like hills"},"isCorrect":false},
+        {"id":"b","content":{"text":"a wave of light that glows in the coils"},"isCorrect":false},
+        {"id":"c","content":{"text":"a wave of squeezed and stretched coils"},"isCorrect":true},
+        {"id":"d","content":{"text":"no wave at all, just still coils"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pushing and pulling makes squeezed and spread-out sections travel along the slinky, like sound waves."},
+      "difficultyTier": "hard",
+      "tags": ["parts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Watch the coils bunch up and spread out."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_726a3b12e1285c74",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball floats in a wave tank. A machine makes waves with larger amplitude. How does the ball's motion change?"},
+      "options": [
+        {"id":"a","content":{"text":"It moves up and down farther."},"isCorrect":true},
+        {"id":"b","content":{"text":"It moves up and down less."},"isCorrect":false},
+        {"id":"c","content":{"text":"It stops moving at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"It sinks to the bottom."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bigger waves lift and drop the ball more."},
+      "difficultyTier": "medium",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Taller waves..."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5e894810f9225fac",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are parts of a wave? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"wind"},"isCorrect":false},
+        {"id":"b","content":{"text":"trough"},"isCorrect":true},
+        {"id":"c","content":{"text":"shore"},"isCorrect":false},
+        {"id":"d","content":{"text":"wavelength"},"isCorrect":true},
+        {"id":"e","content":{"text":"crest"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Crests, troughs and wavelength describe a wave's shape."},
+      "difficultyTier": "easy",
+      "tags": ["parts"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"Which describe the wave's shape?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_00e845b3e05511da",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which show that waves can make objects move? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a cork bobbing in a pond"},"isCorrect":true},
+        {"id":"b","content":{"text":"sand moved along a beach"},"isCorrect":true},
+        {"id":"c","content":{"text":"a book on a shelf"},"isCorrect":false},
+        {"id":"d","content":{"text":"a boat rocking in the sea"},"isCorrect":true},
+        {"id":"e","content":{"text":"a rock sitting in a dry field"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"The cork, boat and sand are all moved by waves."},
+      "difficultyTier": "medium",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which involve water waves?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3404e327adec8b39",
+      "questionType": "matching",
+      "prompt": {"text":"Match each wave word with its meaning."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"crest"},"rightId":"r0","rightContent":{"text":"the top of a wave"}},
+        {"leftId":"l1","leftContent":{"text":"trough"},"rightId":"r1","rightContent":{"text":"the bottom of a wave"}},
+        {"leftId":"l2","leftContent":{"text":"amplitude"},"rightId":"r2","rightContent":{"text":"how tall the wave is"}},
+        {"leftId":"l3","leftContent":{"text":"wavelength"},"rightId":"r3","rightContent":{"text":"the distance crest to crest"}}
+      ],
+      "explanation": {"text":"These words describe the parts and size of a wave."},
+      "difficultyTier": "medium",
+      "tags": ["parts"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"Think about hills and valleys."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fd2b01b15dd1ac5e",
+      "questionType": "matching",
+      "prompt": {"text":"Match each change with what it does to a rope wave."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"shake higher"},"rightId":"r0","rightContent":{"text":"bigger amplitude"}},
+        {"leftId":"l1","leftContent":{"text":"shake lower"},"rightId":"r1","rightContent":{"text":"smaller amplitude"}},
+        {"leftId":"l2","leftContent":{"text":"shake faster"},"rightId":"r2","rightContent":{"text":"shorter wavelength"}},
+        {"leftId":"l3","leftContent":{"text":"shake slower"},"rightId":"r3","rightContent":{"text":"longer wavelength"}}
+      ],
+      "explanation": {"text":"How high you shake changes amplitude; how fast changes wavelength."},
+      "difficultyTier": "hard",
+      "tags": ["amplitude"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 3,
+      "hint": {"text":"Height or speed?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fcb1eadbf86522ed",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these waves in order from smallest amplitude to largest."},
+      "items": [
+        {"id":"a","content":{"text":"ripples in a puddle"},"correctPosition":0},
+        {"id":"b","content":{"text":"small lake waves"},"correctPosition":1},
+        {"id":"c","content":{"text":"ocean waves on a calm day"},"correctPosition":2},
+        {"id":"d","content":{"text":"storm waves"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Ripples are tiny; storm waves are tallest and carry the most energy."},
+      "difficultyTier": "medium",
+      "tags": ["amplitude"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which is shortest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_779026ad05a60378",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps for making a wave model with a rope in order."},
+      "items": [
+        {"id":"a","content":{"text":"Tie one end of the rope to a chair."},"correctPosition":0},
+        {"id":"b","content":{"text":"Hold the other end and pull it straight."},"correctPosition":1},
+        {"id":"c","content":{"text":"Shake your end up and down."},"correctPosition":2},
+        {"id":"d","content":{"text":"Watch the waves travel to the chair."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Set up, stretch, shake and observe."},
+      "difficultyTier": "medium",
+      "tags": ["parts"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"What do you need before you can shake it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d37d9ab2dcdd7396",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A wave passes a fishing float. The float goes up as the crest arrives and down as the trough arrives. Where is the float after the wave passes?"},
+      "options": [
+        {"id":"a","content":{"text":"on the shore far away"},"isCorrect":false},
+        {"id":"b","content":{"text":"at the bottom of the lake"},"isCorrect":false},
+        {"id":"c","content":{"text":"about where it started"},"isCorrect":true},
+        {"id":"d","content":{"text":"stuck on a crest"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Waves move energy forward, but the float just goes up and down and ends up about where it began."},
+      "difficultyTier": "hard",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 3,
+      "hint": {"text":"Does the float travel with the wave?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2ce1e7c0ec5ea051",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do earthquake waves shake buildings far from where the earthquake starts?"},
+      "options": [
+        {"id":"a","content":{"text":"The buildings move toward the earthquake."},"isCorrect":false},
+        {"id":"b","content":{"text":"The ground is pushed by the wind."},"isCorrect":false},
+        {"id":"c","content":{"text":"The waves carry energy through the ground."},"isCorrect":true},
+        {"id":"d","content":{"text":"The earthquake moves all the soil."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earthquake waves carry energy through rock and soil, shaking things they reach."},
+      "difficultyTier": "hard",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"What do waves carry?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_daecc59958e769e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which tool makes a good model of an ocean wave in class?"},
+      "options": [
+        {"id":"a","content":{"text":"a rock sitting on a desk"},"isCorrect":false},
+        {"id":"b","content":{"text":"a ruler lying flat"},"isCorrect":false},
+        {"id":"c","content":{"text":"a rope shaken up and down"},"isCorrect":true},
+        {"id":"d","content":{"text":"a book on a shelf"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Shaking a rope makes crests and troughs, like ocean waves."},
+      "difficultyTier": "easy",
+      "tags": ["parts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"Which one can move in hills and valleys?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8762edd56170c5ad",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Leo says, \"Waves move water across the whole ocean.\" What evidence shows he is not quite right?"},
+      "options": [
+        {"id":"a","content":{"text":"Waves crash onto the beach and make noise."},"isCorrect":false},
+        {"id":"b","content":{"text":"A floating ball bobs in place as waves pass."},"isCorrect":true},
+        {"id":"c","content":{"text":"Waves are taller on stormy days than calm ones."},"isCorrect":false},
+        {"id":"d","content":{"text":"Waves have crests and troughs that are easy to see."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ball staying in place shows the water mostly moves up and down, not across."},
+      "difficultyTier": "hard",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 3,
+      "hint": {"text":"What does a floating object do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_597dcbbc2db50a4c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class measures waves in a tank. With the paddle pushed gently, waves are 2 cm tall. With the paddle pushed hard, waves are 8 cm tall. What pattern do they find?"},
+      "options": [
+        {"id":"a","content":{"text":"Less energy in, taller waves out."},"isCorrect":false},
+        {"id":"b","content":{"text":"Energy does not change the waves."},"isCorrect":false},
+        {"id":"c","content":{"text":"Harder pushes make waves smaller."},"isCorrect":false},
+        {"id":"d","content":{"text":"More energy in, taller waves out."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pushing harder puts more energy in, which makes waves with larger amplitude."},
+      "difficultyTier": "medium",
+      "tags": ["amplitude"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Compare gentle and hard."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3a78b9397842f2b2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which wave would wear away a beach the fastest?"},
+      "options": [
+        {"id":"a","content":{"text":"tiny ripples on a still day"},"isCorrect":false},
+        {"id":"b","content":{"text":"small waves on a calm lake"},"isCorrect":false},
+        {"id":"c","content":{"text":"tall storm waves crashing often"},"isCorrect":true},
+        {"id":"d","content":{"text":"no waves at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Tall waves carry the most energy, so they move the most sand."},
+      "difficultyTier": "medium",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which waves have the most energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1162fcc1f570327d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A guitar string is plucked hard and softly. Plucked hard, the string moves farther. What changed?"},
+      "options": [
+        {"id":"a","content":{"text":"the wavelength of the guitar"},"isCorrect":false},
+        {"id":"b","content":{"text":"the color of the string"},"isCorrect":false},
+        {"id":"c","content":{"text":"the length of the guitar"},"isCorrect":false},
+        {"id":"d","content":{"text":"the amplitude of the vibration"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Plucking harder makes the string swing farther, which is a larger amplitude."},
+      "difficultyTier": "hard",
+      "tags": ["amplitude"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"How far does the string swing?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b806d85ab9f4e055",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a louder sound have more energy than a quieter one?"},
+      "options": [
+        {"id":"a","content":{"text":"Its waves have a bigger amplitude."},"isCorrect":true},
+        {"id":"b","content":{"text":"Its waves have a smaller amplitude."},"isCorrect":false},
+        {"id":"c","content":{"text":"It has no waves at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"It travels through no air."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Louder sounds come from bigger vibrations, which make waves with larger amplitude."},
+      "difficultyTier": "hard",
+      "tags": ["amplitude"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Loud means big vibrations."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f73e1efeea744107",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two jump ropes are shaken. Rope A has 3 waves along it. Rope B has 6 waves along the same length. Which rope has shorter waves?"},
+      "options": [
+        {"id":"a","content":{"text":"Rope A"},"isCorrect":false},
+        {"id":"b","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Rope B"},"isCorrect":true}
+      ],
+      "explanation": {"text":"More waves in the same length means each wave is shorter."},
+      "difficultyTier": "hard",
+      "tags": ["wavelength"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 3,
+      "hint": {"text":"Fit more waves in the same space..."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_73d79b04ec8535c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens to a toy boat in a bathtub when you push the water to make waves?"},
+      "options": [
+        {"id":"a","content":{"text":"It flies out of the tub."},"isCorrect":false},
+        {"id":"b","content":{"text":"It melts into the water."},"isCorrect":false},
+        {"id":"c","content":{"text":"It stays perfectly still."},"isCorrect":false},
+        {"id":"d","content":{"text":"It rocks up and down."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Waves passing under the boat lift and lower it."},
+      "difficultyTier": "easy",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"What do waves do to floating things?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8a90c2ff42a3b9fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which statement about waves is true?"},
+      "options": [
+        {"id":"a","content":{"text":"Waves have one crest and then stop forever."},"isCorrect":false},
+        {"id":"b","content":{"text":"Waves carry all the water to the shore."},"isCorrect":false},
+        {"id":"c","content":{"text":"Waves are a repeating pattern of crests and troughs."},"isCorrect":true},
+        {"id":"d","content":{"text":"Waves do not carry any energy at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Waves repeat, with crests and troughs following each other."},
+      "difficultyTier": "easy",
+      "tags": ["parts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"Think about many hills and valleys in a row."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ccaeb1d53b714f25",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: The distance from one crest to the next is the ____."},
+      "answer": {"acceptedValues":["wavelength","wave length"],"displayAnswer":"wavelength"},
+      "explanation": {"text":"Wavelength is measured from crest to crest."},
+      "difficultyTier": "medium",
+      "tags": ["wavelength"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"It is a \"length\" of a wave."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_134ca7909bfda624",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: The height of a wave from its middle to its crest is the ____."},
+      "answer": {"acceptedValues":["amplitude"],"displayAnswer":"amplitude"},
+      "explanation": {"text":"Amplitude tells how tall a wave is."},
+      "difficultyTier": "hard",
+      "tags": ["amplitude"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"It starts with \"a.\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2d3608eb86e081f3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A model shows two waves. Wave 1 has tall crests close together. Wave 2 has short crests far apart. Which has the larger amplitude and shorter wavelength?"},
+      "options": [
+        {"id":"a","content":{"text":"Wave 2"},"isCorrect":false},
+        {"id":"b","content":{"text":"Wave 1"},"isCorrect":true},
+        {"id":"c","content":{"text":"both"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Tall crests mean large amplitude; close together means short wavelength."},
+      "difficultyTier": "hard",
+      "tags": ["wavelength"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 3,
+      "hint": {"text":"Check height and spacing."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b873d9c2161b91b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do tall waves from a passing ship make a dock bounce more than small ripples?"},
+      "options": [
+        {"id":"a","content":{"text":"Small ripples carry more energy."},"isCorrect":false},
+        {"id":"b","content":{"text":"Tall waves carry more energy."},"isCorrect":true},
+        {"id":"c","content":{"text":"The dock likes tall waves."},"isCorrect":false},
+        {"id":"d","content":{"text":"Ripples are heavier."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Amplitude goes with energy, so taller waves move the dock more."},
+      "difficultyTier": "medium",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Bigger wave, more energy."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5a030b72e5e3be11",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the middle level of a wave, between the crest and the trough?"},
+      "options": [
+        {"id":"a","content":{"text":"the top of the highest crest"},"isCorrect":false},
+        {"id":"b","content":{"text":"the resting level of the water"},"isCorrect":true},
+        {"id":"c","content":{"text":"the bottom of the deepest trough"},"isCorrect":false},
+        {"id":"d","content":{"text":"the sand under the water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The resting level is where the water would be with no wave."},
+      "difficultyTier": "hard",
+      "tags": ["parts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"Where is the water when there is no wave?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c0d4a0b6e8378bb2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question could you test with a rope wave model?"},
+      "options": [
+        {"id":"a","content":{"text":"Does shaking faster change the wavelength?"},"isCorrect":true},
+        {"id":"b","content":{"text":"What color is the rope that we are using?"},"isCorrect":false},
+        {"id":"c","content":{"text":"How long ago was the rope made in a factory?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Who owns the long rope in the school gym?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"You can shake faster and measure the distance between crests."},
+      "difficultyTier": "medium",
+      "tags": ["wavelength"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which question can the rope show?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_43a696038d310460",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a wave tank, a small plastic duck sits on the water. The waves get bigger. What do you predict?"},
+      "options": [
+        {"id":"a","content":{"text":"The duck sits still and calm."},"isCorrect":false},
+        {"id":"b","content":{"text":"The duck sinks right away."},"isCorrect":false},
+        {"id":"c","content":{"text":"The duck bobs higher and lower."},"isCorrect":true},
+        {"id":"d","content":{"text":"The duck floats up into the air."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bigger waves have larger amplitude, so they lift and drop the duck more."},
+      "difficultyTier": "easy",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"Bigger waves mean..."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dc0447a1edb230d5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A wave model has 5 crests in 10 meters. What is its wavelength?"},
+      "options": [
+        {"id":"a","content":{"text":"2 meters"},"isCorrect":true},
+        {"id":"b","content":{"text":"5 meters"},"isCorrect":false},
+        {"id":"c","content":{"text":"10 meters"},"isCorrect":false},
+        {"id":"d","content":{"text":"50 meters"},"isCorrect":false}
+      ],
+      "explanation": {"text":"10 meters ÷ 5 waves = 2 meters per wave."},
+      "difficultyTier": "hard",
+      "tags": ["wavelength"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Divide the distance by the number of waves."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b0b229fe29c8ab4b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can a big wave push a heavy log onto the shore but a ripple cannot?"},
+      "options": [
+        {"id":"a","content":{"text":"The ripple has much more energy."},"isCorrect":false},
+        {"id":"b","content":{"text":"The big wave has much more energy."},"isCorrect":true},
+        {"id":"c","content":{"text":"The log is lighter in big waves."},"isCorrect":false},
+        {"id":"d","content":{"text":"Ripples push logs out to sea."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Energy grows with amplitude, so big waves can move heavy objects."},
+      "difficultyTier": "medium",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which has more energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6ee7448c2f3e7854",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do water waves, rope waves and sound waves have in common?"},
+      "options": [
+        {"id":"a","content":{"text":"They all are made of water in the sea."},"isCorrect":false},
+        {"id":"b","content":{"text":"They all can be seen with your eyes."},"isCorrect":false},
+        {"id":"c","content":{"text":"They all stay still and do not move."},"isCorrect":false},
+        {"id":"d","content":{"text":"They all carry energy in a repeating pattern."},"isCorrect":true}
+      ],
+      "explanation": {"text":"All waves move energy in a repeating pattern."},
+      "difficultyTier": "hard",
+      "tags": ["parts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 2,
+      "hint": {"text":"What do all waves carry?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cc87917205f87459",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A wind blows harder across a lake. What most likely happens to the waves?"},
+      "options": [
+        {"id":"a","content":{"text":"They get flatter."},"isCorrect":false},
+        {"id":"b","content":{"text":"They disappear."},"isCorrect":false},
+        {"id":"c","content":{"text":"They freeze."},"isCorrect":false},
+        {"id":"d","content":{"text":"They get taller."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Stronger wind gives the water more energy, making taller waves."},
+      "difficultyTier": "easy",
+      "tags": ["amplitude"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"More energy, bigger waves."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_37b6931146779e8c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A dog jumps into a still pond. What do you see spread across the water?"},
+      "options": [
+        {"id":"a","content":{"text":"waves moving out from where it landed"},"isCorrect":true},
+        {"id":"b","content":{"text":"the water stays flat and perfectly still"},"isCorrect":false},
+        {"id":"c","content":{"text":"the water freezes into ice right away"},"isCorrect":false},
+        {"id":"d","content":{"text":"all of the water drains out of the pond"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The splash starts waves that spread out across the pond, carrying energy away from where the dog landed."},
+      "difficultyTier": "easy",
+      "tags": ["motion"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"What happens when something drops into still water?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_58262d98f26552d7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which has the bigger amplitude: a wave 1 meter tall or a wave 3 meters tall?"},
+      "options": [
+        {"id":"a","content":{"text":"the 1-meter wave"},"isCorrect":false},
+        {"id":"b","content":{"text":"they are the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"the 3-meter wave"},"isCorrect":true},
+        {"id":"d","content":{"text":"neither has one"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Amplitude is about how tall a wave is, so the 3-meter wave has the bigger amplitude."},
+      "difficultyTier": "easy",
+      "tags": ["amplitude"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-1"],
+      "dok": 1,
+      "hint": {"text":"Amplitude is about height."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

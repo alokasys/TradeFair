@@ -1,0 +1,87 @@
+{
+  "skillId": "ela-8-character-analysis",
+  "subject": "ela",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_15d5ae87774df13f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"When her friend lies to her, the character pauses, takes a deep breath, and calmly asks for the truth instead of yelling.\" What does this incident reveal about the character?"},
+      "options": [
+        {"id":"a","content":{"text":"The character values self-control over anger"},"isCorrect":true},
+        {"id":"b","content":{"text":"The character does not care about honesty at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"The character is extremely violent"},"isCorrect":false},
+        {"id":"d","content":{"text":"The character has no feelings about the situation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Instead of yelling, the character pauses, breathes, and calmly asks for the truth, showing self-control even when hurt."},
+      "difficultyTier": "hard",
+      "tags": ["character-analysis","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1ede9b18eed7bec8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Faced with a chance to cheat and guarantee a win, the character hesitates for a long moment before choosing to play fairly, even though it means possibly losing.\" What does this incident reveal about the character?"},
+      "options": [
+        {"id":"a","content":{"text":"The character cheats whenever there is a chance"},"isCorrect":false},
+        {"id":"b","content":{"text":"The character does not care about the outcome at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"The character values fairness over winning"},"isCorrect":true},
+        {"id":"d","content":{"text":"The character is indifferent to winning or losing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The character could cheat to win but chooses to play fairly, even at the risk of losing. The long pause shows winning matters, but fairness matters more."},
+      "difficultyTier": "hard",
+      "tags": ["character-analysis","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ef48e075fc18fe36",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Even after achieving fame, the character still returns every week to volunteer quietly at the same small shelter she visited before anyone knew her name.\" What does this incident reveal about the character?"},
+      "options": [
+        {"id":"a","content":{"text":"The character abandoned her old values once famous"},"isCorrect":false},
+        {"id":"b","content":{"text":"The character volunteers to get attention"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fame has not changed the character's values"},"isCorrect":true},
+        {"id":"d","content":{"text":"The character volunteers for the first time"},"isCorrect":false}
+      ],
+      "explanation": {"text":"She still volunteers quietly every week at the same shelter, as she did before she was famous, so success hasn't changed her values."},
+      "difficultyTier": "hard",
+      "tags": ["character-analysis","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_08a3e4cd702b8d85",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"When accused unfairly, the character could easily clear his name by blaming a friend, but instead stays silent and accepts the punishment to protect that friend.\" What does this incident reveal about the character?"},
+      "options": [
+        {"id":"a","content":{"text":"The character has no loyalty to anyone"},"isCorrect":false},
+        {"id":"b","content":{"text":"The character mostly cares about his own reputation"},"isCorrect":false},
+        {"id":"c","content":{"text":"The character puts his friend before his own reputation"},"isCorrect":true},
+        {"id":"d","content":{"text":"The character is indifferent to the accusation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"He could clear his name by blaming his friend, but he accepts the punishment to protect the friend instead."},
+      "difficultyTier": "hard",
+      "tags": ["character-analysis","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_572d5cedae6878ad",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Analyzing a character’s motivations means looking at:"},
+      "options": [
+        {"id":"a","content":{"text":"What the character looks like"},"isCorrect":false},
+        {"id":"b","content":{"text":"The reasons behind a character’s actions"},"isCorrect":true},
+        {"id":"c","content":{"text":"The character’s name and age"},"isCorrect":false},
+        {"id":"d","content":{"text":"The order in which events happen in the plot"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Character motivation analysis explores WHY a character acts the way they do, based on their goals, fears, and values."},
+      "difficultyTier": "medium",
+      "tags": ["character-analysis","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "skillId": "math-6-exponents",
+  "subject": "math",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_114d2e796fb6abbb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"5² = ?"},
+      "options": [
+        {"id":"a","content":{"text":"10"},"isCorrect":false},
+        {"id":"b","content":{"text":"15"},"isCorrect":false},
+        {"id":"c","content":{"text":"25"},"isCorrect":true},
+        {"id":"d","content":{"text":"32"},"isCorrect":false}
+      ],
+      "explanation": {"text":"5² means 5 × 5 = 25."},
+      "difficultyTier": "easy",
+      "tags": ["exponents"],
+      "irt": {"a":1,"b":-1.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_814fe37c96e32947",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"2³ = ?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"6"},"isCorrect":false},
+        {"id":"c","content":{"text":"8"},"isCorrect":true},
+        {"id":"d","content":{"text":"9"},"isCorrect":false}
+      ],
+      "explanation": {"text":"2³ means 2 × 2 × 2 = 8."},
+      "difficultyTier": "easy",
+      "tags": ["exponents"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_75c7d768dfcdb71e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is 4² + 3²?"},
+      "options": [
+        {"id":"a","content":{"text":"14"},"isCorrect":false},
+        {"id":"b","content":{"text":"25"},"isCorrect":true},
+        {"id":"c","content":{"text":"49"},"isCorrect":false},
+        {"id":"d","content":{"text":"144"},"isCorrect":false}
+      ],
+      "explanation": {"text":"4² = 16 and 3² = 9. 16 + 9 = 25."},
+      "difficultyTier": "medium",
+      "tags": ["exponents"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a8c5450306bca57a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"10³ = ?"},
+      "options": [
+        {"id":"a","content":{"text":"30"},"isCorrect":false},
+        {"id":"b","content":{"text":"100"},"isCorrect":false},
+        {"id":"c","content":{"text":"1000"},"isCorrect":true},
+        {"id":"d","content":{"text":"10000"},"isCorrect":false}
+      ],
+      "explanation": {"text":"10³ means 10 × 10 × 10 = 1000."},
+      "difficultyTier": "medium",
+      "tags": ["exponents"],
+      "irt": {"a":1,"b":-0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2f83a0467887a835",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Evaluate: 2 × 3²"},
+      "options": [
+        {"id":"a","content":{"text":"12"},"isCorrect":false},
+        {"id":"b","content":{"text":"18"},"isCorrect":true},
+        {"id":"c","content":{"text":"36"},"isCorrect":false},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Exponents before multiplication: 3² = 9, then 2 × 9 = 18."},
+      "difficultyTier": "medium",
+      "tags": ["exponents","order-of-operations"],
+      "irt": {"a":1,"b":0.3,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f6c71a8d1512992a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Evaluate: (2 + 1)³ - 5"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"20"},"isCorrect":false},
+        {"id":"c","content":{"text":"22"},"isCorrect":true},
+        {"id":"d","content":{"text":"27"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Parentheses first: 2+1=3. Then 3³=27. Then 27-5=22."},
+      "difficultyTier": "hard",
+      "tags": ["exponents","order-of-operations"],
+      "irt": {"a":1,"b":1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "skillId": "math-1-add-within-100",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_2d029c7fee09e668",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"23 + 5 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"26"},"isCorrect":false},
+        {"id":"b","content":{"text":"27"},"isCorrect":false},
+        {"id":"c","content":{"text":"28"},"isCorrect":true},
+        {"id":"d","content":{"text":"33"},"isCorrect":false}
+      ],
+      "explanation": {"text":"23 + 5 = 28. Add the ones: 3 + 5 = 8."},
+      "difficultyTier": "easy",
+      "tags": ["addition","within-100"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_18f846b1cc64b558",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"34 + 20 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"36"},"isCorrect":false},
+        {"id":"b","content":{"text":"44"},"isCorrect":false},
+        {"id":"c","content":{"text":"54"},"isCorrect":true},
+        {"id":"d","content":{"text":"56"},"isCorrect":false}
+      ],
+      "explanation": {"text":"34 + 20 = 54. Adding 2 tens increases the tens digit by 2: 3 + 2 = 5."},
+      "difficultyTier": "easy",
+      "tags": ["addition","within-100","tens"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b28d04b22f3d89bb",
+      "questionType": "fill_blank",
+      "prompt": {"text":"45 + 13 = ___"},
+      "answer": {"acceptedValues":["58"],"displayAnswer":"58"},
+      "explanation": {"text":"45 + 13: add the tens (40 + 10 = 50), then the ones (5 + 3 = 8). 50 + 8 = 58."},
+      "difficultyTier": "medium",
+      "tags": ["addition","within-100"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_12e3e0b9771b581d",
+      "questionType": "true_false",
+      "prompt": {"text":"When adding 34 + 20, only the tens digit changes — the ones digit stays 4."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! 34 + 20 = 54. Since 20 has zero ones, the ones digit (4) does not change."},
+      "difficultyTier": "medium",
+      "tags": ["addition","within-100","place-value"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6432a0e5e1033b19",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these two-digit sums in order from smallest to largest."},
+      "items": [
+        {"id":"a","content":{"text":"12 + 3"},"correctPosition":0},
+        {"id":"b","content":{"text":"20 + 15"},"correctPosition":1},
+        {"id":"c","content":{"text":"40 + 8"},"correctPosition":2}
+      ],
+      "explanation": {"text":"12 + 3 = 15, 20 + 15 = 35, 40 + 8 = 48. In order: 15, 35, 48."},
+      "difficultyTier": "medium",
+      "tags": ["addition","ordering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_19122e4887faae88",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these equal 50? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"30 + 20"},"isCorrect":true},
+        {"id":"b","content":{"text":"45 + 5"},"isCorrect":true},
+        {"id":"c","content":{"text":"22 + 8"},"isCorrect":false},
+        {"id":"d","content":{"text":"15 + 30"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"30 + 20 = 50 and 45 + 5 = 50. (22 + 8 = 30 and 15 + 30 = 45, not 50.)"},
+      "difficultyTier": "hard",
+      "tags": ["addition","within-100"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

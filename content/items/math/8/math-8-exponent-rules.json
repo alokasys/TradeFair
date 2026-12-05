@@ -1,0 +1,103 @@
+{
+  "skillId": "math-8-exponent-rules",
+  "subject": "math",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_00bfdb897d10b447",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"x³ × x² = ?"},
+      "options": [
+        {"id":"a","content":{"text":"x⁵"},"isCorrect":true},
+        {"id":"b","content":{"text":"x⁶"},"isCorrect":false},
+        {"id":"c","content":{"text":"x¹"},"isCorrect":false},
+        {"id":"d","content":{"text":"2x⁵"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When multiplying powers with the same base, add exponents: 3+2=5."},
+      "difficultyTier": "easy",
+      "tags": ["exponents","rules"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6781a7e2dae0a7f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"x⁵ ÷ x² = ?"},
+      "options": [
+        {"id":"a","content":{"text":"x¹⁰"},"isCorrect":false},
+        {"id":"b","content":{"text":"x⁷"},"isCorrect":false},
+        {"id":"c","content":{"text":"x³"},"isCorrect":true},
+        {"id":"d","content":{"text":"x²·⁵"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When dividing powers with the same base, subtract exponents: 5-2=3."},
+      "difficultyTier": "easy",
+      "tags": ["exponents","rules"],
+      "irt": {"a":1,"b":-0.9,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_214197a6aa31ce3b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"(x²)³ = ?"},
+      "options": [
+        {"id":"a","content":{"text":"x⁵"},"isCorrect":false},
+        {"id":"b","content":{"text":"x⁶"},"isCorrect":true},
+        {"id":"c","content":{"text":"x⁸"},"isCorrect":false},
+        {"id":"d","content":{"text":"x⁹"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When raising a power to a power, multiply exponents: 2×3=6."},
+      "difficultyTier": "medium",
+      "tags": ["exponents","rules"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_943a5ba8f99befcb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"x⁰ = ? (x ≠ 0)"},
+      "options": [
+        {"id":"a","content":{"text":"0"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":true},
+        {"id":"c","content":{"text":"x"},"isCorrect":false},
+        {"id":"d","content":{"text":"undefined"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Any nonzero number raised to the power of 0 equals 1."},
+      "difficultyTier": "medium",
+      "tags": ["exponents","rules"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_86f250301ddabc26",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"2³ × 2² = ?"},
+      "options": [
+        {"id":"a","content":{"text":"16"},"isCorrect":false},
+        {"id":"b","content":{"text":"32"},"isCorrect":true},
+        {"id":"c","content":{"text":"64"},"isCorrect":false},
+        {"id":"d","content":{"text":"10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Add exponents (same base): 2^(3+2) = 2⁵ = 32."},
+      "difficultyTier": "medium",
+      "tags": ["exponents","rules"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_947a8b44d677e29d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"x⁻² = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-x²"},"isCorrect":false},
+        {"id":"b","content":{"text":"1/x²"},"isCorrect":true},
+        {"id":"c","content":{"text":"-1/x²"},"isCorrect":false},
+        {"id":"d","content":{"text":"x²"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A negative exponent means take the reciprocal: x⁻² = 1/x²."},
+      "difficultyTier": "hard",
+      "tags": ["exponents","negative-exponents"],
+      "irt": {"a":1,"b":1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

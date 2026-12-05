@@ -1,0 +1,126 @@
+{
+  "skillId": "ela-4-text-structure",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_af315a8d24134342",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A text explains what happens first, then next, then last. This text structure is:"},
+      "options": [
+        {"id":"a","content":{"text":"Compare and contrast"},"isCorrect":false},
+        {"id":"b","content":{"text":"Cause and effect"},"isCorrect":false},
+        {"id":"c","content":{"text":"Chronological/sequence"},"isCorrect":true},
+        {"id":"d","content":{"text":"Problem and solution"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Chronological (sequence) order presents events in time order: first, next, last."},
+      "difficultyTier": "medium",
+      "tags": ["text-structure","reading-comprehension"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_fc8e156745e817b7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A text says \"Because of heavy rain, the river flooded, causing damage to homes.\" This is:"},
+      "options": [
+        {"id":"a","content":{"text":"Sequence"},"isCorrect":false},
+        {"id":"b","content":{"text":"Compare and contrast"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cause and effect"},"isCorrect":true},
+        {"id":"d","content":{"text":"Description"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cause: heavy rain. Effect: river flooded and homes were damaged. This is cause-and-effect structure."},
+      "difficultyTier": "medium",
+      "tags": ["text-structure","cause-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2fa36b1e663ecaf1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What text structure is used in this passage: \"Because it rained all week, the river flooded the nearby fields.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"problem and solution"},"isCorrect":false},
+        {"id":"b","content":{"text":"compare and contrast"},"isCorrect":false},
+        {"id":"c","content":{"text":"sequence"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cause and effect"},"isCorrect":true}
+      ],
+      "explanation": {"text":"This passage uses cause and effect structure — one event directly causes another to happen (signal words: because, so, as a result)."},
+      "difficultyTier": "easy",
+      "tags": ["text-structure","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b565434eb66c0a53",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What text structure is used in this passage: \"Dogs and cats both make great pets, but dogs usually need more exercise while cats are more independent.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Compare and contrast"},"isCorrect":true},
+        {"id":"b","content":{"text":"cause and effect"},"isCorrect":false},
+        {"id":"c","content":{"text":"sequence"},"isCorrect":false},
+        {"id":"d","content":{"text":"problem and solution"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This passage uses compare and contrast structure — it shows how two things are alike and different (signal words: but, both, however, while)."},
+      "difficultyTier": "easy",
+      "tags": ["text-structure","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7dff66a2f93e5359",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What text structure is used in this passage: \"First, mix the flour and sugar. Next, add the eggs. Finally, bake for 20 minutes.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"problem and solution"},"isCorrect":false},
+        {"id":"b","content":{"text":"cause and effect"},"isCorrect":false},
+        {"id":"c","content":{"text":"compare and contrast"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sequence"},"isCorrect":true}
+      ],
+      "explanation": {"text":"This passage uses sequence structure — it lists events or steps in order (signal words: first, next, then, finally)."},
+      "difficultyTier": "easy",
+      "tags": ["text-structure","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5f35f8e596fcc7dd",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A passage that it describes a problem and then how it was solved (signal words: problem, solved, so, in response) is using ____ text structure."},
+      "answer": {"acceptedValues":["problem and solution"],"displayAnswer":"problem and solution"},
+      "explanation": {"text":"A passage that it describes a problem and then how it was solved (signal words: problem, solved, so, in response) uses problem and solution structure, like: \"The school had no quiet place to study, so the librarian created a silent reading room.\""},
+      "difficultyTier": "medium",
+      "tags": ["text-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6142307e897ec8eb",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A passage that it describes a topic’s features and details without a clear order or cause is using ____ text structure."},
+      "answer": {"acceptedValues":["description"],"displayAnswer":"description"},
+      "explanation": {"text":"A passage that it describes a topic’s features and details without a clear order or cause uses description structure, like: \"The old oak tree had thick, rough bark, wide branches, and bright green leaves that rustled in the wind.\""},
+      "difficultyTier": "medium",
+      "tags": ["text-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7de881d1234dea76",
+      "questionType": "matching",
+      "prompt": {"text":"Match each text structure type to an example passage."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"cause and effect"},"rightId":"r0","rightContent":{"text":"Because it rained all week, the river flooded the nearby fields."}},
+        {"leftId":"l1","leftContent":{"text":"compare and contrast"},"rightId":"r1","rightContent":{"text":"Dogs and cats both make great pets, but dogs usually need more exercise while cats are more independent."}},
+        {"leftId":"l2","leftContent":{"text":"sequence"},"rightId":"r2","rightContent":{"text":"First, mix the flour and sugar. Next, add the eggs. Finally, bake for 20 minutes."}},
+        {"leftId":"l3","leftContent":{"text":"problem and solution"},"rightId":"r3","rightContent":{"text":"The school had no quiet place to study, so the librarian created a silent reading room."}},
+        {"leftId":"l4","leftContent":{"text":"description"},"rightId":"r4","rightContent":{"text":"The old oak tree had thick, rough bark, wide branches, and bright green leaves that rustled in the wind."}}
+      ],
+      "explanation": {"text":"Recognizing text structure helps readers understand how information in a passage is organized."},
+      "difficultyTier": "medium",
+      "tags": ["text-structure","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

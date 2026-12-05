@@ -1,0 +1,104 @@
+{
+  "skillId": "ela-6-plot-structure",
+  "subject": "ela",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_a9e7bb4928970c49",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a story's plot structure, what is the \"exposition\"?"},
+      "options": [
+        {"id":"a","content":{"text":"the series of events that build tension as the story develops"},"isCorrect":false},
+        {"id":"b","content":{"text":"the beginning of a story, introducing characters, setting, and background"},"isCorrect":true},
+        {"id":"c","content":{"text":"the turning point or most intense moment of the story"},"isCorrect":false},
+        {"id":"d","content":{"text":"the events that happen after the climax, as the story winds down"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The exposition is the beginning of a story, introducing characters, setting, and background."},
+      "difficultyTier": "medium",
+      "tags": ["plot-structure","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0078bcf3cf2bd77f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a story's plot structure, what is the \"rising action\"?"},
+      "options": [
+        {"id":"a","content":{"text":"the events that happen after the climax, as the story winds down"},"isCorrect":false},
+        {"id":"b","content":{"text":"the turning point or most intense moment of the story"},"isCorrect":false},
+        {"id":"c","content":{"text":"the series of events that build tension as the story develops"},"isCorrect":true},
+        {"id":"d","content":{"text":"the ending, where the conflict is resolved"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The rising action is the series of events that build tension as the story develops."},
+      "difficultyTier": "medium",
+      "tags": ["plot-structure","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ac457d0be404a11a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a story's plot structure, what is the \"climax\"?"},
+      "options": [
+        {"id":"a","content":{"text":"the beginning of a story, introducing characters, setting, and background"},"isCorrect":false},
+        {"id":"b","content":{"text":"the events that happen after the climax, as the story winds down"},"isCorrect":false},
+        {"id":"c","content":{"text":"the ending, where the conflict is resolved"},"isCorrect":false},
+        {"id":"d","content":{"text":"the turning point or most intense moment of the story"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The climax is the turning point or most intense moment of the story."},
+      "difficultyTier": "medium",
+      "tags": ["plot-structure","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7ff87bc15da304ba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a story's plot structure, what is the \"falling action\"?"},
+      "options": [
+        {"id":"a","content":{"text":"the events that happen after the climax, as the story winds down"},"isCorrect":true},
+        {"id":"b","content":{"text":"the ending, where the conflict is resolved"},"isCorrect":false},
+        {"id":"c","content":{"text":"the beginning of a story, introducing characters, setting, and background"},"isCorrect":false},
+        {"id":"d","content":{"text":"the series of events that build tension as the story develops"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The falling action is the events that happen after the climax, as the story winds down."},
+      "difficultyTier": "medium",
+      "tags": ["plot-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f2c0f7b93379154b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a story's plot structure, what is the \"resolution\"?"},
+      "options": [
+        {"id":"a","content":{"text":"the turning point or most intense moment of the story"},"isCorrect":false},
+        {"id":"b","content":{"text":"the beginning of a story, introducing characters, setting, and background"},"isCorrect":false},
+        {"id":"c","content":{"text":"the series of events that build tension as the story develops"},"isCorrect":false},
+        {"id":"d","content":{"text":"the ending, where the conflict is resolved"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The resolution is the ending, where the conflict is resolved."},
+      "difficultyTier": "medium",
+      "tags": ["plot-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_25375eb0a118b63c",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these plot stages in the order they typically occur in a story."},
+      "items": [
+        {"id":"a","content":{"text":"Exposition"},"correctPosition":0},
+        {"id":"b","content":{"text":"Rising action"},"correctPosition":1},
+        {"id":"c","content":{"text":"Climax"},"correctPosition":2},
+        {"id":"d","content":{"text":"Falling action"},"correctPosition":3},
+        {"id":"e","content":{"text":"Resolution"},"correctPosition":4}
+      ],
+      "explanation": {"text":"A typical plot structure goes: Exposition → Rising action → Climax → Falling action → Resolution."},
+      "difficultyTier": "medium",
+      "tags": ["plot-structure","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

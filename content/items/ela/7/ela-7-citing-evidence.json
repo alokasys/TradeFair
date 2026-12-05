@@ -1,0 +1,71 @@
+{
+  "skillId": "ela-7-citing-evidence",
+  "subject": "ela",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_f7ee45173197afbf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The study tracked 200 students over two years. Students who read for 20 minutes daily scored, on average, 15% higher on reading comprehension tests than those who did not read daily. Teachers also reported these students participated more in class discussions.\" The author claims: \"Daily reading improves reading comprehension.\" Which piece of evidence from the text best supports this claim?"},
+      "options": [
+        {"id":"a","content":{"text":"Bicycle commuting increased by 40% and cyclist accidents dropped by 25% after bike lanes were added"},"isCorrect":false},
+        {"id":"b","content":{"text":"The study tracked 200 students over two years"},"isCorrect":false},
+        {"id":"c","content":{"text":"Teachers reported these students participated more in class discussions"},"isCorrect":false},
+        {"id":"d","content":{"text":"Students who read 20 minutes daily scored 15% higher on comprehension tests"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The best supporting evidence is: students who read 20 minutes daily scored 15% higher on comprehension tests. The other choices are background details, side findings, or come from a different text."},
+      "difficultyTier": "medium",
+      "tags": ["citing-evidence","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2cba2069dd2fa48d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"City records show that after bike lanes were added downtown, bicycle commuting increased by 40% within one year. Traffic accidents involving cyclists also dropped by 25% during the same period, according to police reports.\" The author claims: \"Adding bike lanes makes cycling safer and more popular.\" Which piece of evidence from the text best supports this claim?"},
+      "options": [
+        {"id":"a","content":{"text":"The accident numbers came from police reports"},"isCorrect":false},
+        {"id":"b","content":{"text":"The bike lanes were added downtown"},"isCorrect":false},
+        {"id":"c","content":{"text":"Bicycle commuting increased by 40% and cyclist accidents dropped by 25% after bike lanes were added"},"isCorrect":true},
+        {"id":"d","content":{"text":"Employee turnover dropped by 18% at businesses offering remote-work options compared to the previous year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The best supporting evidence is: bicycle commuting increased by 40% and cyclist accidents dropped by 25% after bike lanes were added. The other choices are background details, side findings, or come from a different text."},
+      "difficultyTier": "medium",
+      "tags": ["citing-evidence","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c26cd8a785bcca16",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"A survey of 500 local businesses found that those offering remote-work options saw employee turnover drop by 18% compared to the previous year. Managers at these companies also reported higher scores on employee satisfaction surveys.\" The author claims: \"Offering remote work reduces employee turnover.\" Which piece of evidence from the text best supports this claim?"},
+      "options": [
+        {"id":"a","content":{"text":"The survey included 500 local businesses"},"isCorrect":false},
+        {"id":"b","content":{"text":"Employee turnover dropped by 18% at businesses offering remote-work options compared to the previous year"},"isCorrect":true},
+        {"id":"c","content":{"text":"Managers reported higher employee satisfaction scores"},"isCorrect":false},
+        {"id":"d","content":{"text":"A nearby health clinic reported a 12% increase in patients eating vegetables daily after the garden opened"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The best supporting evidence is: employee turnover dropped by 18% at businesses offering remote-work options compared to the previous year. The other choices are background details, side findings, or come from a different text."},
+      "difficultyTier": "medium",
+      "tags": ["citing-evidence","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_90807e0a6994e9ea",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"After the community garden opened, a nearby health clinic reported a 12% increase in patients reporting they ate vegetables daily. Garden organizers also noted that over 300 families signed up to grow their own plots within the first year.\" The author claims: \"Community gardens can improve local eating habits.\" Which piece of evidence from the text best supports this claim?"},
+      "options": [
+        {"id":"a","content":{"text":"The health clinic is near the community garden"},"isCorrect":false},
+        {"id":"b","content":{"text":"Over 300 families signed up to grow their own plots"},"isCorrect":false},
+        {"id":"c","content":{"text":"A nearby clinic saw 12% more patients eating vegetables daily"},"isCorrect":true},
+        {"id":"d","content":{"text":"Students who read 20 minutes daily scored 15% higher on comprehension tests"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The best supporting evidence is: a nearby health clinic reported a 12% increase in patients eating vegetables daily after the garden opened. The other choices are background details, side findings, or come from a different text."},
+      "difficultyTier": "hard",
+      "tags": ["citing-evidence","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

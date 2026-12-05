@@ -1,0 +1,71 @@
+{
+  "skillId": "math-2-subtract-within-1000",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_eb003a14f4b8fe76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"578 - 234 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"334"},"isCorrect":false},
+        {"id":"b","content":{"text":"344"},"isCorrect":true},
+        {"id":"c","content":{"text":"354"},"isCorrect":false},
+        {"id":"d","content":{"text":"812"},"isCorrect":false}
+      ],
+      "explanation": {"text":"578 - 234: 500-200=300, 70-30=40, 8-4=4. 300+40+4=344."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","within-1000"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f9970452fa242490",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"600 - 275 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"325"},"isCorrect":true},
+        {"id":"b","content":{"text":"335"},"isCorrect":false},
+        {"id":"c","content":{"text":"375"},"isCorrect":false},
+        {"id":"d","content":{"text":"425"},"isCorrect":false}
+      ],
+      "explanation": {"text":"600 - 275 = 325."},
+      "difficultyTier": "hard",
+      "tags": ["subtraction","within-1000","regrouping"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3d5e8ce04c20cc3e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A library has 450 books. 180 are checked out. How many are still on the shelf?"},
+      "options": [
+        {"id":"a","content":{"text":"170"},"isCorrect":false},
+        {"id":"b","content":{"text":"230"},"isCorrect":false},
+        {"id":"c","content":{"text":"270"},"isCorrect":true},
+        {"id":"d","content":{"text":"630"},"isCorrect":false}
+      ],
+      "explanation": {"text":"450 - 180 = 270 books still on the shelf."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","word-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_507b1e8f8fbfd909",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"999 - 456 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"443"},"isCorrect":false},
+        {"id":"b","content":{"text":"543"},"isCorrect":true},
+        {"id":"c","content":{"text":"553"},"isCorrect":false},
+        {"id":"d","content":{"text":"1455"},"isCorrect":false}
+      ],
+      "explanation": {"text":"999 - 456 = 543."},
+      "difficultyTier": "hard",
+      "tags": ["subtraction","within-1000"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

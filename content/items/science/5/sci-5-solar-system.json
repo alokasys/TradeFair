@@ -1,0 +1,313 @@
+{
+  "skillId": "sci-5-solar-system",
+  "subject": "science",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_14a9734f5b1e6ab8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the center of our solar system?"},
+      "options": [
+        {"id":"a","content":{"text":"Earth"},"isCorrect":false},
+        {"id":"b","content":{"text":"The Moon"},"isCorrect":false},
+        {"id":"c","content":{"text":"Mars"},"isCorrect":false},
+        {"id":"d","content":{"text":"The Sun"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Sun is at the center of our solar system. All planets orbit around it."},
+      "difficultyTier": "easy",
+      "tags": ["solar-system"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6c63aed3fc755bdf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which planet is closest to the Sun?"},
+      "options": [
+        {"id":"a","content":{"text":"Venus"},"isCorrect":false},
+        {"id":"b","content":{"text":"Earth"},"isCorrect":false},
+        {"id":"c","content":{"text":"Mars"},"isCorrect":false},
+        {"id":"d","content":{"text":"Mercury"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Mercury is the closest planet to the Sun in our solar system."},
+      "difficultyTier": "medium",
+      "tags": ["solar-system","planets"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_432fb0e77552ba47",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What causes day and night on Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"Earth revolving around the Sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"The Moon blocking the Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Earth rotating on its axis"},"isCorrect":true},
+        {"id":"d","content":{"text":"Clouds blocking sunlight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth rotating on its axis (one full rotation every ~24 hours) causes one side to face the Sun (day) while the other faces away (night)."},
+      "difficultyTier": "medium",
+      "tags": ["solar-system","earth-motion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e613cbac89da116b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is Mercury known for?"},
+      "options": [
+        {"id":"a","content":{"text":"the smallest planet and the closest to the Sun"},"isCorrect":true},
+        {"id":"b","content":{"text":"the hottest planet, due to its thick atmosphere trapping heat"},"isCorrect":false},
+        {"id":"c","content":{"text":"the planet where people and animals live"},"isCorrect":false},
+        {"id":"d","content":{"text":"known as the \"Red Planet\" because of iron oxide (rust) on its surface"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mercury is the smallest planet and the closest to the Sun."},
+      "difficultyTier": "medium",
+      "tags": ["solar-system","planets","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_20da5234441b8787",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is Venus known for?"},
+      "options": [
+        {"id":"a","content":{"text":"known as the \"Red Planet\" because of iron oxide (rust) on its surface"},"isCorrect":false},
+        {"id":"b","content":{"text":"the planet where people and animals live"},"isCorrect":false},
+        {"id":"c","content":{"text":"the hottest planet, due to its thick atmosphere trapping heat"},"isCorrect":true},
+        {"id":"d","content":{"text":"the largest planet in our solar system"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Venus is the hottest planet, due to its thick atmosphere trapping heat."},
+      "difficultyTier": "medium",
+      "tags": ["solar-system","planets","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_52ed93862b5baddd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is Earth known for?"},
+      "options": [
+        {"id":"a","content":{"text":"the largest planet in our solar system"},"isCorrect":false},
+        {"id":"b","content":{"text":"known as the \"Red Planet\" because of iron oxide (rust) on its surface"},"isCorrect":false},
+        {"id":"c","content":{"text":"the only planet known to support life"},"isCorrect":true},
+        {"id":"d","content":{"text":"famous for its large, bright rings made of ice and rock"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth is the only planet known to support life."},
+      "difficultyTier": "medium",
+      "tags": ["solar-system","planets","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f28471346a287dd2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is Mars known for?"},
+      "options": [
+        {"id":"a","content":{"text":"the largest planet in our solar system"},"isCorrect":false},
+        {"id":"b","content":{"text":"known as the \"Red Planet\" because of iron oxide (rust) on its surface"},"isCorrect":true},
+        {"id":"c","content":{"text":"famous for its large, bright rings made of ice and rock"},"isCorrect":false},
+        {"id":"d","content":{"text":"a planet that rotates on its side, unlike most other planets"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mars is known as the \"Red Planet\" because of iron oxide (rust) on its surface."},
+      "difficultyTier": "medium",
+      "tags": ["solar-system","planets","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0e7dbd058bcd483e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is Jupiter known for?"},
+      "options": [
+        {"id":"a","content":{"text":"the largest planet in our solar system"},"isCorrect":true},
+        {"id":"b","content":{"text":"famous for its large, bright rings made of ice and rock"},"isCorrect":false},
+        {"id":"c","content":{"text":"a planet that rotates on its side, unlike most other planets"},"isCorrect":false},
+        {"id":"d","content":{"text":"the farthest known planet from the Sun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Jupiter is the largest planet in our solar system."},
+      "difficultyTier": "medium",
+      "tags": ["solar-system","planets","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_93b9552e668f8c70",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is Saturn known for?"},
+      "options": [
+        {"id":"a","content":{"text":"famous for its large, bright rings made of ice and rock"},"isCorrect":true},
+        {"id":"b","content":{"text":"a planet that rotates on its side, unlike most other planets"},"isCorrect":false},
+        {"id":"c","content":{"text":"the farthest known planet from the Sun"},"isCorrect":false},
+        {"id":"d","content":{"text":"the smallest planet and the closest to the Sun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Saturn is famous for its large, bright rings made of ice and rock."},
+      "difficultyTier": "medium",
+      "tags": ["solar-system","planets","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fce2015b305521a6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is Uranus known for?"},
+      "options": [
+        {"id":"a","content":{"text":"the hottest planet, due to its thick atmosphere trapping heat"},"isCorrect":false},
+        {"id":"b","content":{"text":"the farthest known planet from the Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"the smallest planet and the closest to the Sun"},"isCorrect":false},
+        {"id":"d","content":{"text":"a planet that rotates on its side, unlike most other planets"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Uranus is a planet that rotates on its side, unlike most other planets."},
+      "difficultyTier": "medium",
+      "tags": ["solar-system","planets","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c037b808a01db56b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is Neptune known for?"},
+      "options": [
+        {"id":"a","content":{"text":"the hottest planet, due to its thick atmosphere trapping heat"},"isCorrect":false},
+        {"id":"b","content":{"text":"the smallest planet and the closest to the Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"the farthest known planet from the Sun"},"isCorrect":true},
+        {"id":"d","content":{"text":"the planet where people and animals live"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Neptune is the farthest known planet from the Sun."},
+      "difficultyTier": "medium",
+      "tags": ["solar-system","planets","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6a6cf09da7885d97",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the planets in order from closest to farthest from the Sun."},
+      "items": [
+        {"id":"a","content":{"text":"Mercury"},"correctPosition":0},
+        {"id":"b","content":{"text":"Venus"},"correctPosition":1},
+        {"id":"c","content":{"text":"Earth"},"correctPosition":2},
+        {"id":"d","content":{"text":"Mars"},"correctPosition":3},
+        {"id":"e","content":{"text":"Jupiter"},"correctPosition":4},
+        {"id":"f","content":{"text":"Saturn"},"correctPosition":5},
+        {"id":"g","content":{"text":"Uranus"},"correctPosition":6},
+        {"id":"h","content":{"text":"Neptune"},"correctPosition":7}
+      ],
+      "explanation": {"text":"Order from the Sun: Mercury → Venus → Earth → Mars → Jupiter → Saturn → Uranus → Neptune."},
+      "difficultyTier": "hard",
+      "tags": ["solar-system","order","advanced"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_36874fda567c079d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The four planets closest to the Sun (Mercury, Venus, Earth, Mars) are called the:"},
+      "options": [
+        {"id":"a","content":{"text":"Dwarf planets"},"isCorrect":false},
+        {"id":"b","content":{"text":"Outer (gas) planets"},"isCorrect":false},
+        {"id":"c","content":{"text":"Inner (rocky) planets"},"isCorrect":true},
+        {"id":"d","content":{"text":"Moons"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mercury, Venus, Earth, and Mars are the inner, rocky planets."},
+      "difficultyTier": "hard",
+      "tags": ["solar-system","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b3f468b3ff612405",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Jupiter, Saturn, Uranus, and Neptune are called the:"},
+      "options": [
+        {"id":"a","content":{"text":"Dwarf planets"},"isCorrect":false},
+        {"id":"b","content":{"text":"Inner (rocky) planets"},"isCorrect":false},
+        {"id":"c","content":{"text":"Outer (gas giant) planets"},"isCorrect":true},
+        {"id":"d","content":{"text":"Asteroids"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Jupiter, Saturn, Uranus, and Neptune are the outer gas giant planets."},
+      "difficultyTier": "hard",
+      "tags": ["solar-system","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_112b732f44f11d1a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What causes Earth to have seasons?"},
+      "options": [
+        {"id":"a","content":{"text":"Earth’s tilt as it orbits the Sun"},"isCorrect":true},
+        {"id":"b","content":{"text":"Earth moving closer to and farther from the Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"The Moon blocking sunlight"},"isCorrect":false},
+        {"id":"d","content":{"text":"Clouds covering the Sun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth’s axis is tilted, so different parts of Earth get more or less direct sunlight at different times of year, causing seasons — not Earth’s distance from the Sun."},
+      "difficultyTier": "hard",
+      "tags": ["solar-system","seasons","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f8cb68b7f64f4d3a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Pluto is classified as a:"},
+      "options": [
+        {"id":"a","content":{"text":"Star"},"isCorrect":false},
+        {"id":"b","content":{"text":"Full-sized planet"},"isCorrect":false},
+        {"id":"c","content":{"text":"Dwarf planet"},"isCorrect":true},
+        {"id":"d","content":{"text":"Moon"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pluto was reclassified as a dwarf planet in 2006."},
+      "difficultyTier": "hard",
+      "tags": ["solar-system","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a65484a579b1cf01",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The asteroid belt is located:"},
+      "options": [
+        {"id":"a","content":{"text":"Inside Earth’s atmosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"Between the orbits of Earth and Mars"},"isCorrect":false},
+        {"id":"c","content":{"text":"Out past the orbit of Neptune"},"isCorrect":false},
+        {"id":"d","content":{"text":"Between the orbits of Mars and Jupiter"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The asteroid belt, made of rocky debris, orbits the Sun between Mars and Jupiter."},
+      "difficultyTier": "hard",
+      "tags": ["solar-system","asteroids","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4ec0da2702533139",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A moon is best described as:"},
+      "options": [
+        {"id":"a","content":{"text":"A type of asteroid in the asteroid belt"},"isCorrect":false},
+        {"id":"b","content":{"text":"A small star"},"isCorrect":false},
+        {"id":"c","content":{"text":"A natural object that orbits a planet"},"isCorrect":true},
+        {"id":"d","content":{"text":"The center of the solar system"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A moon is a natural satellite that orbits a planet, like Earth’s Moon orbiting Earth."},
+      "difficultyTier": "medium",
+      "tags": ["solar-system","moons","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2f1ddf23804d494b",
+      "questionType": "true_false",
+      "prompt": {"text":"Saturn is the only planet in our solar system with rings."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — Jupiter, Uranus, and Neptune also have rings, though Saturn’s are the largest and easiest to see."},
+      "difficultyTier": "hard",
+      "tags": ["solar-system","advanced"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

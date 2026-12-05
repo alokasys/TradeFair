@@ -1,0 +1,133 @@
+{
+  "id": "the-story-of-paper",
+  "skillId": "ela-3-reading-informational",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "title": "The Story of Paper",
+  "kind": "informational",
+  "source": {"type":"original","author":"mindmesh-ca","aiAssisted":true},
+  "paragraphs": [
+    "Look around a classroom, and you will see paper everywhere: in books, notebooks and posters. But for most of history, there was no paper at all.",
+    "Long ago, people wrote on many other things. People in ancient China wrote on strips of bamboo tied together. These were heavy and hard to carry. They also wrote on silk, a smooth cloth, but silk cost a lot of money.",
+    "About 2,000 years ago, people in China found a better way. A man named Cai Lun, who worked for the emperor, is often given credit for it. Around the year 105, he mixed tree bark, old rags and pieces of fishing nets with water. He pounded the mixture into a soft, wet mush called pulp.",
+    "Next, he spread the pulp thinly on a flat screen and let the water drain out. When it dried, the thin layer peeled off as a sheet of paper. It was light, cheap to make and easy to write on.",
+    "For hundreds of years, few people outside China knew how to make paper. Slowly, the idea traveled west to the Middle East and then to Europe. Today, most paper is made from wood pulp in giant factories, but the basic steps are much the same."
+  ],
+  "items": [
+    {
+      "id": "q_a5da39723f13cd1f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why were bamboo strips hard to use?"},
+      "options": [
+        {"id":"a","content":{"text":"They were heavy and hard to carry."},"isCorrect":true},
+        {"id":"b","content":{"text":"They tore easily in the rain."},"isCorrect":false},
+        {"id":"c","content":{"text":"They cost a lot of money."},"isCorrect":false},
+        {"id":"d","content":{"text":"They were too smooth to write on."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 2 says the bamboo strips were heavy and hard to carry. It was silk that cost a lot of money."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.1"],
+      "dok": 1,
+      "hint": {"text":"Look at paragraph 2."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3e9afce84cac5819",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is pulp?"},
+      "options": [
+        {"id":"a","content":{"text":"a strip of bamboo for writing"},"isCorrect":false},
+        {"id":"b","content":{"text":"a soft, wet mush used to make paper"},"isCorrect":true},
+        {"id":"c","content":{"text":"a smooth cloth made from silk"},"isCorrect":false},
+        {"id":"d","content":{"text":"a flat screen that holds water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 3 says Cai Lun pounded the mixture into a soft, wet mush called pulp."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.4"],
+      "dok": 1,
+      "hint": {"text":"Read the last sentence of paragraph 3."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c4d2b30d7de09c12",
+      "questionType": "ordering",
+      "prompt": {"text":"Put Cai Lun's steps for making paper in order."},
+      "items": [
+        {"id":"a","content":{"text":"Mix bark, rags and old nets with water."},"correctPosition":0},
+        {"id":"b","content":{"text":"Pound the mixture into pulp."},"correctPosition":1},
+        {"id":"c","content":{"text":"Spread the pulp thinly on a screen."},"correctPosition":2},
+        {"id":"d","content":{"text":"Let the water drain out and the pulp dry."},"correctPosition":3},
+        {"id":"e","content":{"text":"Peel off the dry sheet of paper."},"correctPosition":4}
+      ],
+      "explanation": {"text":"Paragraphs 3 and 4 give the steps: mix, pound into pulp, spread on a screen, drain and dry, and peel off the sheet."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.3"],
+      "dok": 2,
+      "hint": {"text":"Follow paragraphs 3 and 4."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d3e6ffe7deae7b48",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does paragraph 2 connect to paragraphs 3 and 4?"},
+      "options": [
+        {"id":"a","content":{"text":"It gives the steps for making paper."},"isCorrect":false},
+        {"id":"b","content":{"text":"It tells problems that paper solved."},"isCorrect":true},
+        {"id":"c","content":{"text":"It tells how paper reached Europe."},"isCorrect":false},
+        {"id":"d","content":{"text":"It describes paper factories today."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 2 says bamboo was heavy and silk was costly. Paragraph 4 says paper was light and cheap, so it solved those problems."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.8"],
+      "dok": 3,
+      "hint": {"text":"Compare what paragraph 2 says about bamboo and silk with what paragraph 4 says about paper."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3cee809104e11c4a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The author says Cai Lun \"is often given credit\" for paper. Why might the author use these words instead of saying he invented it?"},
+      "options": [
+        {"id":"a","content":{"text":"Cai Lun did not like to make paper himself."},"isCorrect":false},
+        {"id":"b","content":{"text":"Other people may have made paper before him."},"isCorrect":true},
+        {"id":"c","content":{"text":"The emperor made the paper, not Cai Lun."},"isCorrect":false},
+        {"id":"d","content":{"text":"Paper was first made in Europe instead."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Often given credit\" means many people say so, but the author is careful. Some paper may have been made in China before Cai Lun, who is known for making it better."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.6"],
+      "dok": 3,
+      "hint": {"text":"Is the author sure that Cai Lun was the very first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6f4fa7948be9d4cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"how paper was first made and spread"},"isCorrect":true},
+        {"id":"b","content":{"text":"why silk cost so much money"},"isCorrect":false},
+        {"id":"c","content":{"text":"how bamboo strips were tied"},"isCorrect":false},
+        {"id":"d","content":{"text":"what classrooms use paper for"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage tells what people used before paper, how paper was made in China, and how the idea spread west."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.2"],
+      "dok": 2,
+      "hint": {"text":"Which choice is about the whole passage?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

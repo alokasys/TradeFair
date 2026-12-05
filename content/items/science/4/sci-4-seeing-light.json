@@ -1,0 +1,956 @@
+{
+  "skillId": "sci-4-seeing-light",
+  "subject": "science",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_a65f9cdc6dbd4c04",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you see a book on a table in a lit room? 📖"},
+      "options": [
+        {"id":"a","content":{"text":"Your eyes send light out to the book."},"isCorrect":false},
+        {"id":"b","content":{"text":"The book makes its own light to show you."},"isCorrect":false},
+        {"id":"c","content":{"text":"Sound from the book reaches your ears."},"isCorrect":false},
+        {"id":"d","content":{"text":"Light bounces off the book into your eyes."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Light from a lamp or the sun bounces off the book and travels into your eyes."},
+      "difficultyTier": "easy",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Where does the light go after it hits the book?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c89739a75e8c8af3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can't you see anything in a completely dark room?"},
+      "options": [
+        {"id":"a","content":{"text":"Your eyes stop sending light out in the dark."},"isCorrect":false},
+        {"id":"b","content":{"text":"No light is bouncing off things into your eyes."},"isCorrect":true},
+        {"id":"c","content":{"text":"Objects disappear when the lights go off."},"isCorrect":false},
+        {"id":"d","content":{"text":"The dark air is too thick to see through."},"isCorrect":false}
+      ],
+      "explanation": {"text":"To see an object, light must reflect off it and enter your eyes. With no light, nothing reaches them."},
+      "difficultyTier": "easy",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"What do your eyes need to see?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4be9c0c6a5420f57",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a light source?"},
+      "options": [
+        {"id":"a","content":{"text":"the sun"},"isCorrect":true},
+        {"id":"b","content":{"text":"the moon"},"isCorrect":false},
+        {"id":"c","content":{"text":"a mirror"},"isCorrect":false},
+        {"id":"d","content":{"text":"a white wall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A light source makes its own light. The moon, a mirror and a wall reflect light."},
+      "difficultyTier": "easy",
+      "tags": ["light-sources"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Which one makes its own light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a9dcfc76fb172bb6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can we see the moon at night? 🌕"},
+      "options": [
+        {"id":"a","content":{"text":"Sunlight bounces off the moon to Earth."},"isCorrect":true},
+        {"id":"b","content":{"text":"The moon makes its own bright light."},"isCorrect":false},
+        {"id":"c","content":{"text":"Our eyes shine light onto the moon."},"isCorrect":false},
+        {"id":"d","content":{"text":"The stars paint the moon white."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The moon reflects sunlight. Some of that light reaches our eyes."},
+      "difficultyTier": "medium",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Does the moon make light or reflect it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c5ae1ff1d0ffbd91",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a model of seeing, which order shows the path of light?"},
+      "options": [
+        {"id":"a","content":{"text":"eye → object → light source"},"isCorrect":false},
+        {"id":"b","content":{"text":"object → light source → eye"},"isCorrect":false},
+        {"id":"c","content":{"text":"eye → light source → object"},"isCorrect":false},
+        {"id":"d","content":{"text":"light source → object → eye"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Light starts at a source, bounces off an object and enters the eye."},
+      "difficultyTier": "medium",
+      "tags": ["model"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Where does light start?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1324f5848e81b2c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student draws arrows going from her eyes to a tree to show how she sees it. What is wrong with her model?"},
+      "options": [
+        {"id":"a","content":{"text":"The arrows should go from her eyes to the sun."},"isCorrect":false},
+        {"id":"b","content":{"text":"The arrows should go from the tree to her eyes."},"isCorrect":true},
+        {"id":"c","content":{"text":"The arrows should go in a circle around the tree."},"isCorrect":false},
+        {"id":"d","content":{"text":"There should be no arrows in the model at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light travels from the object into the eyes, not out of the eyes."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 3,
+      "hint": {"text":"Which way does the light travel?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_407b01441cf076fe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which object is NOT a light source?"},
+      "options": [
+        {"id":"a","content":{"text":"a flashlight"},"isCorrect":false},
+        {"id":"b","content":{"text":"a mirror"},"isCorrect":true},
+        {"id":"c","content":{"text":"a candle flame"},"isCorrect":false},
+        {"id":"d","content":{"text":"a lamp"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mirror reflects light but doesn't make its own."},
+      "difficultyTier": "easy",
+      "tags": ["light-sources"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Which one needs light from somewhere else?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_64cb2e068de8c10f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cat sits in a dark closet with the door shut. Can you see the cat?"},
+      "options": [
+        {"id":"a","content":{"text":"No, no light reflects off it into your eyes."},"isCorrect":true},
+        {"id":"b","content":{"text":"Yes, cats glow in the dark for you."},"isCorrect":false},
+        {"id":"c","content":{"text":"Yes, your eyes light up the closet."},"isCorrect":false},
+        {"id":"d","content":{"text":"No, cats are see-through in closets."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Without light reflecting off the cat, your eyes have nothing to detect."},
+      "difficultyTier": "medium",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Is there any light in the closet?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_715edaf3ba434cce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do you need a flashlight to see in a dark cave?"},
+      "options": [
+        {"id":"a","content":{"text":"The flashlight gives light that bounces off the walls to your eyes."},"isCorrect":true},
+        {"id":"b","content":{"text":"The flashlight makes the cave walls glow by themselves."},"isCorrect":false},
+        {"id":"c","content":{"text":"The flashlight makes your eyes send light outward."},"isCorrect":false},
+        {"id":"d","content":{"text":"The flashlight warms the air so you can see."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The flashlight is a light source. Its light reflects off things and reaches your eyes."},
+      "difficultyTier": "medium",
+      "tags": ["light-sources"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"What does the flashlight add?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ba9f63de8891481d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Light travels in what kind of path?"},
+      "options": [
+        {"id":"a","content":{"text":"circles"},"isCorrect":false},
+        {"id":"b","content":{"text":"zigzags"},"isCorrect":false},
+        {"id":"c","content":{"text":"straight lines"},"isCorrect":true},
+        {"id":"d","content":{"text":"spirals"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light travels in straight lines until it hits something."},
+      "difficultyTier": "medium",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Think about a flashlight beam."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_177e232beef1aa3c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can't you see a friend hiding behind a wall?"},
+      "options": [
+        {"id":"a","content":{"text":"Your friend is too far away for any light to reach."},"isCorrect":false},
+        {"id":"b","content":{"text":"Walls make people stop reflecting any light."},"isCorrect":false},
+        {"id":"c","content":{"text":"The wall blocks the light from your friend."},"isCorrect":true},
+        {"id":"d","content":{"text":"Your eyes can't see in daylight."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light travels in straight lines and the wall blocks it, so no light from your friend reaches you."},
+      "difficultyTier": "hard",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"What is between you and your friend?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_00861e1b5154f5c7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does a mirror let you see something behind you? 🪞"},
+      "options": [
+        {"id":"a","content":{"text":"The mirror makes a new copy of the object."},"isCorrect":false},
+        {"id":"b","content":{"text":"Your eyes send light around behind your head."},"isCorrect":false},
+        {"id":"c","content":{"text":"The mirror makes its own light shine back."},"isCorrect":false},
+        {"id":"d","content":{"text":"Light from it bounces off the mirror to you."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The mirror changes the direction of light from the object so it reaches your eyes."},
+      "difficultyTier": "medium",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"What does a mirror do to light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_be7818f9f1875b14",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A periscope uses two mirrors to let you see over a wall. How does it work?"},
+      "options": [
+        {"id":"a","content":{"text":"The mirrors make the wall see-through."},"isCorrect":false},
+        {"id":"b","content":{"text":"The mirrors send light out of your eyes."},"isCorrect":false},
+        {"id":"c","content":{"text":"The mirrors bounce light down to your eyes."},"isCorrect":true},
+        {"id":"d","content":{"text":"The mirrors make the objects glow."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each mirror redirects the light, guiding it from above the wall to your eyes."},
+      "difficultyTier": "hard",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 3,
+      "hint": {"text":"What do the two mirrors do to the light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_aab7bc6be336106c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which surface reflects light best, so you can see yourself in it?"},
+      "options": [
+        {"id":"a","content":{"text":"a rough brick wall"},"isCorrect":false},
+        {"id":"b","content":{"text":"a fuzzy wool blanket"},"isCorrect":false},
+        {"id":"c","content":{"text":"a dull paper bag"},"isCorrect":false},
+        {"id":"d","content":{"text":"a smooth, shiny mirror"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Smooth, shiny surfaces reflect light evenly, so they make clear images."},
+      "difficultyTier": "easy",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Which one can you see your face in?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f5916dfba845a85b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"All objects you can see without their own light are doing what?"},
+      "options": [
+        {"id":"a","content":{"text":"making light of their own"},"isCorrect":false},
+        {"id":"b","content":{"text":"soaking up all the light"},"isCorrect":false},
+        {"id":"c","content":{"text":"reflecting light into your eyes"},"isCorrect":true},
+        {"id":"d","content":{"text":"sending out sound waves"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Objects that are not light sources are seen because they reflect light."},
+      "difficultyTier": "medium",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Where does their light come from?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5118a58e19ad29e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A model shows a lamp, a red ball and an eye. Which arrows are needed to show how the eye sees the ball?"},
+      "options": [
+        {"id":"a","content":{"text":"from the eye to the ball, then from the ball to the lamp"},"isCorrect":false},
+        {"id":"b","content":{"text":"from the ball to the lamp and nothing else"},"isCorrect":false},
+        {"id":"c","content":{"text":"from the eye to the lamp and nothing else"},"isCorrect":false},
+        {"id":"d","content":{"text":"from the lamp to the ball, then from the ball to the eye"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Light goes from the source to the object, then reflects into the eye."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 3,
+      "hint": {"text":"Where does light start, and where does it end?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_15904873bf514b3f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a road sign glow when car headlights hit it at night?"},
+      "options": [
+        {"id":"a","content":{"text":"It makes its own light when cars drive by."},"isCorrect":false},
+        {"id":"b","content":{"text":"It soaks up the light and hides it away."},"isCorrect":false},
+        {"id":"c","content":{"text":"It turns the headlights into sound waves."},"isCorrect":false},
+        {"id":"d","content":{"text":"It bounces the headlights back to the driver."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Reflective signs bounce car lights back toward the driver, so the sign is easy to see."},
+      "difficultyTier": "hard",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Where does the sign's light come from?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1870e3507463d790",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When you close your eyes, why can't you see?"},
+      "options": [
+        {"id":"a","content":{"text":"Light stops in the room."},"isCorrect":false},
+        {"id":"b","content":{"text":"Objects stop reflecting."},"isCorrect":false},
+        {"id":"c","content":{"text":"Your ears block the light."},"isCorrect":false},
+        {"id":"d","content":{"text":"Light can't enter your eyes."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Seeing needs light to enter your eyes. Closed eyelids block it."},
+      "difficultyTier": "easy",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Where does light have to go for you to see?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_434e297e9ea464fa",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are light sources? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"the moon"},"isCorrect":false},
+        {"id":"b","content":{"text":"the sun"},"isCorrect":true},
+        {"id":"c","content":{"text":"a flashlight that is on"},"isCorrect":true},
+        {"id":"d","content":{"text":"a lit candle"},"isCorrect":true},
+        {"id":"e","content":{"text":"a mirror"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"The sun, a candle and a flashlight make light. The moon and a mirror reflect it."},
+      "difficultyTier": "medium",
+      "tags": ["light-sources"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Which ones make their own light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b7c1f45b61d4892d",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are needed for you to see a toy in your room? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"light reflecting off the toy"},"isCorrect":true},
+        {"id":"b","content":{"text":"your eyes sending out light"},"isCorrect":false},
+        {"id":"c","content":{"text":"a source of light"},"isCorrect":true},
+        {"id":"d","content":{"text":"complete darkness"},"isCorrect":false},
+        {"id":"e","content":{"text":"light entering your eyes"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Seeing needs a light source, light bouncing off the toy and light reaching your eyes."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Follow the path of the light."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2a136ce473f8a4ad",
+      "questionType": "matching",
+      "prompt": {"text":"Match each object with what it does with light."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"the sun"},"rightId":"r0","rightContent":{"text":"makes light"}},
+        {"leftId":"l1","leftContent":{"text":"the moon"},"rightId":"r1","rightContent":{"text":"reflects sunlight"}},
+        {"leftId":"l2","leftContent":{"text":"a mirror"},"rightId":"r2","rightContent":{"text":"reflects light clearly"}},
+        {"leftId":"l3","leftContent":{"text":"your eye"},"rightId":"r3","rightContent":{"text":"takes in light"}}
+      ],
+      "explanation": {"text":"Some things make light, some reflect it, and eyes take it in."},
+      "difficultyTier": "medium",
+      "tags": ["light-sources"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Make, reflect or take in?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7da638fdc40ab7a7",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the path of light in order when you see a cat in a sunny yard."},
+      "items": [
+        {"id":"a","content":{"text":"Sunlight leaves the sun."},"correctPosition":0},
+        {"id":"b","content":{"text":"Sunlight hits the cat."},"correctPosition":1},
+        {"id":"c","content":{"text":"Light bounces off the cat."},"correctPosition":2},
+        {"id":"d","content":{"text":"The light enters your eyes."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Light travels from the sun to the cat, reflects off it, and enters your eyes."},
+      "difficultyTier": "easy",
+      "tags": ["model"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Where does the light start?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_28e50785716b6053",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the path of light in order when you see yourself in a mirror."},
+      "items": [
+        {"id":"a","content":{"text":"A lamp gives off light."},"correctPosition":0},
+        {"id":"b","content":{"text":"Light reflects off your face."},"correctPosition":1},
+        {"id":"c","content":{"text":"That light bounces off the mirror."},"correctPosition":2},
+        {"id":"d","content":{"text":"The light reaches your eyes."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Light from the lamp reflects off your face, then off the mirror, then into your eyes."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 3,
+      "hint": {"text":"Light hits your face before the mirror."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b82b44f7872ee98c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A girl sees a red apple. Where does the light that reaches her eyes come from first?"},
+      "options": [
+        {"id":"a","content":{"text":"the apple itself, which glows red"},"isCorrect":false},
+        {"id":"b","content":{"text":"her own eyes, shining on it"},"isCorrect":false},
+        {"id":"c","content":{"text":"a light source, like the sun or a lamp"},"isCorrect":true},
+        {"id":"d","content":{"text":"the air between her and the apple"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The apple reflects light from a source; it doesn't make its own."},
+      "difficultyTier": "medium",
+      "tags": ["light-sources"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Does an apple glow?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_44998b1f755aad14",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is it harder to see things at dusk than at noon?"},
+      "options": [
+        {"id":"a","content":{"text":"Our eyes send out less light in the evening."},"isCorrect":false},
+        {"id":"b","content":{"text":"Less light is reflecting off things into our eyes."},"isCorrect":true},
+        {"id":"c","content":{"text":"Objects stop reflecting any light at dusk."},"isCorrect":false},
+        {"id":"d","content":{"text":"Things grow smaller as the sun goes down."},"isCorrect":false}
+      ],
+      "explanation": {"text":"With less sunlight, less light reflects off objects, so they are harder to see."},
+      "difficultyTier": "medium",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"How much light is there at dusk?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b86028e60a41e65e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best evidence that we see because light enters our eyes?"},
+      "options": [
+        {"id":"a","content":{"text":"Our eyes are round and have colored parts."},"isCorrect":false},
+        {"id":"b","content":{"text":"Open eyes can't see in total darkness."},"isCorrect":true},
+        {"id":"c","content":{"text":"Some people wear glasses to read books."},"isCorrect":false},
+        {"id":"d","content":{"text":"We blink many times every minute."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Open eyes still can't see without light, so light must come into the eyes for seeing."},
+      "difficultyTier": "hard",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 3,
+      "hint": {"text":"What happens with no light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9ac026bac5749664",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A boy looks through a window and sees a tree outside. How does the light reach him?"},
+      "options": [
+        {"id":"a","content":{"text":"Light from his eyes passes through the glass to the tree."},"isCorrect":false},
+        {"id":"b","content":{"text":"The window makes its own picture of the tree."},"isCorrect":false},
+        {"id":"c","content":{"text":"The tree sends sound waves through the window."},"isCorrect":false},
+        {"id":"d","content":{"text":"Light from the tree passes through the glass into his eyes."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Light reflects off the tree, travels through the clear glass and enters his eyes."},
+      "difficultyTier": "medium",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Can light pass through clear glass?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bd7fa2deefaa017b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A white shirt is easy to see in dim light, but a black shirt is hard to see. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"The black shirt reflects more light into your eyes."},"isCorrect":false},
+        {"id":"b","content":{"text":"The white shirt reflects more light into your eyes."},"isCorrect":true},
+        {"id":"c","content":{"text":"The white shirt makes its own light."},"isCorrect":false},
+        {"id":"d","content":{"text":"The black shirt sends out light."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light colors reflect more light than dark colors, so more light reaches your eyes."},
+      "difficultyTier": "hard",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Which shirt bounces more light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_324d145d167c2043",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question could you test with a flashlight, a mirror and a toy in a dark room?"},
+      "options": [
+        {"id":"a","content":{"text":"What is the favorite color of most of the toys?"},"isCorrect":false},
+        {"id":"b","content":{"text":"How many toys are in the toy store downtown?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Can a mirror help me see a toy that is out of view?"},"isCorrect":true},
+        {"id":"d","content":{"text":"Who made the toy a long, long time ago?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"You can aim light and use the mirror to redirect it, testing whether you can see the hidden toy."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 3,
+      "hint": {"text":"Which question uses the mirror and light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a619ee32bd52c032",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do bikes have reflectors on their wheels?"},
+      "options": [
+        {"id":"a","content":{"text":"They make light by themselves when spinning."},"isCorrect":false},
+        {"id":"b","content":{"text":"They make the bike go faster at night."},"isCorrect":false},
+        {"id":"c","content":{"text":"Car lights bounce off them so drivers see the bike."},"isCorrect":true},
+        {"id":"d","content":{"text":"They keep rain off the wheels."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Reflectors bounce car headlights back to the driver."},
+      "difficultyTier": "medium",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"What does a reflector do to light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0cfb0f6bb2f09fc4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student says, \"I see the stars because my eyes shine on them.\" What is the correct idea?"},
+      "options": [
+        {"id":"a","content":{"text":"Her eyes shine light onto the stars."},"isCorrect":false},
+        {"id":"b","content":{"text":"The stars reflect light from her eyes."},"isCorrect":false},
+        {"id":"c","content":{"text":"Light from the stars travels into her eyes."},"isCorrect":true},
+        {"id":"d","content":{"text":"She sees the stars by hearing them."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Stars are light sources. Their light travels across space into our eyes."},
+      "difficultyTier": "hard",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 3,
+      "hint": {"text":"Which way does the light go?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2db96679e6c62194",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which room could you read a book most easily?"},
+      "options": [
+        {"id":"a","content":{"text":"a room with a lamp turned on"},"isCorrect":true},
+        {"id":"b","content":{"text":"a closet with the door shut"},"isCorrect":false},
+        {"id":"c","content":{"text":"a room at night with no lights"},"isCorrect":false},
+        {"id":"d","content":{"text":"a cave with no flashlight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"You need light reflecting off the page into your eyes to read."},
+      "difficultyTier": "easy",
+      "tags": ["light-sources"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Which one has light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f0d3caafed2f248c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A model has a flashlight, a ball and an eye, but the flashlight is off. What will the eye see?"},
+      "options": [
+        {"id":"a","content":{"text":"nothing, because no light reaches the ball"},"isCorrect":true},
+        {"id":"b","content":{"text":"the ball, because the eye makes light"},"isCorrect":false},
+        {"id":"c","content":{"text":"the ball, glowing all on its own"},"isCorrect":false},
+        {"id":"d","content":{"text":"the flashlight shining very brightly"},"isCorrect":false}
+      ],
+      "explanation": {"text":"With the flashlight off, there's no light to reflect off the ball into the eye."},
+      "difficultyTier": "medium",
+      "tags": ["model"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Is there any light source on?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1886cda1f07c9eed",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can you see a candle flame from across a dark room?"},
+      "options": [
+        {"id":"a","content":{"text":"The flame makes light that travels to your eyes."},"isCorrect":true},
+        {"id":"b","content":{"text":"Your eyes send light to the flame."},"isCorrect":false},
+        {"id":"c","content":{"text":"The flame reflects light from your eyes."},"isCorrect":false},
+        {"id":"d","content":{"text":"The dark room glows around the flame."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A flame is a light source, so its light travels straight to your eyes."},
+      "difficultyTier": "medium",
+      "tags": ["light-sources"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Does the flame make its own light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c603ade5c66fd3fe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Light from a lamp hits a book and some bounces off. What is this bouncing called?"},
+      "options": [
+        {"id":"a","content":{"text":"reflection"},"isCorrect":true},
+        {"id":"b","content":{"text":"absorption"},"isCorrect":false},
+        {"id":"c","content":{"text":"evaporation"},"isCorrect":false},
+        {"id":"d","content":{"text":"vibration"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light bouncing off a surface is reflection."},
+      "difficultyTier": "medium",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Mirrors are good at it."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c341a2b47e93c41f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: We see objects when light ____ off them and enters our eyes."},
+      "answer": {"acceptedValues":["reflects","bounces","reflect","bounce"],"displayAnswer":"reflects"},
+      "explanation": {"text":"Light reflects, or bounces, off objects and into our eyes."},
+      "difficultyTier": "medium",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Mirrors do this very well."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6c792920787177e6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a dentist use a small mirror to look at the backs of teeth?"},
+      "options": [
+        {"id":"a","content":{"text":"The mirror makes the teeth glow brightly."},"isCorrect":false},
+        {"id":"b","content":{"text":"The mirror sends light out of the dentist's eyes."},"isCorrect":false},
+        {"id":"c","content":{"text":"It bounces light from the teeth to the dentist."},"isCorrect":true},
+        {"id":"d","content":{"text":"The mirror helps clean the backs of the teeth."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The mirror redirects light from places the dentist can't see directly."},
+      "difficultyTier": "hard",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"What does a mirror do with light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_360336722b29ac39",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two classrooms are being painted. One will have white walls and one dark blue walls. Which will seem brighter with the same lights?"},
+      "options": [
+        {"id":"a","content":{"text":"the room with white walls"},"isCorrect":true},
+        {"id":"b","content":{"text":"the room with dark blue walls"},"isCorrect":false},
+        {"id":"c","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither one"},"isCorrect":false}
+      ],
+      "explanation": {"text":"White walls reflect more light around the room and into people's eyes."},
+      "difficultyTier": "medium",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Which color reflects more light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6a60751057f2faa0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the job of your eyes in seeing?"},
+      "options": [
+        {"id":"a","content":{"text":"to send out light to light up objects"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make sounds that bounce off objects"},"isCorrect":false},
+        {"id":"c","content":{"text":"to take in light that comes from objects"},"isCorrect":true},
+        {"id":"d","content":{"text":"to warm up objects so they glow"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Eyes detect the light that reaches them; they don't send out light."},
+      "difficultyTier": "easy",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Do eyes give off light or take it in?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f9e88f5cec6ada5a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can you see the other side of a clear glass of water?"},
+      "options": [
+        {"id":"a","content":{"text":"The glass reflects all of the light away."},"isCorrect":false},
+        {"id":"b","content":{"text":"The water makes its own bright light."},"isCorrect":false},
+        {"id":"c","content":{"text":"Light passes through them to your eyes."},"isCorrect":true},
+        {"id":"d","content":{"text":"Your eyes send light through the glass."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Clear glass and water let light pass through, so light from behind reaches your eyes."},
+      "difficultyTier": "medium",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Can light pass through clear things?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_502d92187eef076e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A boy sees his reflection in a still pond but not in a rippling one. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"Rippling water reflects light evenly to his eyes."},"isCorrect":false},
+        {"id":"b","content":{"text":"Smooth water reflects light evenly to his eyes."},"isCorrect":true},
+        {"id":"c","content":{"text":"Still water makes its own light."},"isCorrect":false},
+        {"id":"d","content":{"text":"Rippling water is see-through."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A smooth surface sends reflected light back in an even way, making a clear image."},
+      "difficultyTier": "hard",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Which surface is smoother?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3cce30c5aa2c3320",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which object would be hardest to see in a dim room?"},
+      "options": [
+        {"id":"a","content":{"text":"a white cat on a dark rug"},"isCorrect":false},
+        {"id":"b","content":{"text":"a yellow ball on a dark rug"},"isCorrect":false},
+        {"id":"c","content":{"text":"a shiny spoon on a dark rug"},"isCorrect":false},
+        {"id":"d","content":{"text":"a black cat on a dark rug"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Dark objects reflect little light, so less reaches your eyes in dim light."},
+      "difficultyTier": "medium",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Which reflects the least light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e426f167d88f3575",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a model of seeing, what do the arrows stand for?"},
+      "options": [
+        {"id":"a","content":{"text":"the path light travels"},"isCorrect":true},
+        {"id":"b","content":{"text":"the sounds objects make"},"isCorrect":false},
+        {"id":"c","content":{"text":"the colors of objects"},"isCorrect":false},
+        {"id":"d","content":{"text":"the heat from your eyes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Arrows in a seeing model show which way light travels."},
+      "difficultyTier": "easy",
+      "tags": ["model"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"What moves from the source to the eye?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_690686adad224476",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A girl stands in a sunny field and sees a horse. Which part of her model is missing if it shows only the horse and her eye?"},
+      "options": [
+        {"id":"a","content":{"text":"a second horse nearby"},"isCorrect":false},
+        {"id":"b","content":{"text":"the sun, the light source"},"isCorrect":true},
+        {"id":"c","content":{"text":"a cloud in the sky"},"isCorrect":false},
+        {"id":"d","content":{"text":"her ear and her nose"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A complete model needs a light source, the object and the eye."},
+      "difficultyTier": "medium",
+      "tags": ["model"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Where does the light come from?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1ff6b251fa8a767d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do cats see better than people in dim light, but still not in total darkness?"},
+      "options": [
+        {"id":"a","content":{"text":"Cat eyes send out light to see in the dark."},"isCorrect":false},
+        {"id":"b","content":{"text":"Cats can see with their whiskers in the dark."},"isCorrect":false},
+        {"id":"c","content":{"text":"Cats do not need any light to see anything."},"isCorrect":false},
+        {"id":"d","content":{"text":"Their eyes use dim light well but still need some."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Cats' eyes take in dim light well, but with no light at all, nothing reaches their eyes."},
+      "difficultyTier": "hard",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 3,
+      "hint": {"text":"Can any eye see with zero light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_08c120169c5ab7fa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can we see the planets at night even though they don't make their own light?"},
+      "options": [
+        {"id":"a","content":{"text":"They reflect sunlight back toward Earth."},"isCorrect":true},
+        {"id":"b","content":{"text":"They make their own light at night."},"isCorrect":false},
+        {"id":"c","content":{"text":"Our eyes shine light on them."},"isCorrect":false},
+        {"id":"d","content":{"text":"The moon lights them up."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Planets, like the moon, reflect sunlight."},
+      "difficultyTier": "hard",
+      "tags": ["reflection"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 2,
+      "hint": {"text":"Where does a planet's light come from?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_21e3eb580ca2d182",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these gives off its own light?"},
+      "options": [
+        {"id":"a","content":{"text":"a white sheet of paper"},"isCorrect":false},
+        {"id":"b","content":{"text":"a glass window"},"isCorrect":false},
+        {"id":"c","content":{"text":"a shiny spoon"},"isCorrect":false},
+        {"id":"d","content":{"text":"a lit candle"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A lit candle makes its own light. The others reflect or let light through."},
+      "difficultyTier": "easy",
+      "tags": ["light-sources"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Which one makes light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6794b92ec1ebc889",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ben makes a model of seeing with a flashlight, a doll and his eye. Which test shows his model is right?"},
+      "options": [
+        {"id":"a","content":{"text":"Shine the flashlight at the ceiling and look at the doll."},"isCorrect":false},
+        {"id":"b","content":{"text":"Turn off the flashlight and see that he can't see the doll."},"isCorrect":true},
+        {"id":"c","content":{"text":"Paint the doll a new color and look at the flashlight."},"isCorrect":false},
+        {"id":"d","content":{"text":"Close the window and listen for the doll."},"isCorrect":false}
+      ],
+      "explanation": {"text":"If the doll disappears from view when the light is off, light reflecting off the doll is needed to see it."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 3,
+      "hint": {"text":"What happens when there is no light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_820567ff13266afa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do you need to see the colors of a painting in a museum?"},
+      "options": [
+        {"id":"a","content":{"text":"a very dark room with no lamps"},"isCorrect":false},
+        {"id":"b","content":{"text":"light shining on the painting"},"isCorrect":true},
+        {"id":"c","content":{"text":"your eyes shut tight the whole time"},"isCorrect":false},
+        {"id":"d","content":{"text":"a loud noise playing nearby"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light has to shine on the painting and reflect into your eyes before you can see it."},
+      "difficultyTier": "easy",
+      "tags": ["light-path"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"What has to bounce off the painting?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4b2e6cc6dfb3281a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Does a mirror make its own light?"},
+      "options": [
+        {"id":"a","content":{"text":"yes, it glows by itself"},"isCorrect":false},
+        {"id":"b","content":{"text":"no, it reflects light"},"isCorrect":true},
+        {"id":"c","content":{"text":"yes, it shines at night"},"isCorrect":false},
+        {"id":"d","content":{"text":"yes, it makes sunlight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mirror makes no light. It reflects light from a source."},
+      "difficultyTier": "easy",
+      "tags": ["light-sources"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-2"],
+      "dok": 1,
+      "hint": {"text":"Can you see a mirror in a dark room?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

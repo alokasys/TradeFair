@@ -1,0 +1,316 @@
+{
+  "skillId": "ss-4-supply-demand",
+  "subject": "social_studies",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_f9c2ddd9b1158d5d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When demand for a product increases but supply stays the same, what usually happens to the price?"},
+      "options": [
+        {"id":"a","content":{"text":"Price falls"},"isCorrect":false},
+        {"id":"b","content":{"text":"Price stays the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"Price rises"},"isCorrect":true},
+        {"id":"d","content":{"text":"The product disappears"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Higher demand for a limited supply typically drives up the price (scarcity principle)."},
+      "difficultyTier": "hard",
+      "tags": ["economics","supply-demand"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_0640c7532a62a94b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A \"consumer\" is someone who:"},
+      "options": [
+        {"id":"a","content":{"text":"Makes or grows products to sell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Buys and uses products and services"},"isCorrect":true},
+        {"id":"c","content":{"text":"Sets the prices of goods"},"isCorrect":false},
+        {"id":"d","content":{"text":"Transports products"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A consumer is a person who buys and uses goods and services. The opposite is a producer."},
+      "difficultyTier": "easy",
+      "tags": ["economics","consumer-producer"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6168ac870d04308f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In economics, what does \"supply\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"How much people want to buy a good"},"isCorrect":false},
+        {"id":"b","content":{"text":"What you give up when you choose"},"isCorrect":false},
+        {"id":"c","content":{"text":"A plan for spending and saving"},"isCorrect":false},
+        {"id":"d","content":{"text":"How much of a good is available to buy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Supply is how much of a good or service sellers have available. When supply is low, prices tend to rise."},
+      "difficultyTier": "easy",
+      "tags": ["economics","vocabulary","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_954b6d66a312e8c5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In economics, what does \"demand\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"How much of a good is available to buy"},"isCorrect":false},
+        {"id":"b","content":{"text":"What you give up when you choose"},"isCorrect":false},
+        {"id":"c","content":{"text":"How much people want to buy a good"},"isCorrect":true},
+        {"id":"d","content":{"text":"A plan for spending and saving"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Demand is how much people want to buy something. When many people want it, demand is high and prices tend to rise."},
+      "difficultyTier": "easy",
+      "tags": ["economics","vocabulary","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_794be84a6766d83d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In economics, what does \"consumer\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"A person who buys and uses goods"},"isCorrect":true},
+        {"id":"b","content":{"text":"A person who makes goods to sell"},"isCorrect":false},
+        {"id":"c","content":{"text":"How much people want to buy a good"},"isCorrect":false},
+        {"id":"d","content":{"text":"A plan for spending and saving"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A consumer buys and uses goods and services. A producer makes them."},
+      "difficultyTier": "easy",
+      "tags": ["economics","vocabulary","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bee345cd8c3fa66f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The economics term for \"a person or business that makes goods or provides services\" is ____."},
+      "answer": {"acceptedValues":["producer"],"displayAnswer":"producer"},
+      "explanation": {"text":"\"producer\" means a person or business that makes goods or provides services."},
+      "difficultyTier": "medium",
+      "tags": ["economics","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5efc1df1e65203fe",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The economics term for \"when there is not enough of something to meet everyone’s wants\" is ____."},
+      "answer": {"acceptedValues":["scarcity"],"displayAnswer":"scarcity"},
+      "explanation": {"text":"\"scarcity\" means when there is not enough of something to meet everyone’s wants."},
+      "difficultyTier": "medium",
+      "tags": ["economics","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bcd48eb07ca5c701",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The economics term for \"the money a business earns after subtracting its costs\" is ____."},
+      "answer": {"acceptedValues":["profit"],"displayAnswer":"profit"},
+      "explanation": {"text":"\"profit\" means the money a business earns after subtracting its costs."},
+      "difficultyTier": "medium",
+      "tags": ["economics","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_80871e95bfc75c23",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The economics term for \"physical items that people buy, like toys or food\" is ____."},
+      "answer": {"acceptedValues":["goods"],"displayAnswer":"goods"},
+      "explanation": {"text":"\"goods\" means physical items that people buy, like toys or food."},
+      "difficultyTier": "medium",
+      "tags": ["economics","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7f684b6ca4fe62cd",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The economics term for \"tasks that people do for others, like haircuts or teaching\" is ____."},
+      "answer": {"acceptedValues":["services"],"displayAnswer":"services"},
+      "explanation": {"text":"\"services\" means tasks that people do for others, like haircuts or teaching."},
+      "difficultyTier": "medium",
+      "tags": ["economics","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e589d8caef65a145",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The economics term for \"when multiple businesses sell similar goods or services and try to attract the same customers\" is ____."},
+      "answer": {"acceptedValues":["competition"],"displayAnswer":"competition"},
+      "explanation": {"text":"\"competition\" means when multiple businesses sell similar goods or services and try to attract the same customers."},
+      "difficultyTier": "medium",
+      "tags": ["economics","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5a60c2ed108982d3",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The economics term for \"the exchange of goods or services between people, businesses, or countries\" is ____."},
+      "answer": {"acceptedValues":["trade"],"displayAnswer":"trade"},
+      "explanation": {"text":"\"trade\" means the exchange of goods or services between people, businesses, or countries."},
+      "difficultyTier": "medium",
+      "tags": ["economics","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8940c60f369e7c50",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In economics, what does \"opportunity cost\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"How much people want to buy a good"},"isCorrect":false},
+        {"id":"b","content":{"text":"The price printed on a tag"},"isCorrect":false},
+        {"id":"c","content":{"text":"What you give up when you choose"},"isCorrect":true},
+        {"id":"d","content":{"text":"A plan for spending and saving"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Opportunity cost is the next-best thing you give up. Spending $5 on a movie means giving up whatever else that $5 could buy."},
+      "difficultyTier": "easy",
+      "tags": ["economics","vocabulary","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d222f41bda55295a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In economics, what does \"budget\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"How much people want to buy a good"},"isCorrect":false},
+        {"id":"b","content":{"text":"What you give up when you choose"},"isCorrect":false},
+        {"id":"c","content":{"text":"How much of a good is available to buy"},"isCorrect":false},
+        {"id":"d","content":{"text":"A plan for how to spend and save money"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A budget is a plan that lists the money coming in and decides how much to spend and how much to save."},
+      "difficultyTier": "easy",
+      "tags": ["economics","vocabulary","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7e3c452a35f3243a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Demand for umbrellas increases suddenly during a surprise rainstorm, but the supply stays the same. What usually happens to the price?"},
+      "options": [
+        {"id":"a","content":{"text":"The price of umbrellas tends to fall"},"isCorrect":false},
+        {"id":"b","content":{"text":"The price stays the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"The product is given away for free"},"isCorrect":false},
+        {"id":"d","content":{"text":"The price of umbrellas tends to rise"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When more people want umbrellas but there are no more to sell, sellers can charge more, so the price tends to rise."},
+      "difficultyTier": "medium",
+      "tags": ["economics","supply-demand","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ee801400afdb3b3d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A new factory makes it much easier to produce toy cars, greatly increasing the supply, while demand stays the same. What usually happens to the price?"},
+      "options": [
+        {"id":"a","content":{"text":"The price of toy cars tends to fall"},"isCorrect":true},
+        {"id":"b","content":{"text":"The price stays the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"The product is given away for free"},"isCorrect":false},
+        {"id":"d","content":{"text":"The price of toy cars tends to rise"},"isCorrect":false}
+      ],
+      "explanation": {"text":"With many more toy cars to sell but the same number of buyers, sellers lower prices to sell them, so the price tends to fall."},
+      "difficultyTier": "medium",
+      "tags": ["economics","supply-demand","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dc9a8493443089ae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A popular video game has very limited copies for sale, but many people want it. What usually happens to the price?"},
+      "options": [
+        {"id":"a","content":{"text":"The price stays the same"},"isCorrect":false},
+        {"id":"b","content":{"text":"The price of the game tends to rise"},"isCorrect":true},
+        {"id":"c","content":{"text":"The product is given away for free"},"isCorrect":false},
+        {"id":"d","content":{"text":"The price of the game tends to fall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Many buyers want few copies, so sellers can charge more: high demand and low supply push the price up."},
+      "difficultyTier": "medium",
+      "tags": ["economics","supply-demand","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5252bda258a05718",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fruit harvest is much bigger than usual, so supply goes up while demand stays the same. What usually happens to the price?"},
+      "options": [
+        {"id":"a","content":{"text":"The product is given away for free"},"isCorrect":false},
+        {"id":"b","content":{"text":"The price stays the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"The price of that fruit tends to fall"},"isCorrect":true},
+        {"id":"d","content":{"text":"The price of that fruit tends to rise"},"isCorrect":false}
+      ],
+      "explanation": {"text":"With much more fruit to sell but the same number of buyers, sellers lower prices to sell it all, so the price tends to fall."},
+      "difficultyTier": "hard",
+      "tags": ["economics","supply-demand","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d9c7233792dd345d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A new toy becomes wildly popular after a movie comes out, and demand shoots up while supply stays limited. What usually happens to the price?"},
+      "options": [
+        {"id":"a","content":{"text":"The price stays the same"},"isCorrect":false},
+        {"id":"b","content":{"text":"The price of that toy tends to rise"},"isCorrect":true},
+        {"id":"c","content":{"text":"The product is given away for free"},"isCorrect":false},
+        {"id":"d","content":{"text":"The price of that toy tends to fall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Many more people want the toy, but there aren't more to sell, so sellers can charge more and the price tends to rise."},
+      "difficultyTier": "hard",
+      "tags": ["economics","supply-demand","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_084883fa932bc6f6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A factory closes and stops making a certain backpack, so supply drops sharply while demand stays the same. What usually happens to the price?"},
+      "options": [
+        {"id":"a","content":{"text":"The price stays the same"},"isCorrect":false},
+        {"id":"b","content":{"text":"The price of that backpack tends to rise"},"isCorrect":true},
+        {"id":"c","content":{"text":"The product is given away for free"},"isCorrect":false},
+        {"id":"d","content":{"text":"The price of that backpack tends to fall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fewer backpacks for the same number of buyers means buyers compete for them, so the price tends to rise."},
+      "difficultyTier": "hard",
+      "tags": ["economics","supply-demand","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a5ad88009663a4b8",
+      "questionType": "matching",
+      "prompt": {"text":"Match each economics term to its meaning."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"supply"},"rightId":"r0","rightContent":{"text":"the amount of a good or service available for people to buy"}},
+        {"leftId":"l1","leftContent":{"text":"demand"},"rightId":"r1","rightContent":{"text":"how much people want to buy a good or service"}},
+        {"leftId":"l2","leftContent":{"text":"consumer"},"rightId":"r2","rightContent":{"text":"a person who buys and uses goods and services"}},
+        {"leftId":"l3","leftContent":{"text":"producer"},"rightId":"r3","rightContent":{"text":"a person or business that makes goods or provides services"}},
+        {"leftId":"l4","leftContent":{"text":"scarcity"},"rightId":"r4","rightContent":{"text":"when there is not enough of something to meet everyone’s wants"}},
+        {"leftId":"l5","leftContent":{"text":"profit"},"rightId":"r5","rightContent":{"text":"the money a business earns after subtracting its costs"}},
+        {"leftId":"l6","leftContent":{"text":"goods"},"rightId":"r6","rightContent":{"text":"physical items that people buy, like toys or food"}},
+        {"leftId":"l7","leftContent":{"text":"services"},"rightId":"r7","rightContent":{"text":"tasks that people do for others, like haircuts or teaching"}},
+        {"leftId":"l8","leftContent":{"text":"competition"},"rightId":"r8","rightContent":{"text":"when multiple businesses sell similar goods or services and try to attract the same customers"}},
+        {"leftId":"l9","leftContent":{"text":"trade"},"rightId":"r9","rightContent":{"text":"the exchange of goods or services between people, businesses, or countries"}},
+        {"leftId":"l10","leftContent":{"text":"opportunity cost"},"rightId":"r10","rightContent":{"text":"what you give up when you choose one option over another"}},
+        {"leftId":"l11","leftContent":{"text":"budget"},"rightId":"r11","rightContent":{"text":"a plan for how to spend and save money"}}
+      ],
+      "explanation": {"text":"Understanding these terms helps explain how prices, buying, and selling work in an economy."},
+      "difficultyTier": "medium",
+      "tags": ["economics","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

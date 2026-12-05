@@ -1,0 +1,96 @@
+{
+  "skillId": "math-4-multiplicative-comparison",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_c5349eff0009406d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Maria has 4 apples. James has 3 times as many apples as Maria. How many apples does James have?"},
+      "options": [
+        {"id":"a","content":{"text":"7"},"isCorrect":false},
+        {"id":"b","content":{"text":"9"},"isCorrect":false},
+        {"id":"c","content":{"text":"12"},"isCorrect":true},
+        {"id":"d","content":{"text":"15"},"isCorrect":false}
+      ],
+      "explanation": {"text":"3 times as many as 4 means 3 × 4 = 12."},
+      "difficultyTier": "medium",
+      "tags": ["multiplicative-comparison","multiplication"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f16eb2acf1080c4c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rope is 5 times as long as a ribbon. The ribbon is 6 inches long. How long is the rope?"},
+      "options": [
+        {"id":"a","content":{"text":"11 in"},"isCorrect":false},
+        {"id":"b","content":{"text":"25 in"},"isCorrect":false},
+        {"id":"c","content":{"text":"30 in"},"isCorrect":true},
+        {"id":"d","content":{"text":"36 in"},"isCorrect":false}
+      ],
+      "explanation": {"text":"5 times as long as 6 inches means 5 × 6 = 30 inches."},
+      "difficultyTier": "medium",
+      "tags": ["multiplicative-comparison","multiplication"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ee8711487f3cb2e9",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A van carries 4 times as many passengers as a car. The car carries 5 passengers. How many does the van carry?"},
+      "answer": {"acceptedValues":["20"],"displayAnswer":"20"},
+      "explanation": {"text":"4 times as many as 5 means 4 × 5 = 20."},
+      "difficultyTier": "medium",
+      "tags": ["multiplicative-comparison"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d8288a83512ba1cf",
+      "questionType": "true_false",
+      "prompt": {"text":"\"3 times as many\" means you multiply, not add."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — multiplicative comparisons (\"times as many/as much\") call for multiplication, unlike additive comparisons (\"5 more than\"), which call for addition."},
+      "difficultyTier": "medium",
+      "tags": ["multiplicative-comparison","vocabulary"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3b7daa2e8e40d7ea",
+      "questionType": "multi_select",
+      "prompt": {"text":"A tree is 6 times as tall as a bush. Which of these height pairs fit that rule? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Bush 2 ft, tree 12 ft"},"isCorrect":true},
+        {"id":"b","content":{"text":"Bush 3 ft, tree 18 ft"},"isCorrect":true},
+        {"id":"c","content":{"text":"Bush 4 ft, tree 20 ft"},"isCorrect":false},
+        {"id":"d","content":{"text":"Bush 1 ft, tree 6 ft"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"2 × 6 = 12, 3 × 6 = 18, and 1 × 6 = 6 all fit. (4 × 6 = 24, not 20.)"},
+      "difficultyTier": "hard",
+      "tags": ["multiplicative-comparison"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_49bfb960aed3e5a6",
+      "questionType": "matching",
+      "prompt": {"text":"Match each description to the correct relationship (b = bush height, t = tree height)."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Tree is 3 times as tall as the bush"},"rightId":"r0","rightContent":{"text":"t = 3 × b"}},
+        {"leftId":"l1","leftContent":{"text":"Bush is one third the height of the tree"},"rightId":"r1","rightContent":{"text":"b = t ÷ 3"}},
+        {"leftId":"l2","leftContent":{"text":"Tree is 5 feet taller than the bush"},"rightId":"r2","rightContent":{"text":"t = b + 5"}}
+      ],
+      "explanation": {"text":"\"Times as tall\" is multiplicative (multiply or divide). \"Feet taller\" is additive (add or subtract) — a different kind of comparison entirely."},
+      "difficultyTier": "hard",
+      "tags": ["multiplicative-comparison","additive-comparison"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

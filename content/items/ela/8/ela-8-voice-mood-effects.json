@@ -1,0 +1,1139 @@
+{
+  "skillId": "ela-8-voice-mood-effects",
+  "subject": "ela",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_1b57cd94ac9ec244",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A news report says, \"Three windows were broken during the storm.\" Why might the writer use the passive voice here?"},
+      "options": [
+        {"id":"a","content":{"text":"The writer wants to blame a person."},"isCorrect":false},
+        {"id":"b","content":{"text":"The windows matter more than what broke them."},"isCorrect":true},
+        {"id":"c","content":{"text":"Passive voice makes the report shorter."},"isCorrect":false},
+        {"id":"d","content":{"text":"The writer is giving a command."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passive voice puts the windows first, which suits a report about storm damage."},
+      "hint": {"text":"What is the report mainly about?"},
+      "difficultyTier": "medium",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f672e96d7e0ab52c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A coach wants to praise the player who scored. Which sentence emphasizes the player?"},
+      "options": [
+        {"id":"a","content":{"text":"The winning goal was scored."},"isCorrect":false},
+        {"id":"b","content":{"text":"The winning goal was scored in the last minute."},"isCorrect":false},
+        {"id":"c","content":{"text":"A goal was scored to win the game."},"isCorrect":false},
+        {"id":"d","content":{"text":"Maya scored the winning goal."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The active voice puts Maya first as the one who scored, so she gets the credit."},
+      "hint": {"text":"Which sentence names the player as the subject?"},
+      "difficultyTier": "easy",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6543e973562d1d8c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence hides who made the mistake?"},
+      "options": [
+        {"id":"a","content":{"text":"Mistakes were made."},"isCorrect":true},
+        {"id":"b","content":{"text":"We made several mistakes."},"isCorrect":false},
+        {"id":"c","content":{"text":"I made a mistake."},"isCorrect":false},
+        {"id":"d","content":{"text":"The manager made mistakes."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passive \"were made\" leaves out who made the mistakes. People sometimes use it to avoid blame."},
+      "hint": {"text":"Which sentence never says who did it?"},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d8b30539c605c2bb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence best emphasizes the discovery itself, not who made it?"},
+      "options": [
+        {"id":"a","content":{"text":"The research team found a new frog in the rainforest."},"isCorrect":false},
+        {"id":"b","content":{"text":"Dr. Lee and her team discovered a new frog."},"isCorrect":false},
+        {"id":"c","content":{"text":"A new species of frog was discovered in the rainforest."},"isCorrect":true},
+        {"id":"d","content":{"text":"Scientists discovered a new species of frog last spring."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passive voice puts the new frog first and leaves the discoverers in the background."},
+      "hint": {"text":"Which sentence starts with the thing that was discovered?"},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b1ee36df8b72e94a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a science lab report, why might a student write \"The water was heated to 100°C\"?"},
+      "options": [
+        {"id":"a","content":{"text":"to focus on the procedure, not the person"},"isCorrect":true},
+        {"id":"b","content":{"text":"to make the report sound uncertain"},"isCorrect":false},
+        {"id":"c","content":{"text":"to show that the student was angry"},"isCorrect":false},
+        {"id":"d","content":{"text":"to give the reader a command"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lab reports often use the passive voice to keep attention on what was done rather than who did it."},
+      "hint": {"text":"What matters most in a lab report?"},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0c1b5fe1db2178ff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence expresses uncertainty using the conditional mood?"},
+      "options": [
+        {"id":"a","content":{"text":"We won the game last night by ten points."},"isCorrect":false},
+        {"id":"b","content":{"text":"We might win if our best player returns."},"isCorrect":true},
+        {"id":"c","content":{"text":"We will win the game tonight, for sure."},"isCorrect":false},
+        {"id":"d","content":{"text":"Win the game tonight, everybody!"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Might\" and the \"if\" condition show the outcome is uncertain."},
+      "hint": {"text":"Which sentence isn't sure what will happen?"},
+      "difficultyTier": "medium",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1c31a7774abccec5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence describes a situation that is contrary to fact?"},
+      "options": [
+        {"id":"a","content":{"text":"The mayor built a skate park last year."},"isCorrect":false},
+        {"id":"b","content":{"text":"When I am older, I will build a skate park."},"isCorrect":false},
+        {"id":"c","content":{"text":"If I were the mayor, I would build a skate park."},"isCorrect":true},
+        {"id":"d","content":{"text":"Please build a skate park soon."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"If I were the mayor\" imagines something that isn't true, using the subjunctive \"were.\""},
+      "hint": {"text":"Which sentence imagines something that is not real?"},
+      "difficultyTier": "hard",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b69cc50c69ac1598",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does the speaker use the subjunctive in \"I wish my grandfather were here to see this\"?"},
+      "options": [
+        {"id":"a","content":{"text":"to state a simple fact about her grandfather"},"isCorrect":false},
+        {"id":"b","content":{"text":"to ask a question about where he is now"},"isCorrect":false},
+        {"id":"c","content":{"text":"to give her grandfather an order to come"},"isCorrect":false},
+        {"id":"d","content":{"text":"to express a wish about something that is not true"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Her grandfather isn't there, so \"were\" expresses a wish that is contrary to fact."},
+      "hint": {"text":"Is her grandfather actually there?"},
+      "difficultyTier": "hard",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2775ca33834882ae",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences use the passive voice to keep the focus on the receiver of the action? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"The helicopter rescued the injured hiker."},"isCorrect":false},
+        {"id":"b","content":{"text":"Explorers found the ancient vase in a cave."},"isCorrect":false},
+        {"id":"c","content":{"text":"The injured hiker was rescued by helicopter."},"isCorrect":true},
+        {"id":"d","content":{"text":"Rescue the injured hiker now."},"isCorrect":false},
+        {"id":"e","content":{"text":"The ancient vase was found in a cave."},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"In both passive sentences, the hiker and the vase come first, so the reader focuses on them."},
+      "hint": {"text":"Which sentences start with the thing the action happened to?"},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1582200064465627",
+      "questionType": "true_false",
+      "prompt": {"text":"The active voice usually makes writing more direct by naming who does the action."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The dog chewed my shoe\" is more direct than \"My shoe was chewed by the dog.\""},
+      "hint": {"text":"Compare \"Leo kicked the ball\" with \"The ball was kicked by Leo.\""},
+      "difficultyTier": "medium",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b177bbd42d1a0489",
+      "questionType": "true_false",
+      "prompt": {"text":"The passive voice is always wrong in good writing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passive voice is useful when the doer is unknown or unimportant, as in lab reports and some news stories."},
+      "hint": {"text":"Think of \"My bike was stolen.\""},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_41dd622d4c44fc56",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision makes this sentence more direct and lively? \"The ball was thrown by Jamal across the field.\""},
+      "options": [
+        {"id":"a","content":{"text":"The ball was thrown across the field."},"isCorrect":false},
+        {"id":"b","content":{"text":"Thrown across the field, the ball was by Jamal."},"isCorrect":false},
+        {"id":"c","content":{"text":"Jamal threw the ball across the field."},"isCorrect":true},
+        {"id":"d","content":{"text":"Across the field, the ball was thrown by Jamal."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The active voice puts Jamal first and uses the strong verb \"threw.\""},
+      "hint": {"text":"Make the person who threw the ball the subject."},
+      "difficultyTier": "medium",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1f16bbdf5b672865",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A writer wants to sound less certain in a prediction. Which sentence does that best?"},
+      "options": [
+        {"id":"a","content":{"text":"It rained earlier this afternoon."},"isCorrect":false},
+        {"id":"b","content":{"text":"It could rain later this afternoon."},"isCorrect":true},
+        {"id":"c","content":{"text":"It will rain later this afternoon."},"isCorrect":false},
+        {"id":"d","content":{"text":"Look at the rain this afternoon."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Could\" expresses possibility, so the prediction sounds less certain than \"will.\""},
+      "hint": {"text":"Which verb shows something might happen?"},
+      "difficultyTier": "medium",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e2c1347a4bde8276",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence uses the conditional mood to make a polite request?"},
+      "options": [
+        {"id":"a","content":{"text":"Would you help me carry these boxes?"},"isCorrect":true},
+        {"id":"b","content":{"text":"I carried these boxes alone."},"isCorrect":false},
+        {"id":"c","content":{"text":"Help me carry these boxes."},"isCorrect":false},
+        {"id":"d","content":{"text":"You helped me carry these boxes."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Would you\" softens the request and makes it more polite than a command."},
+      "hint": {"text":"Which choice asks instead of orders?"},
+      "difficultyTier": "easy",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_542d4836088072f4",
+      "questionType": "matching",
+      "prompt": {"text":"Match each sentence with the effect of its verb choice."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Our team won the championship!"},"rightId":"r0","rightContent":{"text":"emphasizes who did it"}},
+        {"leftId":"l1","leftContent":{"text":"The championship was won in overtime."},"rightId":"r1","rightContent":{"text":"emphasizes the action"}},
+        {"leftId":"l2","leftContent":{"text":"If we had practiced more, we might have won."},"rightId":"r2","rightContent":{"text":"imagines a different outcome"}},
+        {"leftId":"l3","leftContent":{"text":"We might win next year."},"rightId":"r3","rightContent":{"text":"expresses uncertainty"}}
+      ],
+      "explanation": {"text":"Active voice spotlights the doer, passive voice the action, the subjunctive and conditional imagine and the conditional \"might\" shows doubt."},
+      "hint": {"text":"Ask what each sentence puts first or how sure it sounds."},
+      "difficultyTier": "medium",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_290fecd85db9f8d9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about a broken vase sounds like the speaker is avoiding blame?"},
+      "options": [
+        {"id":"a","content":{"text":"The vase got broken somehow."},"isCorrect":true},
+        {"id":"b","content":{"text":"I am sorry I broke the vase."},"isCorrect":false},
+        {"id":"c","content":{"text":"My elbow hit the vase, and I broke it."},"isCorrect":false},
+        {"id":"d","content":{"text":"I broke the vase by accident."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The vase got broken\" leaves out who broke it, which avoids taking responsibility."},
+      "hint": {"text":"Which sentence never says who broke it?"},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cb2115308905a280",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why might a history textbook say \"The Declaration of Independence was signed in 1776\"?"},
+      "options": [
+        {"id":"a","content":{"text":"The writer wants to give the reader an order."},"isCorrect":false},
+        {"id":"b","content":{"text":"The writer does not know what year it was."},"isCorrect":false},
+        {"id":"c","content":{"text":"The writer is imagining something unreal."},"isCorrect":false},
+        {"id":"d","content":{"text":"The document matters more than who signed it."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passive voice keeps the focus on the document and the date rather than listing every signer."},
+      "hint": {"text":"What is the sentence mainly about?"},
+      "difficultyTier": "medium",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9d47b88636077c56",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence expresses a wish that cannot come true?"},
+      "options": [
+        {"id":"a","content":{"text":"Can hawks fly very high?"},"isCorrect":false},
+        {"id":"b","content":{"text":"I wish I could fly like a hawk."},"isCorrect":true},
+        {"id":"c","content":{"text":"I will fly to Chicago next week."},"isCorrect":false},
+        {"id":"d","content":{"text":"Hawks fly high above the trees."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"I wish I could fly\" expresses a wish about something impossible for a person."},
+      "hint": {"text":"Which sentence wishes for something impossible?"},
+      "difficultyTier": "hard",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8519f8672a54df02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which version of the sentence makes the speaker sound most certain?"},
+      "options": [
+        {"id":"a","content":{"text":"If the bridge closed on Monday, we would drive around."},"isCorrect":false},
+        {"id":"b","content":{"text":"The bridge might close on Monday."},"isCorrect":false},
+        {"id":"c","content":{"text":"The bridge will close on Monday."},"isCorrect":true},
+        {"id":"d","content":{"text":"The bridge could close on Monday."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Will close\" states the plan as certain. \"Might,\" \"could\" and an \"if\" clause add doubt."},
+      "hint": {"text":"Which verb shows no doubt?"},
+      "difficultyTier": "hard",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1a57f4f0259d2650",
+      "questionType": "true_false",
+      "prompt": {"text":"\"If I were taller, I could reach the shelf\" describes a situation that is not true."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The speaker isn't taller, so the sentence imagines a situation contrary to fact."},
+      "hint": {"text":"Is the speaker actually taller?"},
+      "difficultyTier": "medium",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_146aa65142b08f1f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision of \"The cookies were eaten\" emphasizes who did it?"},
+      "options": [
+        {"id":"a","content":{"text":"My little brother ate the cookies."},"isCorrect":true},
+        {"id":"b","content":{"text":"Eaten were the cookies."},"isCorrect":false},
+        {"id":"c","content":{"text":"The cookies had been eaten."},"isCorrect":false},
+        {"id":"d","content":{"text":"The cookies were eaten quickly."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The active voice names the eater as the subject, so the reader knows who did it."},
+      "hint": {"text":"Which choice names the person?"},
+      "difficultyTier": "medium",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2cf8318cec3df44c",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences express uncertainty? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Bring the package inside."},"isCorrect":false},
+        {"id":"b","content":{"text":"The package arrived today."},"isCorrect":false},
+        {"id":"c","content":{"text":"We could go to the beach if it is sunny."},"isCorrect":true},
+        {"id":"d","content":{"text":"The package might arrive today."},"isCorrect":true},
+        {"id":"e","content":{"text":"We are going to the beach."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"\"Might\" and \"could ... if\" show that the speaker isn't sure. The others state facts or give a command."},
+      "hint": {"text":"Look for might, could or if."},
+      "difficultyTier": "medium",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b7efdda49b447527",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A mystery writer wants readers to wonder who committed the crime. Which sentence helps most?"},
+      "options": [
+        {"id":"a","content":{"text":"After midnight, the butler took the jewels."},"isCorrect":false},
+        {"id":"b","content":{"text":"The maid saw the butler take the jewels."},"isCorrect":false},
+        {"id":"c","content":{"text":"The butler took the jewels after midnight."},"isCorrect":false},
+        {"id":"d","content":{"text":"The jewels were taken sometime after midnight."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passive voice reports the theft without naming the thief, which keeps the mystery going."},
+      "hint": {"text":"Which sentence doesn't name the thief?"},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6e69ca47d50c7dce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence uses the subjunctive to make a strong suggestion?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Rest for a week,\" the doctor said to him."},"isCorrect":false},
+        {"id":"b","content":{"text":"Did the doctor rest for a whole week?"},"isCorrect":false},
+        {"id":"c","content":{"text":"The doctor rested for a week after the trip."},"isCorrect":false},
+        {"id":"d","content":{"text":"The doctor recommends that he rest for a week."},"isCorrect":true}
+      ],
+      "explanation": {"text":"After \"recommends that,\" the subjunctive uses the base verb \"rest,\" even with \"he.\""},
+      "hint": {"text":"Look for a plain verb after \"recommends that.\""},
+      "difficultyTier": "hard",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_310f8cadaf54e8ce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the concert is in the active voice?"},
+      "options": [
+        {"id":"a","content":{"text":"The songs were chosen by the band."},"isCorrect":false},
+        {"id":"b","content":{"text":"The band played three songs."},"isCorrect":true},
+        {"id":"c","content":{"text":"Three songs were played."},"isCorrect":false},
+        {"id":"d","content":{"text":"Three songs were played by the band."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In the active voice, the subject (the band) does the action (played)."},
+      "hint": {"text":"In which sentence does the subject do the action?"},
+      "difficultyTier": "easy",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_980f554b161ab94f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word in \"If I were you, I would rest\" shows the subjunctive mood?"},
+      "options": [
+        {"id":"a","content":{"text":"were"},"isCorrect":true},
+        {"id":"b","content":{"text":"rest"},"isCorrect":false},
+        {"id":"c","content":{"text":"If"},"isCorrect":false},
+        {"id":"d","content":{"text":"you"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Were\" with \"I\" is the subjunctive form used for something contrary to fact."},
+      "hint": {"text":"Which verb would be \"was\" in an ordinary statement?"},
+      "difficultyTier": "easy",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_aacb3abdaf9c0353",
+      "questionType": "true_false",
+      "prompt": {"text":"The passive voice can be useful when you don't know who did an action."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In \"My bike was stolen,\" you can report the theft without knowing the thief."},
+      "hint": {"text":"Think of a crime with an unknown culprit."},
+      "difficultyTier": "easy",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3be1fe16f999c4f5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence best fits a lab report's focus on the procedure?"},
+      "options": [
+        {"id":"a","content":{"text":"I stirred the solution, and it was fun!"},"isCorrect":false},
+        {"id":"b","content":{"text":"My partner and I loved stirring it."},"isCorrect":false},
+        {"id":"c","content":{"text":"The solution was stirred for two minutes."},"isCorrect":true},
+        {"id":"d","content":{"text":"Stir the solution for two minutes."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passive voice and exact detail keep the focus on the procedure, not on feelings or commands."},
+      "hint": {"text":"Which sentence reports what was done?"},
+      "difficultyTier": "medium",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_598751c8bbee8020",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision expresses regret about the past using the conditional?"},
+      "options": [
+        {"id":"a","content":{"text":"Study hard so that you will pass the test."},"isCorrect":false},
+        {"id":"b","content":{"text":"If I had studied, I would have passed."},"isCorrect":true},
+        {"id":"c","content":{"text":"I studied hard, and I passed the test."},"isCorrect":false},
+        {"id":"d","content":{"text":"I will study tonight and pass the test."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"If I had studied, I would have passed\" imagines a different past, which shows regret."},
+      "hint": {"text":"Which sentence imagines the past going differently?"},
+      "difficultyTier": "hard",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6e22ab151916832d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a speech, a principal says, \"Our students raised $5,000 for charity.\" Why use the active voice?"},
+      "options": [
+        {"id":"a","content":{"text":"to give credit to the students"},"isCorrect":true},
+        {"id":"b","content":{"text":"to ask the audience a question"},"isCorrect":false},
+        {"id":"c","content":{"text":"to show the event is imaginary"},"isCorrect":false},
+        {"id":"d","content":{"text":"to hide who raised the money"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The active voice makes the students the subject, so they get the credit."},
+      "hint": {"text":"Who is the subject of the sentence?"},
+      "difficultyTier": "medium",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f8af3f473ebd75e1",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences describe something contrary to fact? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"If dinosaurs were alive today, zoos would be very different."},"isCorrect":true},
+        {"id":"b","content":{"text":"I wish summer lasted all year."},"isCorrect":true},
+        {"id":"c","content":{"text":"Summer lasts about three months."},"isCorrect":false},
+        {"id":"d","content":{"text":"Dinosaurs lived millions of years ago."},"isCorrect":false},
+        {"id":"e","content":{"text":"Visit the zoo this summer."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Both correct sentences imagine things that aren't true: living dinosaurs and a year-long summer."},
+      "hint": {"text":"Which sentences imagine something that isn't real?"},
+      "difficultyTier": "hard",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_87cd9bb84e3bfaed",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence uses voice and mood to sound polite and indirect?"},
+      "options": [
+        {"id":"a","content":{"text":"Return the forms to the front office by Friday."},"isCorrect":false},
+        {"id":"b","content":{"text":"The forms are due on Friday, so just return them."},"isCorrect":false},
+        {"id":"c","content":{"text":"It would be helpful if the forms were returned by Friday."},"isCorrect":true},
+        {"id":"d","content":{"text":"You must return all of the forms to us by Friday."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The conditional \"would be helpful\" and the passive \"were returned\" make the request gentle and indirect."},
+      "hint": {"text":"Which sentence asks without giving an order?"},
+      "difficultyTier": "hard",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_833b92021bbaeac7",
+      "questionType": "true_false",
+      "prompt": {"text":"The conditional mood can make a request sound more polite, as in \"Could you open the window?\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Could you\" sounds softer than the command \"Open the window.\""},
+      "hint": {"text":"Compare \"Could you open the window?\" with \"Open the window.\""},
+      "difficultyTier": "hard",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_506ce69c0ae5ed4f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence emphasizes the person who received the award rather than who gave it?"},
+      "options": [
+        {"id":"a","content":{"text":"The principal handed Ms. Ortiz the award."},"isCorrect":false},
+        {"id":"b","content":{"text":"Students voted to give Ms. Ortiz the award."},"isCorrect":false},
+        {"id":"c","content":{"text":"The school board gave Ms. Ortiz the award."},"isCorrect":false},
+        {"id":"d","content":{"text":"Ms. Ortiz was given the Teacher of the Year award."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passive voice puts Ms. Ortiz first, so the focus is on her."},
+      "hint": {"text":"Which sentence starts with Ms. Ortiz?"},
+      "difficultyTier": "medium",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_626fed5112eaf357",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence uses the conditional mood to show possibility?"},
+      "options": [
+        {"id":"a","content":{"text":"Plant tomatoes this spring."},"isCorrect":false},
+        {"id":"b","content":{"text":"We planted tomatoes last spring."},"isCorrect":false},
+        {"id":"c","content":{"text":"We could plant tomatoes this spring."},"isCorrect":true},
+        {"id":"d","content":{"text":"Did we plant tomatoes?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Could\" shows something that is possible."},
+      "hint": {"text":"Look for could, would or might."},
+      "difficultyTier": "easy",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2d07c7f7585a60fe",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the sentences in order from most certain to least certain."},
+      "items": [
+        {"id":"a","content":{"text":"The game will start at noon."},"correctPosition":0},
+        {"id":"b","content":{"text":"The game should start at noon."},"correctPosition":1},
+        {"id":"c","content":{"text":"The game might start at noon."},"correctPosition":2}
+      ],
+      "explanation": {"text":"\"Will\" is certain, \"should\" is expected and \"might\" is only possible."},
+      "hint": {"text":"Which helping verb sounds most sure?"},
+      "difficultyTier": "medium",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d545b714f48d4e6f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why might a writer change \"Someone left the gate open\" to \"The gate was left open\"?"},
+      "options": [
+        {"id":"a","content":{"text":"to show that the gate is not real but imagined"},"isCorrect":false},
+        {"id":"b","content":{"text":"to turn the whole sentence into a question"},"isCorrect":false},
+        {"id":"c","content":{"text":"to focus on the gate, since who left it open is unknown"},"isCorrect":true},
+        {"id":"d","content":{"text":"to blame a specific person by name for the gate"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Someone\" shows the doer is unknown, so the passive voice moves the focus to the gate."},
+      "hint": {"text":"Does the writer know who left it open?"},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7a464a021633a4a4",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Mistakes were made\" names exactly who made the mistakes."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passive voice here leaves out who made the mistakes."},
+      "hint": {"text":"Look for a \"by ...\" phrase."},
+      "difficultyTier": "medium",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_05ec8b403ec87b10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence would best open a persuasive speech by naming who must act?"},
+      "options": [
+        {"id":"a","content":{"text":"Our town council must fix the playground."},"isCorrect":true},
+        {"id":"b","content":{"text":"The playground must be fixed."},"isCorrect":false},
+        {"id":"c","content":{"text":"Fixing the playground would be nice."},"isCorrect":false},
+        {"id":"d","content":{"text":"The playground should be fixed someday."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The active voice names the town council as the one responsible, which makes the call to action clear."},
+      "hint": {"text":"Which sentence says who should do it?"},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_721618844f993891",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences use the active voice? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"The cat was saved."},"isCorrect":false},
+        {"id":"b","content":{"text":"Our class planted a garden."},"isCorrect":true},
+        {"id":"c","content":{"text":"The firefighters saved the cat."},"isCorrect":true},
+        {"id":"d","content":{"text":"A garden was planted."},"isCorrect":false},
+        {"id":"e","content":{"text":"The cat was saved by firefighters."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"In the active sentences, the subject does the action."},
+      "hint": {"text":"Does the subject do the action?"},
+      "difficultyTier": "easy",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0f987f34d50d30c0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the experiment states a prediction using the conditional mood?"},
+      "options": [
+        {"id":"a","content":{"text":"We added salt, and the egg floated."},"isCorrect":false},
+        {"id":"b","content":{"text":"Add salt to the water now."},"isCorrect":false},
+        {"id":"c","content":{"text":"If we add more salt, the egg should float."},"isCorrect":true},
+        {"id":"d","content":{"text":"Did the egg float in the salt water?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"If ... should\" states what is expected to happen under a condition, which suits a prediction."},
+      "hint": {"text":"Which sentence predicts instead of reporting?"},
+      "difficultyTier": "medium",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_636582577bc0ca49",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What effect does the passive voice have in \"The treaty was signed in 1783\"?"},
+      "options": [
+        {"id":"a","content":{"text":"It focuses on the treaty and the date."},"isCorrect":true},
+        {"id":"b","content":{"text":"It focuses on the people who signed it."},"isCorrect":false},
+        {"id":"c","content":{"text":"It makes the treaty seem imaginary."},"isCorrect":false},
+        {"id":"d","content":{"text":"It turns the sentence into a command."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passive voice puts the treaty first and leaves out the signers."},
+      "hint": {"text":"What comes first in the sentence?"},
+      "difficultyTier": "medium",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f17e773738981e07",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence uses \"would\" to describe an imagined situation?"},
+      "options": [
+        {"id":"a","content":{"text":"If I had a dog, I would walk it every day."},"isCorrect":true},
+        {"id":"b","content":{"text":"Walk the dog around the block every day."},"isCorrect":false},
+        {"id":"c","content":{"text":"Did you walk the dog around the block today?"},"isCorrect":false},
+        {"id":"d","content":{"text":"I walk my dog around the block every day."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"If I had a dog ... I would\" imagines something that isn't true now."},
+      "hint": {"text":"Which sentence starts with \"If\"?"},
+      "difficultyTier": "easy",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a5cff59b8727ee9a",
+      "questionType": "true_false",
+      "prompt": {"text":"Writers can choose active or passive voice to change what a sentence emphasizes."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Active voice emphasizes the doer, and passive voice emphasizes the action or receiver."},
+      "hint": {"text":"Compare \"Leo broke the vase\" with \"The vase was broken.\""},
+      "difficultyTier": "easy",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5f91a9ce4163fb79",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student writes, \"The poem was loved by me.\" Why is the active voice better here?"},
+      "options": [
+        {"id":"a","content":{"text":"The active voice would make it a question."},"isCorrect":false},
+        {"id":"b","content":{"text":"The poem should be the one doing the loving."},"isCorrect":false},
+        {"id":"c","content":{"text":"The passive voice hides the poem."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is more direct to say \"I loved the poem.\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passive voice adds words and sounds awkward. \"I loved the poem\" is clear and direct."},
+      "hint": {"text":"Who did the loving? Make that the subject."},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7d58befa565bb521",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision of \"We will go if it does not rain\" adds uncertainty?"},
+      "options": [
+        {"id":"a","content":{"text":"Go if it does not rain."},"isCorrect":false},
+        {"id":"b","content":{"text":"We might go if it does not rain."},"isCorrect":true},
+        {"id":"c","content":{"text":"We went because it did not rain."},"isCorrect":false},
+        {"id":"d","content":{"text":"We are going even if it rains."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Might\" makes the plan less certain than \"will.\""},
+      "hint": {"text":"Which verb shows doubt?"},
+      "difficultyTier": "medium",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d5d584dfe9f525fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence uses the subjunctive for a formal request?"},
+      "options": [
+        {"id":"a","content":{"text":"Is every student in our class on time today?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Every student in our class is on time today."},"isCorrect":false},
+        {"id":"c","content":{"text":"Every student was on time for class yesterday."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is important that every student be on time."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"That every student be\" uses the subjunctive base form for a formal requirement."},
+      "hint": {"text":"Look for \"be\" after \"that.\""},
+      "difficultyTier": "hard",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_922587f5f3220c3f",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences shift the focus away from who did the action? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Mom left the window open overnight."},"isCorrect":false},
+        {"id":"b","content":{"text":"The cookies were eaten before lunch."},"isCorrect":true},
+        {"id":"c","content":{"text":"The window was left open overnight."},"isCorrect":true},
+        {"id":"d","content":{"text":"Close the window tonight."},"isCorrect":false},
+        {"id":"e","content":{"text":"Leo ate the cookies before lunch."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"The passive sentences leave out who ate the cookies and who left the window open."},
+      "hint": {"text":"Which sentences don't say who did it?"},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4c424e5c9322c6ba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the test results sounds most uncertain?"},
+      "options": [
+        {"id":"a","content":{"text":"The results will be ready Friday."},"isCorrect":false},
+        {"id":"b","content":{"text":"The results may be ready by Friday."},"isCorrect":true},
+        {"id":"c","content":{"text":"The results were ready Friday."},"isCorrect":false},
+        {"id":"d","content":{"text":"The results are ready now."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"May\" shows possibility, not certainty."},
+      "hint": {"text":"Which verb shows doubt?"},
+      "difficultyTier": "easy",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_833d1435cd872e00",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In \"Had I known about the storm, I would have stayed home,\" what does the verb choice show?"},
+      "options": [
+        {"id":"a","content":{"text":"a question about the storm"},"isCorrect":false},
+        {"id":"b","content":{"text":"an imagined past that did not happen"},"isCorrect":true},
+        {"id":"c","content":{"text":"a plain fact about staying home"},"isCorrect":false},
+        {"id":"d","content":{"text":"a command to stay at home"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Had I known ... I would have\" imagines a different past: the speaker did not know and did not stay home."},
+      "hint": {"text":"Did the speaker know about the storm?"},
+      "difficultyTier": "hard",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_74243cdcf5113d1f",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Could you please close the door?\" sounds more polite than \"Close the door.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The conditional \"could you\" turns a command into a polite request."},
+      "hint": {"text":"Which one asks instead of tells?"},
+      "difficultyTier": "easy",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_237557e659d86c7e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence makes the scientist the focus?"},
+      "options": [
+        {"id":"a","content":{"text":"A comet was spotted in the sky."},"isCorrect":false},
+        {"id":"b","content":{"text":"Dr. Rivera discovered the new comet."},"isCorrect":true},
+        {"id":"c","content":{"text":"The new comet was discovered last night."},"isCorrect":false},
+        {"id":"d","content":{"text":"The new comet was discovered."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The active voice names Dr. Rivera as the subject, so she is the focus."},
+      "hint": {"text":"Which sentence names the scientist?"},
+      "difficultyTier": "easy",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f56b16a20baa7ca1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision of \"The decision was made to cancel the trip\" makes clear who is responsible?"},
+      "options": [
+        {"id":"a","content":{"text":"The trip was canceled."},"isCorrect":false},
+        {"id":"b","content":{"text":"It was decided that the trip was canceled."},"isCorrect":false},
+        {"id":"c","content":{"text":"A decision was made about the trip."},"isCorrect":false},
+        {"id":"d","content":{"text":"The principal decided to cancel the trip."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The active voice names the principal as the one who decided."},
+      "hint": {"text":"Which choice names who decided?"},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_05032b203f1f70ba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence makes a polite suggestion using the conditional mood?"},
+      "options": [
+        {"id":"a","content":{"text":"You read the directions again this morning."},"isCorrect":false},
+        {"id":"b","content":{"text":"Did you read all of the directions carefully?"},"isCorrect":false},
+        {"id":"c","content":{"text":"You might try reading the directions again."},"isCorrect":true},
+        {"id":"d","content":{"text":"Read the directions again, right now."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"You might try\" suggests gently instead of commanding."},
+      "hint": {"text":"Which choice suggests rather than orders?"},
+      "difficultyTier": "medium",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9a5e1ad24e518ed7",
+      "questionType": "true_false",
+      "prompt": {"text":"Using only the passive voice in a story can make it feel slow and unclear."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Too much passive voice hides who is doing things, which makes a story harder to follow."},
+      "hint": {"text":"What happens when you never know who did anything?"},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4e6d6ed7d86276c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the lost dog uses the subjunctive to show a wish?"},
+      "options": [
+        {"id":"a","content":{"text":"Our dog is home."},"isCorrect":false},
+        {"id":"b","content":{"text":"I wish our dog were home."},"isCorrect":true},
+        {"id":"c","content":{"text":"Bring our dog home."},"isCorrect":false},
+        {"id":"d","content":{"text":"Is our dog home?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"I wish our dog were home\" wishes for something that isn't true right now."},
+      "hint": {"text":"Which sentence starts with \"I wish\"?"},
+      "difficultyTier": "easy",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7a6b37295da091b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A reporter writes, \"Several homes were damaged by the flood.\" Why might this be better than \"The flood damaged several homes\"?"},
+      "options": [
+        {"id":"a","content":{"text":"It makes the flood sound imaginary."},"isCorrect":false},
+        {"id":"b","content":{"text":"It names a person to blame for the flood."},"isCorrect":false},
+        {"id":"c","content":{"text":"It puts the focus on the damaged homes."},"isCorrect":true},
+        {"id":"d","content":{"text":"It turns the report into a question."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passive voice puts the homes first, which suits a story about the people affected."},
+      "hint": {"text":"What comes first in the reporter's sentence?"},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_15b0d39f364e57cc",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences use the conditional mood? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"She came later."},"isCorrect":false},
+        {"id":"b","content":{"text":"I would help if I could."},"isCorrect":true},
+        {"id":"c","content":{"text":"Help me now."},"isCorrect":false},
+        {"id":"d","content":{"text":"She might come later."},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Would, could and might mark the conditional mood."},
+      "hint": {"text":"Look for would, could or might."},
+      "difficultyTier": "easy",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0b3346f7ad699fd4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence sounds most like a confident command?"},
+      "options": [
+        {"id":"a","content":{"text":"You might turn in your essays."},"isCorrect":false},
+        {"id":"b","content":{"text":"It would be nice if essays were in."},"isCorrect":false},
+        {"id":"c","content":{"text":"If you could turn in your essays..."},"isCorrect":false},
+        {"id":"d","content":{"text":"Turn in your essays by Friday."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A plain imperative sounds confident. The others soften the request."},
+      "hint": {"text":"Which one gives an order?"},
+      "difficultyTier": "easy",
+      "tags": ["style","mood-for-effect"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d5fb16ed2a0deadf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A writer wants to stress how hard the workers worked. Which sentence does that best?"},
+      "options": [
+        {"id":"a","content":{"text":"Workers rebuilt the entire bridge in just three weeks."},"isCorrect":true},
+        {"id":"b","content":{"text":"A bridge was rebuilt by someone in a few weeks."},"isCorrect":false},
+        {"id":"c","content":{"text":"The entire bridge was rebuilt in just three weeks."},"isCorrect":false},
+        {"id":"d","content":{"text":"The bridge was rebuilt after it was damaged."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The active voice makes the workers the subject, and \"in just three weeks\" stresses their effort."},
+      "hint": {"text":"Which sentence names the workers as the doers?"},
+      "difficultyTier": "hard",
+      "tags": ["style","voice-for-effect"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.8.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

@@ -1,0 +1,1006 @@
+{
+  "skillId": "ela-1-sight-words",
+  "subject": "ela",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_19bd1c20a3a11662",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Complete the sentence: \"She ___ to the store.\""},
+      "options": [
+        {"id":"a","content":{"text":"go"},"isCorrect":false},
+        {"id":"b","content":{"text":"went"},"isCorrect":true},
+        {"id":"c","content":{"text":"going"},"isCorrect":false},
+        {"id":"d","content":{"text":"goes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Went\" is the past tense of go. \"She went to the store\" is grammatically correct."},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","grammar","verbs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ed9696167bdec2a7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence is correct?"},
+      "options": [
+        {"id":"a","content":{"text":"They is happy."},"isCorrect":false},
+        {"id":"b","content":{"text":"They are happy."},"isCorrect":true},
+        {"id":"c","content":{"text":"They be happy."},"isCorrect":false},
+        {"id":"d","content":{"text":"They was happy."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"They are happy.\" Subject-verb agreement: \"they\" uses \"are\"."},
+      "difficultyTier": "easy",
+      "tags": ["grammar","subject-verb-agreement"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c32c74f981c67c6a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"the\"?"},
+      "options": [
+        {"id":"a","content":{"text":"eht"},"isCorrect":false},
+        {"id":"b","content":{"text":"teh"},"isCorrect":false},
+        {"id":"c","content":{"text":"the"},"isCorrect":true},
+        {"id":"d","content":{"text":"theq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"the\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d5c4180de8945938",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"said\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dias"},"isCorrect":false},
+        {"id":"b","content":{"text":"wuz"},"isCorrect":false},
+        {"id":"c","content":{"text":"said"},"isCorrect":true},
+        {"id":"d","content":{"text":"saidq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"said\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_da76c386f4195279",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"was\"?"},
+      "options": [
+        {"id":"a","content":{"text":"thay"},"isCorrect":false},
+        {"id":"b","content":{"text":"was"},"isCorrect":true},
+        {"id":"c","content":{"text":"saw"},"isCorrect":false},
+        {"id":"d","content":{"text":"wasq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"was\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_36fe3e0e0d741472",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"____ went to the park together.\""},
+      "answer": {"acceptedValues":["they"],"displayAnswer":"they"},
+      "explanation": {"text":"The sight word \"they\" fits here: \"they went to the park together.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ab95c27380933ee0",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"Can ____ help me with this?\""},
+      "answer": {"acceptedValues":["you"],"displayAnswer":"you"},
+      "explanation": {"text":"The sight word \"you\" fits here: \"Can you help me with this?\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f993e63610b1eab7",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"We ____ going to the store.\""},
+      "answer": {"acceptedValues":["are"],"displayAnswer":"are"},
+      "explanation": {"text":"The sight word \"are\" fits here: \"We are going to the store.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fb4cc998018e2142",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"I ____ two pencils in my bag.\""},
+      "answer": {"acceptedValues":["have"],"displayAnswer":"have"},
+      "explanation": {"text":"The sight word \"have\" fits here: \"I have two pencils in my bag.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7e84a48cefd23f49",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"____ is your favorite color?\""},
+      "answer": {"acceptedValues":["what"],"displayAnswer":"what"},
+      "explanation": {"text":"The sight word \"what\" fits here: \"what is your favorite color?\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3621e33d0cb0ffce",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"They ____ playing outside all day.\""},
+      "answer": {"acceptedValues":["were"],"displayAnswer":"were"},
+      "explanation": {"text":"The sight word \"were\" fits here: \"They were playing outside all day.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_26e61b3ce0dac7fb",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"____ will the bus arrive?\""},
+      "answer": {"acceptedValues":["when"],"displayAnswer":"when"},
+      "explanation": {"text":"The sight word \"when\" fits here: \"when will the bus arrive?\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_787b2c41845b8fca",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"there\"?"},
+      "options": [
+        {"id":"a","content":{"text":"teh"},"isCorrect":false},
+        {"id":"b","content":{"text":"there"},"isCorrect":true},
+        {"id":"c","content":{"text":"ereht"},"isCorrect":false},
+        {"id":"d","content":{"text":"thereq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"there\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_542e466e18c6bf91",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"their\"?"},
+      "options": [
+        {"id":"a","content":{"text":"theirq"},"isCorrect":false},
+        {"id":"b","content":{"text":"wuz"},"isCorrect":false},
+        {"id":"c","content":{"text":"rieht"},"isCorrect":false},
+        {"id":"d","content":{"text":"their"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"their\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_324ad87490991ec4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"some\"?"},
+      "options": [
+        {"id":"a","content":{"text":"someq"},"isCorrect":false},
+        {"id":"b","content":{"text":"thay"},"isCorrect":false},
+        {"id":"c","content":{"text":"emos"},"isCorrect":false},
+        {"id":"d","content":{"text":"some"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"some\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1e8150a08b381699",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"Please ____ to the table for dinner.\""},
+      "answer": {"acceptedValues":["come"],"displayAnswer":"come"},
+      "explanation": {"text":"The sight word \"come\" fits here: \"Please come to the table for dinner.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_64a8c79e58e026c7",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"____ you like to play a game?\""},
+      "answer": {"acceptedValues":["would"],"displayAnswer":"would"},
+      "explanation": {"text":"The sight word \"would\" fits here: \"would you like to play a game?\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_273c44880e4c59ec",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"She ____ not find her shoes.\""},
+      "answer": {"acceptedValues":["could"],"displayAnswer":"could"},
+      "explanation": {"text":"The sight word \"could\" fits here: \"She could not find her shoes.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0b56a50833aa4b8b",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"You ____ wash your hands before eating.\""},
+      "answer": {"acceptedValues":["should"],"displayAnswer":"should"},
+      "explanation": {"text":"The sight word \"should\" fits here: \"You should wash your hands before eating.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1ec2885f390c5e3b",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"____ your sister like pizza?\""},
+      "answer": {"acceptedValues":["does"],"displayAnswer":"does"},
+      "explanation": {"text":"The sight word \"does\" fits here: \"does your sister like pizza?\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_62cf94d89df4fb0c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"He ____ to school every day.\""},
+      "answer": {"acceptedValues":["goes"],"displayAnswer":"goes"},
+      "explanation": {"text":"The sight word \"goes\" fits here: \"He goes to school every day.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_560ed40e4f6154b6",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"I stayed inside ____ it was raining.\""},
+      "answer": {"acceptedValues":["because"],"displayAnswer":"because"},
+      "explanation": {"text":"The sight word \"because\" fits here: \"I stayed inside because it was raining.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0296bf44159c3750",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"any\"?"},
+      "options": [
+        {"id":"a","content":{"text":"yna"},"isCorrect":false},
+        {"id":"b","content":{"text":"teh"},"isCorrect":false},
+        {"id":"c","content":{"text":"any"},"isCorrect":true},
+        {"id":"d","content":{"text":"anyq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"any\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_953a43dae8e1a4d8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"many\"?"},
+      "options": [
+        {"id":"a","content":{"text":"ynam"},"isCorrect":false},
+        {"id":"b","content":{"text":"wuz"},"isCorrect":false},
+        {"id":"c","content":{"text":"many"},"isCorrect":true},
+        {"id":"d","content":{"text":"manyq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"many\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1a59e8fea1923719",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"again\"?"},
+      "options": [
+        {"id":"a","content":{"text":"thay"},"isCorrect":false},
+        {"id":"b","content":{"text":"again"},"isCorrect":true},
+        {"id":"c","content":{"text":"niaga"},"isCorrect":false},
+        {"id":"d","content":{"text":"againq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"again\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_56edc3cd54ad80d8",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"We have a spelling test ____.\""},
+      "answer": {"acceptedValues":["today"],"displayAnswer":"today"},
+      "explanation": {"text":"The sight word \"today\" fits here: \"We have a spelling test today.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_84fc54daf085b2b6",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"My best ____ moved to a new house.\""},
+      "answer": {"acceptedValues":["friend"],"displayAnswer":"friend"},
+      "explanation": {"text":"The sight word \"friend\" fits here: \"My best friend moved to a new house.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a51d9d82a2d3539a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"Many ____ came to watch the parade.\""},
+      "answer": {"acceptedValues":["people"],"displayAnswer":"people"},
+      "explanation": {"text":"The sight word \"people\" fits here: \"Many people came to watch the parade.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_04bb0acc63743ea9",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"Please drink more ____ every day.\""},
+      "answer": {"acceptedValues":["water"],"displayAnswer":"water"},
+      "explanation": {"text":"The sight word \"water\" fits here: \"Please drink more water every day.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4b51415ef4bcb1f6",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"____ did you put my backpack?\""},
+      "answer": {"acceptedValues":["where"],"displayAnswer":"where"},
+      "explanation": {"text":"The sight word \"where\" fits here: \"where did you put my backpack?\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0a823abd216f0959",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"____ is knocking on the door?\""},
+      "answer": {"acceptedValues":["who"],"displayAnswer":"who"},
+      "explanation": {"text":"The sight word \"who\" fits here: \"who is knocking on the door?\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8ba5ec70e6493d6c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"The cat jumped ____ the box.\""},
+      "answer": {"acceptedValues":["into"],"displayAnswer":"into"},
+      "explanation": {"text":"The sight word \"into\" fits here: \"The cat jumped into the box.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2c27a0c010b65af9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"about\"?"},
+      "options": [
+        {"id":"a","content":{"text":"tuoba"},"isCorrect":false},
+        {"id":"b","content":{"text":"teh"},"isCorrect":false},
+        {"id":"c","content":{"text":"about"},"isCorrect":true},
+        {"id":"d","content":{"text":"aboutq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"about\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dd853126fb9302fb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"after\"?"},
+      "options": [
+        {"id":"a","content":{"text":"wuz"},"isCorrect":false},
+        {"id":"b","content":{"text":"after"},"isCorrect":true},
+        {"id":"c","content":{"text":"retfa"},"isCorrect":false},
+        {"id":"d","content":{"text":"afterq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"after\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c88037966b36d94f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"always\"?"},
+      "options": [
+        {"id":"a","content":{"text":"syawla"},"isCorrect":false},
+        {"id":"b","content":{"text":"thay"},"isCorrect":false},
+        {"id":"c","content":{"text":"always"},"isCorrect":true},
+        {"id":"d","content":{"text":"alwaysq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"always\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d1a429d30046bc39",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"The children ran ____ the playground.\""},
+      "answer": {"acceptedValues":["around"],"displayAnswer":"around"},
+      "explanation": {"text":"The sight word \"around\" fits here: \"The children ran around the playground.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cf4aa9968fd86fca",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"Wash your hands ____ you eat.\""},
+      "answer": {"acceptedValues":["before"],"displayAnswer":"before"},
+      "explanation": {"text":"The sight word \"before\" fits here: \"Wash your hands before you eat.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c0a2c3d41894f011",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"My new shoes are ____ than my old ones.\""},
+      "answer": {"acceptedValues":["better"],"displayAnswer":"better"},
+      "explanation": {"text":"The sight word \"better\" fits here: \"My new shoes are better than my old ones.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_572dacd6b2a6e644",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"We will ____ apples at the store.\""},
+      "answer": {"acceptedValues":["buy"],"displayAnswer":"buy"},
+      "explanation": {"text":"The sight word \"buy\" fits here: \"We will buy apples at the store.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4a9a7ead081497f0",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"I will ____ my grandma on the phone.\""},
+      "answer": {"acceptedValues":["call"],"displayAnswer":"call"},
+      "explanation": {"text":"The sight word \"call\" fits here: \"I will call my grandma on the phone.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_beaa5cc5af79ee95",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"Can you ____ this heavy box?\""},
+      "answer": {"acceptedValues":["carry"],"displayAnswer":"carry"},
+      "explanation": {"text":"The sight word \"carry\" fits here: \"Can you carry this heavy box?\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c022ecd8d9f329cc",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"The ice cream is very ____.\""},
+      "answer": {"acceptedValues":["cold"],"displayAnswer":"cold"},
+      "explanation": {"text":"The sight word \"cold\" fits here: \"The ice cream is very cold.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d2c9ac4582f1c213",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"draw\"?"},
+      "options": [
+        {"id":"a","content":{"text":"drawq"},"isCorrect":false},
+        {"id":"b","content":{"text":"teh"},"isCorrect":false},
+        {"id":"c","content":{"text":"ward"},"isCorrect":false},
+        {"id":"d","content":{"text":"draw"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"draw\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_929bbea65292e59f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"every\"?"},
+      "options": [
+        {"id":"a","content":{"text":"everyq"},"isCorrect":false},
+        {"id":"b","content":{"text":"wuz"},"isCorrect":false},
+        {"id":"c","content":{"text":"yreve"},"isCorrect":false},
+        {"id":"d","content":{"text":"every"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"every\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d7c00c3e93e87375",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"fall\"?"},
+      "options": [
+        {"id":"a","content":{"text":"llaf"},"isCorrect":false},
+        {"id":"b","content":{"text":"thay"},"isCorrect":false},
+        {"id":"c","content":{"text":"fall"},"isCorrect":true},
+        {"id":"d","content":{"text":"fallq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"fall\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0cc930e5eb127e60",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"She was the ____ one in line.\""},
+      "answer": {"acceptedValues":["first"],"displayAnswer":"first"},
+      "explanation": {"text":"The sight word \"first\" fits here: \"She was the first one in line.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c9a4004829f0fad8",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"He ____ his lost shoe under the bed.\""},
+      "answer": {"acceptedValues":["found"],"displayAnswer":"found"},
+      "explanation": {"text":"The sight word \"found\" fits here: \"He found his lost shoe under the bed.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f08ba8372383e637",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"The glass is ____ of water.\""},
+      "answer": {"acceptedValues":["full"],"displayAnswer":"full"},
+      "explanation": {"text":"The sight word \"full\" fits here: \"The glass is full of water.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a55fe8757ed568c5",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"She ____ me a birthday present.\""},
+      "answer": {"acceptedValues":["gave"],"displayAnswer":"gave"},
+      "explanation": {"text":"The sight word \"gave\" fits here: \"She gave me a birthday present.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e0809a018bb6ed0e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"The grass in the park is ____.\""},
+      "answer": {"acceptedValues":["green"],"displayAnswer":"green"},
+      "explanation": {"text":"The sight word \"green\" fits here: \"The grass in the park is green.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a13abdd4bbfab9be",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"Plants need sunlight and water to ____.\""},
+      "answer": {"acceptedValues":["grow"],"displayAnswer":"grow"},
+      "explanation": {"text":"The sight word \"grow\" fits here: \"Plants need sunlight and water to grow.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6055f4542e6f6c48",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"Please ____ my hand while we cross.\""},
+      "answer": {"acceptedValues":["hold"],"displayAnswer":"hold"},
+      "explanation": {"text":"The sight word \"hold\" fits here: \"Please hold my hand while we cross.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_36a85cc4ff191094",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"hot\"?"},
+      "options": [
+        {"id":"a","content":{"text":"teh"},"isCorrect":false},
+        {"id":"b","content":{"text":"hot"},"isCorrect":true},
+        {"id":"c","content":{"text":"toh"},"isCorrect":false},
+        {"id":"d","content":{"text":"hotq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hot\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0faf69b0318f7bb4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"know\"?"},
+      "options": [
+        {"id":"a","content":{"text":"knowq"},"isCorrect":false},
+        {"id":"b","content":{"text":"wuz"},"isCorrect":false},
+        {"id":"c","content":{"text":"wonk"},"isCorrect":false},
+        {"id":"d","content":{"text":"know"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"know\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_803233b3c952139a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"live\"?"},
+      "options": [
+        {"id":"a","content":{"text":"liveq"},"isCorrect":false},
+        {"id":"b","content":{"text":"thay"},"isCorrect":false},
+        {"id":"c","content":{"text":"evil"},"isCorrect":false},
+        {"id":"d","content":{"text":"live"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"live\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ef119113df3aca1c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"____ I please have a snack?\""},
+      "answer": {"acceptedValues":["may"],"displayAnswer":"may"},
+      "explanation": {"text":"The sight word \"may\" fits here: \"may I please have a snack?\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_02feb926a85e419a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"I have ____ seen snow before in real life.\""},
+      "answer": {"acceptedValues":["never"],"displayAnswer":"never"},
+      "explanation": {"text":"The sight word \"never\" fits here: \"I have never seen snow before in real life.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b24d626118f9c55c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"It is time to clean up ____.\""},
+      "answer": {"acceptedValues":["now"],"displayAnswer":"now"},
+      "explanation": {"text":"The sight word \"now\" fits here: \"It is time to clean up now.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_facc3f6ef0b51c06",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"My grandpa is very ____.\""},
+      "answer": {"acceptedValues":["old"],"displayAnswer":"old"},
+      "explanation": {"text":"The sight word \"old\" fits here: \"My grandpa is very old.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1eddb5f61c63f9e7",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"____ upon a time, there was a princess.\""},
+      "answer": {"acceptedValues":["once"],"displayAnswer":"once"},
+      "explanation": {"text":"The sight word \"once\" fits here: \"once upon a time, there was a princess.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eeb40adfb90d96ac",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"Please ____ the window a little.\""},
+      "answer": {"acceptedValues":["open"],"displayAnswer":"open"},
+      "explanation": {"text":"The sight word \"open\" fits here: \"Please open the window a little.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3bc959cf57bb4a8e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"The ball flew ____ the fence.\""},
+      "answer": {"acceptedValues":["over"],"displayAnswer":"over"},
+      "explanation": {"text":"The sight word \"over\" fits here: \"The ball flew over the fence.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a2bd8fa1342beaa8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"pretty\"?"},
+      "options": [
+        {"id":"a","content":{"text":"prettyq"},"isCorrect":false},
+        {"id":"b","content":{"text":"teh"},"isCorrect":false},
+        {"id":"c","content":{"text":"ytterp"},"isCorrect":false},
+        {"id":"d","content":{"text":"pretty"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"pretty\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dd23c4c9f8c77b54",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"pull\"?"},
+      "options": [
+        {"id":"a","content":{"text":"llup"},"isCorrect":false},
+        {"id":"b","content":{"text":"wuz"},"isCorrect":false},
+        {"id":"c","content":{"text":"pull"},"isCorrect":true},
+        {"id":"d","content":{"text":"pullq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pull\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8b4b7d92cdc0fc31",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"push\"?"},
+      "options": [
+        {"id":"a","content":{"text":"thay"},"isCorrect":false},
+        {"id":"b","content":{"text":"push"},"isCorrect":true},
+        {"id":"c","content":{"text":"hsup"},"isCorrect":false},
+        {"id":"d","content":{"text":"pushq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"push\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d577262f4f41d933",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"The dog ____ around the yard.\""},
+      "answer": {"acceptedValues":["ran"],"displayAnswer":"ran"},
+      "explanation": {"text":"The sight word \"ran\" fits here: \"The dog ran around the yard.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f95dd7fff3ab69b",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"I like to ____ books before bed.\""},
+      "answer": {"acceptedValues":["read"],"displayAnswer":"read"},
+      "explanation": {"text":"The sight word \"read\" fits here: \"I like to read books before bed.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5a2642293c103bcf",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"Turn ____ at the next corner.\""},
+      "answer": {"acceptedValues":["right"],"displayAnswer":"right"},
+      "explanation": {"text":"The sight word \"right\" fits here: \"Turn right at the next corner.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f6ace9277ea60dce",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"We ____ a happy song in music class.\""},
+      "answer": {"acceptedValues":["sing"],"displayAnswer":"sing"},
+      "explanation": {"text":"The sight word \"sing\" fits here: \"We sing a happy song in music class.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4b408b4a44f4e56e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"I ____ eight hours every night.\""},
+      "answer": {"acceptedValues":["sleep"],"displayAnswer":"sleep"},
+      "explanation": {"text":"The sight word \"sleep\" fits here: \"I sleep eight hours every night.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_615dca1846defab2",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"The kitten is very ____.\""},
+      "answer": {"acceptedValues":["small"],"displayAnswer":"small"},
+      "explanation": {"text":"The sight word \"small\" fits here: \"The kitten is very small.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_db07521f41cdc969",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"The race will ____ in five minutes.\""},
+      "answer": {"acceptedValues":["start"],"displayAnswer":"start"},
+      "explanation": {"text":"The sight word \"start\" fits here: \"The race will start in five minutes.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fcf22dec5f570fd6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"take\"?"},
+      "options": [
+        {"id":"a","content":{"text":"ekat"},"isCorrect":false},
+        {"id":"b","content":{"text":"teh"},"isCorrect":false},
+        {"id":"c","content":{"text":"take"},"isCorrect":true},
+        {"id":"d","content":{"text":"takeq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"take\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_47709fcd43b60a78",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"thank\"?"},
+      "options": [
+        {"id":"a","content":{"text":"wuz"},"isCorrect":false},
+        {"id":"b","content":{"text":"thank"},"isCorrect":true},
+        {"id":"c","content":{"text":"knaht"},"isCorrect":false},
+        {"id":"d","content":{"text":"thankq"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"thank\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dcb14321e850bd85",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is the correct spelling of the sight word \"think\"?"},
+      "options": [
+        {"id":"a","content":{"text":"thinkq"},"isCorrect":false},
+        {"id":"b","content":{"text":"thay"},"isCorrect":false},
+        {"id":"c","content":{"text":"kniht"},"isCorrect":false},
+        {"id":"d","content":{"text":"think"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"think\" is spelled correctly. This is a sight word you should recognize instantly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cc5e8559d30dd1e7",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"We ____ to school every morning.\""},
+      "answer": {"acceptedValues":["walk"],"displayAnswer":"walk"},
+      "explanation": {"text":"The sight word \"walk\" fits here: \"We walk to school every morning.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6e801ffc1ca5de41",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"The soup kept us ____ on a cold day.\""},
+      "answer": {"acceptedValues":["warm"],"displayAnswer":"warm"},
+      "explanation": {"text":"The sight word \"warm\" fits here: \"The soup kept us warm on a cold day.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8a6812dde17f31d9",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"Please ____ your hands before dinner.\""},
+      "answer": {"acceptedValues":["wash"],"displayAnswer":"wash"},
+      "explanation": {"text":"The sight word \"wash\" fits here: \"Please wash your hands before dinner.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cf15d8d602b4d11b",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the sight word that completes this sentence: \"I will ____ my name at the top.\""},
+      "answer": {"acceptedValues":["write"],"displayAnswer":"write"},
+      "explanation": {"text":"The sight word \"write\" fits here: \"I will write my name at the top.\""},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","in-context","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

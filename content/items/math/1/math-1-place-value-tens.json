@@ -1,0 +1,113 @@
+{
+  "skillId": "math-1-place-value-tens",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_836950fa7c78353b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many tens are in 34?"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":true},
+        {"id":"c","content":{"text":"4"},"isCorrect":false},
+        {"id":"d","content":{"text":"5"},"isCorrect":false}
+      ],
+      "explanation": {"text":"34 = 3 tens + 4 ones. The digit 3 is in the tens place."},
+      "difficultyTier": "easy",
+      "tags": ["place-value","tens"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_57f20fba65c2c24b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the value of the digit 5 in the number 52?"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"50"},"isCorrect":true},
+        {"id":"c","content":{"text":"52"},"isCorrect":false},
+        {"id":"d","content":{"text":"25"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The digit 5 is in the tens place, so its value is 50."},
+      "difficultyTier": "medium",
+      "tags": ["place-value","tens"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9eb31833d0e41bce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"2 tens and 7 ones = ?"},
+      "options": [
+        {"id":"a","content":{"text":"17"},"isCorrect":false},
+        {"id":"b","content":{"text":"27"},"isCorrect":true},
+        {"id":"c","content":{"text":"72"},"isCorrect":false},
+        {"id":"d","content":{"text":"20"},"isCorrect":false}
+      ],
+      "explanation": {"text":"2 tens = 20, plus 7 ones = 27."},
+      "difficultyTier": "easy",
+      "tags": ["place-value","tens","ones"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_35f00177a2caf230",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many ones are in 46?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"6"},"isCorrect":true},
+        {"id":"c","content":{"text":"40"},"isCorrect":false},
+        {"id":"d","content":{"text":"46"},"isCorrect":false}
+      ],
+      "explanation": {"text":"46 = 4 tens + 6 ones. There are 6 ones."},
+      "difficultyTier": "easy",
+      "tags": ["place-value","ones"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_85057df4e603e07e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What number is made of 5 tens and 3 ones?"},
+      "options": [
+        {"id":"a","content":{"text":"35"},"isCorrect":false},
+        {"id":"b","content":{"text":"53"},"isCorrect":true},
+        {"id":"c","content":{"text":"58"},"isCorrect":false},
+        {"id":"d","content":{"text":"503"},"isCorrect":false}
+      ],
+      "explanation": {"text":"5 tens = 50, plus 3 ones = 53."},
+      "difficultyTier": "easy",
+      "tags": ["place-value","tens"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_25fdf4de1d63e20b",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The digit in the tens place of 67 is ___."},
+      "answer": {"acceptedValues":["6"],"displayAnswer":"6"},
+      "explanation": {"text":"67 = 6 tens + 7 ones. The 6 is in the tens place."},
+      "difficultyTier": "easy",
+      "tags": ["place-value","tens"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_0285f4f5f4feee2c",
+      "questionType": "matching",
+      "prompt": {"text":"Match each number to its tens and ones."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"84"},"rightId":"r0","rightContent":{"text":"8 tens, 4 ones"}},
+        {"leftId":"l1","leftContent":{"text":"29"},"rightId":"r1","rightContent":{"text":"2 tens, 9 ones"}},
+        {"leftId":"l2","leftContent":{"text":"51"},"rightId":"r2","rightContent":{"text":"5 tens, 1 one"}}
+      ],
+      "explanation": {"text":"84 = 8 tens + 4 ones. 29 = 2 tens + 9 ones. 51 = 5 tens + 1 one."},
+      "difficultyTier": "medium",
+      "tags": ["place-value","tens","ones"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

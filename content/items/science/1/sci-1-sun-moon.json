@@ -1,0 +1,388 @@
+{
+  "skillId": "sci-1-sun-moon",
+  "subject": "science",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_43197a7fc2f83f55",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What gives Earth light and warmth during the day?"},
+      "options": [
+        {"id":"a","content":{"text":"The stars"},"isCorrect":false},
+        {"id":"b","content":{"text":"The moon"},"isCorrect":false},
+        {"id":"c","content":{"text":"The sun"},"isCorrect":true},
+        {"id":"d","content":{"text":"The clouds"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sun gives Earth its light and warmth."},
+      "difficultyTier": "easy",
+      "tags": ["sun-moon-stars","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_78fa57a41ccf0a64",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does the sun rise in the morning?"},
+      "options": [
+        {"id":"a","content":{"text":"It does not rise"},"isCorrect":false},
+        {"id":"b","content":{"text":"In the west"},"isCorrect":false},
+        {"id":"c","content":{"text":"Under the ground"},"isCorrect":false},
+        {"id":"d","content":{"text":"In the east"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The sun rises in the east in the morning."},
+      "difficultyTier": "easy",
+      "tags": ["sun-moon-stars","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_50f3072c24990cc4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does the sun set in the evening?"},
+      "options": [
+        {"id":"a","content":{"text":"In the west"},"isCorrect":true},
+        {"id":"b","content":{"text":"In the east"},"isCorrect":false},
+        {"id":"c","content":{"text":"In the middle of the sky"},"isCorrect":false},
+        {"id":"d","content":{"text":"It stays in the same place"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sun sets in the west in the evening."},
+      "difficultyTier": "easy",
+      "tags": ["sun-moon-stars","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f023f143e2e6fb84",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do we call the moon when it looks like a whole bright circle?"},
+      "options": [
+        {"id":"a","content":{"text":"A new moon"},"isCorrect":false},
+        {"id":"b","content":{"text":"A full moon"},"isCorrect":true},
+        {"id":"c","content":{"text":"A half moon"},"isCorrect":false},
+        {"id":"d","content":{"text":"A star"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When we see the whole bright circle of the moon, it is called a full moon."},
+      "difficultyTier": "easy",
+      "tags": ["sun-moon-stars","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f9b58598d8ff620b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The sun is a kind of what?"},
+      "options": [
+        {"id":"a","content":{"text":"Moon"},"isCorrect":false},
+        {"id":"b","content":{"text":"Planet"},"isCorrect":false},
+        {"id":"c","content":{"text":"Star"},"isCorrect":true},
+        {"id":"d","content":{"text":"Cloud"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sun is a star. It is the star closest to Earth."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c87b12f3bb4d3446",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When can we usually see the most stars?"},
+      "options": [
+        {"id":"a","content":{"text":"At sunrise"},"isCorrect":false},
+        {"id":"b","content":{"text":"At noon on a sunny day"},"isCorrect":false},
+        {"id":"c","content":{"text":"On a cloudy afternoon"},"isCorrect":false},
+        {"id":"d","content":{"text":"On a clear, dark night"},"isCorrect":true}
+      ],
+      "explanation": {"text":"We see the most stars on a clear, dark night."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4b56cda8f475b7f5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does the moon get its light?"},
+      "options": [
+        {"id":"a","content":{"text":"A fire inside the moon"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sunlight bouncing off it"},"isCorrect":true},
+        {"id":"c","content":{"text":"Lamps on the moon"},"isCorrect":false},
+        {"id":"d","content":{"text":"The stars"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The moon shines because sunlight bounces off it."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_08b1fb1c63f48b16",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can we not see stars during the day?"},
+      "options": [
+        {"id":"a","content":{"text":"The stars go to sleep"},"isCorrect":false},
+        {"id":"b","content":{"text":"The sun is too bright"},"isCorrect":true},
+        {"id":"c","content":{"text":"The stars fall to the ground"},"isCorrect":false},
+        {"id":"d","content":{"text":"The stars turn off"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Stars are still in the sky during the day, but the bright sun hides them."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_29d74ff12cb86c31",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is your shadow shortest on a sunny day?"},
+      "options": [
+        {"id":"a","content":{"text":"At night"},"isCorrect":false},
+        {"id":"b","content":{"text":"Early in the morning"},"isCorrect":false},
+        {"id":"c","content":{"text":"Late in the evening"},"isCorrect":false},
+        {"id":"d","content":{"text":"Around noon"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Around noon the sun is highest in the sky, so shadows are shortest."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d867c0233486be44",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When are shadows longest on a sunny day?"},
+      "options": [
+        {"id":"a","content":{"text":"Shadows stay the same all day"},"isCorrect":false},
+        {"id":"b","content":{"text":"Around noon"},"isCorrect":false},
+        {"id":"c","content":{"text":"When clouds cover the sun"},"isCorrect":false},
+        {"id":"d","content":{"text":"Early morning and late afternoon"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When the sun is low in the sky, in the early morning and late afternoon, shadows are longest."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cb8c323ef7dbdcfc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season has the most hours of daylight?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"b","content":{"text":"Winter"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Every season is the same"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Summer has the longest days, with the most hours of daylight."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2ca7d933eaa29ec6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season has the fewest hours of daylight?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Winter"},"isCorrect":true},
+        {"id":"d","content":{"text":"Every season is the same"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Winter has the shortest days, with the fewest hours of daylight."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_82bfab90e0b4fbf5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the moon’s shape seem to do over about a month?"},
+      "options": [
+        {"id":"a","content":{"text":"It seems to change, then repeat"},"isCorrect":true},
+        {"id":"b","content":{"text":"It stays exactly the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"It turns into a square"},"isCorrect":false},
+        {"id":"d","content":{"text":"It disappears forever"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The moon’s shape seems to change night by night, and the pattern repeats about every month."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b1c4071408008c6a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Can you ever see the moon during the daytime?"},
+      "options": [
+        {"id":"a","content":{"text":"Yes, but just in winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"No, it comes out at night"},"isCorrect":false},
+        {"id":"c","content":{"text":"Yes, sometimes"},"isCorrect":true},
+        {"id":"d","content":{"text":"Yes, but just when it rains"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The moon is up in the sky for about half of each day, so sometimes it is up while the sun is out and you can see it in daylight."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6ff8a0a0740c5e04",
+      "questionType": "true_false",
+      "prompt": {"text":"The sun is the star closest to Earth."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sun is a star, and it is the closest star to Earth."},
+      "difficultyTier": "easy",
+      "tags": ["sun-moon-stars","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6e774236c7e7a45d",
+      "questionType": "true_false",
+      "prompt": {"text":"The moon is sometimes in the sky during the daytime."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"You can sometimes see the moon during the day, not just at night."},
+      "difficultyTier": "easy",
+      "tags": ["sun-moon-stars","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_56150b1bd04c26f5",
+      "questionType": "true_false",
+      "prompt": {"text":"Summer days have more hours of daylight than winter days."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Days are longest in summer and shortest in winter."},
+      "difficultyTier": "easy",
+      "tags": ["sun-moon-stars","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0e4b3e9075174250",
+      "questionType": "true_false",
+      "prompt": {"text":"The sun seems to move across the sky during the day."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each day the sun seems to move from east to west across the sky."},
+      "difficultyTier": "easy",
+      "tags": ["sun-moon-stars","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f9536f1a13d815f4",
+      "questionType": "true_false",
+      "prompt": {"text":"The moon makes its own light."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The moon has no light of its own. It shines because sunlight bounces off it."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","misconceptions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dbf0eaf1d2f352e0",
+      "questionType": "true_false",
+      "prompt": {"text":"The sun is a planet."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The sun is a star, not a planet."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","misconceptions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6f745cc1ae6f6b16",
+      "questionType": "true_false",
+      "prompt": {"text":"Your shadow is longest at noon."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"At noon the sun is high in the sky, so shadows are shortest, not longest."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","misconceptions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_491b8d4755ee2698",
+      "questionType": "true_false",
+      "prompt": {"text":"Every day of the year has the same amount of daylight."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Summer days have more daylight than winter days."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","misconceptions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cc9b46a2983db922",
+      "questionType": "true_false",
+      "prompt": {"text":"Stars only exist at night."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Stars are there all the time. We just cannot see them during the day because the sun is so bright."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","misconceptions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_03edd17d036a7a2c",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these in order, from morning to night."},
+      "items": [
+        {"id":"a","content":{"text":"The sun rises in the east"},"correctPosition":0},
+        {"id":"b","content":{"text":"The sun is high in the sky at noon"},"correctPosition":1},
+        {"id":"c","content":{"text":"The sun sets in the west"},"correctPosition":2},
+        {"id":"d","content":{"text":"The stars come out"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Each day the sun rises in the east, is highest around noon, and sets in the west. Then it gets dark and we can see the stars."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","patterns","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2dd289d94934912c",
+      "questionType": "matching",
+      "prompt": {"text":"Match each object in the sky to what it is like."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Sun"},"rightId":"r0","rightContent":{"text":"A star that gives Earth light and warmth"}},
+        {"leftId":"l1","leftContent":{"text":"Moon"},"rightId":"r1","rightContent":{"text":"Shines with sunlight and seems to change shape"}},
+        {"leftId":"l2","leftContent":{"text":"Stars"},"rightId":"r2","rightContent":{"text":"Tiny points of light we see on a dark night"}}
+      ],
+      "explanation": {"text":"The sun is our closest star. The moon reflects sunlight. Other stars are so far away they look like tiny points of light."},
+      "difficultyTier": "medium",
+      "tags": ["sun-moon-stars","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

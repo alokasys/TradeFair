@@ -1,0 +1,166 @@
+{
+  "skillId": "sci-7-cell-structure",
+  "subject": "science",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_f83bc12411221b7e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the job of the nucleus in a cell?"},
+      "options": [
+        {"id":"a","content":{"text":"Releases energy from food for the cell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Controls what enters and leaves the cell"},"isCorrect":false},
+        {"id":"c","content":{"text":"Controls the cell and stores its DNA"},"isCorrect":true},
+        {"id":"d","content":{"text":"Breaks down waste and worn-out parts"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The nucleus controls the cell’s activities and stores its genetic material (DNA)."},
+      "difficultyTier": "easy",
+      "tags": ["cell-structure","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ea7dd89ad81209f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the job of the cell membrane in a cell?"},
+      "options": [
+        {"id":"a","content":{"text":"Stores the cell’s DNA and controls it"},"isCorrect":false},
+        {"id":"b","content":{"text":"Releases energy from food for the cell"},"isCorrect":false},
+        {"id":"c","content":{"text":"Breaks down waste and worn-out parts"},"isCorrect":false},
+        {"id":"d","content":{"text":"Controls what enters and exits the cell"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The cell membrane controls what enters and exits the cell."},
+      "difficultyTier": "easy",
+      "tags": ["cell-structure","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1ee3a9ba99b43e2d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the job of the mitochondria in a cell?"},
+      "options": [
+        {"id":"a","content":{"text":"Controls what enters and exits the cell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Releases energy from food for the cell"},"isCorrect":true},
+        {"id":"c","content":{"text":"Stores the cell’s DNA"},"isCorrect":false},
+        {"id":"d","content":{"text":"Breaks down waste and worn-out parts"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mitochondria release energy from food for the cell to use, which is why they're called the powerhouse of the cell."},
+      "difficultyTier": "easy",
+      "tags": ["cell-structure","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b54ebc1883de0a44",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The cell part that the jelly-like substance that fills the cell and holds the organelles in place is called the ____."},
+      "answer": {"acceptedValues":["cytoplasm"],"displayAnswer":"cytoplasm"},
+      "explanation": {"text":"The cytoplasm the jelly-like substance that fills the cell and holds the organelles in place."},
+      "difficultyTier": "medium",
+      "tags": ["cell-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e2adbd8f14da429d",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The cell part that provides extra structure and protection (found in plant cells, not animal cells) is called the ____."},
+      "answer": {"acceptedValues":["cell wall"],"displayAnswer":"cell wall"},
+      "explanation": {"text":"The cell wall provides extra structure and protection (found in plant cells, not animal cells)."},
+      "difficultyTier": "medium",
+      "tags": ["cell-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6f60660b9697593e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The cell part that captures sunlight to make food through photosynthesis (found in plant cells) is called the ____."},
+      "answer": {"acceptedValues":["chloroplast"],"displayAnswer":"chloroplast"},
+      "explanation": {"text":"The chloroplast captures sunlight to make food through photosynthesis (found in plant cells)."},
+      "difficultyTier": "medium",
+      "tags": ["cell-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e1ecb2203fc5b9d2",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The cell part that builds proteins that the cell needs to function is called the ____."},
+      "answer": {"acceptedValues":["ribosome"],"displayAnswer":"ribosome"},
+      "explanation": {"text":"The ribosome builds proteins that the cell needs to function."},
+      "difficultyTier": "medium",
+      "tags": ["cell-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aed0d4c0c824b02e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The cell part that stores water, nutrients, and waste inside the cell is called the ____."},
+      "answer": {"acceptedValues":["vacuole"],"displayAnswer":"vacuole"},
+      "explanation": {"text":"The vacuole stores water, nutrients, and waste inside the cell."},
+      "difficultyTier": "medium",
+      "tags": ["cell-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a5c260b0a5dee3c2",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The cell part that transports proteins and other materials throughout the cell is called the ____."},
+      "answer": {"acceptedValues":["endoplasmic reticulum"],"displayAnswer":"endoplasmic reticulum"},
+      "explanation": {"text":"The endoplasmic reticulum transports proteins and other materials throughout the cell."},
+      "difficultyTier": "medium",
+      "tags": ["cell-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3578d0faabe9eb9a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The cell part that packages and ships proteins to where they are needed, like a cell’s post office is called the ____."},
+      "answer": {"acceptedValues":["golgi apparatus"],"displayAnswer":"golgi apparatus"},
+      "explanation": {"text":"The golgi apparatus packages and ships proteins to where they are needed, like a cell’s post office."},
+      "difficultyTier": "medium",
+      "tags": ["cell-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7b4c109f34de84d3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the job of the lysosome in a cell?"},
+      "options": [
+        {"id":"a","content":{"text":"Controls what enters and exits the cell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Breaks down waste and worn-out parts"},"isCorrect":true},
+        {"id":"c","content":{"text":"Releases energy from food for the cell"},"isCorrect":false},
+        {"id":"d","content":{"text":"Stores the cell’s DNA"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The lysosome breaks down waste materials and worn-out cell parts."},
+      "difficultyTier": "easy",
+      "tags": ["cell-structure","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8893e12d39e5b08e",
+      "questionType": "matching",
+      "prompt": {"text":"Match each cell organelle to its function."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"nucleus"},"rightId":"r0","rightContent":{"text":"controls the cell’s activities and stores its genetic material (DNA)"}},
+        {"leftId":"l1","leftContent":{"text":"cell membrane"},"rightId":"r1","rightContent":{"text":"controls what enters and exits the cell"}},
+        {"leftId":"l2","leftContent":{"text":"cytoplasm"},"rightId":"r2","rightContent":{"text":"the jelly-like substance that fills the cell and holds the organelles in place"}},
+        {"leftId":"l3","leftContent":{"text":"chloroplast"},"rightId":"r3","rightContent":{"text":"captures sunlight to make food through photosynthesis (found in plant cells)"}},
+        {"leftId":"l4","leftContent":{"text":"vacuole"},"rightId":"r4","rightContent":{"text":"stores water, nutrients, and waste inside the cell"}},
+        {"leftId":"l5","leftContent":{"text":"golgi apparatus"},"rightId":"r5","rightContent":{"text":"packages and ships proteins to where they are needed, like a cell’s post office"}}
+      ],
+      "explanation": {"text":"Each organelle in a cell has a specific job that helps keep the cell alive and functioning."},
+      "difficultyTier": "medium",
+      "tags": ["cell-structure","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "skillId": "ss-3-economics-basics",
+  "subject": "social_studies",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_fc4691c84a1ee2b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A \"need\" is something:"},
+      "options": [
+        {"id":"a","content":{"text":"You would like to have, like a new toy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Required to survive, like food and shelter"},"isCorrect":true},
+        {"id":"c","content":{"text":"That costs a lot of money to buy"},"isCorrect":false},
+        {"id":"d","content":{"text":"You earn as a reward for good work"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Needs are things required for survival: food, water, clothing, and shelter. Wants are things we desire but can live without."},
+      "difficultyTier": "easy",
+      "tags": ["economics","needs-wants"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_aa530590aa1dee0e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When you do not have enough money to buy everything you want, you must make a:"},
+      "options": [
+        {"id":"a","content":{"text":"Deposit (put money in a bank)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Trade (swap goods with someone)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Choice (economic decision)"},"isCorrect":true},
+        {"id":"d","content":{"text":"Loan (borrow from a bank)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Scarcity requires people to make choices about how to use limited resources. This is a fundamental economic concept."},
+      "difficultyTier": "medium",
+      "tags": ["economics","scarcity","choice"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_89fbfe275781d3a3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"supply and demand\" generally mean?"},
+      "options": [
+        {"id":"a","content":{"text":"Teachers supply homework and students demand grades"},"isCorrect":false},
+        {"id":"b","content":{"text":"When supply is low and demand is high, prices tend to go up"},"isCorrect":true},
+        {"id":"c","content":{"text":"Supply means giving things away for free"},"isCorrect":false},
+        {"id":"d","content":{"text":"Demand means taking things by force"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When many people want something (high demand) but not much is available (low supply), the price tends to increase."},
+      "difficultyTier": "hard",
+      "tags": ["economics","supply-demand"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_189204b82adb5897",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A \"want\" is something:"},
+      "options": [
+        {"id":"a","content":{"text":"Against the law to own or use"},"isCorrect":false},
+        {"id":"b","content":{"text":"Required to survive, like food"},"isCorrect":false},
+        {"id":"c","content":{"text":"Nice to have but not needed"},"isCorrect":true},
+        {"id":"d","content":{"text":"Given out free to everyone"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A want is something you'd like, such as a video game. You could live without it, unlike needs such as food and shelter."},
+      "difficultyTier": "easy",
+      "tags": ["economics","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f137249b813830a9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When you do not have enough money or resources to buy everything you want, you must make a:"},
+      "options": [
+        {"id":"a","content":{"text":"Loan (borrow from a bank)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Deposit (put money in a bank)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Trade (swap goods with someone)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Choice (an economic decision)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Because money and resources are limited, you can't have everything, so you must choose. That is an economic decision."},
+      "difficultyTier": "easy",
+      "tags": ["economics","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fa839437ac9a193f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A \"producer\" in economics is someone who:"},
+      "options": [
+        {"id":"a","content":{"text":"Makes or grows goods and services"},"isCorrect":true},
+        {"id":"b","content":{"text":"Buys and uses goods and services"},"isCorrect":false},
+        {"id":"c","content":{"text":"Collects taxes"},"isCorrect":false},
+        {"id":"d","content":{"text":"Writes laws"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Producers make goods or provide services, like a farmer growing apples or a baker baking bread."},
+      "difficultyTier": "medium",
+      "tags": ["economics","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_010938a72c3b668e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A \"consumer\" in economics is someone who:"},
+      "options": [
+        {"id":"a","content":{"text":"Buys and uses goods and services"},"isCorrect":true},
+        {"id":"b","content":{"text":"Makes or grows goods and services"},"isCorrect":false},
+        {"id":"c","content":{"text":"Collects taxes"},"isCorrect":false},
+        {"id":"d","content":{"text":"Writes laws"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Consumers buy and use goods and services, like you buying a snack. Most people are both producers and consumers."},
+      "difficultyTier": "medium",
+      "tags": ["economics","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a646ac811b4f10c7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Trading goods or services without using money is called:"},
+      "options": [
+        {"id":"a","content":{"text":"Taxing"},"isCorrect":false},
+        {"id":"b","content":{"text":"Borrowing"},"isCorrect":false},
+        {"id":"c","content":{"text":"Bartering"},"isCorrect":true},
+        {"id":"d","content":{"text":"Investing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bartering is trading one good or service for another, like swapping apples for eggs, with no money involved."},
+      "difficultyTier": "medium",
+      "tags": ["economics","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ea9cb8fd1b4cd440",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scarcity means:"},
+      "options": [
+        {"id":"a","content":{"text":"There isn't enough to meet everyone's wants"},"isCorrect":true},
+        {"id":"b","content":{"text":"There is too much of everything"},"isCorrect":false},
+        {"id":"c","content":{"text":"Money no longer has any value"},"isCorrect":false},
+        {"id":"d","content":{"text":"Everyone has exactly what they need"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Scarcity means resources are limited but wants are not, so people can't have everything they want and must choose."},
+      "difficultyTier": "medium",
+      "tags": ["economics","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f9d2b5e3e59b78c8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A good is:"},
+      "options": [
+        {"id":"a","content":{"text":"Money that you save in a bank account"},"isCorrect":false},
+        {"id":"b","content":{"text":"A task someone does for you, like a haircut"},"isCorrect":false},
+        {"id":"c","content":{"text":"A law passed by Congress"},"isCorrect":false},
+        {"id":"d","content":{"text":"An item you can buy, like a toy or bread"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A good is a thing you can touch and buy, like a toy or a loaf of bread. A service is something someone does for you."},
+      "difficultyTier": "medium",
+      "tags": ["economics","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_452165811482ac20",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A service is:"},
+      "options": [
+        {"id":"a","content":{"text":"A natural resource like water or wood"},"isCorrect":false},
+        {"id":"b","content":{"text":"An item you can hold, like a toy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Money that you save in a bank account"},"isCorrect":false},
+        {"id":"d","content":{"text":"A task someone does for you, like a haircut"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A service is work someone does for you, like cutting hair or teaching a class. A good is an item you can hold."},
+      "difficultyTier": "medium",
+      "tags": ["economics","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a90f9c87e1ebb1e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Saving money means:"},
+      "options": [
+        {"id":"a","content":{"text":"Keeping money to use later for a goal"},"isCorrect":true},
+        {"id":"b","content":{"text":"Spending all your money immediately"},"isCorrect":false},
+        {"id":"c","content":{"text":"Lending your money to friends"},"isCorrect":false},
+        {"id":"d","content":{"text":"Giving all your money to a bank for free"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you save, you set money aside instead of spending it now, so you can buy something bigger later."},
+      "difficultyTier": "medium",
+      "tags": ["economics","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e70287a3d78701aa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An opportunity cost is:"},
+      "options": [
+        {"id":"a","content":{"text":"A tax added to the price"},"isCorrect":false},
+        {"id":"b","content":{"text":"The total price of an item"},"isCorrect":false},
+        {"id":"c","content":{"text":"What you give up when you choose"},"isCorrect":true},
+        {"id":"d","content":{"text":"The money you have left over"},"isCorrect":false}
+      ],
+      "explanation": {"text":"If you spend your afternoon at soccer instead of the pool, the swim you gave up is your opportunity cost."},
+      "difficultyTier": "medium",
+      "tags": ["economics","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ec0f2f463adfa044",
+      "questionType": "true_false",
+      "prompt": {"text":"Food, water, and shelter are all examples of needs."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — needs are things required for survival."},
+      "difficultyTier": "easy",
+      "tags": ["economics","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

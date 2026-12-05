@@ -1,0 +1,71 @@
+{
+  "skillId": "math-2-measure-length",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_ca022761734daeee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which tool would you use to measure the length of a pencil?"},
+      "options": [
+        {"id":"a","content":{"text":"A scale"},"isCorrect":false},
+        {"id":"b","content":{"text":"A ruler"},"isCorrect":true},
+        {"id":"c","content":{"text":"A clock"},"isCorrect":false},
+        {"id":"d","content":{"text":"A thermometer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A ruler measures length, in units like inches or centimeters."},
+      "difficultyTier": "easy",
+      "tags": ["measurement","length"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_128493dcf8f43423",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which unit would you use to measure the length of a classroom?"},
+      "options": [
+        {"id":"a","content":{"text":"Inches"},"isCorrect":false},
+        {"id":"b","content":{"text":"Feet"},"isCorrect":true},
+        {"id":"c","content":{"text":"Ounces"},"isCorrect":false},
+        {"id":"d","content":{"text":"Pounds"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Feet is a standard unit of length appropriate for measuring a room. Ounces and pounds measure weight, not length."},
+      "difficultyTier": "easy",
+      "tags": ["measurement","units"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7037614ee9079095",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A crayon measures 3 inches on a ruler. If you measured the same crayon in centimeters, would the number be larger or smaller?"},
+      "options": [
+        {"id":"a","content":{"text":"Larger, because centimeters are smaller units"},"isCorrect":true},
+        {"id":"b","content":{"text":"Smaller, because centimeters are smaller units"},"isCorrect":false},
+        {"id":"c","content":{"text":"The same number either way"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cannot tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Since a centimeter is a smaller unit than an inch, it takes more of them to measure the same length — so the number is larger."},
+      "difficultyTier": "hard",
+      "tags": ["measurement","units","reasoning"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2e83eb82c9f95b44",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You measure a book with a ruler and it lines up with the 8-inch mark, starting at 0. How long is the book?"},
+      "options": [
+        {"id":"a","content":{"text":"0 inches"},"isCorrect":false},
+        {"id":"b","content":{"text":"4 inches"},"isCorrect":false},
+        {"id":"c","content":{"text":"8 inches"},"isCorrect":true},
+        {"id":"d","content":{"text":"16 inches"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The book is 8 inches long, based on where it ends on the ruler."},
+      "difficultyTier": "medium",
+      "tags": ["measurement","length"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

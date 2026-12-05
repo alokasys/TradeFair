@@ -1,0 +1,181 @@
+{
+  "skillId": "sci-6-matter-structure",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_b251d3f0bce08765",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"All matter is made up of tiny particles called:"},
+      "options": [
+        {"id":"a","content":{"text":"Cells"},"isCorrect":false},
+        {"id":"b","content":{"text":"Atoms"},"isCorrect":true},
+        {"id":"c","content":{"text":"Crystals"},"isCorrect":false},
+        {"id":"d","content":{"text":"Grains"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Everything around you is made of atoms, tiny particles far too small to see."},
+      "difficultyTier": "medium",
+      "tags": ["matter","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8aedd070f3559923",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two or more atoms bonded together form a:"},
+      "options": [
+        {"id":"a","content":{"text":"Cell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Molecule"},"isCorrect":true},
+        {"id":"c","content":{"text":"Nucleus"},"isCorrect":false},
+        {"id":"d","content":{"text":"Compound microscope"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When two or more atoms bond together, they form a molecule. A water molecule is two hydrogen atoms bonded to one oxygen atom."},
+      "difficultyTier": "medium",
+      "tags": ["matter","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7843153e953dbbcb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a SOLID, the particles are:"},
+      "options": [
+        {"id":"a","content":{"text":"Packed tightly in fixed places"},"isCorrect":true},
+        {"id":"b","content":{"text":"Spread far apart and moving freely"},"isCorrect":false},
+        {"id":"c","content":{"text":"Loosely packed but still touching"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not moving at all, ever"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a solid, particles are packed tightly and vibrate in place, which is why a solid keeps its own shape."},
+      "difficultyTier": "medium",
+      "tags": ["matter","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1a302d323a532ccb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a LIQUID, the particles are:"},
+      "options": [
+        {"id":"a","content":{"text":"Close together but able to slide"},"isCorrect":true},
+        {"id":"b","content":{"text":"Packed in a fixed, rigid arrangement"},"isCorrect":false},
+        {"id":"c","content":{"text":"Spread very far apart"},"isCorrect":false},
+        {"id":"d","content":{"text":"Arranged in a perfect crystal"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Liquid particles stay close but slide past each other, so a liquid flows and takes the shape of its container."},
+      "difficultyTier": "medium",
+      "tags": ["matter","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f69e748e0004235d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a GAS, the particles are:"},
+      "options": [
+        {"id":"a","content":{"text":"Far apart and moving quickly"},"isCorrect":true},
+        {"id":"b","content":{"text":"Packed tightly together"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fixed in place and vibrating"},"isCorrect":false},
+        {"id":"d","content":{"text":"Close together and sliding"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gas particles are far apart and zoom around in all directions, so a gas spreads out to fill any container."},
+      "difficultyTier": "medium",
+      "tags": ["matter","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3065da7c2d84c722",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Heating a substance generally makes its particles:"},
+      "options": [
+        {"id":"a","content":{"text":"Move slower and pack closer together"},"isCorrect":false},
+        {"id":"b","content":{"text":"Move faster and spread farther apart"},"isCorrect":true},
+        {"id":"c","content":{"text":"Split into smaller particles"},"isCorrect":false},
+        {"id":"d","content":{"text":"Stop moving and stay still"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Heat gives particles more energy, so they move faster and spread out. That's why most things expand when heated."},
+      "difficultyTier": "medium",
+      "tags": ["matter","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4b405799fe95a31f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Cooling a substance generally makes its particles:"},
+      "options": [
+        {"id":"a","content":{"text":"Move slower and pack closer together"},"isCorrect":true},
+        {"id":"b","content":{"text":"Move faster and spread farther apart"},"isCorrect":false},
+        {"id":"c","content":{"text":"Split into smaller particles"},"isCorrect":false},
+        {"id":"d","content":{"text":"Multiply into more particles"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cooling takes energy away from particles, so they slow down and move closer together."},
+      "difficultyTier": "medium",
+      "tags": ["matter","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2a69661a8f319043",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An element is:"},
+      "options": [
+        {"id":"a","content":{"text":"A liquid at room temperature"},"isCorrect":false},
+        {"id":"b","content":{"text":"A mixture of two or more substances"},"isCorrect":false},
+        {"id":"c","content":{"text":"A substance made of one kind of atom"},"isCorrect":true},
+        {"id":"d","content":{"text":"Something made in a laboratory"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An element is made of one type of atom. Gold is all gold atoms; oxygen is all oxygen atoms."},
+      "difficultyTier": "medium",
+      "tags": ["matter","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a171d7686e61bc71",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A compound is:"},
+      "options": [
+        {"id":"a","content":{"text":"A mixture that can be separated by filtering"},"isCorrect":false},
+        {"id":"b","content":{"text":"A single type of atom"},"isCorrect":false},
+        {"id":"c","content":{"text":"Different elements bonded together, like water"},"isCorrect":true},
+        {"id":"d","content":{"text":"A gas made of one element"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A compound forms when different elements bond chemically. Water (H₂O) is hydrogen and oxygen bonded together."},
+      "difficultyTier": "medium",
+      "tags": ["matter","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b3621d4c8081c247",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The particles in a gas, compared to a solid, are:"},
+      "options": [
+        {"id":"a","content":{"text":"Much farther apart and moving much faster"},"isCorrect":true},
+        {"id":"b","content":{"text":"Closer together and moving slower"},"isCorrect":false},
+        {"id":"c","content":{"text":"Exactly the same distance apart"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not moving at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gas particles are much farther apart and move much faster than the tightly packed, vibrating particles of a solid."},
+      "difficultyTier": "medium",
+      "tags": ["matter","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_de80ff096391dd4f",
+      "questionType": "true_false",
+      "prompt": {"text":"Matter is too small to see with the naked eye at the particle level, but models help scientists understand its structure."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — scientists use models to represent atoms and molecules, which are far too small to see directly."},
+      "difficultyTier": "medium",
+      "tags": ["matter","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

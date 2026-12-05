@@ -1,0 +1,259 @@
+{
+  "skillId": "ela-2-punctuation",
+  "subject": "ela",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_1fa71294c925d3bb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which punctuation ends a question?"},
+      "options": [
+        {"id":"a","content":{"text":"."},"isCorrect":false},
+        {"id":"b","content":{"text":","},"isCorrect":false},
+        {"id":"c","content":{"text":"?"},"isCorrect":true},
+        {"id":"d","content":{"text":"!"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A question ends with a question mark (?)."},
+      "difficultyTier": "easy",
+      "tags": ["punctuation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a2696dce419776bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence uses punctuation correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"I love ice cream"},"isCorrect":false},
+        {"id":"b","content":{"text":"I love ice cream."},"isCorrect":true},
+        {"id":"c","content":{"text":"i love ice cream."},"isCorrect":false},
+        {"id":"d","content":{"text":"I love, ice cream"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"I love ice cream.\" starts with a capital and ends with a period."},
+      "difficultyTier": "easy",
+      "tags": ["punctuation","capitalization"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3849949ab6c98cb6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which mark ends a sentence that tells you something (a statement)?"},
+      "options": [
+        {"id":"a","content":{"text":"A period (.)"},"isCorrect":true},
+        {"id":"b","content":{"text":"A question mark (?)"},"isCorrect":false},
+        {"id":"c","content":{"text":"A comma (,)"},"isCorrect":false},
+        {"id":"d","content":{"text":"An exclamation point (!)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A statement tells something, and a telling sentence ends with a period, like: I have a red bike."},
+      "difficultyTier": "easy",
+      "tags": ["punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_995068808a337cde",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which mark ends a sentence that asks something?"},
+      "options": [
+        {"id":"a","content":{"text":"A period (.)"},"isCorrect":false},
+        {"id":"b","content":{"text":"A question mark (?)"},"isCorrect":true},
+        {"id":"c","content":{"text":"A comma (,)"},"isCorrect":false},
+        {"id":"d","content":{"text":"An exclamation point (!)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence that asks something ends with a question mark, like: Where is my hat?"},
+      "difficultyTier": "easy",
+      "tags": ["punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b04b49fc3c0c59cf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which mark shows strong feeling or excitement?"},
+      "options": [
+        {"id":"a","content":{"text":"A comma (,)"},"isCorrect":false},
+        {"id":"b","content":{"text":"A period (.)"},"isCorrect":false},
+        {"id":"c","content":{"text":"An exclamation point (!)"},"isCorrect":true},
+        {"id":"d","content":{"text":"A question mark (?)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An exclamation point shows strong feeling, like: We won the game!"},
+      "difficultyTier": "easy",
+      "tags": ["punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_67756cd4a2012c74",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence uses a comma correctly to list items?"},
+      "options": [
+        {"id":"a","content":{"text":"I, packed apples grapes and crackers."},"isCorrect":false},
+        {"id":"b","content":{"text":"I packed apples grapes, and, crackers."},"isCorrect":false},
+        {"id":"c","content":{"text":"I packed apples, grapes, and crackers."},"isCorrect":true},
+        {"id":"d","content":{"text":"I packed, apples grapes and crackers."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a list of three or more things, a comma goes after each item except the last: apples, grapes, and crackers."},
+      "difficultyTier": "medium",
+      "tags": ["punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ce3f5463958bf7ec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An apostrophe in \"don’t\" is used to:"},
+      "options": [
+        {"id":"a","content":{"text":"Show that letters are missing"},"isCorrect":true},
+        {"id":"b","content":{"text":"Show that the word is a question"},"isCorrect":false},
+        {"id":"c","content":{"text":"Make the word plural"},"isCorrect":false},
+        {"id":"d","content":{"text":"End the sentence"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Don’t is a short way to write do + not. The apostrophe stands where the letter o in not was left out."},
+      "difficultyTier": "medium",
+      "tags": ["punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_140423c1797be24e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An apostrophe in \"Maya’s book\" is used to:"},
+      "options": [
+        {"id":"a","content":{"text":"End the sentence"},"isCorrect":false},
+        {"id":"b","content":{"text":"Show that letters are missing"},"isCorrect":false},
+        {"id":"c","content":{"text":"Make Maya plural"},"isCorrect":false},
+        {"id":"d","content":{"text":"Show that the book belongs to Maya"},"isCorrect":true}
+      ],
+      "explanation": {"text":"An apostrophe and s after a name shows who owns something: Maya’s book is the book that belongs to Maya."},
+      "difficultyTier": "medium",
+      "tags": ["punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_375b053e1c12f00f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Quotation marks are used to show:"},
+      "options": [
+        {"id":"a","content":{"text":"The end of a sentence"},"isCorrect":false},
+        {"id":"b","content":{"text":"The exact words someone said"},"isCorrect":true},
+        {"id":"c","content":{"text":"A math equation"},"isCorrect":false},
+        {"id":"d","content":{"text":"A list of items"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Quotation marks go around a speaker’s exact words, like: Sam said, \"Let’s go.\""},
+      "difficultyTier": "medium",
+      "tags": ["punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c63228e7f9787271",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence correctly uses quotation marks?"},
+      "options": [
+        {"id":"a","content":{"text":"Maya said, I love turtles."},"isCorrect":false},
+        {"id":"b","content":{"text":"Maya said, \"I love turtles.\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"Maya said, I love turtles."},"isCorrect":false},
+        {"id":"d","content":{"text":"Maya said \"I love turtles"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The quotation marks go around just the words Maya said, with a comma after said and the period inside the closing mark."},
+      "difficultyTier": "medium",
+      "tags": ["punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3f539c50ccbb7199",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A comma is often used between a city and a state, like:"},
+      "options": [
+        {"id":"a","content":{"text":"Austin; Texas"},"isCorrect":false},
+        {"id":"b","content":{"text":"Austin. Texas"},"isCorrect":false},
+        {"id":"c","content":{"text":"Austin, Texas"},"isCorrect":true},
+        {"id":"d","content":{"text":"Austin Texas,"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A comma goes between a city and its state: Austin, Texas."},
+      "difficultyTier": "medium",
+      "tags": ["punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_78aa8341b4cb9bdd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A comma is also used after a greeting in a letter, like:"},
+      "options": [
+        {"id":"a","content":{"text":"Dear Grandma."},"isCorrect":false},
+        {"id":"b","content":{"text":"Dear Grandma,"},"isCorrect":true},
+        {"id":"c","content":{"text":"Dear Grandma;"},"isCorrect":false},
+        {"id":"d","content":{"text":"Dear Grandma!"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a friendly letter, a comma follows the greeting: Dear Grandma,"},
+      "difficultyTier": "medium",
+      "tags": ["punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0f0c8eb061399439",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence correctly uses a comma to separate the date from the year?"},
+      "options": [
+        {"id":"a","content":{"text":"School starts on September 3, 2026."},"isCorrect":true},
+        {"id":"b","content":{"text":"School starts on September 3 2026."},"isCorrect":false},
+        {"id":"c","content":{"text":"School starts on, September 3 2026."},"isCorrect":false},
+        {"id":"d","content":{"text":"School starts, on September 3, 2026."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a date, a comma goes between the day and the year: September 3, 2026."},
+      "difficultyTier": "medium",
+      "tags": ["punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_916ba969ec6f56fd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence uses an exclamation point correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"Watch out for that puddle?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Watch out for that puddle."},"isCorrect":false},
+        {"id":"c","content":{"text":"Watch out for that puddle!"},"isCorrect":true},
+        {"id":"d","content":{"text":"Watch, out for that puddle!"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Watch out! is a warning said with strong feeling, so it ends with an exclamation point, with no comma inside."},
+      "difficultyTier": "easy",
+      "tags": ["punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_40dfdf09918aa65b",
+      "questionType": "true_false",
+      "prompt": {"text":"Every sentence needs some kind of end punctuation (a period, question mark, or exclamation point)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every complete sentence ends with punctuation that shows what kind of sentence it is."},
+      "difficultyTier": "easy",
+      "tags": ["punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7092305676cea323",
+      "questionType": "true_false",
+      "prompt": {"text":"A comma can be used to separate items in a list."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — commas separate items when listing three or more things."},
+      "difficultyTier": "easy",
+      "tags": ["punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

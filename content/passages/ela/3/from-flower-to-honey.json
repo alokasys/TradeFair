@@ -1,0 +1,135 @@
+{
+  "id": "from-flower-to-honey",
+  "skillId": "ela-3-reading-informational",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "title": "From Flower to Honey",
+  "kind": "informational",
+  "source": {"type":"original","author":"mindmesh-ca","aiAssisted":true},
+  "headings": [{"before":1,"text":"Collecting Nectar"},{"before":3,"text":"Turning Nectar into Honey"},{"before":5,"text":"Food for Winter"},{"before":6,"text":"Helping Plants Grow"}],
+  "paragraphs": [
+    "On a warm summer day, a honeybee flies from flower to flower. She is a worker bee. All worker bees are female, and each one has jobs to do for her hive.",
+    "Inside each flower is a sweet liquid called nectar. The bee sucks up the nectar with her long tongue, which works like a straw. She stores it in a special part of her body called the honey stomach. She visits many flowers before it is full.",
+    "When she gets back to the hive, the bee passes the nectar to other worker bees. They chew it and mix it with special juices from their mouths. Then they put it into the little six-sided rooms of the honeycomb. These rooms are called cells.",
+    "Fresh nectar is thin and watery. To thicken it, the bees fan it with their wings. The moving air dries out much of the water. When the honey is thick enough, the bees cover each cell with a lid of wax.",
+    "Why do bees work so hard? Honey is food for the hive. In winter, when no flowers bloom, the bees eat the honey they stored. A strong hive may make more honey than it needs, and beekeepers collect the extra.",
+    "Bees help flowers, too. As a bee moves from flower to flower, yellow dust called pollen sticks to her fuzzy body. Some of that pollen rubs off on the next flower. This helps the plant make seeds. Without bees, many fruits, such as apples and blueberries, would have a hard time growing."
+  ],
+  "items": [
+    {
+      "id": "q_cb2f1fef7f347a93",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a honeybee use to suck up nectar?"},
+      "options": [
+        {"id":"a","content":{"text":"her fuzzy legs"},"isCorrect":false},
+        {"id":"b","content":{"text":"her thin wings"},"isCorrect":false},
+        {"id":"c","content":{"text":"her long tongue"},"isCorrect":true},
+        {"id":"d","content":{"text":"her sharp stinger"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 2 says the bee sucks up the nectar with her long tongue, which works like a straw."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.1"],
+      "dok": 1,
+      "hint": {"text":"Look under the heading \"Collecting Nectar.\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_658961e047717425",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of making honey in order."},
+      "items": [
+        {"id":"a","content":{"text":"A worker bee sucks nectar from flowers."},"correctPosition":0},
+        {"id":"b","content":{"text":"She passes the nectar to other bees at the hive."},"correctPosition":1},
+        {"id":"c","content":{"text":"Bees put the nectar into honeycomb cells."},"correctPosition":2},
+        {"id":"d","content":{"text":"Bees fan the nectar with their wings to dry it."},"correctPosition":3},
+        {"id":"e","content":{"text":"Bees cover the cells with lids of wax."},"correctPosition":4}
+      ],
+      "explanation": {"text":"Paragraphs 2 to 4 give the steps in order: collect the nectar, pass it along, store it in cells, dry it by fanning, and cap it with wax."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.3"],
+      "dok": 2,
+      "hint": {"text":"Follow paragraphs 2, 3 and 4."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f0b462d4a709d7c5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In paragraph 3, the honeycomb is made of \"cells.\" What are cells in this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"tiny parts of a plant"},"isCorrect":false},
+        {"id":"b","content":{"text":"small six-sided rooms"},"isCorrect":true},
+        {"id":"c","content":{"text":"bees that guard the hive"},"isCorrect":false},
+        {"id":"d","content":{"text":"drops of fresh nectar"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 3 explains the word: the little six-sided rooms of the honeycomb are called cells."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.4"],
+      "dok": 2,
+      "hint": {"text":"Read the last two sentences of paragraph 3."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e5ca805d44fc6814",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Under which heading would you look to find out why bees fan nectar with their wings?"},
+      "options": [
+        {"id":"a","content":{"text":"Collecting Nectar"},"isCorrect":false},
+        {"id":"b","content":{"text":"Turning Nectar into Honey"},"isCorrect":true},
+        {"id":"c","content":{"text":"Food for Winter"},"isCorrect":false},
+        {"id":"d","content":{"text":"Helping Plants Grow"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fanning dries the nectar so it becomes thick honey. That step is in paragraph 4, under \"Turning Nectar into Honey.\""},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.5"],
+      "dok": 2,
+      "hint": {"text":"Fanning is part of which job?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e422b496c99ea8cd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How is paragraph 6 connected to the rest of the passage?"},
+      "options": [
+        {"id":"a","content":{"text":"It explains the next step in making honey."},"isCorrect":false},
+        {"id":"b","content":{"text":"It compares honeybees with other insects."},"isCorrect":false},
+        {"id":"c","content":{"text":"It tells what happens to honey in winter."},"isCorrect":false},
+        {"id":"d","content":{"text":"It tells another way bees help, apart from honey."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Paragraphs 1 to 5 are about honey. Paragraph 6 adds a new idea: bees carry pollen that helps plants make seeds."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.8"],
+      "dok": 2,
+      "hint": {"text":"What is paragraph 6 about?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a01aab41564377da",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main idea of the whole passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Bees fly from flower to flower on warm days."},"isCorrect":false},
+        {"id":"b","content":{"text":"Beekeepers collect extra honey from hives."},"isCorrect":false},
+        {"id":"c","content":{"text":"Bees work together to make honey and help plants."},"isCorrect":true},
+        {"id":"d","content":{"text":"Honeycomb is made of small six-sided cells."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage explains how bees turn nectar into stored honey, and ends with how they carry pollen. The other choices are details."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.2"],
+      "dok": 2,
+      "hint": {"text":"Which choice covers every part of the passage?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

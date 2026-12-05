@@ -1,0 +1,71 @@
+{
+  "skillId": "math-K-count-to-20",
+  "subject": "math",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_ac8de5bc94d4fa8c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What number comes after 15?"},
+      "options": [
+        {"id":"a","content":{"text":"14"},"isCorrect":false},
+        {"id":"b","content":{"text":"16"},"isCorrect":true},
+        {"id":"c","content":{"text":"17"},"isCorrect":false},
+        {"id":"d","content":{"text":"18"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When counting, the number after 15 is 16."},
+      "difficultyTier": "easy",
+      "tags": ["counting","sequence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_eb07df3d944eb95e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which number is missing? 11, 12, __, 14, 15"},
+      "options": [
+        {"id":"a","content":{"text":"10"},"isCorrect":false},
+        {"id":"b","content":{"text":"13"},"isCorrect":true},
+        {"id":"c","content":{"text":"16"},"isCorrect":false},
+        {"id":"d","content":{"text":"17"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The missing number is 13."},
+      "difficultyTier": "easy",
+      "tags": ["counting","sequence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e9fc2b749534469c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What number comes after 19?"},
+      "options": [
+        {"id":"a","content":{"text":"18"},"isCorrect":false},
+        {"id":"b","content":{"text":"20"},"isCorrect":true},
+        {"id":"c","content":{"text":"21"},"isCorrect":false},
+        {"id":"d","content":{"text":"17"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After 19 comes 20. That is the largest number we count to here!"},
+      "difficultyTier": "medium",
+      "tags": ["counting","sequence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c987bcc6c5ae5231",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Count on from 12. Which comes next? 12, 13, 14, __"},
+      "options": [
+        {"id":"a","content":{"text":"11"},"isCorrect":false},
+        {"id":"b","content":{"text":"15"},"isCorrect":true},
+        {"id":"c","content":{"text":"16"},"isCorrect":false},
+        {"id":"d","content":{"text":"17"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Counting on from 14, the next number is 15."},
+      "difficultyTier": "easy",
+      "tags": ["counting","sequence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

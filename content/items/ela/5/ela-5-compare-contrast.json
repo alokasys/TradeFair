@@ -1,0 +1,199 @@
+{
+  "skillId": "ela-5-compare-contrast",
+  "subject": "ela",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_818c52d4e3bf98a6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When you COMPARE two things, you explain:"},
+      "options": [
+        {"id":"a","content":{"text":"How they are different"},"isCorrect":false},
+        {"id":"b","content":{"text":"How they are the same"},"isCorrect":true},
+        {"id":"c","content":{"text":"Why one is better"},"isCorrect":false},
+        {"id":"d","content":{"text":"Neither one"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Comparing means finding similarities. Contrasting means finding differences."},
+      "difficultyTier": "easy",
+      "tags": ["compare-contrast"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e3fdfe87f44cf89b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word signals CONTRAST in a text?"},
+      "options": [
+        {"id":"a","content":{"text":"similarly"},"isCorrect":false},
+        {"id":"b","content":{"text":"also"},"isCorrect":false},
+        {"id":"c","content":{"text":"furthermore"},"isCorrect":false},
+        {"id":"d","content":{"text":"however"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"However\" signals a contrast or difference. \"Similarly\", \"also\", and \"furthermore\" signal comparison or addition."},
+      "difficultyTier": "medium",
+      "tags": ["compare-contrast","signal-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ef9622f5d2fdbe8e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Solar panels capture energy from the Sun and convert it into electricity, with no pollution produced.\" Text B: \"Wind turbines use moving air to spin blades, generating electricity with no pollution produced.\" What do these two texts have in COMMON?"},
+      "options": [
+        {"id":"a","content":{"text":"Both use moving air to make electricity"},"isCorrect":false},
+        {"id":"b","content":{"text":"Both capture energy from the Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both say their energy source causes pollution"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both make electricity with no pollution"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Text A says solar panels make electricity with no pollution, and Text B says the same about wind turbines."},
+      "difficultyTier": "medium",
+      "tags": ["compare-contrast","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b54ee8ce37a28df4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Solar panels capture energy from the Sun and convert it into electricity, with no pollution produced.\" Text B: \"Wind turbines use moving air to spin blades, generating electricity with no pollution produced.\" What is a key DIFFERENCE between these two texts?"},
+      "options": [
+        {"id":"a","content":{"text":"Solar panels need wind, while wind turbines need sunlight"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solar panels pollute, while wind turbines do not"},"isCorrect":false},
+        {"id":"c","content":{"text":"Solar panels need sunlight, while wind turbines need wind"},"isCorrect":true},
+        {"id":"d","content":{"text":"Wind turbines make electricity, while solar panels make heat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text A says solar panels capture energy from the Sun, and Text B says wind turbines use moving air."},
+      "difficultyTier": "medium",
+      "tags": ["compare-contrast","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0ada1659826839f2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Sharks are fish that breathe using gills and must keep moving water over their gills to breathe.\" Text B: \"Dolphins are mammals that breathe air using lungs and must surface regularly to breathe.\" What do these two texts have in COMMON?"},
+      "options": [
+        {"id":"a","content":{"text":"Both describe fish with gills"},"isCorrect":false},
+        {"id":"b","content":{"text":"Both describe mammals with lungs"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both say the animal must surface to breathe"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both explain how an animal breathes"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Text A tells how sharks breathe with gills, and Text B tells how dolphins breathe with lungs. Both are about how an animal breathes."},
+      "difficultyTier": "medium",
+      "tags": ["compare-contrast","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f9c2d4f35d6c0d6a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Sharks are fish that breathe using gills and must keep moving water over their gills to breathe.\" Text B: \"Dolphins are mammals that breathe air using lungs and must surface regularly to breathe.\" What is a key DIFFERENCE between these two texts?"},
+      "options": [
+        {"id":"a","content":{"text":"Sharks breathe with gills, while dolphins breathe with lungs"},"isCorrect":true},
+        {"id":"b","content":{"text":"Dolphins breathe with gills, while sharks breathe with lungs"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sharks are mammals, while dolphins are fish"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sharks must surface to breathe, while dolphins do not"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text A says sharks are fish with gills, and Text B says dolphins are mammals that breathe air with lungs."},
+      "difficultyTier": "medium",
+      "tags": ["compare-contrast","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_22c22f1157199f4b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Frogs begin life as eggs, hatch into tadpoles living in water, and later grow legs to live on land as adults.\" Text B: \"Butterflies begin as eggs, hatch into caterpillars, form a chrysalis, and emerge as adult butterflies.\" What do these two texts have in COMMON?"},
+      "options": [
+        {"id":"a","content":{"text":"Both young animals live in water"},"isCorrect":false},
+        {"id":"b","content":{"text":"Both form a chrysalis before adulthood"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both change form completely as they grow"},"isCorrect":true},
+        {"id":"d","content":{"text":"Both stay the same shape their whole lives"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A tadpole grows legs to become a frog, and a caterpillar forms a chrysalis to become a butterfly. Both change form as they grow."},
+      "difficultyTier": "medium",
+      "tags": ["compare-contrast","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4b3f50b9a10ba572",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Frogs begin life as eggs, hatch into tadpoles living in water, and later grow legs to live on land as adults.\" Text B: \"Butterflies begin as eggs, hatch into caterpillars, form a chrysalis, and emerge as adult butterflies.\" What is a key DIFFERENCE between these two texts?"},
+      "options": [
+        {"id":"a","content":{"text":"Caterpillars change in water, while tadpoles change in a chrysalis"},"isCorrect":false},
+        {"id":"b","content":{"text":"Frogs hatch from eggs, while butterflies do not"},"isCorrect":false},
+        {"id":"c","content":{"text":"Tadpoles change in water, while caterpillars change in a chrysalis"},"isCorrect":true},
+        {"id":"d","content":{"text":"Butterflies grow legs, while frogs grow wings"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text A says frogs grow from tadpoles living in water, and Text B says butterflies form a chrysalis before they emerge."},
+      "difficultyTier": "medium",
+      "tags": ["compare-contrast","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8b718332dbbc5e4a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Hurricanes form over warm ocean water and can bring heavy rain and powerful winds lasting for days.\" Text B: \"Tornadoes form over land, usually during thunderstorms, and bring extremely fast spinning winds but typically last only minutes.\" What do these two texts have in COMMON?"},
+      "options": [
+        {"id":"a","content":{"text":"Both are powerful storms with dangerous winds"},"isCorrect":true},
+        {"id":"b","content":{"text":"Both form over the ocean and move onto land"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both usually last a few minutes"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both form over land during thunderstorms"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text A describes the powerful winds of hurricanes, and Text B describes the fast spinning winds of tornadoes."},
+      "difficultyTier": "medium",
+      "tags": ["compare-contrast","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c261a89d89cc4260",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Hurricanes form over warm ocean water and can bring heavy rain and powerful winds lasting for days.\" Text B: \"Tornadoes form over land, usually during thunderstorms, and bring extremely fast spinning winds but typically last only minutes.\" What is a key DIFFERENCE between these two texts?"},
+      "options": [
+        {"id":"a","content":{"text":"Tornadoes last for days, while hurricanes last minutes"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hurricanes form over land, while tornadoes form over oceans"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hurricanes have strong winds, while tornadoes have none"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hurricanes last for days, while tornadoes last minutes"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Text A says hurricane winds can last for days, and Text B says tornadoes typically last only minutes."},
+      "difficultyTier": "medium",
+      "tags": ["compare-contrast","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bb3e8e2224ce4bc0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Public libraries let anyone borrow books for free with a library card, and many also offer computers and community programs.\" Text B: \"Bookstores let customers buy new or used books to keep permanently, and some also host author events.\" What do these two texts have in COMMON?"},
+      "options": [
+        {"id":"a","content":{"text":"Both give people books and hold events"},"isCorrect":true},
+        {"id":"b","content":{"text":"Both let people borrow books for free"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both sell new and used books"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both offer free computers to use"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Libraries lend books and run programs, and bookstores sell books and host author events, so both offer books and events."},
+      "difficultyTier": "medium",
+      "tags": ["compare-contrast","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_abfafac0e59c5941",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Public libraries let anyone borrow books for free with a library card, and many also offer computers and community programs.\" Text B: \"Bookstores let customers buy new or used books to keep permanently, and some also host author events.\" What is a key DIFFERENCE between these two texts?"},
+      "options": [
+        {"id":"a","content":{"text":"Bookstores lend books free, while libraries sell them"},"isCorrect":false},
+        {"id":"b","content":{"text":"Libraries lend books free, while bookstores sell them"},"isCorrect":true},
+        {"id":"c","content":{"text":"Libraries host programs, but bookstores do not"},"isCorrect":false},
+        {"id":"d","content":{"text":"Libraries sell used books, while bookstores sell new ones"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text A says libraries let anyone borrow books for free, and Text B says bookstores let customers buy books to keep."},
+      "difficultyTier": "medium",
+      "tags": ["compare-contrast","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

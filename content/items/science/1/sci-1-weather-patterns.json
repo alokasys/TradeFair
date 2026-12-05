@@ -1,0 +1,444 @@
+{
+  "skillId": "sci-1-weather-patterns",
+  "subject": "science",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_fc4a5e398f1fe2e9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which type of weather is most common in winter?"},
+      "options": [
+        {"id":"a","content":{"text":"Hot, sunny, and humid"},"isCorrect":false},
+        {"id":"b","content":{"text":"Cold and possibly snowy"},"isCorrect":true},
+        {"id":"c","content":{"text":"Warm with spring showers"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hot and dry with long days"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Winter generally brings cold temperatures, and in many regions, snow or ice."},
+      "difficultyTier": "easy",
+      "tags": ["weather","seasons"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_694d03514dde8e10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A meteorologist is a person who:"},
+      "options": [
+        {"id":"a","content":{"text":"Studies rocks"},"isCorrect":false},
+        {"id":"b","content":{"text":"Studies weather"},"isCorrect":true},
+        {"id":"c","content":{"text":"Studies animals"},"isCorrect":false},
+        {"id":"d","content":{"text":"Studies plants"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A meteorologist is a scientist who studies and forecasts weather."},
+      "difficultyTier": "easy",
+      "tags": ["weather","scientists"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a96b50ce682de1a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What tool measures how hot or cold the air is?"},
+      "options": [
+        {"id":"a","content":{"text":"Ruler"},"isCorrect":false},
+        {"id":"b","content":{"text":"Thermometer"},"isCorrect":true},
+        {"id":"c","content":{"text":"Scale"},"isCorrect":false},
+        {"id":"d","content":{"text":"Compass"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A thermometer measures temperature — how hot or cold the air (or an object) is."},
+      "difficultyTier": "easy",
+      "tags": ["weather","tools"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_12260c1a3762bd63",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season is this: flowers bloom and temperatures start warming up?"},
+      "options": [
+        {"id":"a","content":{"text":"summer"},"isCorrect":false},
+        {"id":"b","content":{"text":"spring"},"isCorrect":true},
+        {"id":"c","content":{"text":"fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In spring, temperatures warm up, flowers bloom, and there is often rain."},
+      "difficultyTier": "easy",
+      "tags": ["weather","seasons","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a98b265fe74bb540",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season is this: it is the hottest, with the longest, sunniest days?"},
+      "options": [
+        {"id":"a","content":{"text":"summer"},"isCorrect":true},
+        {"id":"b","content":{"text":"spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In summer, it is the hottest season, with long, sunny days."},
+      "difficultyTier": "easy",
+      "tags": ["weather","seasons","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3f1012c4ca6bf2f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season is this: leaves on many trees change color and fall?"},
+      "options": [
+        {"id":"a","content":{"text":"summer"},"isCorrect":false},
+        {"id":"b","content":{"text":"spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"fall"},"isCorrect":true},
+        {"id":"d","content":{"text":"winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In fall (autumn), temperatures cool down and leaves on many trees change color and fall."},
+      "difficultyTier": "easy",
+      "tags": ["weather","seasons","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9b2e8755df61557a",
+      "questionType": "true_false",
+      "prompt": {"text":"During winter, it is the coldest season, and in many places it snows."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"During winter, it is the coldest season, and in many places it snows."},
+      "difficultyTier": "medium",
+      "tags": ["weather","seasons","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_79cf1986bc5e97b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do you see when the weather is sunny?"},
+      "options": [
+        {"id":"a","content":{"text":"Gray clouds and falling rain"},"isCorrect":false},
+        {"id":"b","content":{"text":"A clear sky with bright sunshine"},"isCorrect":true},
+        {"id":"c","content":{"text":"White snowflakes falling down"},"isCorrect":false},
+        {"id":"d","content":{"text":"Thick fog that hides the trees"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a sunny day the sky is clear, with few or no clouds, so you see bright sunshine."},
+      "difficultyTier": "easy",
+      "tags": ["weather","weather-types","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_053274cd27a07ec1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do you see when the weather is rainy?"},
+      "options": [
+        {"id":"a","content":{"text":"Gray clouds and falling rain"},"isCorrect":true},
+        {"id":"b","content":{"text":"A clear sky with bright sunshine"},"isCorrect":false},
+        {"id":"c","content":{"text":"White snowflakes falling down"},"isCorrect":false},
+        {"id":"d","content":{"text":"Thick fog that hides the trees"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a rainy day gray clouds cover the sky and drops of water fall from them."},
+      "difficultyTier": "easy",
+      "tags": ["weather","weather-types","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d5816b1acf0b6207",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do you see when the weather is snowy?"},
+      "options": [
+        {"id":"a","content":{"text":"White snowflakes falling down"},"isCorrect":true},
+        {"id":"b","content":{"text":"Gray clouds and falling rain"},"isCorrect":false},
+        {"id":"c","content":{"text":"A clear sky with bright sunshine"},"isCorrect":false},
+        {"id":"d","content":{"text":"Thick fog that hides the trees"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Snow falls when it is cold enough for water in the clouds to freeze into white flakes."},
+      "difficultyTier": "easy",
+      "tags": ["weather","weather-types","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fc47352884be5755",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A meteorologist observes moving air strong enough to sway trees or fly a kite. What is she most likely reporting on the news?"},
+      "options": [
+        {"id":"a","content":{"text":"An eclipse"},"isCorrect":false},
+        {"id":"b","content":{"text":"An earthquake"},"isCorrect":false},
+        {"id":"c","content":{"text":"A volcano eruption"},"isCorrect":false},
+        {"id":"d","content":{"text":"Windy weather"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Moving air strong enough to sway trees or fly a kite is the sign of windy weather, which a meteorologist reports."},
+      "difficultyTier": "medium",
+      "tags": ["weather","weather-types","scientists","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f6b6468ddd250ed4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A meteorologist observes the sky is covered by clouds, blocking most sunlight. What is she most likely reporting on the news?"},
+      "options": [
+        {"id":"a","content":{"text":"Cloudy weather"},"isCorrect":true},
+        {"id":"b","content":{"text":"An earthquake"},"isCorrect":false},
+        {"id":"c","content":{"text":"A volcano eruption"},"isCorrect":false},
+        {"id":"d","content":{"text":"An eclipse"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sky is covered by clouds, blocking most sunlight is the sign of cloudy weather, which a meteorologist reports."},
+      "difficultyTier": "medium",
+      "tags": ["weather","weather-types","scientists","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ecd8f7cdd13cc98d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A meteorologist observes strong wind and rain, sometimes with thunder and lightning. What is she most likely reporting on the news?"},
+      "options": [
+        {"id":"a","content":{"text":"An earthquake"},"isCorrect":false},
+        {"id":"b","content":{"text":"Stormy weather"},"isCorrect":true},
+        {"id":"c","content":{"text":"A volcano eruption"},"isCorrect":false},
+        {"id":"d","content":{"text":"An eclipse"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Strong wind and rain, sometimes with thunder and lightning is the sign of stormy weather, which a meteorologist reports."},
+      "difficultyTier": "medium",
+      "tags": ["weather","weather-types","scientists","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a49c5d85645c9554",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A meteorologist observes a thick, low cloud near the ground that makes it hard to see far. What is she most likely reporting on the news?"},
+      "options": [
+        {"id":"a","content":{"text":"A volcano eruption"},"isCorrect":false},
+        {"id":"b","content":{"text":"An earthquake"},"isCorrect":false},
+        {"id":"c","content":{"text":"Foggy weather"},"isCorrect":true},
+        {"id":"d","content":{"text":"An eclipse"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A thick, low cloud near the ground that makes it hard to see far is the sign of foggy weather, which a meteorologist reports."},
+      "difficultyTier": "medium",
+      "tags": ["weather","weather-types","scientists","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c7e7e752549e11d5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A meteorologist observes air that feels heavy, sticky, and damp. What is she most likely reporting on the news?"},
+      "options": [
+        {"id":"a","content":{"text":"An eclipse"},"isCorrect":false},
+        {"id":"b","content":{"text":"An earthquake"},"isCorrect":false},
+        {"id":"c","content":{"text":"A volcano eruption"},"isCorrect":false},
+        {"id":"d","content":{"text":"Humid weather"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Air that feels heavy, sticky, and damp is the sign of humid weather, which a meteorologist reports."},
+      "difficultyTier": "medium",
+      "tags": ["weather","weather-types","scientists","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_94ec5ebe90023b69",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A meteorologist observes a thin, white, icy coating on grass and windows in the early morning. What is she most likely reporting on the news?"},
+      "options": [
+        {"id":"a","content":{"text":"An earthquake"},"isCorrect":false},
+        {"id":"b","content":{"text":"Frosty weather"},"isCorrect":true},
+        {"id":"c","content":{"text":"A volcano eruption"},"isCorrect":false},
+        {"id":"d","content":{"text":"An eclipse"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A thin, white, icy coating on grass and windows in the early morning is the sign of frosty weather, which a meteorologist reports."},
+      "difficultyTier": "medium",
+      "tags": ["weather","weather-types","scientists","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9031884404b3e79d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A meteorologist observes small, hard balls of ice falling from the sky. What is she most likely reporting on the news?"},
+      "options": [
+        {"id":"a","content":{"text":"An earthquake"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hailing weather"},"isCorrect":true},
+        {"id":"c","content":{"text":"A volcano eruption"},"isCorrect":false},
+        {"id":"d","content":{"text":"An eclipse"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Small, hard balls of ice falling from the sky is the sign of hailing weather, which a meteorologist reports."},
+      "difficultyTier": "medium",
+      "tags": ["weather","weather-types","scientists","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3504bf301159bea7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do you see when the weather is drizzly?"},
+      "options": [
+        {"id":"a","content":{"text":"Heavy rain pouring down hard"},"isCorrect":false},
+        {"id":"b","content":{"text":"A clear sky with bright sunshine"},"isCorrect":false},
+        {"id":"c","content":{"text":"Light rain in very tiny drops"},"isCorrect":true},
+        {"id":"d","content":{"text":"White snowflakes falling down"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Drizzle is a light, gentle rain that falls in very fine drops, not a heavy downpour."},
+      "difficultyTier": "easy",
+      "tags": ["weather","weather-types","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8c1beceba5b38a3b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do you see when the weather is hazy?"},
+      "options": [
+        {"id":"a","content":{"text":"Heavy rain pouring down from dark clouds"},"isCorrect":false},
+        {"id":"b","content":{"text":"A clear blue sky with bright sunshine"},"isCorrect":false},
+        {"id":"c","content":{"text":"A dull, milky sky that blurs faraway things"},"isCorrect":true},
+        {"id":"d","content":{"text":"White snowflakes falling all around"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a hazy day, tiny bits of dust or smoke in the air make the sky look dull and milky and blur things far away."},
+      "difficultyTier": "easy",
+      "tags": ["weather","weather-types","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c2a81d839573cbdd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What tool measures temperature — how hot or cold it is?"},
+      "options": [
+        {"id":"a","content":{"text":"A ruler"},"isCorrect":false},
+        {"id":"b","content":{"text":"Thermometer"},"isCorrect":true},
+        {"id":"c","content":{"text":"A scale"},"isCorrect":false},
+        {"id":"d","content":{"text":"A compass"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A thermometer measures temperature — how hot or cold it is."},
+      "difficultyTier": "easy",
+      "tags": ["weather","tools","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ec84790eddf56dcb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What tool measures how much rain has fallen?"},
+      "options": [
+        {"id":"a","content":{"text":"A compass"},"isCorrect":false},
+        {"id":"b","content":{"text":"A ruler"},"isCorrect":false},
+        {"id":"c","content":{"text":"A scale"},"isCorrect":false},
+        {"id":"d","content":{"text":"Rain gauge"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A rain gauge measures how much rain has fallen."},
+      "difficultyTier": "easy",
+      "tags": ["weather","tools","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4231f75253c8a73a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What tool measures which direction the wind is blowing?"},
+      "options": [
+        {"id":"a","content":{"text":"A compass"},"isCorrect":false},
+        {"id":"b","content":{"text":"A ruler"},"isCorrect":false},
+        {"id":"c","content":{"text":"A scale"},"isCorrect":false},
+        {"id":"d","content":{"text":"Wind vane"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A wind vane measures which direction the wind is blowing."},
+      "difficultyTier": "easy",
+      "tags": ["weather","tools","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7717f333159ae247",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The tool that measures how fast the wind is blowing is called a ____."},
+      "answer": {"acceptedValues":["anemometer"],"displayAnswer":"anemometer"},
+      "explanation": {"text":"A anemometer measures how fast the wind is blowing."},
+      "difficultyTier": "medium",
+      "tags": ["weather","tools","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_402688c03fe04779",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The tool that measures air pressure, which helps predict weather changes is called a ____."},
+      "answer": {"acceptedValues":["barometer"],"displayAnswer":"barometer"},
+      "explanation": {"text":"A barometer measures air pressure, which helps predict weather changes."},
+      "difficultyTier": "medium",
+      "tags": ["weather","tools","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2c7b1afec86f65ec",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The tool that measures humidity — how much moisture is in the air is called a ____."},
+      "answer": {"acceptedValues":["hygrometer"],"displayAnswer":"hygrometer"},
+      "explanation": {"text":"A hygrometer measures humidity — how much moisture is in the air."},
+      "difficultyTier": "medium",
+      "tags": ["weather","tools","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b2f0a427ffba661c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The tool that measures cloud patterns and storms from high above Earth is called a ____."},
+      "answer": {"acceptedValues":["weather satellite"],"displayAnswer":"weather satellite"},
+      "explanation": {"text":"A weather satellite measures cloud patterns and storms from high above Earth."},
+      "difficultyTier": "medium",
+      "tags": ["weather","tools","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_12b084c31fd44f26",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The tool that measures temperature, humidity, and wind high up in the sky is called a ____."},
+      "answer": {"acceptedValues":["weather balloon"],"displayAnswer":"weather balloon"},
+      "explanation": {"text":"A weather balloon measures temperature, humidity, and wind high up in the sky."},
+      "difficultyTier": "medium",
+      "tags": ["weather","tools","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2664dba2db71db2d",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The tool that measures how much snow has fallen is called a ____."},
+      "answer": {"acceptedValues":["snow gauge"],"displayAnswer":"snow gauge"},
+      "explanation": {"text":"A snow gauge measures how much snow has fallen."},
+      "difficultyTier": "medium",
+      "tags": ["weather","tools","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_59e6f52338c44701",
+      "questionType": "matching",
+      "prompt": {"text":"Match each weather tool to what it measures."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"thermometer"},"rightId":"r0","rightContent":{"text":"temperature — how hot or cold it is"}},
+        {"leftId":"l1","leftContent":{"text":"rain gauge"},"rightId":"r1","rightContent":{"text":"how much rain has fallen"}},
+        {"leftId":"l2","leftContent":{"text":"wind vane"},"rightId":"r2","rightContent":{"text":"which direction the wind is blowing"}},
+        {"leftId":"l3","leftContent":{"text":"anemometer"},"rightId":"r3","rightContent":{"text":"how fast the wind is blowing"}},
+        {"leftId":"l4","leftContent":{"text":"barometer"},"rightId":"r4","rightContent":{"text":"air pressure, which helps predict weather changes"}},
+        {"leftId":"l5","leftContent":{"text":"hygrometer"},"rightId":"r5","rightContent":{"text":"humidity — how much moisture is in the air"}},
+        {"leftId":"l6","leftContent":{"text":"weather satellite"},"rightId":"r6","rightContent":{"text":"cloud patterns and storms from high above Earth"}},
+        {"leftId":"l7","leftContent":{"text":"weather balloon"},"rightId":"r7","rightContent":{"text":"temperature, humidity, and wind high up in the sky"}},
+        {"leftId":"l8","leftContent":{"text":"snow gauge"},"rightId":"r8","rightContent":{"text":"how much snow has fallen"}}
+      ],
+      "explanation": {"text":"Meteorologists use different tools to measure different parts of the weather."},
+      "difficultyTier": "medium",
+      "tags": ["weather","tools","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

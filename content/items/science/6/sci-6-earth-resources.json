@@ -1,0 +1,949 @@
+{
+  "skillId": "sci-6-earth-resources",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_f3442a1f8429ae9d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What did most of Earth's oil and natural gas form from?"},
+      "options": [
+        {"id":"a","content":{"text":"rainwater that soaked deep down into the soil"},"isCorrect":false},
+        {"id":"b","content":{"text":"melted rock that cooled slowly deep underground"},"isCorrect":false},
+        {"id":"c","content":{"text":"sand blown into the deserts by strong winds"},"isCorrect":false},
+        {"id":"d","content":{"text":"the remains of tiny ocean organisms buried long ago"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Tiny ocean plants and animals died, settled on the sea floor, and were buried. Over millions of years, heat and pressure turned them into oil and gas."},
+      "hint": {"text":"Oil is a fossil fuel. What are fossils?"},
+      "difficultyTier": "easy",
+      "tags": ["fossil-fuels"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2684fa0e983c39cd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What did coal form from?"},
+      "options": [
+        {"id":"a","content":{"text":"lava that poured out of old volcanoes and cooled"},"isCorrect":false},
+        {"id":"b","content":{"text":"ice from huge glaciers that melted long ago"},"isCorrect":false},
+        {"id":"c","content":{"text":"plants that grew in ancient swamps and were buried"},"isCorrect":true},
+        {"id":"d","content":{"text":"shells of sea animals that lived on shallow reefs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Swamp plants piled up, were buried under sediment, and were pressed and heated for millions of years into coal."},
+      "hint": {"text":"Coal often has plant fossils in it."},
+      "difficultyTier": "easy",
+      "tags": ["fossil-fuels"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7a93da2519858620",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order to show how oil forms."},
+      "items": [
+        {"id":"a","content":{"text":"Tiny sea organisms die and sink to the ocean floor."},"correctPosition":0},
+        {"id":"b","content":{"text":"Layers of mud and sand bury their remains."},"correctPosition":1},
+        {"id":"c","content":{"text":"Over millions of years, heat and pressure change the remains."},"correctPosition":2},
+        {"id":"d","content":{"text":"Oil collects in rock beneath a layer it can't pass through."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Oil forms from buried marine remains cooked by heat and pressure, then collects in traps under rock it can't escape through."},
+      "hint": {"text":"Start with living things in the sea."},
+      "difficultyTier": "medium",
+      "tags": ["fossil-fuels"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9c25894620569c94",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are large oil deposits found in some places but not others?"},
+      "options": [
+        {"id":"a","content":{"text":"Oil comes from volcanoes, so it is found near every volcano on Earth."},"isCorrect":false},
+        {"id":"b","content":{"text":"Oil was spread evenly at first but was moved by rivers to a few places."},"isCorrect":false},
+        {"id":"c","content":{"text":"Oil formed where ancient seas buried lots of organisms and rock layers trapped it."},"isCorrect":true},
+        {"id":"d","content":{"text":"Oil forms anywhere that people dig deep enough into the ground below."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Oil needs the right past conditions: lots of buried marine life, heat and pressure, and a rock layer that traps it."},
+      "hint": {"text":"What had to be there long ago?"},
+      "difficultyTier": "medium",
+      "tags": ["fossil-fuels"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_02273693920e884c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Geologists find oil in a layer of sandstone that sits under a layer of tightly packed shale. What role does the shale play?"},
+      "options": [
+        {"id":"a","content":{"text":"It soaks up the oil and carries it down into Earth's core."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is the layer where the oil is turned back into living things."},"isCorrect":false},
+        {"id":"c","content":{"text":"It acts as a cap that stops the oil from rising and escaping."},"isCorrect":true},
+        {"id":"d","content":{"text":"It heats the oil until it boils away into the atmosphere."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Oil is lighter than water and rises through porous rock until a layer it can't pass through traps it."},
+      "hint": {"text":"Oil tends to rise. What stops it?"},
+      "difficultyTier": "hard",
+      "tags": ["fossil-fuels"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6e1b3588c6dccc1c",
+      "questionType": "true_false",
+      "prompt": {"text":"Rocks that hold oil often contain fossils of tiny ocean organisms, which is evidence of how the oil formed."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Marine fossils in oil-bearing rock show the area was once a sea where organisms were buried."},
+      "hint": {"text":"What do fossils tell us about the past?"},
+      "difficultyTier": "medium",
+      "tags": ["fossil-fuels"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d963928cd57b2ec1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Coal is found in Pennsylvania, far from any ocean. What does this suggest about the area millions of years ago?"},
+      "options": [
+        {"id":"a","content":{"text":"It was the top of a tall volcano that erupted often."},"isCorrect":false},
+        {"id":"b","content":{"text":"It was a dry desert with no plants or water at all."},"isCorrect":false},
+        {"id":"c","content":{"text":"It was deep under a frozen glacier for millions of years."},"isCorrect":false},
+        {"id":"d","content":{"text":"It was covered by swampy forests whose plants were buried."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Coal forms from swamp plants, so coal beds show where ancient swamps once grew."},
+      "hint": {"text":"What does coal form from?"},
+      "difficultyTier": "hard",
+      "tags": ["fossil-fuels"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e3632e9f516a2099",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which conditions were needed to form an oil deposit? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"heat and pressure over millions of years"},"isCorrect":true},
+        {"id":"b","content":{"text":"a rock layer that traps the oil"},"isCorrect":true},
+        {"id":"c","content":{"text":"a nearby glacier to freeze the oil"},"isCorrect":false},
+        {"id":"d","content":{"text":"strong winds blowing over a desert"},"isCorrect":false},
+        {"id":"e","content":{"text":"many organisms buried in sediment"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Oil forms from buried organic matter under heat and pressure and is held in place by a trap."},
+      "hint": {"text":"Think about what oil forms from and what keeps it in place."},
+      "difficultyTier": "medium",
+      "tags": ["fossil-fuels"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2acbfc9179433242",
+      "questionType": "true_false",
+      "prompt": {"text":"Coal, oil and natural gas are called fossil fuels because they formed from the remains of ancient living things."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"They formed from plants and tiny organisms buried millions of years ago."},
+      "hint": {"text":"What is a fossil?"},
+      "difficultyTier": "easy",
+      "tags": ["fossil-fuels"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_087b492663b91422",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Salt mines are found deep underground in some places that are now far from the sea. How did that salt get there?"},
+      "options": [
+        {"id":"a","content":{"text":"Rain carried salt down from clouds into the ground below."},"isCorrect":false},
+        {"id":"b","content":{"text":"Volcanoes sprayed salt over the land during eruptions."},"isCorrect":false},
+        {"id":"c","content":{"text":"Ancient seas dried up and left their salt behind as layers."},"isCorrect":true},
+        {"id":"d","content":{"text":"Salt grows in the ground the way crystals grow in caves."},"isCorrect":false}
+      ],
+      "explanation": {"text":"When shallow seas evaporated long ago, their salt was left as thick layers that were later buried."},
+      "hint": {"text":"What is left when salt water evaporates?"},
+      "difficultyTier": "medium",
+      "tags": ["fossil-fuels"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_749ccf6a0ca887fe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is an ore?"},
+      "options": [
+        {"id":"a","content":{"text":"rock that is too soft to be useful for anything at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"a kind of fuel made from the remains of ancient plants"},"isCorrect":false},
+        {"id":"c","content":{"text":"a layer of rich soil where farmers' crops grow very well"},"isCorrect":false},
+        {"id":"d","content":{"text":"rock that holds enough of a useful metal to be worth mining"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Ores are rocks with a high concentration of metals like copper, iron or gold."},
+      "hint": {"text":"Where do metals come from?"},
+      "difficultyTier": "easy",
+      "tags": ["minerals-ores"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_71be075a8cdc1d6d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Many copper and gold deposits are found near old volcanoes and where tectonic plates collide. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"Tectonic plates are made of pure metal that shows through at the edges."},"isCorrect":false},
+        {"id":"b","content":{"text":"Gold and copper form from ancient plants buried near volcanoes long ago."},"isCorrect":false},
+        {"id":"c","content":{"text":"Volcanoes rain copper and gold down onto the land during every eruption."},"isCorrect":false},
+        {"id":"d","content":{"text":"Hot water moving near magma dissolved metals and left them in cracks as it cooled."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Magma heats underground water, which picks up metals. As the water cools, the metals come out of solution and form veins of ore."},
+      "hint": {"text":"What does magma do to water underground?"},
+      "difficultyTier": "medium",
+      "tags": ["minerals-ores"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3d316a848a29d148",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Andes Mountains of South America sit where one tectonic plate sinks under another, and Chile mines more copper than any other country. Which explanation fits?"},
+      "options": [
+        {"id":"a","content":{"text":"Magma and hot fluids at the plate boundary concentrated copper there."},"isCorrect":true},
+        {"id":"b","content":{"text":"Copper formed from ancient swamp plants buried in the Andes."},"isCorrect":false},
+        {"id":"c","content":{"text":"Copper is spread evenly in all rock, and Chile just digs the most."},"isCorrect":false},
+        {"id":"d","content":{"text":"Copper washed into Chile from the ocean during big storms."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Where plates collide and one sinks, magma forms and hot fluids carry metals into the rock above, creating rich ore deposits."},
+      "hint": {"text":"What geologic process happens at the Andes?"},
+      "difficultyTier": "hard",
+      "tags": ["minerals-ores"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4981468cc9485427",
+      "questionType": "true_false",
+      "prompt": {"text":"Useful metals are spread evenly through Earth's crust, so they can be mined equally well anywhere."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Metals are concentrated in certain places by geologic processes, like hot fluids near magma, so ores are found in some places and not others."},
+      "hint": {"text":"Why do mines open in some places and not others?"},
+      "difficultyTier": "medium",
+      "tags": ["minerals-ores"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cba993ab983f9a05",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Diamonds form deep below Earth's surface under great heat and pressure. Why are they found in just a few places?"},
+      "options": [
+        {"id":"a","content":{"text":"They form in shallow streams wherever the water is very cold all year."},"isCorrect":false},
+        {"id":"b","content":{"text":"They grow on the surface from coal left out in the sunlight for years."},"isCorrect":false},
+        {"id":"c","content":{"text":"They fall to Earth in meteorites that land in random places on the land."},"isCorrect":false},
+        {"id":"d","content":{"text":"They were carried up by rare, deep volcanic eruptions through narrow pipes."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Diamonds form about 150 kilometers deep. Rare eruptions brought them up through pipes of rock called kimberlite."},
+      "hint": {"text":"How could something formed deep underground reach the surface?"},
+      "difficultyTier": "hard",
+      "tags": ["minerals-ores"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f5be5044d5057117",
+      "questionType": "matching",
+      "prompt": {"text":"Match each resource with the process that concentrated it in certain places."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"oil"},"rightId":"r0","rightContent":{"text":"buried ocean organisms under heat and pressure"}},
+        {"leftId":"l1","leftContent":{"text":"coal"},"rightId":"r1","rightContent":{"text":"buried swamp plants pressed for millions of years"}},
+        {"leftId":"l2","leftContent":{"text":"copper ore"},"rightId":"r2","rightContent":{"text":"hot fluids near magma at plate boundaries"}},
+        {"leftId":"l3","leftContent":{"text":"rock salt"},"rightId":"r3","rightContent":{"text":"ancient seas drying up"}}
+      ],
+      "explanation": {"text":"Each resource is found where its formation process happened in the past."},
+      "hint": {"text":"Which one comes from plants?"},
+      "difficultyTier": "medium",
+      "tags": ["minerals-ores"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_aa09b85dfd496407",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which places would be most promising for a geologist searching for metal ores? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a mountain range above a sinking plate"},"isCorrect":true},
+        {"id":"b","content":{"text":"rock with veins left by hot underground water"},"isCorrect":true},
+        {"id":"c","content":{"text":"a swamp where plants are piling up today"},"isCorrect":false},
+        {"id":"d","content":{"text":"an area of old volcanoes"},"isCorrect":true},
+        {"id":"e","content":{"text":"a sandy beach far from any plate boundary"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Metal ores are concentrated by magma and hot fluids, which are found near volcanoes and plate boundaries."},
+      "hint": {"text":"Where are magma and hot water underground?"},
+      "difficultyTier": "hard",
+      "tags": ["minerals-ores"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d7d69b4c9190926d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Iron ore found in very old rock layers in Minnesota formed when iron settled out of ancient seawater. What does this tell us?"},
+      "options": [
+        {"id":"a","content":{"text":"Iron can form just where there are active volcanoes today."},"isCorrect":false},
+        {"id":"b","content":{"text":"Seawater today is full of iron that settles on every beach."},"isCorrect":false},
+        {"id":"c","content":{"text":"Ores can also form by sediments settling in water, not just near magma."},"isCorrect":true},
+        {"id":"d","content":{"text":"All iron on Earth formed in Minnesota and spread out from there."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Different processes concentrate different ores. Some iron ores formed as layers on ancient sea floors."},
+      "hint": {"text":"How did this iron get into the rock?"},
+      "difficultyTier": "medium",
+      "tags": ["minerals-ores"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5e2b53ca0290238a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is an aquifer?"},
+      "options": [
+        {"id":"a","content":{"text":"a cloud that is heavy with rain that will soon fall on land"},"isCorrect":false},
+        {"id":"b","content":{"text":"a river that flows along above the ground toward the sea"},"isCorrect":false},
+        {"id":"c","content":{"text":"a tank that cities build to store drinking water"},"isCorrect":false},
+        {"id":"d","content":{"text":"a layer of rock or sediment that holds and moves groundwater"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Aquifers are underground layers, like sand, gravel or porous sandstone, with water filling the spaces between grains."},
+      "hint": {"text":"Aqua means water."},
+      "difficultyTier": "easy",
+      "tags": ["groundwater"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d473b6a2becfc2ce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do some areas have plenty of groundwater while others have little?"},
+      "options": [
+        {"id":"a","content":{"text":"Groundwater is made by plant roots, so forests alone have it below them."},"isCorrect":false},
+        {"id":"b","content":{"text":"It depends on rainfall and on whether the rock below can hold and pass water."},"isCorrect":true},
+        {"id":"c","content":{"text":"Groundwater forms just under cities, where people need it the most."},"isCorrect":false},
+        {"id":"d","content":{"text":"Groundwater is the same everywhere, but some people dig wells wrong."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rain must soak in, and the rock or sediment must have connected spaces to store the water. Both vary from place to place."},
+      "hint": {"text":"What two things does an aquifer need?"},
+      "difficultyTier": "medium",
+      "tags": ["groundwater"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_aa6d6c2153c6ca9f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One town sits on thick layers of sand and gravel. Another sits on solid granite with few cracks. Both get the same rainfall. Which town is more likely to have a good supply of well water?"},
+      "options": [
+        {"id":"a","content":{"text":"the town on sand and gravel"},"isCorrect":true},
+        {"id":"b","content":{"text":"both towns equally"},"isCorrect":false},
+        {"id":"c","content":{"text":"the town on solid granite"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither town"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sand and gravel have many connected spaces that store and pass water. Solid granite holds little water."},
+      "hint": {"text":"Which material has more spaces for water?"},
+      "difficultyTier": "hard",
+      "tags": ["groundwater"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e4b3e3d4efc3ad45",
+      "questionType": "true_false",
+      "prompt": {"text":"Some aquifers refill very slowly, so pumping water out faster than rain replaces it can run them low."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Water in some aquifers took thousands of years to collect. Heavy pumping can lower the water level faster than it recovers."},
+      "hint": {"text":"How fast does rain soak deep underground?"},
+      "difficultyTier": "medium",
+      "tags": ["groundwater"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d5edac0954ee3d30",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Ogallala Aquifer under the Great Plains has been pumped for farm irrigation for decades, and well levels in some places have dropped by many meters. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"The aquifer moved to a new place under a different state."},"isCorrect":false},
+        {"id":"b","content":{"text":"The aquifer is filling up faster now than it ever did before."},"isCorrect":false},
+        {"id":"c","content":{"text":"People are removing groundwater faster than it is replaced."},"isCorrect":true},
+        {"id":"d","content":{"text":"Farming adds water to the aquifer from the crops' roots."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Falling well levels are evidence that pumping is outpacing the slow natural refilling."},
+      "hint": {"text":"Why would the water level drop?"},
+      "difficultyTier": "hard",
+      "tags": ["groundwater"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_93971dad1a5c8c1e",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which materials make good aquifers? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"dense clay"},"isCorrect":false},
+        {"id":"b","content":{"text":"loose gravel"},"isCorrect":true},
+        {"id":"c","content":{"text":"sand"},"isCorrect":true},
+        {"id":"d","content":{"text":"solid granite with no cracks"},"isCorrect":false},
+        {"id":"e","content":{"text":"sandstone with connected pores"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Good aquifers have many connected spaces. Solid granite and dense clay hold or pass very little water."},
+      "hint": {"text":"Which ones have spaces between grains?"},
+      "difficultyTier": "easy",
+      "tags": ["groundwater"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6afc0e770be0061e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The deep, rich soils of the Midwest formed partly from material ground up and left behind by glaciers. What does this show about soil?"},
+      "options": [
+        {"id":"a","content":{"text":"Where soil is thick depends on past processes like glaciers and weathering."},"isCorrect":true},
+        {"id":"b","content":{"text":"Glaciers carry soil away, so glaciers leave land bare forever."},"isCorrect":false},
+        {"id":"c","content":{"text":"Soil is made by farmers, so it is thickest where farms are."},"isCorrect":false},
+        {"id":"d","content":{"text":"Soil forms the same way and to the same depth in every place."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Glaciers ground rock into fine sediment and spread it across the land, which helped build deep, fertile soil."},
+      "hint": {"text":"What did the glaciers leave behind?"},
+      "difficultyTier": "medium",
+      "tags": ["soil"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c55bb533d0d61342",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is soil often very thin on steep mountain slopes?"},
+      "options": [
+        {"id":"a","content":{"text":"Gravity and running water move soil downhill before it can build up."},"isCorrect":true},
+        {"id":"b","content":{"text":"Mountain rock is too cold for any soil to ever form on it."},"isCorrect":false},
+        {"id":"c","content":{"text":"Plants on mountains eat the soil faster than it can form."},"isCorrect":false},
+        {"id":"d","content":{"text":"Soil on mountains is blown up into the clouds each day."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Soil forms slowly from weathered rock. On steep slopes it gets carried away, so it stays thin."},
+      "hint": {"text":"What happens to loose material on a steep slope?"},
+      "difficultyTier": "easy",
+      "tags": ["soil"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_96868b3f3784e955",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"For thousands of years, the Nile River flooded each year and spread fine mud across its valley. Why did this make the valley good for farming?"},
+      "options": [
+        {"id":"a","content":{"text":"The floods washed away all the soil and left clean, bare rock."},"isCorrect":false},
+        {"id":"b","content":{"text":"The floods left new layers of rich sediment that built fertile soil."},"isCorrect":true},
+        {"id":"c","content":{"text":"The floods made the valley much colder, which crops prefer."},"isCorrect":false},
+        {"id":"d","content":{"text":"The floods filled the valley with salt that crops need to grow."},"isCorrect":false}
+      ],
+      "explanation": {"text":"River deposition adds fresh, nutrient-rich sediment, so floodplains and deltas often have very fertile soil."},
+      "hint": {"text":"What did each flood leave behind?"},
+      "difficultyTier": "hard",
+      "tags": ["soil"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f912d103e26250b6",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order to show how soil forms."},
+      "items": [
+        {"id":"a","content":{"text":"Bare rock is broken into pieces by weathering."},"correctPosition":0},
+        {"id":"b","content":{"text":"Small pieces of rock collect as sediment."},"correctPosition":1},
+        {"id":"c","content":{"text":"Plants and other living things grow in the sediment."},"correctPosition":2},
+        {"id":"d","content":{"text":"Their remains mix in, making rich soil."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Soil forms as weathered rock mixes with the remains of living things over long periods."},
+      "hint": {"text":"Start with solid rock."},
+      "difficultyTier": "hard",
+      "tags": ["soil"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3eea7798e16fb092",
+      "questionType": "true_false",
+      "prompt": {"text":"A few centimeters of soil can take hundreds of years to form."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Weathering and the buildup of organic matter are slow, so soil lost to erosion is not quickly replaced."},
+      "hint": {"text":"Is soil formation fast or slow?"},
+      "difficultyTier": "easy",
+      "tags": ["soil"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_edf9a892cc25bd47",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does a well get its water?"},
+      "options": [
+        {"id":"a","content":{"text":"from a pipe connected to the ocean"},"isCorrect":false},
+        {"id":"b","content":{"text":"from groundwater stored in an aquifer"},"isCorrect":true},
+        {"id":"c","content":{"text":"from melted snow on the roof"},"isCorrect":false},
+        {"id":"d","content":{"text":"from rain clouds above the well"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A well is dug or drilled down into an aquifer, where water fills the spaces in sand, gravel or rock."},
+      "hint": {"text":"What is below the ground that holds water?"},
+      "difficultyTier": "easy",
+      "tags": ["groundwater"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a48b7c79384ae975",
+      "questionType": "true_false",
+      "prompt": {"text":"Metals such as copper, iron and gold are mined from rocks called ores."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ores hold enough metal to be worth mining and processing."},
+      "hint": {"text":"Where do metals come from?"},
+      "difficultyTier": "easy",
+      "tags": ["minerals-ores"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ea9f029556f30d8c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Many oil fields lie along the coast of the Gulf of Mexico. What is the best explanation?"},
+      "options": [
+        {"id":"a","content":{"text":"Thick layers of sediment there buried large amounts of ancient sea life."},"isCorrect":true},
+        {"id":"b","content":{"text":"Hurricanes push oil from the middle of the ocean onto the coast."},"isCorrect":false},
+        {"id":"c","content":{"text":"Oil forms quickly wherever many people live near the sea."},"isCorrect":false},
+        {"id":"d","content":{"text":"The warm Gulf water turns into oil when it soaks into the beaches."},"isCorrect":false}
+      ],
+      "explanation": {"text":"For millions of years, rivers and the sea laid down thick sediment that buried marine organisms, the raw material for oil."},
+      "hint": {"text":"What does oil form from?"},
+      "difficultyTier": "medium",
+      "tags": ["fossil-fuels"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3586c9ad61d3d306",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A flat region far from any plate boundary has deep, fertile soil but no metal ore deposits. Which explanation fits both facts?"},
+      "options": [
+        {"id":"a","content":{"text":"Rivers and glaciers left sediment that built soil, but no magma ever concentrated metals there."},"isCorrect":true},
+        {"id":"b","content":{"text":"The soil there is deep because the metals in it were slowly turned into rich soil."},"isCorrect":false},
+        {"id":"c","content":{"text":"Farmers made the soil and also dug up every last bit of the metal ore that was there."},"isCorrect":false},
+        {"id":"d","content":{"text":"Volcanoes built the soil there and also carried all of the metals far away to the sea."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Different processes make different resources. Deposition builds soil, while metal ores need magma and hot fluids, which this region lacked."},
+      "hint": {"text":"Which process makes soil, and which makes ores?"},
+      "difficultyTier": "hard",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 3,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_38b5d760a5e869d9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are oil, coal and metal ores called nonrenewable resources?"},
+      "options": [
+        {"id":"a","content":{"text":"They take millions of years to form, much longer than people take to use them."},"isCorrect":true},
+        {"id":"b","content":{"text":"They come back each year like the leaves that grow on trees."},"isCorrect":false},
+        {"id":"c","content":{"text":"They are found in every backyard, so we can't run out of them."},"isCorrect":false},
+        {"id":"d","content":{"text":"They can be made again in a factory in just a few days when needed."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Nonrenewable resources form far more slowly than we use them, so supplies are limited."},
+      "hint": {"text":"How long does oil take to form?"},
+      "difficultyTier": "easy",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_08a1659ecfa86395",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Some countries have huge oil reserves, and others have almost none. What is the main reason?"},
+      "options": [
+        {"id":"a","content":{"text":"Oil formed and was trapped only where the right geologic conditions existed long ago."},"isCorrect":true},
+        {"id":"b","content":{"text":"Oil forms every year, but just in the countries that need a great deal of it."},"isCorrect":false},
+        {"id":"c","content":{"text":"Some countries hid their oil deep underground on purpose a very long time ago."},"isCorrect":false},
+        {"id":"d","content":{"text":"Oil was spread evenly at first, but rain washed it into a small number of countries."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Resource locations reflect past geology, not borders or needs. Where ancient seas buried organisms and traps formed, oil is found."},
+      "hint": {"text":"What decided where oil formed?"},
+      "difficultyTier": "medium",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8d5f96be99f04392",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these are nonrenewable resources? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"wind"},"isCorrect":false},
+        {"id":"b","content":{"text":"coal"},"isCorrect":true},
+        {"id":"c","content":{"text":"copper ore"},"isCorrect":true},
+        {"id":"d","content":{"text":"sunlight"},"isCorrect":false},
+        {"id":"e","content":{"text":"natural gas"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Coal, copper and natural gas form over millions of years. Sunlight and wind are replaced constantly."},
+      "hint": {"text":"Which ones take millions of years to form?"},
+      "difficultyTier": "easy",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f4e43195b9ad3c81",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A geologist says, \"This region probably has no oil, because its rocks are all granite that formed from cooled magma.\" Why is this a sound explanation?"},
+      "options": [
+        {"id":"a","content":{"text":"Granite is too hard for any oil wells to drill through, so oil can't be found."},"isCorrect":false},
+        {"id":"b","content":{"text":"Oil forms in sedimentary layers from buried organisms, not in rock that cooled from magma."},"isCorrect":true},
+        {"id":"c","content":{"text":"Magma turns into oil when it cools, so granite regions have the most oil."},"isCorrect":false},
+        {"id":"d","content":{"text":"Oil is found under granite everywhere, so the geologist must be wrong."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Oil and gas come from buried organic sediment. Granite formed from magma has no such source."},
+      "hint": {"text":"What kind of rock does oil form in?"},
+      "difficultyTier": "hard",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a3060cb2079e564c",
+      "questionType": "true_false",
+      "prompt": {"text":"Because humans are removing them, the amounts and locations of Earth's minerals, fuels and groundwater are changing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mining, drilling and pumping remove resources much faster than natural processes replace them, so supplies shrink and shift."},
+      "hint": {"text":"What happens to a mine after decades of digging?"},
+      "difficultyTier": "hard",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4d65ecd9f2430384",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A country with rich copper ore deposits sells copper to countries that have little. What explains why trade like this is needed?"},
+      "options": [
+        {"id":"a","content":{"text":"Copper is found in every country, but some don't know how to look."},"isCorrect":false},
+        {"id":"b","content":{"text":"Geologic processes concentrated copper in some places and not others."},"isCorrect":true},
+        {"id":"c","content":{"text":"Countries without copper chose not to have any long ago."},"isCorrect":false},
+        {"id":"d","content":{"text":"Copper grows back each year in the countries that mine it."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Because ores are unevenly distributed by past geology, countries trade for resources they lack."},
+      "hint": {"text":"Why don't all countries mine their own copper?"},
+      "difficultyTier": "hard",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_db4bdb11cb4ff03e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which evidence best supports the idea that a desert area was once covered by a shallow sea?"},
+      "options": [
+        {"id":"a","content":{"text":"Its sand is very hot during the day and cold at night."},"isCorrect":false},
+        {"id":"b","content":{"text":"Its cactus plants store water in their thick stems."},"isCorrect":false},
+        {"id":"c","content":{"text":"Its rocks contain fossils of shellfish and layers of salt."},"isCorrect":true},
+        {"id":"d","content":{"text":"Its winds blow sand into tall dunes in the afternoon."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Marine fossils and evaporated salt layers show the area was once under seawater, which also hints at possible oil or salt resources."},
+      "hint": {"text":"What would a sea leave behind?"},
+      "difficultyTier": "medium",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cc014dc7fcbbea2d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do mining companies study an area's geologic history before digging?"},
+      "options": [
+        {"id":"a","content":{"text":"Geologic history tells them which minerals will form there next week."},"isCorrect":false},
+        {"id":"b","content":{"text":"Past processes like volcanoes or ancient seas show where resources likely formed."},"isCorrect":true},
+        {"id":"c","content":{"text":"Studying history makes the minerals in the area grow larger and faster."},"isCorrect":false},
+        {"id":"d","content":{"text":"Past processes show where the newest shopping centers are planned to be built."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Knowing an area's past, such as magma activity or ancient seas, helps predict which resources may be found there."},
+      "hint": {"text":"Where would resources have formed?"},
+      "difficultyTier": "medium",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fbeb85df40f01b91",
+      "questionType": "matching",
+      "prompt": {"text":"Match each landscape with the resource most likely found there."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a region of old volcanoes above a sinking plate"},"rightId":"r0","rightContent":{"text":"copper and gold ores"}},
+        {"leftId":"l1","leftContent":{"text":"thick sedimentary layers from an ancient sea"},"rightId":"r1","rightContent":{"text":"oil and natural gas"}},
+        {"leftId":"l2","leftContent":{"text":"an ancient swamp buried under layers of rock"},"rightId":"r2","rightContent":{"text":"coal"}},
+        {"leftId":"l3","leftContent":{"text":"thick layers of sand and gravel with steady rain"},"rightId":"r3","rightContent":{"text":"groundwater"}}
+      ],
+      "explanation": {"text":"Each resource forms or collects under particular geologic conditions, which is why they are unevenly spread."},
+      "hint": {"text":"Think of how each resource forms."},
+      "difficultyTier": "hard",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5a30acce41674322",
+      "questionType": "true_false",
+      "prompt": {"text":"Every place on Earth has the same amount of oil, coal and metal ores underground."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"These resources are concentrated in some places by past geologic processes and are absent from others."},
+      "hint": {"text":"Why are oil wells in some places and not others?"},
+      "difficultyTier": "easy",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_82301e3d3bceca10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An area has thick layers of shale with ocean fossils, buried deep enough to be heated over millions of years, and topped by tight rock. What resource might geologists look for there?"},
+      "options": [
+        {"id":"a","content":{"text":"fresh groundwater"},"isCorrect":false},
+        {"id":"b","content":{"text":"diamonds"},"isCorrect":false},
+        {"id":"c","content":{"text":"copper ore"},"isCorrect":false},
+        {"id":"d","content":{"text":"oil or natural gas"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Buried marine organisms, heat over time and a trapping layer are the conditions for oil and gas."},
+      "hint": {"text":"Which resource forms from buried ocean life?"},
+      "difficultyTier": "hard",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1ab94a3c8e05094c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which resource is renewable?"},
+      "options": [
+        {"id":"a","content":{"text":"energy from burning coal"},"isCorrect":false},
+        {"id":"b","content":{"text":"energy from sunlight"},"isCorrect":true},
+        {"id":"c","content":{"text":"energy from burning oil"},"isCorrect":false},
+        {"id":"d","content":{"text":"metal from iron ore"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Sun keeps shining, so solar energy is renewable. The others take millions of years to form."},
+      "hint": {"text":"Which one won't run out?"},
+      "difficultyTier": "easy",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_34e065e724b4f424",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Gold found in streams in California came from veins in nearby mountains. How did it get into the streams?"},
+      "options": [
+        {"id":"a","content":{"text":"The gold fell from the clouds during heavy rainstorms in spring."},"isCorrect":false},
+        {"id":"b","content":{"text":"People dropped the gold into the streams a very long time ago."},"isCorrect":false},
+        {"id":"c","content":{"text":"Weathering broke the rock, and water carried the heavy gold downstream."},"isCorrect":true},
+        {"id":"d","content":{"text":"Gold formed in the stream water out of dissolved sunlight over time."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Weathering and erosion freed gold from its veins, and heavy gold settled in stream beds. This is how placer gold forms."},
+      "hint": {"text":"What happens to rock exposed to weather?"},
+      "difficultyTier": "medium",
+      "tags": ["minerals-ores"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_acbc26128d35507d",
+      "questionType": "true_false",
+      "prompt": {"text":"Natural gas is often found above oil in the same rock trap, because gas is lighter."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a trap, gas rises to the top, oil sits below it and water sits below the oil."},
+      "hint": {"text":"What floats above what?"},
+      "difficultyTier": "medium",
+      "tags": ["fossil-fuels"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2c4b64dcb02d3483",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scientists find coal in Antarctica, where no swamps grow today. What is the best explanation?"},
+      "options": [
+        {"id":"a","content":{"text":"Coal forms from ice when it is pressed under glaciers."},"isCorrect":false},
+        {"id":"b","content":{"text":"Penguins built up the coal over thousands of years."},"isCorrect":false},
+        {"id":"c","content":{"text":"Coal was carried to Antarctica by ocean currents."},"isCorrect":false},
+        {"id":"d","content":{"text":"Long ago, Antarctica had a warmer climate where swamp plants grew."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Coal forms from swamp plants, so its presence is evidence of a very different climate in the past. Antarctica also sat farther from the pole."},
+      "hint": {"text":"What does coal form from?"},
+      "difficultyTier": "hard",
+      "tags": ["fossil-fuels"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0307ace25738e441",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which human activities are changing where Earth's resources are found and how much remains? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"drilling oil wells"},"isCorrect":true},
+        {"id":"b","content":{"text":"pumping groundwater for irrigation"},"isCorrect":true},
+        {"id":"c","content":{"text":"planting a flower garden"},"isCorrect":false},
+        {"id":"d","content":{"text":"mining copper from mountains"},"isCorrect":true},
+        {"id":"e","content":{"text":"watching a sunset"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Pumping, mining and drilling remove resources much faster than geologic processes replace them."},
+      "hint": {"text":"Which activities remove something from the ground?"},
+      "difficultyTier": "hard",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_653c47f070597af0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can't we make more oil in a few years when supplies run low?"},
+      "options": [
+        {"id":"a","content":{"text":"Oil is made by trees each summer, but the trees are too slow."},"isCorrect":false},
+        {"id":"b","content":{"text":"Oil forms over millions of years under heat and pressure deep underground."},"isCorrect":true},
+        {"id":"c","content":{"text":"Oil forms quickly, but the formula has been forgotten by people."},"isCorrect":false},
+        {"id":"d","content":{"text":"Oil forms on the Moon, so it must be brought from space."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Natural oil formation takes millions of years, far longer than human lifetimes, which is why oil is nonrenewable."},
+      "hint": {"text":"How long does oil take to form?"},
+      "difficultyTier": "medium",
+      "tags": ["limited-resources"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

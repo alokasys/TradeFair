@@ -1,0 +1,135 @@
+{
+  "id": "the-return-of-the-bald-eagle",
+  "skillId": "ela-4-reading-informational",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "title": "The Return of the Bald Eagle",
+  "kind": "informational",
+  "source": {"type":"original","author":"mindmesh-ca","aiAssisted":true},
+  "paragraphs": [
+    "The bald eagle has been the national bird of the United States since 1782. With its white head, dark brown body and wide wings, it is easy to spot. But not long ago, bald eagles were in great danger.",
+    "In the 1940s, people began spraying a new chemical called DDT to kill insects. Rain washed DDT into rivers and lakes. Fish took it in, and eagles ate the fish. The DDT in the eagles' bodies made their eggshells so thin that the eggs cracked when the parents sat on them to keep them warm. Fewer and fewer eaglets hatched.",
+    "Eagles faced other problems, too. People shot them, and many of the tall trees where they built their nests were cut down. By 1963, scientists could find only 417 pairs of nesting bald eagles in the lower 48 states, which means every state except Alaska and Hawaii.",
+    "People decided to act. The bald eagle was listed as an endangered species, a kind of living thing in danger of dying out, which gave it extra protection. In 1972, the United States banned most uses of DDT. Scientists also raised young eagles and set them free in places where eagles had disappeared.",
+    "Slowly, the eagles came back. Their eggs grew strong shells again, and more eaglets survived. In 2007, the bald eagle was taken off the endangered species list because it no longer needed that protection.",
+    "Today there are more than 300,000 bald eagles in the lower 48 states, including more than 71,000 nesting pairs, according to the U.S. Fish and Wildlife Service. It is one of the greatest comebacks in American wildlife.",
+    "Bald eagles are still protected by law. Their story shows that when people understand a problem and work together, they can help a species recover."
+  ],
+  "items": [
+    {
+      "id": "q_af0c9162f8c66ca8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What did DDT do to bald eagle eggs?"},
+      "options": [
+        {"id":"a","content":{"text":"It made the eggs too heavy to carry."},"isCorrect":false},
+        {"id":"b","content":{"text":"It made the eggs hatch too early."},"isCorrect":false},
+        {"id":"c","content":{"text":"It made the shells so thin they cracked."},"isCorrect":true},
+        {"id":"d","content":{"text":"It turned the shells a dark brown."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 2 says DDT made the eggshells so thin that they cracked when the parents sat on them."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.1"],
+      "dok": 1,
+      "hint": {"text":"Read paragraph 2."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_29c7bd6f3908d137",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is an \"endangered species\"?"},
+      "options": [
+        {"id":"a","content":{"text":"a kind of living thing in danger of dying out"},"isCorrect":true},
+        {"id":"b","content":{"text":"a bird chosen as a country's national symbol"},"isCorrect":false},
+        {"id":"c","content":{"text":"a chemical used to kill insects on farms"},"isCorrect":false},
+        {"id":"d","content":{"text":"a place where young eagles are set free"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 4 explains the term right after using it: a kind of living thing in danger of dying out."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.4"],
+      "dok": 1,
+      "hint": {"text":"Read paragraph 4."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4030c616495721ee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How is the text organized?"},
+      "options": [
+        {"id":"a","content":{"text":"It compares bald eagles with other birds."},"isCorrect":false},
+        {"id":"b","content":{"text":"It describes a problem and how people solved it."},"isCorrect":true},
+        {"id":"c","content":{"text":"It tells the steps for raising an eaglet."},"isCorrect":false},
+        {"id":"d","content":{"text":"It describes one eagle's nest in detail."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraphs 2 and 3 describe the eagles' problems. Paragraphs 4 and 5 tell what people did and how the eagles came back."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.5"],
+      "dok": 2,
+      "hint": {"text":"What does paragraph 4 begin with?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e3db1b84e9175a82",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these events in the order they happened."},
+      "items": [
+        {"id":"a","content":{"text":"People begin spraying DDT to kill insects."},"correctPosition":0},
+        {"id":"b","content":{"text":"Eagles eat fish with DDT, and their eggshells grow thin."},"correctPosition":1},
+        {"id":"c","content":{"text":"Only 417 nesting pairs are found in the lower 48 states."},"correctPosition":2},
+        {"id":"d","content":{"text":"The United States bans most uses of DDT."},"correctPosition":3},
+        {"id":"e","content":{"text":"The bald eagle is taken off the endangered species list."},"correctPosition":4}
+      ],
+      "explanation": {"text":"The text follows the events in time order: DDT in the 1940s, thin eggshells, 417 pairs in 1963, the ban in 1972, and leaving the list in 2007."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.3"],
+      "dok": 2,
+      "hint": {"text":"Use the dates in the text."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_923b5ae779f1da02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What evidence does the author give that the eagles came back?"},
+      "options": [
+        {"id":"a","content":{"text":"There were 417 nesting pairs in 1963, and over 71,000 later."},"isCorrect":true},
+        {"id":"b","content":{"text":"DDT made eggshells too thin, so the eggs cracked."},"isCorrect":false},
+        {"id":"c","content":{"text":"The bald eagle became the national bird in 1782."},"isCorrect":false},
+        {"id":"d","content":{"text":"People shot eagles and cut down their nesting trees."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Comparing the numbers in paragraphs 3 and 6 shows how much the eagles recovered."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.8"],
+      "dok": 3,
+      "hint": {"text":"Look for numbers in two different paragraphs."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c38d350d42a700ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main idea of the text?"},
+      "options": [
+        {"id":"a","content":{"text":"DDT was a chemical that farmers used to kill insects."},"isCorrect":false},
+        {"id":"b","content":{"text":"Bald eagles are easy to spot because of their white heads."},"isCorrect":false},
+        {"id":"c","content":{"text":"Scientists raise young eagles in many different states."},"isCorrect":false},
+        {"id":"d","content":{"text":"Bald eagles nearly disappeared, but people helped them recover."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The text tells how DDT and other dangers nearly wiped out bald eagles, and how people's actions helped them come back."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.2"],
+      "dok": 2,
+      "hint": {"text":"What does the title say?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "skillId": "math-6-area-polygons",
+  "subject": "math",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_63079e6986f86b92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the area of a triangle with base 6 and height 4?"},
+      "options": [
+        {"id":"a","content":{"text":"10"},"isCorrect":false},
+        {"id":"b","content":{"text":"12"},"isCorrect":true},
+        {"id":"c","content":{"text":"20"},"isCorrect":false},
+        {"id":"d","content":{"text":"24"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Area = 1/2 × base × height = 1/2 × 6 × 4 = 12."},
+      "difficultyTier": "easy",
+      "tags": ["area","triangles"],
+      "irt": {"a":1,"b":-1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c8e830c7d1db13d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the area of a rectangle with length 8 and width 5?"},
+      "options": [
+        {"id":"a","content":{"text":"13"},"isCorrect":false},
+        {"id":"b","content":{"text":"26"},"isCorrect":false},
+        {"id":"c","content":{"text":"40"},"isCorrect":true},
+        {"id":"d","content":{"text":"45"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Area = length × width = 8 × 5 = 40."},
+      "difficultyTier": "easy",
+      "tags": ["area","rectangles"],
+      "irt": {"a":1,"b":-1.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_bb3254b51550862a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A triangle has base 10 cm and height 7 cm. What is its area?"},
+      "options": [
+        {"id":"a","content":{"text":"17 cm²"},"isCorrect":false},
+        {"id":"b","content":{"text":"35 cm²"},"isCorrect":true},
+        {"id":"c","content":{"text":"70 cm²"},"isCorrect":false},
+        {"id":"d","content":{"text":"140 cm²"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Area = 1/2 × 10 × 7 = 35 cm²."},
+      "difficultyTier": "medium",
+      "tags": ["area","triangles"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_1154ae5911437395",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A parallelogram has base 9 and height 6. What is its area?"},
+      "options": [
+        {"id":"a","content":{"text":"15"},"isCorrect":false},
+        {"id":"b","content":{"text":"27"},"isCorrect":false},
+        {"id":"c","content":{"text":"45"},"isCorrect":false},
+        {"id":"d","content":{"text":"54"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Area of a parallelogram = base × height = 9 × 6 = 54."},
+      "difficultyTier": "medium",
+      "tags": ["area","parallelograms"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_620e25209910d570",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A square has a side length of 7. What is its area?"},
+      "options": [
+        {"id":"a","content":{"text":"14"},"isCorrect":false},
+        {"id":"b","content":{"text":"28"},"isCorrect":false},
+        {"id":"c","content":{"text":"49"},"isCorrect":true},
+        {"id":"d","content":{"text":"56"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Area of a square = side × side = 7 × 7 = 49."},
+      "difficultyTier": "medium",
+      "tags": ["area","squares"],
+      "irt": {"a":1,"b":-0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8b868d0bd0b56929",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A trapezoid has parallel sides of 6 and 10, and height 4. What is its area? (Area = 1/2 × (b1+b2) × h)"},
+      "options": [
+        {"id":"a","content":{"text":"16"},"isCorrect":false},
+        {"id":"b","content":{"text":"32"},"isCorrect":true},
+        {"id":"c","content":{"text":"40"},"isCorrect":false},
+        {"id":"d","content":{"text":"64"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Area = 1/2 × (6+10) × 4 = 1/2 × 16 × 4 = 32."},
+      "difficultyTier": "hard",
+      "tags": ["area","trapezoids"],
+      "irt": {"a":1,"b":1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

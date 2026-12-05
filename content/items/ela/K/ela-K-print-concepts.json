@@ -1,0 +1,609 @@
+{
+  "skillId": "ela-K-print-concepts",
+  "subject": "ela",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_e22105492a5e047d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When we read in English, we read from:"},
+      "options": [
+        {"id":"a","content":{"text":"right to left"},"isCorrect":false},
+        {"id":"b","content":{"text":"bottom to top"},"isCorrect":false},
+        {"id":"c","content":{"text":"left to right"},"isCorrect":true},
+        {"id":"d","content":{"text":"back to front"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In English, we read from left to right across the page."},
+      "difficultyTier": "easy",
+      "tags": ["print-concepts","directionality"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_38d6ca949d029498",
+      "questionType": "true_false",
+      "prompt": {"text":"A sentence starts with a capital (uppercase) letter."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! Every sentence begins with a capital letter."},
+      "difficultyTier": "easy",
+      "tags": ["print-concepts","capitalization"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_24888618eadd4a2f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When we finish reading one line of a book, where do we go next?"},
+      "options": [
+        {"id":"a","content":{"text":"To a different page"},"isCorrect":false},
+        {"id":"b","content":{"text":"Back to the top of the page"},"isCorrect":false},
+        {"id":"c","content":{"text":"Down to the start of the next line"},"isCorrect":true},
+        {"id":"d","content":{"text":"We stop reading"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After finishing a line, readers move down to the start of the next line."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","directionality","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_548b979fae5790d4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence starts with a capital letter correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"tHe dog ran fast."},"isCorrect":false},
+        {"id":"b","content":{"text":"the dog ran fast."},"isCorrect":false},
+        {"id":"c","content":{"text":"THE dog ran fast."},"isCorrect":false},
+        {"id":"d","content":{"text":"The dog ran fast."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A sentence should start with one capital letter, then lowercase letters."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","capitalization","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9840e8392f3744f1",
+      "questionType": "true_false",
+      "prompt": {"text":"There should be a space between each word in a sentence."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — spaces help readers tell where one word ends and the next one begins."},
+      "difficultyTier": "easy",
+      "tags": ["print-concepts","spacing","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1e2ec8c06185a8ea",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What mark goes at the END of a sentence that tells you something (not a question)?"},
+      "options": [
+        {"id":"a","content":{"text":"A comma (,)"},"isCorrect":false},
+        {"id":"b","content":{"text":"A question mark (?)"},"isCorrect":false},
+        {"id":"c","content":{"text":"A period (.)"},"isCorrect":true},
+        {"id":"d","content":{"text":"Nothing at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A period (.) ends a telling sentence (a statement)."},
+      "difficultyTier": "easy",
+      "tags": ["print-concepts","punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6451c06695e75034",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What mark goes at the END of a sentence that asks something?"},
+      "options": [
+        {"id":"a","content":{"text":"Nothing at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"A period (.)"},"isCorrect":false},
+        {"id":"c","content":{"text":"A comma (,)"},"isCorrect":false},
+        {"id":"d","content":{"text":"A question mark (?)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A question mark (?) ends a sentence that asks a question."},
+      "difficultyTier": "easy",
+      "tags": ["print-concepts","punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5154ed65ab2c01e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which punctuation mark shows strong feeling or excitement?"},
+      "options": [
+        {"id":"a","content":{"text":"A question mark (?)"},"isCorrect":false},
+        {"id":"b","content":{"text":"A period (.)"},"isCorrect":false},
+        {"id":"c","content":{"text":"A comma (,)"},"isCorrect":false},
+        {"id":"d","content":{"text":"An exclamation point (!)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"An exclamation point (!) shows excitement or strong feeling, like \"Wow!\""},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_969823cc76a9c185",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where on a book do you usually find its title?"},
+      "options": [
+        {"id":"a","content":{"text":"In the middle pages"},"isCorrect":false},
+        {"id":"b","content":{"text":"On the front cover"},"isCorrect":true},
+        {"id":"c","content":{"text":"Inside the back cover"},"isCorrect":false},
+        {"id":"d","content":{"text":"It does not have a title"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A book’s title is usually shown on the front cover."},
+      "difficultyTier": "easy",
+      "tags": ["print-concepts","book-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_780074d180df47f3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The person who writes a book is called the:"},
+      "options": [
+        {"id":"a","content":{"text":"Reader"},"isCorrect":false},
+        {"id":"b","content":{"text":"Illustrator"},"isCorrect":false},
+        {"id":"c","content":{"text":"Publisher"},"isCorrect":false},
+        {"id":"d","content":{"text":"Author"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The author is the person who writes the words in a book."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","book-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3829e6e819dd5842",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The person who draws the pictures in a book is called the:"},
+      "options": [
+        {"id":"a","content":{"text":"Editor"},"isCorrect":false},
+        {"id":"b","content":{"text":"Author"},"isCorrect":false},
+        {"id":"c","content":{"text":"Publisher"},"isCorrect":false},
+        {"id":"d","content":{"text":"Illustrator"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The illustrator is the person who creates the pictures in a book."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","book-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_195fde240b83c9d1",
+      "questionType": "true_false",
+      "prompt": {"text":"In an English book, you usually turn pages from right to left to keep reading forward."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — in English books, you turn pages from left to right (the right page moves over to become the left) to keep reading forward."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","book-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_063682e53f1ed121",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a COMPLETE sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"The dog ran fast."},"isCorrect":true},
+        {"id":"b","content":{"text":"Ran fast the"},"isCorrect":false},
+        {"id":"c","content":{"text":"Dog the"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fast ran"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A complete sentence has words in an order that makes sense and usually tells who or what did something."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_05a40cc72a634dc7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which group of words is a sentence that makes sense?"},
+      "options": [
+        {"id":"a","content":{"text":"Dog big a see I."},"isCorrect":false},
+        {"id":"b","content":{"text":"I see a big dog."},"isCorrect":true},
+        {"id":"c","content":{"text":"See I dog big a."},"isCorrect":false},
+        {"id":"d","content":{"text":"A dog big I see."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence needs to be in an order that makes sense to the reader."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5df9ea62d5d6e6f5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: \"we like to play outside.\" Which version below is written correctly, with a capital letter at the start?"},
+      "options": [
+        {"id":"a","content":{"text":"outside play to like We."},"isCorrect":false},
+        {"id":"b","content":{"text":"we like to play outside."},"isCorrect":false},
+        {"id":"c","content":{"text":"WE LIKE TO PLAY OUTSIDE."},"isCorrect":false},
+        {"id":"d","content":{"text":"We like to play outside."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A sentence should start with one capital letter, then lowercase letters."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","capitalization","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_32d22aef041d2e6f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote the words out of order: \"outside play to like We.\" Which option below puts the words in an order that makes sense?"},
+      "options": [
+        {"id":"a","content":{"text":"outside play to like We."},"isCorrect":false},
+        {"id":"b","content":{"text":"We like to play outside."},"isCorrect":true},
+        {"id":"c","content":{"text":"We like."},"isCorrect":false},
+        {"id":"d","content":{"text":"play outside."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A complete sentence has words in an order that makes sense."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b36c6bf8a6ffc587",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: \"the sun is very bright today.\" Which version below is written correctly, with a capital letter at the start?"},
+      "options": [
+        {"id":"a","content":{"text":"The sun is very bright today."},"isCorrect":true},
+        {"id":"b","content":{"text":"the sun is very bright today."},"isCorrect":false},
+        {"id":"c","content":{"text":"THE SUN IS VERY BRIGHT TODAY."},"isCorrect":false},
+        {"id":"d","content":{"text":"today bright very is sun The."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence should start with one capital letter, then lowercase letters."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","capitalization","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_42a7d416104e1211",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote the words out of order: \"today bright very is sun The.\" Which option below puts the words in an order that makes sense?"},
+      "options": [
+        {"id":"a","content":{"text":"The sun is very bright today."},"isCorrect":true},
+        {"id":"b","content":{"text":"today bright very is sun The."},"isCorrect":false},
+        {"id":"c","content":{"text":"The sun."},"isCorrect":false},
+        {"id":"d","content":{"text":"bright today."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A complete sentence has words in an order that makes sense."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7f6fc93a394fe8f0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: \"my dog likes to run fast.\" Which version below is written correctly, with a capital letter at the start?"},
+      "options": [
+        {"id":"a","content":{"text":"MY DOG LIKES TO RUN FAST."},"isCorrect":false},
+        {"id":"b","content":{"text":"my dog likes to run fast."},"isCorrect":false},
+        {"id":"c","content":{"text":"My dog likes to run fast."},"isCorrect":true},
+        {"id":"d","content":{"text":"fast run to likes dog My."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence should start with one capital letter, then lowercase letters."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","capitalization","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_736130695e76e600",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote the words out of order: \"fast run to likes dog My.\" Which option below puts the words in an order that makes sense?"},
+      "options": [
+        {"id":"a","content":{"text":"fast run to likes dog My."},"isCorrect":false},
+        {"id":"b","content":{"text":"My dog likes to run fast."},"isCorrect":true},
+        {"id":"c","content":{"text":"My dog."},"isCorrect":false},
+        {"id":"d","content":{"text":"run fast."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A complete sentence has words in an order that makes sense."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_61b7bc93d78c2650",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: \"she read a funny book.\" Which version below is written correctly, with a capital letter at the start?"},
+      "options": [
+        {"id":"a","content":{"text":"SHE READ A FUNNY BOOK."},"isCorrect":false},
+        {"id":"b","content":{"text":"she read a funny book."},"isCorrect":false},
+        {"id":"c","content":{"text":"She read a funny book."},"isCorrect":true},
+        {"id":"d","content":{"text":"book funny a read She."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence should start with one capital letter, then lowercase letters."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","capitalization","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a21825bf417dc1aa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote the words out of order: \"book funny a read She.\" Which option below puts the words in an order that makes sense?"},
+      "options": [
+        {"id":"a","content":{"text":"book funny a read She."},"isCorrect":false},
+        {"id":"b","content":{"text":"She read a funny book."},"isCorrect":true},
+        {"id":"c","content":{"text":"She read."},"isCorrect":false},
+        {"id":"d","content":{"text":"funny book."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A complete sentence has words in an order that makes sense."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9dfef32850ccef76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: \"the cat sat on the mat.\" Which version below is written correctly, with a capital letter at the start?"},
+      "options": [
+        {"id":"a","content":{"text":"THE CAT SAT ON THE MAT."},"isCorrect":false},
+        {"id":"b","content":{"text":"the cat sat on the mat."},"isCorrect":false},
+        {"id":"c","content":{"text":"The cat sat on the mat."},"isCorrect":true},
+        {"id":"d","content":{"text":"mat the on sat cat The."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence should start with one capital letter, then lowercase letters."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","capitalization","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_191266c98d4c910f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote the words out of order: \"mat the on sat cat The.\" Which option below puts the words in an order that makes sense?"},
+      "options": [
+        {"id":"a","content":{"text":"The cat."},"isCorrect":false},
+        {"id":"b","content":{"text":"mat the on sat cat The."},"isCorrect":false},
+        {"id":"c","content":{"text":"The cat sat on the mat."},"isCorrect":true},
+        {"id":"d","content":{"text":"the mat."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A complete sentence has words in an order that makes sense."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8baa9b698e8a41b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: \"we went to the park.\" Which version below is written correctly, with a capital letter at the start?"},
+      "options": [
+        {"id":"a","content":{"text":"WE WENT TO THE PARK."},"isCorrect":false},
+        {"id":"b","content":{"text":"we went to the park."},"isCorrect":false},
+        {"id":"c","content":{"text":"We went to the park."},"isCorrect":true},
+        {"id":"d","content":{"text":"park the to went We."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence should start with one capital letter, then lowercase letters."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","capitalization","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_be1f22ec0194989a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote the words out of order: \"park the to went We.\" Which option below puts the words in an order that makes sense?"},
+      "options": [
+        {"id":"a","content":{"text":"the park."},"isCorrect":false},
+        {"id":"b","content":{"text":"park the to went We."},"isCorrect":false},
+        {"id":"c","content":{"text":"We went."},"isCorrect":false},
+        {"id":"d","content":{"text":"We went to the park."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A complete sentence has words in an order that makes sense."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2c8e77336e9f0785",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: \"he likes to eat apples.\" Which version below is written correctly, with a capital letter at the start?"},
+      "options": [
+        {"id":"a","content":{"text":"He likes to eat apples."},"isCorrect":true},
+        {"id":"b","content":{"text":"he likes to eat apples."},"isCorrect":false},
+        {"id":"c","content":{"text":"HE LIKES TO EAT APPLES."},"isCorrect":false},
+        {"id":"d","content":{"text":"apples eat to likes He."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence should start with one capital letter, then lowercase letters."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","capitalization","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6650422fe869d60a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote the words out of order: \"apples eat to likes He.\" Which option below puts the words in an order that makes sense?"},
+      "options": [
+        {"id":"a","content":{"text":"He likes to eat apples."},"isCorrect":true},
+        {"id":"b","content":{"text":"apples eat to likes He."},"isCorrect":false},
+        {"id":"c","content":{"text":"He likes."},"isCorrect":false},
+        {"id":"d","content":{"text":"eat apples."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A complete sentence has words in an order that makes sense."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c7f4f6fee4866f9f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: \"the bird flew over the house.\" Which version below is written correctly, with a capital letter at the start?"},
+      "options": [
+        {"id":"a","content":{"text":"the bird flew over the house."},"isCorrect":false},
+        {"id":"b","content":{"text":"The bird flew over the house."},"isCorrect":true},
+        {"id":"c","content":{"text":"THE BIRD FLEW OVER THE HOUSE."},"isCorrect":false},
+        {"id":"d","content":{"text":"house the over flew bird The."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence should start with one capital letter, then lowercase letters."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","capitalization","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4b7f4d013442b828",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote the words out of order: \"house the over flew bird The.\" Which option below puts the words in an order that makes sense?"},
+      "options": [
+        {"id":"a","content":{"text":"the house."},"isCorrect":false},
+        {"id":"b","content":{"text":"house the over flew bird The."},"isCorrect":false},
+        {"id":"c","content":{"text":"The bird."},"isCorrect":false},
+        {"id":"d","content":{"text":"The bird flew over the house."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A complete sentence has words in an order that makes sense."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9330cbbd91b13e96",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: \"i can jump very high.\" Which version below is written correctly, with a capital letter at the start?"},
+      "options": [
+        {"id":"a","content":{"text":"I can jump very high."},"isCorrect":true},
+        {"id":"b","content":{"text":"i can jump very high."},"isCorrect":false},
+        {"id":"c","content":{"text":"I CAN JUMP VERY HIGH."},"isCorrect":false},
+        {"id":"d","content":{"text":"high very jump can I."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence should start with one capital letter, then lowercase letters."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","capitalization","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_034bb6dcddc39486",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote the words out of order: \"high very jump can I.\" Which option below puts the words in an order that makes sense?"},
+      "options": [
+        {"id":"a","content":{"text":"very high."},"isCorrect":false},
+        {"id":"b","content":{"text":"high very jump can I."},"isCorrect":false},
+        {"id":"c","content":{"text":"I can."},"isCorrect":false},
+        {"id":"d","content":{"text":"I can jump very high."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A complete sentence has words in an order that makes sense."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_77afdfb0a601489f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: \"they are my best friends.\" Which version below is written correctly, with a capital letter at the start?"},
+      "options": [
+        {"id":"a","content":{"text":"THEY ARE MY BEST FRIENDS."},"isCorrect":false},
+        {"id":"b","content":{"text":"they are my best friends."},"isCorrect":false},
+        {"id":"c","content":{"text":"They are my best friends."},"isCorrect":true},
+        {"id":"d","content":{"text":"friends best my are They."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence should start with one capital letter, then lowercase letters."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","capitalization","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4d736047961099ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote the words out of order: \"friends best my are They.\" Which option below puts the words in an order that makes sense?"},
+      "options": [
+        {"id":"a","content":{"text":"They are my best friends."},"isCorrect":true},
+        {"id":"b","content":{"text":"friends best my are They."},"isCorrect":false},
+        {"id":"c","content":{"text":"They are."},"isCorrect":false},
+        {"id":"d","content":{"text":"best friends."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A complete sentence has words in an order that makes sense."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_01e40b0ebc35d031",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: \"the fish swam in the pond.\" Which version below is written correctly, with a capital letter at the start?"},
+      "options": [
+        {"id":"a","content":{"text":"THE FISH SWAM IN THE POND."},"isCorrect":false},
+        {"id":"b","content":{"text":"the fish swam in the pond."},"isCorrect":false},
+        {"id":"c","content":{"text":"The fish swam in the pond."},"isCorrect":true},
+        {"id":"d","content":{"text":"pond the in swam fish The."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence should start with one capital letter, then lowercase letters."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","capitalization","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e9051679d92bf231",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote the words out of order: \"pond the in swam fish The.\" Which option below puts the words in an order that makes sense?"},
+      "options": [
+        {"id":"a","content":{"text":"pond the in swam fish The."},"isCorrect":false},
+        {"id":"b","content":{"text":"The fish swam in the pond."},"isCorrect":true},
+        {"id":"c","content":{"text":"The fish."},"isCorrect":false},
+        {"id":"d","content":{"text":"the pond."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A complete sentence has words in an order that makes sense."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_27fd3815944c28f5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: \"we saw a rainbow today.\" Which version below is written correctly, with a capital letter at the start?"},
+      "options": [
+        {"id":"a","content":{"text":"we saw a rainbow today."},"isCorrect":false},
+        {"id":"b","content":{"text":"We saw a rainbow today."},"isCorrect":true},
+        {"id":"c","content":{"text":"WE SAW A RAINBOW TODAY."},"isCorrect":false},
+        {"id":"d","content":{"text":"today rainbow a saw We."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence should start with one capital letter, then lowercase letters."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","capitalization","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2f06da61d36a0642",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote the words out of order: \"today rainbow a saw We.\" Which option below puts the words in an order that makes sense?"},
+      "options": [
+        {"id":"a","content":{"text":"We saw."},"isCorrect":false},
+        {"id":"b","content":{"text":"today rainbow a saw We."},"isCorrect":false},
+        {"id":"c","content":{"text":"We saw a rainbow today."},"isCorrect":true},
+        {"id":"d","content":{"text":"rainbow today."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A complete sentence has words in an order that makes sense."},
+      "difficultyTier": "medium",
+      "tags": ["print-concepts","sentences","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

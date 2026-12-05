@@ -1,0 +1,71 @@
+{
+  "skillId": "math-2-compare-3-digit",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_f5369b493ed6befc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which symbol makes this true? 452 __ 425"},
+      "options": [
+        {"id":"a","content":{"text":"<"},"isCorrect":false},
+        {"id":"b","content":{"text":">"},"isCorrect":true},
+        {"id":"c","content":{"text":"="},"isCorrect":false},
+        {"id":"d","content":{"text":"≠"},"isCorrect":false}
+      ],
+      "explanation": {"text":"452 > 425. Comparing the tens digits, 5 > 2."},
+      "difficultyTier": "medium",
+      "tags": ["compare","3-digit"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_930a46f44c855503",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which number is greater: 308 or 380?"},
+      "options": [
+        {"id":"a","content":{"text":"308"},"isCorrect":false},
+        {"id":"b","content":{"text":"380"},"isCorrect":true},
+        {"id":"c","content":{"text":"They are equal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cannot tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"380 > 308. Comparing the tens digits, 8 > 0."},
+      "difficultyTier": "easy",
+      "tags": ["compare","3-digit"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8da7b3df9989288f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Put in order from least to greatest: 641, 461, 614"},
+      "options": [
+        {"id":"a","content":{"text":"461, 614, 641"},"isCorrect":true},
+        {"id":"b","content":{"text":"641, 614, 461"},"isCorrect":false},
+        {"id":"c","content":{"text":"614, 461, 641"},"isCorrect":false},
+        {"id":"d","content":{"text":"461, 641, 614"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Comparing hundreds digits first: 4 < 6, so 461 is smallest. Then compare 641 and 614: 614 < 641."},
+      "difficultyTier": "hard",
+      "tags": ["compare","ordering"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_63d5fb962ed3254e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which symbol makes this true? 700 __ 699"},
+      "options": [
+        {"id":"a","content":{"text":"<"},"isCorrect":false},
+        {"id":"b","content":{"text":">"},"isCorrect":true},
+        {"id":"c","content":{"text":"="},"isCorrect":false},
+        {"id":"d","content":{"text":"≠"},"isCorrect":false}
+      ],
+      "explanation": {"text":"700 > 699. 700 has 7 hundreds while 699 has only 6 hundreds."},
+      "difficultyTier": "medium",
+      "tags": ["compare","3-digit"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

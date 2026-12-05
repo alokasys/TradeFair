@@ -1,0 +1,823 @@
+{
+  "skillId": "ela-2-parts-of-speech",
+  "subject": "ela",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_724aae21c2a3635f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is a NOUN in: \"The dog ran fast.\""},
+      "options": [
+        {"id":"a","content":{"text":"ran"},"isCorrect":false},
+        {"id":"b","content":{"text":"fast"},"isCorrect":false},
+        {"id":"c","content":{"text":"dog"},"isCorrect":true},
+        {"id":"d","content":{"text":"The"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A noun is a person, place, or thing. \"Dog\" is the noun."},
+      "difficultyTier": "easy",
+      "tags": ["parts-of-speech","nouns"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_fa5dc92d7956962a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is a VERB in: \"She reads every day.\""},
+      "options": [
+        {"id":"a","content":{"text":"She"},"isCorrect":false},
+        {"id":"b","content":{"text":"reads"},"isCorrect":true},
+        {"id":"c","content":{"text":"every"},"isCorrect":false},
+        {"id":"d","content":{"text":"day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A verb is an action word. \"Reads\" is the verb — it describes what she does."},
+      "difficultyTier": "easy",
+      "tags": ["parts-of-speech","verbs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_67ffa67a4e084e0a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is an ADJECTIVE in: \"The fluffy cat sat down.\""},
+      "options": [
+        {"id":"a","content":{"text":"The"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":false},
+        {"id":"c","content":{"text":"sat"},"isCorrect":false},
+        {"id":"d","content":{"text":"fluffy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"An adjective describes a noun. \"Fluffy\" describes the cat."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","adjectives"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9493ded4baa8b45b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a NOUN (names a person, place, or thing): \"dog\", \"run\", \"happy\", or \"teacher\"?"},
+      "options": [
+        {"id":"a","content":{"text":"run"},"isCorrect":false},
+        {"id":"b","content":{"text":"dog"},"isCorrect":true},
+        {"id":"c","content":{"text":"happy"},"isCorrect":false},
+        {"id":"d","content":{"text":"teacher"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"dog\" is a noun — it names a person, place, or thing."},
+      "difficultyTier": "easy",
+      "tags": ["nouns","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_04adf12966ec309a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a NOUN (names a person, place, or thing): \"teacher\", \"jump\", \"blue\", or \"park\"?"},
+      "options": [
+        {"id":"a","content":{"text":"blue"},"isCorrect":false},
+        {"id":"b","content":{"text":"jump"},"isCorrect":false},
+        {"id":"c","content":{"text":"teacher"},"isCorrect":true},
+        {"id":"d","content":{"text":"park"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"teacher\" is a noun — it names a person, place, or thing."},
+      "difficultyTier": "easy",
+      "tags": ["nouns","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5327f0d40c67d375",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a NOUN (names a person, place, or thing): \"park\", \"sing\", \"tall\", or \"ball\"?"},
+      "options": [
+        {"id":"a","content":{"text":"park"},"isCorrect":true},
+        {"id":"b","content":{"text":"sing"},"isCorrect":false},
+        {"id":"c","content":{"text":"tall"},"isCorrect":false},
+        {"id":"d","content":{"text":"ball"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"park\" is a noun — it names a person, place, or thing."},
+      "difficultyTier": "easy",
+      "tags": ["nouns","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_587b4d9864685958",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a NOUN (names a person, place, or thing): \"ball\", \"eat\", \"soft\", or \"city\"?"},
+      "options": [
+        {"id":"a","content":{"text":"soft"},"isCorrect":false},
+        {"id":"b","content":{"text":"eat"},"isCorrect":false},
+        {"id":"c","content":{"text":"ball"},"isCorrect":true},
+        {"id":"d","content":{"text":"city"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"ball\" is a noun — it names a person, place, or thing."},
+      "difficultyTier": "medium",
+      "tags": ["nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e589ce00a0d6a10c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a NOUN (names a person, place, or thing): \"city\", \"write\", \"loud\", or \"river\"?"},
+      "options": [
+        {"id":"a","content":{"text":"write"},"isCorrect":false},
+        {"id":"b","content":{"text":"city"},"isCorrect":true},
+        {"id":"c","content":{"text":"loud"},"isCorrect":false},
+        {"id":"d","content":{"text":"river"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"city\" is a noun — it names a person, place, or thing."},
+      "difficultyTier": "medium",
+      "tags": ["nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2701460265cb10a7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a NOUN (names a person, place, or thing): \"river\", \"swim\", \"tiny\", or \"pencil\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pencil"},"isCorrect":false},
+        {"id":"b","content":{"text":"swim"},"isCorrect":false},
+        {"id":"c","content":{"text":"tiny"},"isCorrect":false},
+        {"id":"d","content":{"text":"river"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"river\" is a noun — it names a person, place, or thing."},
+      "difficultyTier": "medium",
+      "tags": ["nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6374c6eddb20ebd6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a NOUN (names a person, place, or thing): \"pencil\", \"laugh\", \"shiny\", or \"mountain\"?"},
+      "options": [
+        {"id":"a","content":{"text":"laugh"},"isCorrect":false},
+        {"id":"b","content":{"text":"pencil"},"isCorrect":true},
+        {"id":"c","content":{"text":"shiny"},"isCorrect":false},
+        {"id":"d","content":{"text":"mountain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pencil\" is a noun — it names a person, place, or thing."},
+      "difficultyTier": "medium",
+      "tags": ["nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_80a52732a3aa3aaa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a NOUN (names a person, place, or thing): \"mountain\", \"climb\", \"brave\", or \"school\"?"},
+      "options": [
+        {"id":"a","content":{"text":"brave"},"isCorrect":false},
+        {"id":"b","content":{"text":"climb"},"isCorrect":false},
+        {"id":"c","content":{"text":"mountain"},"isCorrect":true},
+        {"id":"d","content":{"text":"school"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"mountain\" is a noun — it names a person, place, or thing."},
+      "difficultyTier": "medium",
+      "tags": ["nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2aa7270779c3c743",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a NOUN (names a person, place, or thing): \"school\", \"paint\", \"gentle\", or \"ocean\"?"},
+      "options": [
+        {"id":"a","content":{"text":"school"},"isCorrect":true},
+        {"id":"b","content":{"text":"paint"},"isCorrect":false},
+        {"id":"c","content":{"text":"gentle"},"isCorrect":false},
+        {"id":"d","content":{"text":"ocean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"school\" is a noun — it names a person, place, or thing."},
+      "difficultyTier": "medium",
+      "tags": ["nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6d8aa759a0a198c2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a NOUN (names a person, place, or thing): \"ocean\", \"dance\", \"curious\", or \"bicycle\"?"},
+      "options": [
+        {"id":"a","content":{"text":"ocean"},"isCorrect":true},
+        {"id":"b","content":{"text":"dance"},"isCorrect":false},
+        {"id":"c","content":{"text":"curious"},"isCorrect":false},
+        {"id":"d","content":{"text":"bicycle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"ocean\" is a noun — it names a person, place, or thing."},
+      "difficultyTier": "medium",
+      "tags": ["nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3a8841270d26cd9b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a NOUN (names a person, place, or thing): \"bicycle\", \"whisper\", \"enormous\", or \"garden\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bicycle"},"isCorrect":true},
+        {"id":"b","content":{"text":"whisper"},"isCorrect":false},
+        {"id":"c","content":{"text":"enormous"},"isCorrect":false},
+        {"id":"d","content":{"text":"garden"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bicycle\" is a noun — it names a person, place, or thing."},
+      "difficultyTier": "easy",
+      "tags": ["nouns","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_737493a21568763e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a NOUN (names a person, place, or thing): \"garden\", \"build\", \"sleepy\", or \"dog\"?"},
+      "options": [
+        {"id":"a","content":{"text":"build"},"isCorrect":false},
+        {"id":"b","content":{"text":"garden"},"isCorrect":true},
+        {"id":"c","content":{"text":"sleepy"},"isCorrect":false},
+        {"id":"d","content":{"text":"dog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"garden\" is a noun — it names a person, place, or thing."},
+      "difficultyTier": "easy",
+      "tags": ["nouns","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_632699b90fde2075",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a VERB (an action word): \"run\", \"dog\", \"happy\", or \"jump\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dog"},"isCorrect":false},
+        {"id":"b","content":{"text":"run"},"isCorrect":true},
+        {"id":"c","content":{"text":"happy"},"isCorrect":false},
+        {"id":"d","content":{"text":"jump"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"run\" is a verb — it describes an action."},
+      "difficultyTier": "easy",
+      "tags": ["verbs","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d349b3bfbdfbd18b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a VERB (an action word): \"jump\", \"teacher\", \"blue\", or \"sing\"?"},
+      "options": [
+        {"id":"a","content":{"text":"jump"},"isCorrect":true},
+        {"id":"b","content":{"text":"teacher"},"isCorrect":false},
+        {"id":"c","content":{"text":"blue"},"isCorrect":false},
+        {"id":"d","content":{"text":"sing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"jump\" is a verb — it describes an action."},
+      "difficultyTier": "easy",
+      "tags": ["verbs","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6542225f3cfcc856",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a VERB (an action word): \"sing\", \"park\", \"tall\", or \"eat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"eat"},"isCorrect":false},
+        {"id":"b","content":{"text":"park"},"isCorrect":false},
+        {"id":"c","content":{"text":"tall"},"isCorrect":false},
+        {"id":"d","content":{"text":"sing"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"sing\" is a verb — it describes an action."},
+      "difficultyTier": "easy",
+      "tags": ["verbs","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5c41a3fdf267fe18",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a VERB (an action word): \"eat\", \"ball\", \"soft\", or \"write\"?"},
+      "options": [
+        {"id":"a","content":{"text":"eat"},"isCorrect":true},
+        {"id":"b","content":{"text":"ball"},"isCorrect":false},
+        {"id":"c","content":{"text":"soft"},"isCorrect":false},
+        {"id":"d","content":{"text":"write"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"eat\" is a verb — it describes an action."},
+      "difficultyTier": "medium",
+      "tags": ["verbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9dc3dd2a8460093f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a VERB (an action word): \"write\", \"city\", \"loud\", or \"swim\"?"},
+      "options": [
+        {"id":"a","content":{"text":"loud"},"isCorrect":false},
+        {"id":"b","content":{"text":"city"},"isCorrect":false},
+        {"id":"c","content":{"text":"write"},"isCorrect":true},
+        {"id":"d","content":{"text":"swim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"write\" is a verb — it describes an action."},
+      "difficultyTier": "medium",
+      "tags": ["verbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_06d730493d364793",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a VERB (an action word): \"swim\", \"river\", \"tiny\", or \"laugh\"?"},
+      "options": [
+        {"id":"a","content":{"text":"tiny"},"isCorrect":false},
+        {"id":"b","content":{"text":"river"},"isCorrect":false},
+        {"id":"c","content":{"text":"swim"},"isCorrect":true},
+        {"id":"d","content":{"text":"laugh"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"swim\" is a verb — it describes an action."},
+      "difficultyTier": "medium",
+      "tags": ["verbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2b138b61b1dada65",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a VERB (an action word): \"laugh\", \"pencil\", \"shiny\", or \"climb\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pencil"},"isCorrect":false},
+        {"id":"b","content":{"text":"laugh"},"isCorrect":true},
+        {"id":"c","content":{"text":"shiny"},"isCorrect":false},
+        {"id":"d","content":{"text":"climb"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"laugh\" is a verb — it describes an action."},
+      "difficultyTier": "medium",
+      "tags": ["verbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3e922fd02d1cef84",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a VERB (an action word): \"climb\", \"mountain\", \"brave\", or \"paint\"?"},
+      "options": [
+        {"id":"a","content":{"text":"brave"},"isCorrect":false},
+        {"id":"b","content":{"text":"mountain"},"isCorrect":false},
+        {"id":"c","content":{"text":"climb"},"isCorrect":true},
+        {"id":"d","content":{"text":"paint"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"climb\" is a verb — it describes an action."},
+      "difficultyTier": "medium",
+      "tags": ["verbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_87784c85a369b752",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a VERB (an action word): \"paint\", \"school\", \"gentle\", or \"dance\"?"},
+      "options": [
+        {"id":"a","content":{"text":"school"},"isCorrect":false},
+        {"id":"b","content":{"text":"paint"},"isCorrect":true},
+        {"id":"c","content":{"text":"gentle"},"isCorrect":false},
+        {"id":"d","content":{"text":"dance"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"paint\" is a verb — it describes an action."},
+      "difficultyTier": "medium",
+      "tags": ["verbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dd927d9207e0682a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a VERB (an action word): \"dance\", \"ocean\", \"curious\", or \"whisper\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dance"},"isCorrect":true},
+        {"id":"b","content":{"text":"ocean"},"isCorrect":false},
+        {"id":"c","content":{"text":"curious"},"isCorrect":false},
+        {"id":"d","content":{"text":"whisper"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"dance\" is a verb — it describes an action."},
+      "difficultyTier": "medium",
+      "tags": ["verbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8f9d86e0ced0bdd2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a VERB (an action word): \"whisper\", \"bicycle\", \"enormous\", or \"build\"?"},
+      "options": [
+        {"id":"a","content":{"text":"enormous"},"isCorrect":false},
+        {"id":"b","content":{"text":"bicycle"},"isCorrect":false},
+        {"id":"c","content":{"text":"whisper"},"isCorrect":true},
+        {"id":"d","content":{"text":"build"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"whisper\" is a verb — it describes an action."},
+      "difficultyTier": "easy",
+      "tags": ["verbs","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8f308a350af920dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a VERB (an action word): \"build\", \"garden\", \"sleepy\", or \"run\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sleepy"},"isCorrect":false},
+        {"id":"b","content":{"text":"garden"},"isCorrect":false},
+        {"id":"c","content":{"text":"build"},"isCorrect":true},
+        {"id":"d","content":{"text":"run"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"build\" is a verb — it describes an action."},
+      "difficultyTier": "easy",
+      "tags": ["verbs","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f1799ba6db2bba0e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an ADJECTIVE (describes a noun): \"happy\", \"dog\", \"run\", or \"blue\"?"},
+      "options": [
+        {"id":"a","content":{"text":"blue"},"isCorrect":false},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"run"},"isCorrect":false},
+        {"id":"d","content":{"text":"happy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"happy\" is an adjective — it describes a noun."},
+      "difficultyTier": "easy",
+      "tags": ["adjectives","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7b65fd15af487798",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an ADJECTIVE (describes a noun): \"blue\", \"teacher\", \"jump\", or \"tall\"?"},
+      "options": [
+        {"id":"a","content":{"text":"jump"},"isCorrect":false},
+        {"id":"b","content":{"text":"teacher"},"isCorrect":false},
+        {"id":"c","content":{"text":"blue"},"isCorrect":true},
+        {"id":"d","content":{"text":"tall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"blue\" is an adjective — it describes a noun."},
+      "difficultyTier": "easy",
+      "tags": ["adjectives","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5a127155b857069a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an ADJECTIVE (describes a noun): \"tall\", \"park\", \"sing\", or \"soft\"?"},
+      "options": [
+        {"id":"a","content":{"text":"soft"},"isCorrect":false},
+        {"id":"b","content":{"text":"park"},"isCorrect":false},
+        {"id":"c","content":{"text":"sing"},"isCorrect":false},
+        {"id":"d","content":{"text":"tall"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"tall\" is an adjective — it describes a noun."},
+      "difficultyTier": "easy",
+      "tags": ["adjectives","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_089eeab6c0788417",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an ADJECTIVE (describes a noun): \"soft\", \"ball\", \"eat\", or \"loud\"?"},
+      "options": [
+        {"id":"a","content":{"text":"eat"},"isCorrect":false},
+        {"id":"b","content":{"text":"ball"},"isCorrect":false},
+        {"id":"c","content":{"text":"soft"},"isCorrect":true},
+        {"id":"d","content":{"text":"loud"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"soft\" is an adjective — it describes a noun."},
+      "difficultyTier": "medium",
+      "tags": ["adjectives","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2ba417a3d5b31e25",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an ADJECTIVE (describes a noun): \"loud\", \"city\", \"write\", or \"tiny\"?"},
+      "options": [
+        {"id":"a","content":{"text":"write"},"isCorrect":false},
+        {"id":"b","content":{"text":"city"},"isCorrect":false},
+        {"id":"c","content":{"text":"loud"},"isCorrect":true},
+        {"id":"d","content":{"text":"tiny"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"loud\" is an adjective — it describes a noun."},
+      "difficultyTier": "medium",
+      "tags": ["adjectives","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d52a1c840340b1a7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an ADJECTIVE (describes a noun): \"tiny\", \"river\", \"swim\", or \"shiny\"?"},
+      "options": [
+        {"id":"a","content":{"text":"tiny"},"isCorrect":true},
+        {"id":"b","content":{"text":"river"},"isCorrect":false},
+        {"id":"c","content":{"text":"swim"},"isCorrect":false},
+        {"id":"d","content":{"text":"shiny"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"tiny\" is an adjective — it describes a noun."},
+      "difficultyTier": "medium",
+      "tags": ["adjectives","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_86c93a1e3c0bc2e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an ADJECTIVE (describes a noun): \"shiny\", \"pencil\", \"laugh\", or \"brave\"?"},
+      "options": [
+        {"id":"a","content":{"text":"laugh"},"isCorrect":false},
+        {"id":"b","content":{"text":"pencil"},"isCorrect":false},
+        {"id":"c","content":{"text":"shiny"},"isCorrect":true},
+        {"id":"d","content":{"text":"brave"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"shiny\" is an adjective — it describes a noun."},
+      "difficultyTier": "medium",
+      "tags": ["adjectives","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9c84baaf381121a6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an ADJECTIVE (describes a noun): \"brave\", \"mountain\", \"climb\", or \"gentle\"?"},
+      "options": [
+        {"id":"a","content":{"text":"mountain"},"isCorrect":false},
+        {"id":"b","content":{"text":"brave"},"isCorrect":true},
+        {"id":"c","content":{"text":"climb"},"isCorrect":false},
+        {"id":"d","content":{"text":"gentle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"brave\" is an adjective — it describes a noun."},
+      "difficultyTier": "medium",
+      "tags": ["adjectives","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ba7c610182aef224",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an ADJECTIVE (describes a noun): \"gentle\", \"school\", \"paint\", or \"curious\"?"},
+      "options": [
+        {"id":"a","content":{"text":"school"},"isCorrect":false},
+        {"id":"b","content":{"text":"gentle"},"isCorrect":true},
+        {"id":"c","content":{"text":"paint"},"isCorrect":false},
+        {"id":"d","content":{"text":"curious"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"gentle\" is an adjective — it describes a noun."},
+      "difficultyTier": "medium",
+      "tags": ["adjectives","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e563c260f84ecd45",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an ADJECTIVE (describes a noun): \"curious\", \"ocean\", \"dance\", or \"enormous\"?"},
+      "options": [
+        {"id":"a","content":{"text":"ocean"},"isCorrect":false},
+        {"id":"b","content":{"text":"curious"},"isCorrect":true},
+        {"id":"c","content":{"text":"dance"},"isCorrect":false},
+        {"id":"d","content":{"text":"enormous"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"curious\" is an adjective — it describes a noun."},
+      "difficultyTier": "medium",
+      "tags": ["adjectives","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9ee6ba563bd8d6e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an ADJECTIVE (describes a noun): \"enormous\", \"bicycle\", \"whisper\", or \"sleepy\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sleepy"},"isCorrect":false},
+        {"id":"b","content":{"text":"bicycle"},"isCorrect":false},
+        {"id":"c","content":{"text":"whisper"},"isCorrect":false},
+        {"id":"d","content":{"text":"enormous"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"enormous\" is an adjective — it describes a noun."},
+      "difficultyTier": "easy",
+      "tags": ["adjectives","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bde86b38e79568e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an ADJECTIVE (describes a noun): \"sleepy\", \"garden\", \"build\", or \"happy\"?"},
+      "options": [
+        {"id":"a","content":{"text":"happy"},"isCorrect":false},
+        {"id":"b","content":{"text":"garden"},"isCorrect":false},
+        {"id":"c","content":{"text":"build"},"isCorrect":false},
+        {"id":"d","content":{"text":"sleepy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"sleepy\" is an adjective — it describes a noun."},
+      "difficultyTier": "easy",
+      "tags": ["adjectives","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e8e1beb82e8b41f5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"The happy dog ran across the park.\", what part of speech is the word \"dog\"?"},
+      "options": [
+        {"id":"a","content":{"text":"None of these — it is a punctuation mark"},"isCorrect":false},
+        {"id":"b","content":{"text":"A verb (an action word)"},"isCorrect":false},
+        {"id":"c","content":{"text":"An adjective (describes a noun)"},"isCorrect":false},
+        {"id":"d","content":{"text":"A noun (names a person, place, or thing)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In this sentence, \"dog\" is a noun (names a person, place, or thing)."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6110b58b96be014f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"The happy dog ran across the park.\", what part of speech is the word \"ran\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A verb (an action word)"},"isCorrect":true},
+        {"id":"b","content":{"text":"A noun (names a person, place, or thing)"},"isCorrect":false},
+        {"id":"c","content":{"text":"An adjective (describes a noun)"},"isCorrect":false},
+        {"id":"d","content":{"text":"None of these — it is a punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In this sentence, \"ran\" is a verb (an action word)."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f19399196631d586",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"The happy dog ran across the park.\", what part of speech is the word \"happy\"?"},
+      "options": [
+        {"id":"a","content":{"text":"An adjective (describes a noun)"},"isCorrect":true},
+        {"id":"b","content":{"text":"A noun (names a person, place, or thing)"},"isCorrect":false},
+        {"id":"c","content":{"text":"A verb (an action word)"},"isCorrect":false},
+        {"id":"d","content":{"text":"None of these — it is a punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In this sentence, \"happy\" is an adjective (describes a noun)."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_741ed0bfd8d6049a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"My tiny sister sings every morning.\", what part of speech is the word \"sister\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A verb (an action word)"},"isCorrect":false},
+        {"id":"b","content":{"text":"A noun (names a person, place, or thing)"},"isCorrect":true},
+        {"id":"c","content":{"text":"An adjective (describes a noun)"},"isCorrect":false},
+        {"id":"d","content":{"text":"None of these — it is a punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In this sentence, \"sister\" is a noun (names a person, place, or thing)."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_78fcd44539e23498",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"My tiny sister sings every morning.\", what part of speech is the word \"sings\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A verb (an action word)"},"isCorrect":true},
+        {"id":"b","content":{"text":"A noun (names a person, place, or thing)"},"isCorrect":false},
+        {"id":"c","content":{"text":"An adjective (describes a noun)"},"isCorrect":false},
+        {"id":"d","content":{"text":"None of these — it is a punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In this sentence, \"sings\" is a verb (an action word)."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_679224168c0a4d81",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"My tiny sister sings every morning.\", what part of speech is the word \"tiny\"?"},
+      "options": [
+        {"id":"a","content":{"text":"An adjective (describes a noun)"},"isCorrect":true},
+        {"id":"b","content":{"text":"A noun (names a person, place, or thing)"},"isCorrect":false},
+        {"id":"c","content":{"text":"A verb (an action word)"},"isCorrect":false},
+        {"id":"d","content":{"text":"None of these — it is a punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In this sentence, \"tiny\" is an adjective (describes a noun)."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_25c18ba6467f61a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"The enormous whale swims near the boat.\", what part of speech is the word \"whale\"?"},
+      "options": [
+        {"id":"a","content":{"text":"An adjective (describes a noun)"},"isCorrect":false},
+        {"id":"b","content":{"text":"A verb (an action word)"},"isCorrect":false},
+        {"id":"c","content":{"text":"A noun (names a person, place, or thing)"},"isCorrect":true},
+        {"id":"d","content":{"text":"None of these — it is a punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In this sentence, \"whale\" is a noun (names a person, place, or thing)."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3d6bfe5f3c57f113",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"The enormous whale swims near the boat.\", what part of speech is the word \"swims\"?"},
+      "options": [
+        {"id":"a","content":{"text":"An adjective (describes a noun)"},"isCorrect":false},
+        {"id":"b","content":{"text":"A noun (names a person, place, or thing)"},"isCorrect":false},
+        {"id":"c","content":{"text":"A verb (an action word)"},"isCorrect":true},
+        {"id":"d","content":{"text":"None of these — it is a punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In this sentence, \"swims\" is a verb (an action word)."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8bd2619b5a43ad20",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"The enormous whale swims near the boat.\", what part of speech is the word \"enormous\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A verb (an action word)"},"isCorrect":false},
+        {"id":"b","content":{"text":"A noun (names a person, place, or thing)"},"isCorrect":false},
+        {"id":"c","content":{"text":"An adjective (describes a noun)"},"isCorrect":true},
+        {"id":"d","content":{"text":"None of these — it is a punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In this sentence, \"enormous\" is an adjective (describes a noun)."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ac86b39a1d405b49",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"A curious fox climbs the rocky hill.\", what part of speech is the word \"fox\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A noun (names a person, place, or thing)"},"isCorrect":true},
+        {"id":"b","content":{"text":"A verb (an action word)"},"isCorrect":false},
+        {"id":"c","content":{"text":"An adjective (describes a noun)"},"isCorrect":false},
+        {"id":"d","content":{"text":"None of these — it is a punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In this sentence, \"fox\" is a noun (names a person, place, or thing)."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_28cb889dc239128d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"A curious fox climbs the rocky hill.\", what part of speech is the word \"climbs\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A verb (an action word)"},"isCorrect":true},
+        {"id":"b","content":{"text":"A noun (names a person, place, or thing)"},"isCorrect":false},
+        {"id":"c","content":{"text":"An adjective (describes a noun)"},"isCorrect":false},
+        {"id":"d","content":{"text":"None of these — it is a punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In this sentence, \"climbs\" is a verb (an action word)."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1a168342080fdcfa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"A curious fox climbs the rocky hill.\", what part of speech is the word \"curious\"?"},
+      "options": [
+        {"id":"a","content":{"text":"An adjective (describes a noun)"},"isCorrect":true},
+        {"id":"b","content":{"text":"A noun (names a person, place, or thing)"},"isCorrect":false},
+        {"id":"c","content":{"text":"A verb (an action word)"},"isCorrect":false},
+        {"id":"d","content":{"text":"None of these — it is a punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In this sentence, \"curious\" is an adjective (describes a noun)."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

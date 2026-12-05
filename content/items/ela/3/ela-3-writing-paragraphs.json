@@ -1,0 +1,135 @@
+{
+  "skillId": "ela-3-writing-paragraphs",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_6e9b133428ffb9ec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A topic sentence in a paragraph:"},
+      "options": [
+        {"id":"a","content":{"text":"States the main idea of the paragraph"},"isCorrect":true},
+        {"id":"b","content":{"text":"Gives a small detail about the topic"},"isCorrect":false},
+        {"id":"c","content":{"text":"Asks the reader a question"},"isCorrect":false},
+        {"id":"d","content":{"text":"Repeats the title word for word"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A topic sentence introduces the main idea of a paragraph; the sentences that follow support it with details."},
+      "difficultyTier": "medium",
+      "tags": ["paragraphs","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9cfdfd3e99c38042",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Supporting sentences in a paragraph should:"},
+      "options": [
+        {"id":"a","content":{"text":"Give details that back up the topic sentence"},"isCorrect":true},
+        {"id":"b","content":{"text":"Start a new topic for the reader"},"isCorrect":false},
+        {"id":"c","content":{"text":"Be shorter than the topic sentence"},"isCorrect":false},
+        {"id":"d","content":{"text":"Ask the reader questions about the topic"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Supporting sentences add details, facts, or examples that develop the main idea from the topic sentence."},
+      "difficultyTier": "medium",
+      "tags": ["paragraphs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_acd74513aaaa86fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A concluding sentence in a paragraph:"},
+      "options": [
+        {"id":"a","content":{"text":"Introduces a brand-new idea"},"isCorrect":false},
+        {"id":"b","content":{"text":"Wraps up the paragraph’s main idea"},"isCorrect":true},
+        {"id":"c","content":{"text":"Comes before the topic sentence"},"isCorrect":false},
+        {"id":"d","content":{"text":"Must list every supporting detail again word-for-word"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A concluding sentence brings the paragraph to a close, often restating or summarizing the main idea."},
+      "difficultyTier": "medium",
+      "tags": ["paragraphs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2ec6e68b9dd07d29",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Topic sentence: \"Dogs make great pets.\" Which sentence BEST supports this topic?"},
+      "options": [
+        {"id":"a","content":{"text":"Cats sleep for most of the day."},"isCorrect":false},
+        {"id":"b","content":{"text":"My favorite color is blue and I like pizza."},"isCorrect":false},
+        {"id":"c","content":{"text":"Dogs are loyal, playful, and easy to train."},"isCorrect":true},
+        {"id":"d","content":{"text":"I woke up at seven o’clock."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The topic is why dogs make great pets. Being loyal, playful, and easy to train are reasons that support it; the others are off topic."},
+      "difficultyTier": "medium",
+      "tags": ["paragraphs","supporting-sentences","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_da252f7c8b143886",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Topic sentence: \"Recycling helps the planet.\" Which sentence BEST supports this topic?"},
+      "options": [
+        {"id":"a","content":{"text":"The weather changes every season."},"isCorrect":false},
+        {"id":"b","content":{"text":"The bus was five minutes late this morning."},"isCorrect":false},
+        {"id":"c","content":{"text":"Recycling cuts waste and saves natural resources."},"isCorrect":true},
+        {"id":"d","content":{"text":"Our town picks up trash every Monday morning."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The topic is that recycling helps the planet. Cutting waste and saving resources are ways it helps; the others are off topic."},
+      "difficultyTier": "medium",
+      "tags": ["paragraphs","supporting-sentences","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b185ce1a7c9f5879",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Topic sentence: \"Exercise is good for your body.\" Which sentence BEST supports this topic?"},
+      "options": [
+        {"id":"a","content":{"text":"The weather changes every season."},"isCorrect":false},
+        {"id":"b","content":{"text":"My uncle lives in a different state."},"isCorrect":false},
+        {"id":"c","content":{"text":"Exercise makes your muscles and heart stronger."},"isCorrect":true},
+        {"id":"d","content":{"text":"The gym near our school has a bright red door."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The topic is that exercise is good for your body. Stronger muscles and a stronger heart are reasons why; the others are off topic."},
+      "difficultyTier": "medium",
+      "tags": ["paragraphs","supporting-sentences","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_639cfc2752a3c0c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Topic sentence: \"Libraries are valuable community resources.\" Which sentence BEST supports this topic?"},
+      "options": [
+        {"id":"a","content":{"text":"Libraries offer free books, computers, and quiet spaces."},"isCorrect":true},
+        {"id":"b","content":{"text":"My shoes are new and bright red."},"isCorrect":false},
+        {"id":"c","content":{"text":"The weather changes every season."},"isCorrect":false},
+        {"id":"d","content":{"text":"The library down the street has a blue roof and a big sign."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The topic is that libraries are valuable. Free books, computers, and quiet spaces show their value; a blue roof does not."},
+      "difficultyTier": "medium",
+      "tags": ["paragraphs","supporting-sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0a035fabd0f0634d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Topic sentence: \"Reading every day improves your vocabulary.\" Which sentence BEST supports this topic?"},
+      "options": [
+        {"id":"a","content":{"text":"I woke up at seven o’clock."},"isCorrect":false},
+        {"id":"b","content":{"text":"The grocery store closes at nine tonight."},"isCorrect":false},
+        {"id":"c","content":{"text":"My sister reads at the kitchen table after dinner."},"isCorrect":false},
+        {"id":"d","content":{"text":"Books are full of words you might not hear every day."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The topic is that daily reading builds vocabulary. Meeting new words in books is the reason why; the others are off topic."},
+      "difficultyTier": "medium",
+      "tags": ["paragraphs","supporting-sentences","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

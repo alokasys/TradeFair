@@ -1,0 +1,950 @@
+{
+  "skillId": "sci-7-water-cycle",
+  "subject": "science",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_a5691cabff0d5460",
+      "questionType": "matching",
+      "prompt": {"text":"Match each water cycle process with what happens."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"evaporation"},"rightId":"r0","rightContent":{"text":"liquid water turns into water vapor"}},
+        {"leftId":"l1","leftContent":{"text":"condensation"},"rightId":"r1","rightContent":{"text":"water vapor turns into tiny liquid drops"}},
+        {"leftId":"l2","leftContent":{"text":"precipitation"},"rightId":"r2","rightContent":{"text":"water falls from clouds as rain, snow or hail"}},
+        {"leftId":"l3","leftContent":{"text":"transpiration"},"rightId":"r3","rightContent":{"text":"plants release water vapor from their leaves"}}
+      ],
+      "explanation": {"text":"These processes move water between the ground, living things and the air."},
+      "hint": {"text":"Which one involves plants?"},
+      "difficultyTier": "easy",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c44dd6f95c1ae1e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens to water vapor high in the sky when it cools?"},
+      "options": [
+        {"id":"a","content":{"text":"It turns directly into ocean water."},"isCorrect":false},
+        {"id":"b","content":{"text":"It evaporates into even more water vapor."},"isCorrect":false},
+        {"id":"c","content":{"text":"It condenses into tiny droplets that form clouds."},"isCorrect":true},
+        {"id":"d","content":{"text":"It sinks into the ground as groundwater."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cooling makes water vapor condense on tiny particles, forming the droplets that make up clouds."},
+      "hint": {"text":"What forms on a cold glass on a humid day?"},
+      "difficultyTier": "easy",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_32ca02516f2475fe",
+      "questionType": "fill_blank",
+      "prompt": {"text":"When liquid water is heated by the Sun and turns into water vapor, the process is called ____."},
+      "answer": {"acceptedValues":["evaporation"],"displayAnswer":"evaporation"},
+      "explanation": {"text":"Evaporation moves water from oceans, lakes and soil into the air as a gas."},
+      "hint": {"text":"It starts with \"evap.\""},
+      "difficultyTier": "easy",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c9b09614aa16004a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a cold morning, frost forms on a car window when water vapor turns straight into ice. What is this change of state?"},
+      "options": [
+        {"id":"a","content":{"text":"solid to gas"},"isCorrect":false},
+        {"id":"b","content":{"text":"gas to solid"},"isCorrect":true},
+        {"id":"c","content":{"text":"liquid to gas"},"isCorrect":false},
+        {"id":"d","content":{"text":"solid to liquid"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Frost forms when water vapor deposits directly as ice crystals without becoming liquid first."},
+      "hint": {"text":"What was the water before, and what is it after?"},
+      "difficultyTier": "medium",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d900c3848d4a0e92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a cold, sunny, dry day, snow on a mountain slowly disappears without melting. What is happening?"},
+      "options": [
+        {"id":"a","content":{"text":"The snow is soaking into the frozen ground."},"isCorrect":false},
+        {"id":"b","content":{"text":"The ice is turning directly into water vapor."},"isCorrect":true},
+        {"id":"c","content":{"text":"The snow is being pulled down into the mountain."},"isCorrect":false},
+        {"id":"d","content":{"text":"The snow is turning into liquid water underground."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ice can change directly into gas, called sublimation, especially when the air is dry and sunny."},
+      "hint": {"text":"Where did the water go if it never became liquid?"},
+      "difficultyTier": "hard",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a96fa00db94fa00f",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these are forms of precipitation? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"snow"},"isCorrect":true},
+        {"id":"b","content":{"text":"fog"},"isCorrect":false},
+        {"id":"c","content":{"text":"hail"},"isCorrect":true},
+        {"id":"d","content":{"text":"dew"},"isCorrect":false},
+        {"id":"e","content":{"text":"sleet"},"isCorrect":true},
+        {"id":"f","content":{"text":"rain"},"isCorrect":true}
+      ],
+      "minCorrect": 4,
+      "explanation": {"text":"Precipitation is water that falls from clouds. Fog is a cloud at ground level, and dew condenses directly on surfaces."},
+      "hint": {"text":"Which ones fall from clouds?"},
+      "difficultyTier": "easy",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_54f7938fdf260298",
+      "questionType": "true_false",
+      "prompt": {"text":"Plants add water vapor to the air through their leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is transpiration. A large tree can release hundreds of liters of water vapor on a hot day."},
+      "hint": {"text":"What happens when you put a plastic bag over a leafy branch?"},
+      "difficultyTier": "easy",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b3b2e55e8851789d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Rainwater soaks into the soil and moves down into the spaces in rock. What is this process called?"},
+      "options": [
+        {"id":"a","content":{"text":"infiltration"},"isCorrect":true},
+        {"id":"b","content":{"text":"condensation"},"isCorrect":false},
+        {"id":"c","content":{"text":"transpiration"},"isCorrect":false},
+        {"id":"d","content":{"text":"sublimation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Infiltration is water soaking into the ground. It refills groundwater."},
+      "hint": {"text":"The water is going into the ground."},
+      "difficultyTier": "easy",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4d7c87881ddaf220",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"After a heavy storm, water flows over the ground and into streams instead of soaking in. What is this water called?"},
+      "options": [
+        {"id":"a","content":{"text":"groundwater"},"isCorrect":false},
+        {"id":"b","content":{"text":"water vapor"},"isCorrect":false},
+        {"id":"c","content":{"text":"dew"},"isCorrect":false},
+        {"id":"d","content":{"text":"runoff"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Runoff is water flowing over land. It increases when the ground is soaked, frozen or paved."},
+      "hint": {"text":"It runs off the land."},
+      "difficultyTier": "easy",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4cf2568fbedad689",
+      "questionType": "true_false",
+      "prompt": {"text":"Clouds are made of water vapor, which is an invisible gas."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Water vapor is invisible. Clouds are made of tiny liquid droplets or ice crystals that formed when vapor condensed."},
+      "hint": {"text":"Can you see a gas like water vapor?"},
+      "difficultyTier": "medium",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c50fad1340616a90",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What provides the energy that evaporates water from the oceans?"},
+      "options": [
+        {"id":"a","content":{"text":"the Sun"},"isCorrect":true},
+        {"id":"b","content":{"text":"the Moon"},"isCorrect":false},
+        {"id":"c","content":{"text":"gravity"},"isCorrect":false},
+        {"id":"d","content":{"text":"Earth's core"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sunlight warms ocean water, giving molecules enough energy to escape into the air as vapor."},
+      "hint": {"text":"What warms the ocean surface?"},
+      "difficultyTier": "easy",
+      "tags": ["sun-and-gravity"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5200efb5f650bf71",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What force pulls rain down from clouds and makes rivers flow to the sea?"},
+      "options": [
+        {"id":"a","content":{"text":"sunlight"},"isCorrect":false},
+        {"id":"b","content":{"text":"wind"},"isCorrect":false},
+        {"id":"c","content":{"text":"gravity"},"isCorrect":true},
+        {"id":"d","content":{"text":"magnetism"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls water downward, both as precipitation and as water flowing downhill over and under the land."},
+      "hint": {"text":"What makes things fall?"},
+      "difficultyTier": "easy",
+      "tags": ["sun-and-gravity"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4124124d756d6467",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which parts of the water cycle are driven mainly by gravity? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"snow melting in spring sunshine"},"isCorrect":false},
+        {"id":"b","content":{"text":"glaciers sliding down valleys"},"isCorrect":true},
+        {"id":"c","content":{"text":"water evaporating from a lake"},"isCorrect":false},
+        {"id":"d","content":{"text":"rain falling from clouds"},"isCorrect":true},
+        {"id":"e","content":{"text":"water soaking down into the ground"},"isCorrect":true},
+        {"id":"f","content":{"text":"rivers flowing downhill"},"isCorrect":true}
+      ],
+      "minCorrect": 4,
+      "explanation": {"text":"Gravity pulls water down and downhill. Evaporation and melting are powered by energy from the Sun."},
+      "hint": {"text":"Which ones involve water moving downward?"},
+      "difficultyTier": "hard",
+      "tags": ["sun-and-gravity"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1ff864ca2cd87c7d",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which parts of the water cycle are powered mainly by energy from the Sun? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"transpiration from leaves"},"isCorrect":true},
+        {"id":"b","content":{"text":"evaporation from the ocean"},"isCorrect":true},
+        {"id":"c","content":{"text":"rivers flowing to the sea"},"isCorrect":false},
+        {"id":"d","content":{"text":"rain falling to the ground"},"isCorrect":false},
+        {"id":"e","content":{"text":"melting of mountain snow"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"The Sun's energy changes water's state, lifting it into the air. Falling and flowing are driven by gravity."},
+      "hint": {"text":"Which ones need heat?"},
+      "difficultyTier": "hard",
+      "tags": ["sun-and-gravity"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_619f773b37859df0",
+      "questionType": "true_false",
+      "prompt": {"text":"Without the Sun's energy, water would stop evaporating, and the water cycle would slow to a stop."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Evaporation needs energy. Gravity can bring water down, but the Sun lifts it back up."},
+      "hint": {"text":"What lifts water into the air?"},
+      "difficultyTier": "hard",
+      "tags": ["sun-and-gravity"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_00e550844f0b4e74",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does air usually form clouds as it rises?"},
+      "options": [
+        {"id":"a","content":{"text":"Rising air cools, and cooler air can't hold as much water vapor, so it condenses."},"isCorrect":true},
+        {"id":"b","content":{"text":"Rising air picks up dust from space, which turns into the cloud droplets."},"isCorrect":false},
+        {"id":"c","content":{"text":"Rising air warms up, which turns the water vapor into tiny ice cubes."},"isCorrect":false},
+        {"id":"d","content":{"text":"Rising air gets closer to the Sun, which turns its vapor into droplets."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Air expands and cools as it rises. Cooler air holds less vapor, so the extra condenses into cloud droplets."},
+      "hint": {"text":"Is it warmer or cooler high up a mountain?"},
+      "difficultyTier": "hard",
+      "tags": ["sun-and-gravity"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c76acd148faacf93",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does more water evaporate from a lake on a hot, sunny day than on a cool, cloudy day?"},
+      "options": [
+        {"id":"a","content":{"text":"More energy from the Sun reaches the water."},"isCorrect":true},
+        {"id":"b","content":{"text":"Lakes are deeper on sunny days."},"isCorrect":false},
+        {"id":"c","content":{"text":"Gravity is weaker on sunny days."},"isCorrect":false},
+        {"id":"d","content":{"text":"Cloudy days pull water down into the lake."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Evaporation needs energy. More sunlight means more water molecules gain enough energy to escape as vapor."},
+      "hint": {"text":"What powers evaporation?"},
+      "difficultyTier": "easy",
+      "tags": ["sun-and-gravity"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3c1016bf57ca63b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A glacier slowly flows down a mountain valley and melts at its lower end. Which two things drive this part of the water cycle?"},
+      "options": [
+        {"id":"a","content":{"text":"magnetism moves the ice, and the ground's cold melts it"},"isCorrect":false},
+        {"id":"b","content":{"text":"wind pushes the ice downhill, and the Moon's light melts it"},"isCorrect":false},
+        {"id":"c","content":{"text":"gravity moves the ice downhill, and the Sun's energy melts it"},"isCorrect":true},
+        {"id":"d","content":{"text":"the Sun pulls the ice downhill, and gravity melts it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls the heavy ice downhill. Warmer air and sunlight at lower elevations supply energy to melt it."},
+      "hint": {"text":"What makes things move down? What melts ice?"},
+      "difficultyTier": "hard",
+      "tags": ["sun-and-gravity"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fb5f74edc6e85c12",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A puddle shrinks and disappears on a sunny afternoon. Which part of the water cycle is happening?"},
+      "options": [
+        {"id":"a","content":{"text":"transpiration"},"isCorrect":false},
+        {"id":"b","content":{"text":"condensation"},"isCorrect":false},
+        {"id":"c","content":{"text":"evaporation"},"isCorrect":true},
+        {"id":"d","content":{"text":"precipitation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Sun's energy turns the puddle's liquid water into water vapor, which mixes into the air."},
+      "hint": {"text":"Where did the water go?"},
+      "difficultyTier": "easy",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d9758f77ab5ae0e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How can water from the ocean end up as snow on top of a mountain far inland?"},
+      "options": [
+        {"id":"a","content":{"text":"It is pumped through the ground from the ocean to the mountain."},"isCorrect":false},
+        {"id":"b","content":{"text":"It turns straight into snow on the ocean and blows onto the land."},"isCorrect":false},
+        {"id":"c","content":{"text":"It evaporates, wind carries the vapor inland, and it cools and falls as snow."},"isCorrect":true},
+        {"id":"d","content":{"text":"It flows uphill through rivers from the ocean to the mountain top."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Sun lifts water into the air, wind moves it, and cooling high on the mountain makes it condense and fall as snow."},
+      "hint": {"text":"Water can't flow uphill. How else could it travel?"},
+      "difficultyTier": "medium",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cb705c6324daaf51",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The side of a mountain range that faces the ocean gets far more rain than the other side. What best explains this?"},
+      "options": [
+        {"id":"a","content":{"text":"Moist ocean air rises up that side, cools and drops its water before crossing."},"isCorrect":true},
+        {"id":"b","content":{"text":"The ocean side is closer to the Sun, which pulls more rain from the clouds."},"isCorrect":false},
+        {"id":"c","content":{"text":"The far side has no air above it, so clouds can't form there."},"isCorrect":false},
+        {"id":"d","content":{"text":"Gravity is stronger on the ocean side, so more rain falls on it."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rising air cools and its vapor condenses, so most of the rain falls on the side facing the moist ocean air."},
+      "hint": {"text":"What happens to air as it rises?"},
+      "difficultyTier": "hard",
+      "tags": ["sun-and-gravity"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a34511eb051ee48d",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order to show one path water can take through the water cycle."},
+      "items": [
+        {"id":"a","content":{"text":"Water evaporates from the ocean."},"correctPosition":0},
+        {"id":"b","content":{"text":"The vapor rises, cools and condenses into clouds."},"correctPosition":1},
+        {"id":"c","content":{"text":"Snow falls on a mountain."},"correctPosition":2},
+        {"id":"d","content":{"text":"The snow melts in spring and flows into a river."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Water moves from the ocean to the air, falls as snow, then melts and flows back toward the sea."},
+      "hint": {"text":"Start in the ocean."},
+      "difficultyTier": "medium",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_eadcfd8f45d95644",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order to show a path water can take through a living thing."},
+      "items": [
+        {"id":"a","content":{"text":"Rain soaks into the soil."},"correctPosition":0},
+        {"id":"b","content":{"text":"A tree's roots take up the water."},"correctPosition":1},
+        {"id":"c","content":{"text":"The water moves up to the leaves."},"correctPosition":2},
+        {"id":"d","content":{"text":"The leaves release it into the air as vapor."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Water can pass through plants: soil to roots to leaves to air, in the process called transpiration."},
+      "hint": {"text":"Start with rain on the ground."},
+      "difficultyTier": "hard",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_630d0a7fcbfd98d7",
+      "questionType": "true_false",
+      "prompt": {"text":"All water follows the same single path through the water cycle."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Water takes many paths. One molecule might evaporate from the ocean; another might stay in a glacier for thousands of years."},
+      "hint": {"text":"Does every raindrop do the same thing?"},
+      "difficultyTier": "medium",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_25fb2cdce30752b7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Rain falls on a field. Which is NOT a path that water can take next?"},
+      "options": [
+        {"id":"a","content":{"text":"turning directly into rock"},"isCorrect":true},
+        {"id":"b","content":{"text":"running off into a stream"},"isCorrect":false},
+        {"id":"c","content":{"text":"soaking into the ground"},"isCorrect":false},
+        {"id":"d","content":{"text":"evaporating back into the air"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rainwater can soak in, run off, evaporate or be taken up by plants. It doesn't turn into rock."},
+      "hint": {"text":"Which choice isn't part of the water cycle?"},
+      "difficultyTier": "medium",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c03e5bda518c0f17",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Water in a deep aquifer may stay underground for thousands of years, while water in the air stays about 9 days. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Groundwater is not part of the water cycle at all."},"isCorrect":false},
+        {"id":"b","content":{"text":"All water stays underground for thousands of years before rising."},"isCorrect":false},
+        {"id":"c","content":{"text":"Water in the air moves slower than water deep underground."},"isCorrect":false},
+        {"id":"d","content":{"text":"Water moves through some parts of the cycle much faster than others."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Water spends very different amounts of time in different reservoirs, from days in the air to thousands of years in ice or deep groundwater."},
+      "hint": {"text":"Compare the two times."},
+      "difficultyTier": "hard",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7edfa744eda166c8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Groundwater slowly seeps into a river even when it hasn't rained for weeks. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Groundwater stays separate from rivers and lakes."},"isCorrect":false},
+        {"id":"b","content":{"text":"Groundwater is connected to surface water and can feed rivers."},"isCorrect":true},
+        {"id":"c","content":{"text":"The river water is coming from clouds high above."},"isCorrect":false},
+        {"id":"d","content":{"text":"Rivers make their own water when the weather is dry."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Groundwater flows slowly underground and can seep into streams and rivers, keeping them flowing in dry spells."},
+      "hint": {"text":"Where could the river water come from without rain?"},
+      "difficultyTier": "medium",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0cf4cf0bb85ceba0",
+      "questionType": "true_false",
+      "prompt": {"text":"The water on Earth today has been cycling for billions of years, so some of it was once part of ancient oceans and clouds."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth's water is recycled, not used up. The same water has moved through the cycle again and again."},
+      "hint": {"text":"Does water leave Earth or get recycled?"},
+      "difficultyTier": "hard",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fad3b25efaff134d",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are places where water is stored in the water cycle? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"glaciers"},"isCorrect":true},
+        {"id":"b","content":{"text":"groundwater"},"isCorrect":true},
+        {"id":"c","content":{"text":"living things"},"isCorrect":true},
+        {"id":"d","content":{"text":"the Sun"},"isCorrect":false},
+        {"id":"e","content":{"text":"oceans"},"isCorrect":true},
+        {"id":"f","content":{"text":"the atmosphere"},"isCorrect":true}
+      ],
+      "minCorrect": 5,
+      "explanation": {"text":"Water is stored in oceans, ice, the ground, the air and even in plants and animals."},
+      "hint": {"text":"Where can water be found on Earth?"},
+      "difficultyTier": "medium",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_610f2b8a85537f01",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In spring, rivers below tall mountains often run high even on days without rain. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"The mountains squeeze water out of their rock each spring."},"isCorrect":false},
+        {"id":"b","content":{"text":"Fish swim upstream and push extra water into the rivers."},"isCorrect":false},
+        {"id":"c","content":{"text":"Gravity is stronger in spring, so more water flows down."},"isCorrect":false},
+        {"id":"d","content":{"text":"Snow that piled up all winter melts and flows into the rivers."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Winter snowpack stores water as ice. Warmer spring weather melts it, and gravity carries the meltwater downhill."},
+      "hint": {"text":"Where was water stored all winter?"},
+      "difficultyTier": "hard",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0c8092eed15cafa6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does paving over a field with a parking lot change the water cycle there?"},
+      "options": [
+        {"id":"a","content":{"text":"More rain soaks deep into the ground below the lot."},"isCorrect":false},
+        {"id":"b","content":{"text":"The pavement turns rain into water vapor at once."},"isCorrect":false},
+        {"id":"c","content":{"text":"Less rain can soak in, so more becomes runoff."},"isCorrect":true},
+        {"id":"d","content":{"text":"Rain stops falling on paved areas."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pavement blocks infiltration, so rainwater runs off quickly into drains and streams instead of refilling groundwater."},
+      "hint": {"text":"Can water soak through pavement?"},
+      "difficultyTier": "medium",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d90128ced9ffdc15",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A water molecule falls as snow on Antarctica. Which is the most likely next stage for it?"},
+      "options": [
+        {"id":"a","content":{"text":"evaporating back into the air within an hour"},"isCorrect":false},
+        {"id":"b","content":{"text":"staying frozen in the ice sheet for a very long time"},"isCorrect":true},
+        {"id":"c","content":{"text":"being taken up by tree roots the next day"},"isCorrect":false},
+        {"id":"d","content":{"text":"flowing into a river the same afternoon"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In Antarctica, snow builds up into ice that can last for many thousands of years before it moves on."},
+      "hint": {"text":"How warm is it there?"},
+      "difficultyTier": "hard",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_62bb6a988ba460c6",
+      "questionType": "true_false",
+      "prompt": {"text":"Water that evaporates from the ocean can fall as rain far inland."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Winds carry moist air over land, so ocean water can fall as rain or snow hundreds of kilometers away."},
+      "hint": {"text":"Do clouds stay in one place?"},
+      "difficultyTier": "medium",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_374d13db5c58ac6d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When ocean water evaporates, what happens to the salt?"},
+      "options": [
+        {"id":"a","content":{"text":"It rises into the clouds and makes rain salty."},"isCorrect":false},
+        {"id":"b","content":{"text":"It stays behind in the ocean, so rain is fresh water."},"isCorrect":true},
+        {"id":"c","content":{"text":"It turns into water vapor along with the water."},"isCorrect":false},
+        {"id":"d","content":{"text":"It sinks to the bottom and turns into sand."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Only water evaporates. The salt is left behind, which is why rain is fresh even though it often comes from the sea."},
+      "hint": {"text":"Is rain salty?"},
+      "difficultyTier": "medium",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c9ac0c0679de7165",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student covers a pot of warm water with a cold lid. Drops form on the lid and fall back into the pot. Which part of the water cycle does this model?"},
+      "options": [
+        {"id":"a","content":{"text":"evaporation, condensation and precipitation"},"isCorrect":true},
+        {"id":"b","content":{"text":"infiltration and slow groundwater flow"},"isCorrect":false},
+        {"id":"c","content":{"text":"transpiration from the leaves of trees"},"isCorrect":false},
+        {"id":"d","content":{"text":"glaciers carving valleys in mountains"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Water evaporates from the pot, condenses on the cold lid like a cloud, and drips back down like rain."},
+      "hint": {"text":"Where do the drops come from?"},
+      "difficultyTier": "medium",
+      "tags": ["water-cycle-models"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_078f27d09dfc760c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student ties a clear plastic bag around a leafy branch on a sunny day. After a few hours, water collects inside the bag. What does this model show?"},
+      "options": [
+        {"id":"a","content":{"text":"runoff flowing down the tree's trunk to the ground"},"isCorrect":false},
+        {"id":"b","content":{"text":"precipitation falling from clouds onto the leaves"},"isCorrect":false},
+        {"id":"c","content":{"text":"infiltration of water into the soil around the roots"},"isCorrect":false},
+        {"id":"d","content":{"text":"transpiration, water released by the plant's leaves"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The water came from the leaves, showing how plants add water vapor to the air."},
+      "hint": {"text":"Where could the water inside the bag come from?"},
+      "difficultyTier": "medium",
+      "tags": ["water-cycle-models"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8c129076509ac533",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A sealed terrarium has soil, plants and a little water. Weeks later, it still has about the same amount of water, and drops form on its glass each morning. What does this model show?"},
+      "options": [
+        {"id":"a","content":{"text":"Water cycles through the system and isn't used up."},"isCorrect":true},
+        {"id":"b","content":{"text":"Plants make new water from the soil each night."},"isCorrect":false},
+        {"id":"c","content":{"text":"The glass turns air into extra water each day."},"isCorrect":false},
+        {"id":"d","content":{"text":"The water leaked in from outside the jar."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Water evaporates, condenses on the glass, falls back and is taken up by plants, cycling again and again."},
+      "hint": {"text":"Did any water get in or out?"},
+      "difficultyTier": "hard",
+      "tags": ["water-cycle-models"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6e34581f03f585ad",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A glass of ice water \"sweats\" on a humid summer day. Where does the water on the outside of the glass come from?"},
+      "options": [
+        {"id":"a","content":{"text":"rain blowing in through an open window"},"isCorrect":false},
+        {"id":"b","content":{"text":"the glass itself melting in the summer heat"},"isCorrect":false},
+        {"id":"c","content":{"text":"ice water leaking through tiny holes in the glass"},"isCorrect":false},
+        {"id":"d","content":{"text":"water vapor in the air condensing on the cold glass"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The cold glass cools the air touching it, and the vapor in that air condenses into droplets, just like cloud formation."},
+      "hint": {"text":"Glass doesn't let water through."},
+      "difficultyTier": "medium",
+      "tags": ["water-cycle-models"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_409968659454c33e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a model, a student places a lamp over a tray of water at one end of a sloped box and ice packs over the other end. What do the lamp and the slope stand for?"},
+      "options": [
+        {"id":"a","content":{"text":"The lamp is gravity, and the slope stands for the Sun's energy."},"isCorrect":false},
+        {"id":"b","content":{"text":"The lamp is the Moon, and the slope stands for the wind."},"isCorrect":false},
+        {"id":"c","content":{"text":"The lamp is the Sun's energy, and the slope lets gravity move water."},"isCorrect":true},
+        {"id":"d","content":{"text":"The lamp is a cloud, and the slope stands for evaporation."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The lamp supplies energy for evaporation; the ice packs cool vapor so it condenses; the slope lets gravity carry the water back down."},
+      "hint": {"text":"What drives each part of the cycle?"},
+      "difficultyTier": "hard",
+      "tags": ["water-cycle-models"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_35c2f5bd10f158cb",
+      "questionType": "true_false",
+      "prompt": {"text":"A good water cycle model should show both the energy that lifts water and the force that brings it back down."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Sun drives evaporation and melting, and gravity drives precipitation and flow. A complete model includes both."},
+      "hint": {"text":"What are the two drivers?"},
+      "difficultyTier": "hard",
+      "tags": ["water-cycle-models"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ad7058630c3055a2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student's water cycle diagram has arrows for evaporation, condensation and precipitation, but nothing else. What important pathway is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"clouds turning straight into ocean water without rain"},"isCorrect":false},
+        {"id":"b","content":{"text":"water soaking into the ground and flowing underground"},"isCorrect":true},
+        {"id":"c","content":{"text":"the Sun moving all the way around Earth every day"},"isCorrect":false},
+        {"id":"d","content":{"text":"wind turning the water into salt high up in the air"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Many diagrams leave out infiltration and groundwater flow, though a lot of fresh water travels that way."},
+      "hint": {"text":"What happens to rain that soaks in?"},
+      "difficultyTier": "hard",
+      "tags": ["water-cycle-models"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_da359188eca13408",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A solar still uses sunlight to evaporate salty water under clear plastic. Fresh water drips into a cup. Why is the collected water fresh?"},
+      "options": [
+        {"id":"a","content":{"text":"Sunlight turns the salt into fresh water."},"isCorrect":false},
+        {"id":"b","content":{"text":"The plastic filters the salt out of the water vapor."},"isCorrect":false},
+        {"id":"c","content":{"text":"The cup removes the salt as water drips in."},"isCorrect":false},
+        {"id":"d","content":{"text":"Salt doesn't evaporate, so only water rises and condenses."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Evaporation leaves salt behind. The vapor that condenses on the plastic is fresh, just like rain over the ocean."},
+      "hint": {"text":"What happens to salt when seawater evaporates?"},
+      "difficultyTier": "medium",
+      "tags": ["water-cycle-models"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f264d376dc324a17",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order to show a path water can take from a lake back to the lake."},
+      "items": [
+        {"id":"a","content":{"text":"The Sun warms the lake, and water evaporates."},"correctPosition":0},
+        {"id":"b","content":{"text":"Rising vapor cools and forms a cloud."},"correctPosition":1},
+        {"id":"c","content":{"text":"Rain falls on a hillside."},"correctPosition":2},
+        {"id":"d","content":{"text":"Groundwater slowly seeps back into the lake."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Energy from the Sun lifts water; gravity returns it, sometimes by a slow path underground."},
+      "hint": {"text":"Start with the Sun warming the water."},
+      "difficultyTier": "hard",
+      "tags": ["water-cycle-models"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_06e01b98ab3002e9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which process moves water from the ground into the air?"},
+      "options": [
+        {"id":"a","content":{"text":"precipitation"},"isCorrect":false},
+        {"id":"b","content":{"text":"evaporation"},"isCorrect":true},
+        {"id":"c","content":{"text":"runoff"},"isCorrect":false},
+        {"id":"d","content":{"text":"infiltration"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Evaporation turns liquid water into vapor that rises into the air. The others move water down or across the land."},
+      "hint": {"text":"Which one turns water into a gas?"},
+      "difficultyTier": "easy",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a02d8e9aed70c5b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does dew form on grass on a cool, clear morning?"},
+      "options": [
+        {"id":"a","content":{"text":"Water rises up through the soil from deep underground."},"isCorrect":false},
+        {"id":"b","content":{"text":"Water vapor in the air condenses on the cool grass."},"isCorrect":true},
+        {"id":"c","content":{"text":"Rain falls quietly on the grass in the middle of the night."},"isCorrect":false},
+        {"id":"d","content":{"text":"The grass makes the water out of sunlight at dawn."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Grass cools overnight, and water vapor in the air next to it condenses into droplets."},
+      "hint": {"text":"What happens to vapor near a cold surface?"},
+      "difficultyTier": "easy",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_59532db57f4020a7",
+      "questionType": "true_false",
+      "prompt": {"text":"The water cycle has no beginning or end; water keeps moving through it."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Water cycles continuously between the oceans, air, land and living things."},
+      "hint": {"text":"Is it a line or a circle?"},
+      "difficultyTier": "easy",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_467366fec4be39e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a desert, a short rainstorm wets the ground, but within hours the ground is dry again. What most likely happened to the water?"},
+      "options": [
+        {"id":"a","content":{"text":"It froze into a thin layer of ice hidden just under the sand."},"isCorrect":false},
+        {"id":"b","content":{"text":"It was pulled straight up into space by the Sun's heat."},"isCorrect":false},
+        {"id":"c","content":{"text":"It turned into sand as the ground heated up in the sun."},"isCorrect":false},
+        {"id":"d","content":{"text":"Most of it evaporated in the hot, dry air, and some soaked in."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Hot, dry air and strong sunlight make water evaporate quickly. Some may also soak into the sandy ground."},
+      "hint": {"text":"What do heat and dry air do to water?"},
+      "difficultyTier": "medium",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2fd027122bf1f4e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scientists find that a large forest releases so much water vapor that it helps make rain fall farther inland. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Rain forms over oceans but not over land."},"isCorrect":false},
+        {"id":"b","content":{"text":"Trees take water out of the cycle for good."},"isCorrect":false},
+        {"id":"c","content":{"text":"Living things can be an important pathway in the water cycle."},"isCorrect":true},
+        {"id":"d","content":{"text":"Forests stop the water cycle from working nearby."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Through transpiration, plants return large amounts of water to the air, which can fall again as rain elsewhere."},
+      "hint": {"text":"Where does the vapor come from?"},
+      "difficultyTier": "hard",
+      "tags": ["water-pathways"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b0f9a65b81c46937",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which changes of state happen in the water cycle? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"gas to liquid"},"isCorrect":true},
+        {"id":"b","content":{"text":"solid to liquid"},"isCorrect":true},
+        {"id":"c","content":{"text":"liquid to solid"},"isCorrect":true},
+        {"id":"d","content":{"text":"liquid to gas"},"isCorrect":true},
+        {"id":"e","content":{"text":"liquid to rock"},"isCorrect":false},
+        {"id":"f","content":{"text":"gas to soil"},"isCorrect":false}
+      ],
+      "minCorrect": 4,
+      "explanation": {"text":"Water evaporates, condenses, freezes and melts as it moves. It doesn't turn into rock or soil."},
+      "hint": {"text":"What are water's three states?"},
+      "difficultyTier": "hard",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a597d7aee3b302aa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do coastal fogs often form when warm, moist air moves over cold ocean water?"},
+      "options": [
+        {"id":"a","content":{"text":"The moist air freezes the ocean surface into tiny ice crystals."},"isCorrect":false},
+        {"id":"b","content":{"text":"The cold water pulls salt into the air, which makes it cloudy."},"isCorrect":false},
+        {"id":"c","content":{"text":"The warm air heats the water, which makes it evaporate into fog."},"isCorrect":false},
+        {"id":"d","content":{"text":"The cold water cools the air, and its vapor condenses near the ground."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Fog is a cloud at ground level. It forms when air cools enough for its vapor to condense."},
+      "hint": {"text":"What does cooling do to water vapor?"},
+      "difficultyTier": "medium",
+      "tags": ["water-cycle-processes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

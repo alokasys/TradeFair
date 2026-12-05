@@ -1,0 +1,950 @@
+{
+  "skillId": "sci-8-thermal-chemistry-design",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_d77825dec32ff49c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a reaction called if it releases thermal energy and warms its surroundings?"},
+      "options": [
+        {"id":"a","content":{"text":"endothermic"},"isCorrect":false},
+        {"id":"b","content":{"text":"exothermic"},"isCorrect":true},
+        {"id":"c","content":{"text":"insulated"},"isCorrect":false},
+        {"id":"d","content":{"text":"neutral"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Exothermic processes release thermal energy, so their surroundings warm up. Endothermic ones take it in."},
+      "difficultyTier": "easy",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 1,
+      "hint": {"text":"Exo- means out."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a2e325dca638e8b2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An instant cold pack gets cold when you squeeze it. What is happening inside?"},
+      "options": [
+        {"id":"a","content":{"text":"A process releases thermal energy into your hand."},"isCorrect":false},
+        {"id":"b","content":{"text":"Ice hidden inside the pack begins to melt."},"isCorrect":false},
+        {"id":"c","content":{"text":"Cold air is pumped into the pack from outside."},"isCorrect":false},
+        {"id":"d","content":{"text":"A process absorbs thermal energy from its surroundings."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Squeezing breaks an inner pouch, and a solid dissolves in water. That process takes in thermal energy, so the pack feels cold."},
+      "difficultyTier": "easy",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 1,
+      "hint": {"text":"Is energy going in or coming out?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_db351f6c9d8bad3d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Air-activated hand warmers contain iron powder. When the packet is opened, the iron reacts with oxygen. Why does the packet get warm?"},
+      "options": [
+        {"id":"a","content":{"text":"The iron absorbs heat from your hand and stores it."},"isCorrect":false},
+        {"id":"b","content":{"text":"The air outside is warmer than the packet is."},"isCorrect":false},
+        {"id":"c","content":{"text":"The reaction of iron with oxygen releases thermal energy."},"isCorrect":true},
+        {"id":"d","content":{"text":"Opening the packet rubs the iron grains together."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Iron combining with oxygen, a kind of rusting, is exothermic. In fine powder it happens fast enough to feel warm."},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"What happens when iron meets oxygen?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_721ae2d166bb09cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student dissolves 5 g of calcium chloride in 100 mL of water, and the temperature rises 8°C. With 10 g in 100 mL, it rises 16°C. What would you predict for 15 g in 100 mL?"},
+      "options": [
+        {"id":"a","content":{"text":"about 8°C"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 24°C"},"isCorrect":true},
+        {"id":"c","content":{"text":"about 16°C"},"isCorrect":false},
+        {"id":"d","content":{"text":"about 0°C"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each 5 g adds about 8°C, so 15 g should give about 24°C."},
+      "difficultyTier": "medium",
+      "tags": ["data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"How much does each extra 5 g add?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_50f1f14209ea37a4",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Dissolving 10 g of a salt in 100 mL of water raised the temperature from 20°C to 36°C. By how many degrees did it rise?"},
+      "answer": {"acceptedValues":["16","16°C","16 degrees"],"displayAnswer":"16"},
+      "explanation": {"text":"36 − 20 = 16 degrees."},
+      "difficultyTier": "easy",
+      "tags": ["data"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 1,
+      "hint": {"text":"Subtract the starting temperature from the final one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_52e12f37557e8e06",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The water in a cold pack started at 22°C and ended at 7°C. By how many degrees did it drop?"},
+      "answer": {"acceptedValues":["15","15°C","15 degrees"],"displayAnswer":"15"},
+      "explanation": {"text":"22 − 7 = 15 degrees."},
+      "difficultyTier": "easy",
+      "tags": ["data"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 1,
+      "hint": {"text":"Subtract the final temperature from the starting one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8318104bead89841",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team wants its hand warmer to get hotter. Which change is most likely to work?"},
+      "options": [
+        {"id":"a","content":{"text":"use more of the reacting substance"},"isCorrect":true},
+        {"id":"b","content":{"text":"use a bigger bag with nothing added"},"isCorrect":false},
+        {"id":"c","content":{"text":"start it in a much colder room"},"isCorrect":false},
+        {"id":"d","content":{"text":"add a lot more water to the pack"},"isCorrect":false}
+      ],
+      "explanation": {"text":"More reacting substance releases more thermal energy. Extra water would spread the energy out and lower the temperature."},
+      "difficultyTier": "medium",
+      "tags": ["design-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"What releases the energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_272286e0f657e373",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The same amount of calcium chloride is dissolved in 50 mL of water and in 200 mL of water. Which will reach the higher temperature?"},
+      "options": [
+        {"id":"a","content":{"text":"the 200 mL sample"},"isCorrect":false},
+        {"id":"b","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"neither changes"},"isCorrect":false},
+        {"id":"d","content":{"text":"the 50 mL sample"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The same energy is released in both, but in 50 mL it warms less water, so the temperature rises more."},
+      "difficultyTier": "medium",
+      "tags": ["design-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Which has less water to share the energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_10a4b2933bbaba3a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team's hot pack warms up quickly but cools down within 5 minutes. Which change would most likely help it stay warm longer?"},
+      "options": [
+        {"id":"a","content":{"text":"use a thinner plastic bag"},"isCorrect":false},
+        {"id":"b","content":{"text":"chill it in a freezer first"},"isCorrect":false},
+        {"id":"c","content":{"text":"poke holes in the bag"},"isCorrect":false},
+        {"id":"d","content":{"text":"wrap it in an insulating cover"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Insulation slows the loss of thermal energy to the air."},
+      "difficultyTier": "easy",
+      "tags": ["design-changes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"What slows heat from escaping?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b4bb25d28fcba24d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student compares two salts for a cold pack. Which must be kept the same in both trials?"},
+      "options": [
+        {"id":"a","content":{"text":"the kind of salt used, so that both trials match exactly"},"isCorrect":false},
+        {"id":"b","content":{"text":"the amount of salt and water, and the starting temperature"},"isCorrect":true},
+        {"id":"c","content":{"text":"nothing at all, so each trial can show something new"},"isCorrect":false},
+        {"id":"d","content":{"text":"the final temperature, so the two results come out equal"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a fair test, only the variable being tested, the kind of salt, changes. Amounts and starting temperature stay the same."},
+      "difficultyTier": "hard",
+      "tags": ["fair-tests"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Which variable is being tested?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_84ae147250ec6cdc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cold pack for sports injuries must reach 10°C or colder and stay there for 15 minutes. What are these?"},
+      "options": [
+        {"id":"a","content":{"text":"criteria for a successful design"},"isCorrect":true},
+        {"id":"b","content":{"text":"constraints on the cost of the pack"},"isCorrect":false},
+        {"id":"c","content":{"text":"steps of the scientific method"},"isCorrect":false},
+        {"id":"d","content":{"text":"safety rules for working in a lab"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Criteria say what a design must do to succeed."},
+      "difficultyTier": "easy",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 1,
+      "hint": {"text":"Do these say what the pack must do, or what limits it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_681d1c14d70a89c8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team's hand warmer must cost less than $1 to make and use only chemicals that are safe to handle. What are these?"},
+      "options": [
+        {"id":"a","content":{"text":"results of the test"},"isCorrect":false},
+        {"id":"b","content":{"text":"constraints on the design"},"isCorrect":true},
+        {"id":"c","content":{"text":"a hypothesis"},"isCorrect":false},
+        {"id":"d","content":{"text":"the measured data"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Constraints are limits, such as cost, time, materials and safety."},
+      "difficultyTier": "medium",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 1,
+      "hint": {"text":"Are these goals or limits?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0c29cf7a113e35c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Three hand-warmer designs were tested. A reached 45°C and stayed warm 20 minutes. B reached 60°C and stayed warm 5 minutes. C reached 42°C and stayed warm 60 minutes. The goal is at least 40°C for at least 30 minutes. Which design meets the goal?"},
+      "options": [
+        {"id":"a","content":{"text":"Design A"},"isCorrect":false},
+        {"id":"b","content":{"text":"Design B"},"isCorrect":false},
+        {"id":"c","content":{"text":"Design C"},"isCorrect":true},
+        {"id":"d","content":{"text":"none of them"},"isCorrect":false}
+      ],
+      "explanation": {"text":"All three reach 40°C, but only C stays warm for 30 minutes or more."},
+      "difficultyTier": "medium",
+      "tags": ["data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Check both the temperature and the time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0b38f6ecacf3d1f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hand-warmer design reached 75°C. Why might the team change it even though it gets very warm?"},
+      "options": [
+        {"id":"a","content":{"text":"It could burn skin, so it fails a safety criterion."},"isCorrect":true},
+        {"id":"b","content":{"text":"A hotter warmer uses less of the chemical inside."},"isCorrect":false},
+        {"id":"c","content":{"text":"Warmers are supposed to feel cold to the touch."},"isCorrect":false},
+        {"id":"d","content":{"text":"Temperature isn't part of a warmer's design."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A warmer that is too hot is unsafe to hold. Meeting criteria means not too cold and not too hot."},
+      "difficultyTier": "medium",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"What would 75°C do to your hand?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_260fe78829b047cd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When baking soda is mixed with vinegar, the temperature drops from 21°C to 17°C. What kind of process is this?"},
+      "options": [
+        {"id":"a","content":{"text":"exothermic"},"isCorrect":false},
+        {"id":"b","content":{"text":"endothermic"},"isCorrect":true},
+        {"id":"c","content":{"text":"neither, since a gas forms"},"isCorrect":false},
+        {"id":"d","content":{"text":"a change with no energy flow"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The mixture took in thermal energy from its surroundings, so the temperature fell."},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Did the temperature go up or down?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5ad5d185100899b6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Steel wool soaked in vinegar is placed in a closed jar with a thermometer. Over several minutes, it warms by a few degrees. What best explains this?"},
+      "options": [
+        {"id":"a","content":{"text":"Iron reacting with oxygen releases thermal energy."},"isCorrect":true},
+        {"id":"b","content":{"text":"The vinegar absorbs heat from the jar around it."},"isCorrect":false},
+        {"id":"c","content":{"text":"The thermometer warms up the steel wool itself."},"isCorrect":false},
+        {"id":"d","content":{"text":"Steel wool is warmer than the air in the jar."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The vinegar strips a coating off the steel, and the iron reacts with oxygen, a process that releases thermal energy."},
+      "difficultyTier": "hard",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"What reaction happens to iron in air?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ddc7b2171aa78de0",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these could be used to make a hot pack? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"ammonium nitrate dissolving in water"},"isCorrect":false},
+        {"id":"b","content":{"text":"calcium chloride dissolving in water"},"isCorrect":true},
+        {"id":"c","content":{"text":"iron powder reacting with oxygen"},"isCorrect":true},
+        {"id":"d","content":{"text":"baking soda reacting with vinegar"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Iron reacting with oxygen and calcium chloride dissolving both release energy. The other two absorb it."},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Which processes release thermal energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2ee1e1356ddab302",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which processes could be used in a cold pack? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"ammonium nitrate dissolving in water"},"isCorrect":true},
+        {"id":"b","content":{"text":"iron powder reacting with air"},"isCorrect":false},
+        {"id":"c","content":{"text":"calcium chloride dissolving in water"},"isCorrect":false},
+        {"id":"d","content":{"text":"ammonium chloride dissolving in water"},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Ammonium nitrate and ammonium chloride absorb thermal energy as they dissolve. The others release it."},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Which processes absorb thermal energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a53fb3fc104f8af6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Some self-heating cans of coffee have a separate chamber where water is mixed with quicklime (calcium oxide). What makes the coffee hot?"},
+      "options": [
+        {"id":"a","content":{"text":"The quicklime absorbs heat from the coffee inside."},"isCorrect":false},
+        {"id":"b","content":{"text":"The water and quicklime react and release thermal energy."},"isCorrect":true},
+        {"id":"c","content":{"text":"A battery hidden in the can heats up the coffee."},"isCorrect":false},
+        {"id":"d","content":{"text":"The coffee reacts with the water to warm itself."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Quicklime reacting with water is strongly exothermic, and the released energy flows into the coffee."},
+      "difficultyTier": "hard",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Which chamber holds the reaction?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_10e48eb00f620ba0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Soldiers heat meals with a flameless heater: adding salt water to a magnesium-iron powder makes it hot. Why is this useful in the field?"},
+      "options": [
+        {"id":"a","content":{"text":"It keeps food frozen until it is eaten."},"isCorrect":false},
+        {"id":"b","content":{"text":"It makes the food lighter to carry."},"isCorrect":false},
+        {"id":"c","content":{"text":"It works without a chemical reaction."},"isCorrect":false},
+        {"id":"d","content":{"text":"It heats food without fire or electricity."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The reaction releases thermal energy wherever it happens, with no stove, fuel or power needed."},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"What do soldiers in the field lack?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_749645adb4641df1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"To test how well a cold pack works, which data should students record?"},
+      "options": [
+        {"id":"a","content":{"text":"the color of the pack's bag once the test is over"},"isCorrect":false},
+        {"id":"b","content":{"text":"the brand name printed on the pack's plastic bag"},"isCorrect":false},
+        {"id":"c","content":{"text":"the temperature at regular times over several minutes"},"isCorrect":true},
+        {"id":"d","content":{"text":"how heavy the pack feels in a student's hands"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Temperature over time shows how cold the pack gets and how long it stays cold."},
+      "difficultyTier": "medium",
+      "tags": ["fair-tests"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"What do the criteria measure?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ae85601cedbff46f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team tests its hot pack once and gets a 20°C rise. Why should they test it several more times?"},
+      "options": [
+        {"id":"a","content":{"text":"to make the pack get hotter each time"},"isCorrect":false},
+        {"id":"b","content":{"text":"to check that the result is consistent"},"isCorrect":true},
+        {"id":"c","content":{"text":"to use up the extra chemicals they have"},"isCorrect":false},
+        {"id":"d","content":{"text":"because one test proves the design works"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Repeated trials show whether a result can be trusted or was a fluke."},
+      "difficultyTier": "medium",
+      "tags": ["fair-tests"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Would one result be enough to trust?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9e9ea7733af095b6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team notices its hot pack heats unevenly, with hot spots and cool spots. Which change would most likely help?"},
+      "options": [
+        {"id":"a","content":{"text":"mix the solid and the water more evenly"},"isCorrect":true},
+        {"id":"b","content":{"text":"start the test in a much colder room"},"isCorrect":false},
+        {"id":"c","content":{"text":"add a second thermometer inside"},"isCorrect":false},
+        {"id":"d","content":{"text":"paint the bag a darker color"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Even mixing spreads the reaction through the whole pack."},
+      "difficultyTier": "medium",
+      "tags": ["design-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Where is the reaction happening?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_28bf72f6b47073ff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A graph shows the temperature rise for different amounts of a salt in 100 mL of water: 0 g, 0°C; 5 g, 6°C; 10 g, 12°C; 20 g, 24°C. What relationship does it show?"},
+      "options": [
+        {"id":"a","content":{"text":"The temperature rise shrinks as more salt is added."},"isCorrect":false},
+        {"id":"b","content":{"text":"Adding salt doesn't change the temperature at all."},"isCorrect":false},
+        {"id":"c","content":{"text":"The temperature rise grows in step with the amount of salt."},"isCorrect":true},
+        {"id":"d","content":{"text":"The temperature rise is greatest with no salt at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Doubling the salt doubles the rise: the rise is proportional to the amount."},
+      "difficultyTier": "medium",
+      "tags": ["data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"What happens to the rise when the salt doubles?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0f9f578489b27156",
+      "questionType": "fill_blank",
+      "prompt": {"text":"In one test, each gram of a salt raised 100 mL of water by 1.2°C. How many degrees would 20 grams raise it?"},
+      "answer": {"acceptedValues":["24","24°C","24 degrees"],"displayAnswer":"24"},
+      "explanation": {"text":"20 × 1.2 = 24 degrees."},
+      "difficultyTier": "medium",
+      "tags": ["data"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Multiply the rise per gram by the number of grams."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_58dd431e7ae9d0c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student keeps adding a salt to 100 mL of water. After 40 g, no more dissolves, and the temperature stops rising. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"Salt that can't dissolve releases no more energy."},"isCorrect":true},
+        {"id":"b","content":{"text":"The water has used up all of its temperature."},"isCorrect":false},
+        {"id":"c","content":{"text":"The thermometer can't read any higher numbers."},"isCorrect":false},
+        {"id":"d","content":{"text":"Extra salt starts cooling the water instead."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The energy comes from dissolving. Once the water can dissolve no more, extra salt just sits there."},
+      "difficultyTier": "hard",
+      "tags": ["data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 3,
+      "hint": {"text":"Where does the energy come from?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0597cc4551803e8b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should every trial of a hot-pack test start with water at the same temperature?"},
+      "options": [
+        {"id":"a","content":{"text":"so the water will heat up faster each time"},"isCorrect":false},
+        {"id":"b","content":{"text":"so the pack gets as hot as it possibly can"},"isCorrect":false},
+        {"id":"c","content":{"text":"so each trial uses less water than the last"},"isCorrect":false},
+        {"id":"d","content":{"text":"so the design is the only thing that differs"},"isCorrect":true}
+      ],
+      "explanation": {"text":"If the starting temperature changed, you couldn't tell whether the design or the water caused a difference."},
+      "difficultyTier": "hard",
+      "tags": ["fair-tests"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"What makes a comparison fair?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f9ea464674804b70",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When a cold pack cools your ankle, where does the thermal energy from your ankle go?"},
+      "options": [
+        {"id":"a","content":{"text":"It is destroyed by the cold inside the pack."},"isCorrect":false},
+        {"id":"b","content":{"text":"into the chemicals in the pack as they dissolve"},"isCorrect":true},
+        {"id":"c","content":{"text":"It turns into cold that stays in the ankle."},"isCorrect":false},
+        {"id":"d","content":{"text":"It moves from the pack into your ankle."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Energy moves from warmer to cooler: from your ankle into the pack, where the dissolving process takes it in."},
+      "difficultyTier": "hard",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Energy moves from warmer things to cooler things."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_db9ab925c8f8dcd7",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps of designing a cold pack in order."},
+      "items": [
+        {"id":"a","content":{"text":"Define the criteria and constraints."},"correctPosition":0},
+        {"id":"b","content":{"text":"Test a first version and record temperatures."},"correctPosition":1},
+        {"id":"c","content":{"text":"Change one factor, such as the amount of salt."},"correctPosition":2},
+        {"id":"d","content":{"text":"Test again and compare the results."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Design starts with the goals, then cycles through testing, changing one thing and retesting."},
+      "difficultyTier": "medium",
+      "tags": ["fair-tests"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 1,
+      "hint": {"text":"What must you know before you build anything?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dc4debafb3eca6d0",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Cold-pack design A dropped from 22°C to 9°C. Design B dropped from 22°C to 4°C. How many more degrees did B drop than A?"},
+      "answer": {"acceptedValues":["5","five","5 degrees"],"displayAnswer":"5"},
+      "explanation": {"text":"A dropped 13 degrees and B dropped 18 degrees: 18 − 13 = 5."},
+      "difficultyTier": "easy",
+      "tags": ["data"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 1,
+      "hint": {"text":"Find each drop first."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_764142d550933929",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Cold-pack design A stays below 10°C for 10 minutes and reaches 9°C. Design B reaches 4°C but stays below 10°C for 3 minutes. The criterion is \"below 10°C for at least 8 minutes.\" Which design meets it?"},
+      "options": [
+        {"id":"a","content":{"text":"Design B"},"isCorrect":false},
+        {"id":"b","content":{"text":"both designs"},"isCorrect":false},
+        {"id":"c","content":{"text":"neither design"},"isCorrect":false},
+        {"id":"d","content":{"text":"Design A"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Design A stays below 10°C for 10 minutes. B gets colder but not for long enough."},
+      "difficultyTier": "medium",
+      "tags": ["data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Check how long each one stays below 10°C."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cc58eef031aadb4b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Adding more ammonium nitrate makes a cold pack colder but costs more. What is this an example of?"},
+      "options": [
+        {"id":"a","content":{"text":"a fair test with one variable changed"},"isCorrect":false},
+        {"id":"b","content":{"text":"a control kept the same in every trial"},"isCorrect":false},
+        {"id":"c","content":{"text":"a hypothesis that can't be tested at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"a tradeoff between criteria and constraints"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Getting colder (a criterion) costs more (a constraint), so designers must balance the two."},
+      "difficultyTier": "hard",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Is one goal being balanced against a limit?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_00be462bd234a0c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should a hot pack's chemicals be sealed in a strong bag?"},
+      "options": [
+        {"id":"a","content":{"text":"so the pack gets colder during use"},"isCorrect":false},
+        {"id":"b","content":{"text":"so no energy can leave the bag"},"isCorrect":false},
+        {"id":"c","content":{"text":"so the chemicals stay cold inside"},"isCorrect":false},
+        {"id":"d","content":{"text":"so the chemicals don't touch skin or eyes"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Safety is a criterion: the user feels the warmth through the bag without touching the chemicals."},
+      "difficultyTier": "easy",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 1,
+      "hint": {"text":"What would happen if the bag leaked?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_43eb39dd04d4a3ee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student says a cold pack \"makes cold.\" What is a more accurate way to say it?"},
+      "options": [
+        {"id":"a","content":{"text":"It releases cold energy into your skin."},"isCorrect":false},
+        {"id":"b","content":{"text":"It absorbs thermal energy from what it touches."},"isCorrect":true},
+        {"id":"c","content":{"text":"It turns heat into ice inside the bag."},"isCorrect":false},
+        {"id":"d","content":{"text":"It pumps warm air out of the bag."},"isCorrect":false}
+      ],
+      "explanation": {"text":"There is no \"cold energy.\" The pack takes thermal energy in, so the things it touches cool down."},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Which way does the energy move?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_66d1f9b1af8bdda5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fine iron powder heats up faster than iron filings of the same mass. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"More iron surface is exposed to oxygen at once."},"isCorrect":true},
+        {"id":"b","content":{"text":"Powder is a different substance from filings."},"isCorrect":false},
+        {"id":"c","content":{"text":"Filings contain no iron atoms at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"Powder is colder than filings to begin with."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The reaction happens at the surface, and powder has far more surface for its mass."},
+      "difficultyTier": "hard",
+      "tags": ["design-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Where does the iron meet the oxygen?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a3489ef938636f7c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Air-activated hand warmers are sold in airtight wrappers. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"Without oxygen, the reaction can't start early."},"isCorrect":true},
+        {"id":"b","content":{"text":"Air would make the warmer turn cold."},"isCorrect":false},
+        {"id":"c","content":{"text":"The wrapper heats the iron before use."},"isCorrect":false},
+        {"id":"d","content":{"text":"Airtight wrappers make the iron react faster."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The iron needs oxygen to react, so the wrapper keeps the warmer from starting until it is opened."},
+      "difficultyTier": "medium",
+      "tags": ["design-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"What does the iron need to react?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c4c745f448283718",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Hand warmers contain salt along with iron powder, and the salt makes the iron react faster. What could a team change to control how fast its warmer heats up?"},
+      "options": [
+        {"id":"a","content":{"text":"the color of the packet"},"isCorrect":false},
+        {"id":"b","content":{"text":"the printed label"},"isCorrect":false},
+        {"id":"c","content":{"text":"the amount of salt"},"isCorrect":true},
+        {"id":"d","content":{"text":"the thermometer's shape"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Since salt speeds up the reaction, changing its amount changes how fast energy is released."},
+      "difficultyTier": "medium",
+      "tags": ["design-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Which ingredient affects the reaction speed?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b1b598c6728f85a4",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Three trials of the same hot pack rose 18°C, 19°C and 17°C. What is the average rise in degrees?"},
+      "answer": {"acceptedValues":["18","18°C","18 degrees"],"displayAnswer":"18"},
+      "explanation": {"text":"(18 + 19 + 17) ÷ 3 = 54 ÷ 3 = 18."},
+      "difficultyTier": "easy",
+      "tags": ["data"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 1,
+      "hint": {"text":"Add the three rises, then divide by 3."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_092bf49f612bb0ec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Four trials of the same cold pack dropped 12°C, 13°C, 12°C and 4°C. What should the team do about the 4°C trial?"},
+      "options": [
+        {"id":"a","content":{"text":"average it in without checking it"},"isCorrect":false},
+        {"id":"b","content":{"text":"use it as the design's best result"},"isCorrect":false},
+        {"id":"c","content":{"text":"stop testing and call the design a failure"},"isCorrect":false},
+        {"id":"d","content":{"text":"check for a mistake and repeat that trial"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A result far from the others may come from an error, such as a leaking pouch, so it should be checked and repeated."},
+      "difficultyTier": "hard",
+      "tags": ["fair-tests"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 3,
+      "hint": {"text":"Does 4°C fit with the other results?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_485490b48cb98161",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team must design a pack that warms baby bottles to about 37°C, not hotter. Which choice helps control the final temperature?"},
+      "options": [
+        {"id":"a","content":{"text":"using as much chemical as will fit"},"isCorrect":false},
+        {"id":"b","content":{"text":"using whatever water happens to be nearby"},"isCorrect":false},
+        {"id":"c","content":{"text":"measuring the amount of chemical carefully"},"isCorrect":true},
+        {"id":"d","content":{"text":"skipping the temperature tests to save time"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The temperature rise depends on the amount of chemical, so measuring it controls how warm the pack gets."},
+      "difficultyTier": "hard",
+      "tags": ["design-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 3,
+      "hint": {"text":"What sets how much energy is released?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_73682a478b9d7f8a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a hot pack, a reaction releases thermal energy. Where does that energy go?"},
+      "options": [
+        {"id":"a","content":{"text":"It stays trapped in the chemicals forever."},"isCorrect":false},
+        {"id":"b","content":{"text":"It disappears after a few seconds."},"isCorrect":false},
+        {"id":"c","content":{"text":"into the surroundings, such as your hands"},"isCorrect":true},
+        {"id":"d","content":{"text":"It turns into brand-new chemicals."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Released thermal energy flows out of the pack into cooler things around it."},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Energy moves from warmer things to cooler things."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e0cf50c78f5264d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Dissolving 10 g in 100 mL of water: salt A rose 15°C, salt B dropped 6°C, salt C rose 3°C. Which salt is best for a hot pack that must warm up a lot?"},
+      "options": [
+        {"id":"a","content":{"text":"salt B"},"isCorrect":false},
+        {"id":"b","content":{"text":"salt C"},"isCorrect":false},
+        {"id":"c","content":{"text":"salt A"},"isCorrect":true},
+        {"id":"d","content":{"text":"all three equally"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Salt A gives the biggest temperature rise."},
+      "difficultyTier": "easy",
+      "tags": ["data"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Look for the biggest rise."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c132e89df4d17baa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Dissolving 10 g in 100 mL of water: salt P dropped 2°C, salt Q dropped 9°C, salt R rose 12°C. Which salt is best for a cold pack?"},
+      "options": [
+        {"id":"a","content":{"text":"salt Q"},"isCorrect":true},
+        {"id":"b","content":{"text":"salt P"},"isCorrect":false},
+        {"id":"c","content":{"text":"salt R"},"isCorrect":false},
+        {"id":"d","content":{"text":"all three equally"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cold pack needs the biggest drop, and salt Q drops the most."},
+      "difficultyTier": "easy",
+      "tags": ["data"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Look for the biggest drop."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3fcaa0e20ee379f0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hot pack's temperature was 20°C at 0 minutes, 38°C at 1 minute, 40°C at 5 minutes, 34°C at 15 minutes and 25°C at 30 minutes. When was the pack warmest?"},
+      "options": [
+        {"id":"a","content":{"text":"at 0 minutes"},"isCorrect":false},
+        {"id":"b","content":{"text":"at 30 minutes"},"isCorrect":false},
+        {"id":"c","content":{"text":"at about 5 minutes"},"isCorrect":true},
+        {"id":"d","content":{"text":"at 15 minutes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The highest reading, 40°C, came at 5 minutes."},
+      "difficultyTier": "easy",
+      "tags": ["data"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 1,
+      "hint": {"text":"Find the highest temperature."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_02bcc6b2a076b947",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hot pack rose from 20°C to 40°C in its first 5 minutes, then fell to 25°C by 30 minutes. Which explains the fall?"},
+      "options": [
+        {"id":"a","content":{"text":"The reaction slowed while heat kept escaping to the air."},"isCorrect":true},
+        {"id":"b","content":{"text":"The reaction switched to absorbing heat from the air."},"isCorrect":false},
+        {"id":"c","content":{"text":"The thermometer slowly stopped working after a while."},"isCorrect":false},
+        {"id":"d","content":{"text":"The surrounding air was adding cold into the pack."},"isCorrect":false}
+      ],
+      "explanation": {"text":"As the reactants were used up, less energy was released, while the pack kept losing heat to cooler air."},
+      "difficultyTier": "hard",
+      "tags": ["data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 3,
+      "hint": {"text":"What happens as the reacting substance gets used up?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_26e67b00b7ccaf7b",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A cold pack must cool a 200 mL drink. Tests show 10 g of a salt cools 100 mL of water by 7°C. About how many grams would cool 200 mL by the same 7°C?"},
+      "answer": {"acceptedValues":["20","20 g","20 grams"],"displayAnswer":"20"},
+      "explanation": {"text":"Twice the water needs twice the salt for the same drop: 2 × 10 = 20 g."},
+      "difficultyTier": "hard",
+      "tags": ["data"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"How many times as much water is there?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4eff635bcc373276",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are constraints for a classroom hot-pack project? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"It must be finished in one week."},"isCorrect":true},
+        {"id":"b","content":{"text":"It must stay warm for 20 minutes."},"isCorrect":false},
+        {"id":"c","content":{"text":"It must reach at least 40°C."},"isCorrect":false},
+        {"id":"d","content":{"text":"It must cost less than $2."},"isCorrect":true},
+        {"id":"e","content":{"text":"It must use chemicals safe for students."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Cost, safety rules and time are limits on the project. Temperature and time warm are criteria for success."},
+      "difficultyTier": "hard",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Which are limits, and which are goals?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3a71555e29c7c599",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two cold-pack designs use the same salt and water. One has a thin plastic bag; the other a thicker, insulated one. If the insulated pack stays cold twice as long, what can the team conclude?"},
+      "options": [
+        {"id":"a","content":{"text":"The insulated pack must have used a colder salt."},"isCorrect":false},
+        {"id":"b","content":{"text":"Insulation makes the dissolving release more energy."},"isCorrect":false},
+        {"id":"c","content":{"text":"The thin bag made the salt dissolve much slower."},"isCorrect":false},
+        {"id":"d","content":{"text":"The insulation slowed the flow of energy into the pack."},"isCorrect":true}
+      ],
+      "explanation": {"text":"With everything else the same, the insulation must explain the difference by slowing the energy flowing in."},
+      "difficultyTier": "hard",
+      "tags": ["design-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 3,
+      "hint": {"text":"What was the one difference between the designs?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4e817fca9087e824",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a criterion for a hand warmer, not a constraint?"},
+      "options": [
+        {"id":"a","content":{"text":"It costs under $1 to make."},"isCorrect":false},
+        {"id":"b","content":{"text":"It uses just safe chemicals."},"isCorrect":false},
+        {"id":"c","content":{"text":"It stays above 40°C for an hour."},"isCorrect":true},
+        {"id":"d","content":{"text":"It fits in a coat pocket."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A criterion describes what success looks like. Cost, safety limits and size are constraints."},
+      "difficultyTier": "medium",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 2,
+      "hint": {"text":"Which one says how well it must work?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b95ee228f466253a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cold pack's temperature drops from 24°C to 6°C. What kind of process is happening inside?"},
+      "options": [
+        {"id":"a","content":{"text":"exothermic"},"isCorrect":false},
+        {"id":"b","content":{"text":"endothermic"},"isCorrect":true},
+        {"id":"c","content":{"text":"neither kind"},"isCorrect":false},
+        {"id":"d","content":{"text":"both kinds at once"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The pack took in thermal energy from its surroundings, so its temperature fell."},
+      "difficultyTier": "easy",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 1,
+      "hint": {"text":"Did the temperature go up or down?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ee83d080dd4581bc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which tool should students use to measure how well a hot pack works?"},
+      "options": [
+        {"id":"a","content":{"text":"a thermometer"},"isCorrect":true},
+        {"id":"b","content":{"text":"a ruler"},"isCorrect":false},
+        {"id":"c","content":{"text":"a compass"},"isCorrect":false},
+        {"id":"d","content":{"text":"a magnifying glass"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A hot pack's job is to get warm, so its temperature is what needs measuring."},
+      "difficultyTier": "easy",
+      "tags": ["fair-tests"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-6"],
+      "dok": 1,
+      "hint": {"text":"What does the pack change?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "lion-and-mouse",
+  "skillId": "ela-3-reading-literature",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "title": "The Lion and the Mouse",
+  "kind": "literary",
+  "attribution": "A fable by Aesop, from The Aesop for Children (1919)",
+  "source": {"type":"public-domain","author":"Aesop","work":"The Aesop for Children, with pictures by Milo Winter (Rand McNally, 1919)","published":1919,"url":"https://www.gutenberg.org/ebooks/19994","note":"The moral printed at the end is left out, so students work out the lesson themselves."},
+  "paragraphs": [
+    "A Lion lay asleep in the forest, his great head resting on his paws. A timid little Mouse came upon him unexpectedly, and in her fright and haste to get away, ran across the Lion's nose. Roused from his nap, the Lion laid his huge paw angrily on the tiny creature to kill her.",
+    "\"Spare me!\" begged the poor Mouse. \"Please let me go and some day I will surely repay you.\"",
+    "The Lion was much amused to think that a Mouse could ever help him. But he was generous and finally let the Mouse go.",
+    "Some days later, while stalking his prey in the forest, the Lion was caught in the toils of a hunter's net. Unable to free himself, he filled the forest with his angry roaring. The Mouse knew the voice and quickly found the Lion struggling in the net. Running to one of the great ropes that bound him, she gnawed it until it parted, and soon the Lion was free.",
+    "\"You laughed when I said I would repay you,\" said the Mouse. \"Now you see that even a Mouse can help a Lion.\""
+  ],
+  "items": [
+    {
+      "id": "q_e95433fdbdfa1a0e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why did the Lion wake up?"},
+      "options": [
+        {"id":"a","content":{"text":"A little Mouse ran across his nose."},"isCorrect":true},
+        {"id":"b","content":{"text":"A hunter's net fell on top of him."},"isCorrect":false},
+        {"id":"c","content":{"text":"He heard a loud roar in the forest."},"isCorrect":false},
+        {"id":"d","content":{"text":"The Mouse gnawed on his great paw."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 1 says the frightened Mouse ran across the Lion's nose, which roused him from his nap."},
+      "difficultyTier": "easy",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.1"],
+      "dok": 1,
+      "hint": {"text":"Look at the first paragraph."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_75c1e736d5c88bfe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why did the Lion let the Mouse go?"},
+      "options": [
+        {"id":"a","content":{"text":"He was amused, and he was generous."},"isCorrect":true},
+        {"id":"b","content":{"text":"He was afraid the Mouse would bite him."},"isCorrect":false},
+        {"id":"c","content":{"text":"He needed the Mouse to help him escape."},"isCorrect":false},
+        {"id":"d","content":{"text":"He was too sleepy to hold on to her."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 3 says the Lion was amused to think a Mouse could ever help him, but he was generous and let her go."},
+      "difficultyTier": "easy",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.3"],
+      "dok": 1,
+      "hint": {"text":"Reread paragraph 3."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3a057d94a0bfe269",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In paragraph 4, the Lion is caught \"in the toils of a hunter's net.\" What does \"toils\" mean here?"},
+      "options": [
+        {"id":"a","content":{"text":"a kind of hard work"},"isCorrect":false},
+        {"id":"b","content":{"text":"the hunter's tools"},"isCorrect":false},
+        {"id":"c","content":{"text":"a path in the forest"},"isCorrect":false},
+        {"id":"d","content":{"text":"the ropes of a trap"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Lion can't free himself, and the Mouse gnaws one of the great ropes that bound him. Here \"toils\" means the ropes of a trap."},
+      "difficultyTier": "medium",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.4"],
+      "dok": 2,
+      "hint": {"text":"What does the Mouse gnaw to set him free?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2bf7a764e6aafa15",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What lesson does the fable teach?"},
+      "options": [
+        {"id":"a","content":{"text":"Big animals should stay out of forests."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is best not to wake a sleeping lion."},"isCorrect":false},
+        {"id":"c","content":{"text":"Even someone small can help someone big."},"isCorrect":true},
+        {"id":"d","content":{"text":"Hunters should not set nets in the forest."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Lion laughs at the idea that a Mouse could help him, but in paragraph 4 she sets him free. A kindness to someone small can be repaid."},
+      "difficultyTier": "medium",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.2"],
+      "dok": 2,
+      "hint": {"text":"Think about what the Lion found funny, and what happened later."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_469ac089de245286",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do the Mouse's words in paragraph 5 connect to the beginning of the story?"},
+      "options": [
+        {"id":"a","content":{"text":"She keeps the promise she made in paragraph 2."},"isCorrect":true},
+        {"id":"b","content":{"text":"She takes back the promise she made in paragraph 2."},"isCorrect":false},
+        {"id":"c","content":{"text":"She asks the Lion to let her go a second time."},"isCorrect":false},
+        {"id":"d","content":{"text":"She warns the Lion about the hunter's next net."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In paragraph 2 the Mouse promised to repay the Lion. In paragraph 5 she reminds him that he laughed, and shows she has kept her word."},
+      "difficultyTier": "hard",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.5"],
+      "dok": 3,
+      "hint": {"text":"What did the Mouse say she would do in paragraph 2?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

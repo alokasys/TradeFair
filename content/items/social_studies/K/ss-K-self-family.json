@@ -1,0 +1,687 @@
+{
+  "skillId": "ss-K-self-family",
+  "subject": "social_studies",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_07c63853f8652b5c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A family is a group of people who:"},
+      "options": [
+        {"id":"a","content":{"text":"Work together at a job"},"isCorrect":false},
+        {"id":"b","content":{"text":"Live and care for each other"},"isCorrect":true},
+        {"id":"c","content":{"text":"Play sports together"},"isCorrect":false},
+        {"id":"d","content":{"text":"Go to the same school"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A family is a group of people who live together and care for one another."},
+      "difficultyTier": "easy",
+      "tags": ["family","community"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7c24f3d420dca820",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which person is part of your IMMEDIATE family?"},
+      "options": [
+        {"id":"a","content":{"text":"Your teacher"},"isCorrect":false},
+        {"id":"b","content":{"text":"Your neighbor"},"isCorrect":false},
+        {"id":"c","content":{"text":"Your parent"},"isCorrect":true},
+        {"id":"d","content":{"text":"Your classmate"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Your immediate family includes people you live with, such as parents, brothers, and sisters."},
+      "difficultyTier": "easy",
+      "tags": ["family"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_018e21600b1b671d",
+      "questionType": "true_false",
+      "prompt": {"text":"All families look exactly the same."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Families are diverse! They can be big or small, with one or two parents, with grandparents, and more."},
+      "difficultyTier": "easy",
+      "tags": ["family","diversity"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6fd67079449cd4a0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a female parent who helps take care of her children?"},
+      "options": [
+        {"id":"a","content":{"text":"mother"},"isCorrect":true},
+        {"id":"b","content":{"text":"father"},"isCorrect":false},
+        {"id":"c","content":{"text":"grandmother"},"isCorrect":false},
+        {"id":"d","content":{"text":"grandfather"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mother is a female parent who helps take care of her children."},
+      "difficultyTier": "easy",
+      "tags": ["family","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4cd9b877aa1abc43",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a mother?"},
+      "options": [
+        {"id":"a","content":{"text":"a female parent who helps take care of her children"},"isCorrect":true},
+        {"id":"b","content":{"text":"a male parent who helps take care of his children"},"isCorrect":false},
+        {"id":"c","content":{"text":"a mother's or father's mother"},"isCorrect":false},
+        {"id":"d","content":{"text":"a mother's or father's father"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mother is a female parent who helps take care of her children."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_05ad1229b3f7873b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a male parent who helps take care of his children?"},
+      "options": [
+        {"id":"a","content":{"text":"grandfather"},"isCorrect":false},
+        {"id":"b","content":{"text":"grandmother"},"isCorrect":false},
+        {"id":"c","content":{"text":"father"},"isCorrect":true},
+        {"id":"d","content":{"text":"sister"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A father is a male parent who helps take care of his children."},
+      "difficultyTier": "easy",
+      "tags": ["family","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8d2e484dd08bec64",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a father?"},
+      "options": [
+        {"id":"a","content":{"text":"a girl who has the same parents as you"},"isCorrect":false},
+        {"id":"b","content":{"text":"a mother's or father's mother"},"isCorrect":false},
+        {"id":"c","content":{"text":"a mother's or father's father"},"isCorrect":false},
+        {"id":"d","content":{"text":"a dad, a male parent"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A father is a male parent who helps take care of his children."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_84a76986cd7fad07",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a mother's or father's mother?"},
+      "options": [
+        {"id":"a","content":{"text":"brother"},"isCorrect":false},
+        {"id":"b","content":{"text":"grandfather"},"isCorrect":false},
+        {"id":"c","content":{"text":"sister"},"isCorrect":false},
+        {"id":"d","content":{"text":"grandmother"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A grandmother is a mother's or father's mother."},
+      "difficultyTier": "easy",
+      "tags": ["family","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_de8fdf1558d64cc1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a grandmother?"},
+      "options": [
+        {"id":"a","content":{"text":"a mother's or father's father"},"isCorrect":false},
+        {"id":"b","content":{"text":"a mother's or father's mother"},"isCorrect":true},
+        {"id":"c","content":{"text":"a girl who has the same parents as you"},"isCorrect":false},
+        {"id":"d","content":{"text":"a boy who has the same parents as you"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A grandmother is a mother's or father's mother."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bf549fbb717699e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a mother's or father's father?"},
+      "options": [
+        {"id":"a","content":{"text":"brother"},"isCorrect":false},
+        {"id":"b","content":{"text":"sister"},"isCorrect":false},
+        {"id":"c","content":{"text":"grandfather"},"isCorrect":true},
+        {"id":"d","content":{"text":"aunt"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A grandfather is a mother's or father's father."},
+      "difficultyTier": "easy",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ec20c2964e41b0fb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a grandfather?"},
+      "options": [
+        {"id":"a","content":{"text":"a boy who has the same parents as you"},"isCorrect":false},
+        {"id":"b","content":{"text":"a girl who has the same parents as you"},"isCorrect":false},
+        {"id":"c","content":{"text":"a mother's or father's father"},"isCorrect":true},
+        {"id":"d","content":{"text":"a parent's sister"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A grandfather is a mother's or father's father."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b903f1f8be9f2886",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a girl who has the same parents as you?"},
+      "options": [
+        {"id":"a","content":{"text":"brother"},"isCorrect":false},
+        {"id":"b","content":{"text":"sister"},"isCorrect":true},
+        {"id":"c","content":{"text":"aunt"},"isCorrect":false},
+        {"id":"d","content":{"text":"uncle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sister is a girl who has the same parents as you."},
+      "difficultyTier": "easy",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bb48eff002b68156",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a sister?"},
+      "options": [
+        {"id":"a","content":{"text":"a boy who has the same parents as you"},"isCorrect":false},
+        {"id":"b","content":{"text":"a girl who has the same parents as you"},"isCorrect":true},
+        {"id":"c","content":{"text":"a parent's sister"},"isCorrect":false},
+        {"id":"d","content":{"text":"a parent's brother"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sister is a girl who has the same parents as you."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6440863a8dd5b0fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a boy who has the same parents as you?"},
+      "options": [
+        {"id":"a","content":{"text":"brother"},"isCorrect":true},
+        {"id":"b","content":{"text":"aunt"},"isCorrect":false},
+        {"id":"c","content":{"text":"uncle"},"isCorrect":false},
+        {"id":"d","content":{"text":"cousin"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A brother is a boy who has the same parents as you."},
+      "difficultyTier": "easy",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d4b650b9426240c5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a brother?"},
+      "options": [
+        {"id":"a","content":{"text":"a boy who has the same parents as you"},"isCorrect":true},
+        {"id":"b","content":{"text":"a parent's sister"},"isCorrect":false},
+        {"id":"c","content":{"text":"a parent's brother"},"isCorrect":false},
+        {"id":"d","content":{"text":"the child of your aunt or uncle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A brother is a boy who has the same parents as you."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_16fb2821ef4a45c7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a parent's sister?"},
+      "options": [
+        {"id":"a","content":{"text":"great-grandmother"},"isCorrect":false},
+        {"id":"b","content":{"text":"uncle"},"isCorrect":false},
+        {"id":"c","content":{"text":"cousin"},"isCorrect":false},
+        {"id":"d","content":{"text":"aunt"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A aunt is a parent's sister."},
+      "difficultyTier": "easy",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cb207a6de7f2b183",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a aunt?"},
+      "options": [
+        {"id":"a","content":{"text":"a grandmother's mother"},"isCorrect":false},
+        {"id":"b","content":{"text":"a parent's brother"},"isCorrect":false},
+        {"id":"c","content":{"text":"the child of your aunt or uncle"},"isCorrect":false},
+        {"id":"d","content":{"text":"a parent's sister"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A aunt is a parent's sister."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_40a75536f89c844c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a parent's brother?"},
+      "options": [
+        {"id":"a","content":{"text":"great-grandmother"},"isCorrect":false},
+        {"id":"b","content":{"text":"cousin"},"isCorrect":false},
+        {"id":"c","content":{"text":"uncle"},"isCorrect":true},
+        {"id":"d","content":{"text":"great-grandfather"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A uncle is a parent's brother."},
+      "difficultyTier": "easy",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_54431d34228c6e02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a uncle?"},
+      "options": [
+        {"id":"a","content":{"text":"a parent's brother"},"isCorrect":true},
+        {"id":"b","content":{"text":"the child of your aunt or uncle"},"isCorrect":false},
+        {"id":"c","content":{"text":"a grandmother's mother"},"isCorrect":false},
+        {"id":"d","content":{"text":"a grandfather's father"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A uncle is a parent's brother."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f92e9988c1a9562b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is the child of your aunt or uncle?"},
+      "options": [
+        {"id":"a","content":{"text":"niece"},"isCorrect":false},
+        {"id":"b","content":{"text":"great-grandmother"},"isCorrect":false},
+        {"id":"c","content":{"text":"great-grandfather"},"isCorrect":false},
+        {"id":"d","content":{"text":"cousin"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A cousin is the child of your aunt or uncle."},
+      "difficultyTier": "easy",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1651f90e9469f1f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a cousin?"},
+      "options": [
+        {"id":"a","content":{"text":"a grandfather's father"},"isCorrect":false},
+        {"id":"b","content":{"text":"a grandmother's mother"},"isCorrect":false},
+        {"id":"c","content":{"text":"the child of your aunt or uncle"},"isCorrect":true},
+        {"id":"d","content":{"text":"a girl who is your brother's or sister's daughter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cousin is the child of your aunt or uncle."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aa8a994aad299016",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a grandmother's mother?"},
+      "options": [
+        {"id":"a","content":{"text":"niece"},"isCorrect":false},
+        {"id":"b","content":{"text":"great-grandfather"},"isCorrect":false},
+        {"id":"c","content":{"text":"great-grandmother"},"isCorrect":true},
+        {"id":"d","content":{"text":"nephew"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A great-grandmother is a grandmother's mother."},
+      "difficultyTier": "easy",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7a9a029d875e7601",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a great-grandmother?"},
+      "options": [
+        {"id":"a","content":{"text":"a grandmother's mother"},"isCorrect":true},
+        {"id":"b","content":{"text":"a grandfather's father"},"isCorrect":false},
+        {"id":"c","content":{"text":"a girl who is your brother's or sister's daughter"},"isCorrect":false},
+        {"id":"d","content":{"text":"a boy who is your brother's or sister's son"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A great-grandmother is a grandmother's mother."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_992a82527a090650",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a grandfather's father?"},
+      "options": [
+        {"id":"a","content":{"text":"great-grandfather"},"isCorrect":true},
+        {"id":"b","content":{"text":"great-uncle"},"isCorrect":false},
+        {"id":"c","content":{"text":"grandfather"},"isCorrect":false},
+        {"id":"d","content":{"text":"great-grandson"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A great-grandfather is a grandfather's father."},
+      "difficultyTier": "easy",
+      "tags": ["family","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e9c9519594c1c9db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a great-grandfather?"},
+      "options": [
+        {"id":"a","content":{"text":"a girl who is your brother's or sister's daughter"},"isCorrect":false},
+        {"id":"b","content":{"text":"a grandfather's father"},"isCorrect":true},
+        {"id":"c","content":{"text":"a boy who is your brother's or sister's son"},"isCorrect":false},
+        {"id":"d","content":{"text":"a sibling born at the same time as you, from the same birth"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A great-grandfather is a grandfather's father."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_886a3b4f6c2706b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a girl who is your brother's or sister's daughter?"},
+      "options": [
+        {"id":"a","content":{"text":"nephew"},"isCorrect":false},
+        {"id":"b","content":{"text":"niece"},"isCorrect":true},
+        {"id":"c","content":{"text":"twin"},"isCorrect":false},
+        {"id":"d","content":{"text":"stepmother"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A niece is a girl who is your brother's or sister's daughter."},
+      "difficultyTier": "easy",
+      "tags": ["family","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_12b59e050a444ec9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a niece?"},
+      "options": [
+        {"id":"a","content":{"text":"a parent's wife who is not your birth mother"},"isCorrect":false},
+        {"id":"b","content":{"text":"a boy who is your brother's or sister's son"},"isCorrect":false},
+        {"id":"c","content":{"text":"a sibling born at the same time as you, from the same birth"},"isCorrect":false},
+        {"id":"d","content":{"text":"a girl who is your brother's or sister's daughter"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A niece is a girl who is your brother's or sister's daughter."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b916047f0de08ca5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a boy who is your brother's or sister's son?"},
+      "options": [
+        {"id":"a","content":{"text":"stepfather"},"isCorrect":false},
+        {"id":"b","content":{"text":"twin"},"isCorrect":false},
+        {"id":"c","content":{"text":"stepmother"},"isCorrect":false},
+        {"id":"d","content":{"text":"nephew"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A nephew is a boy who is your brother's or sister's son."},
+      "difficultyTier": "easy",
+      "tags": ["family","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_945d9f3d86fa2716",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a nephew?"},
+      "options": [
+        {"id":"a","content":{"text":"a sibling born at the same time as you, from the same birth"},"isCorrect":false},
+        {"id":"b","content":{"text":"a boy who is your brother's or sister's son"},"isCorrect":true},
+        {"id":"c","content":{"text":"a parent's wife who is not your birth mother"},"isCorrect":false},
+        {"id":"d","content":{"text":"a parent's husband who is not your birth father"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A nephew is a boy who is your brother's or sister's son."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5ffce442bdfafdc9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a sibling born at the same time as you, from the same birth?"},
+      "options": [
+        {"id":"a","content":{"text":"stepfather"},"isCorrect":false},
+        {"id":"b","content":{"text":"stepmother"},"isCorrect":false},
+        {"id":"c","content":{"text":"twin"},"isCorrect":true},
+        {"id":"d","content":{"text":"godmother"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A twin is a sibling born at the same time as you, from the same birth."},
+      "difficultyTier": "easy",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_77c3b992236aae58",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a twin?"},
+      "options": [
+        {"id":"a","content":{"text":"a parent's wife who is not your birth mother"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sibling born at the same time as you, from the same birth"},"isCorrect":true},
+        {"id":"c","content":{"text":"a parent's husband who is not your birth father"},"isCorrect":false},
+        {"id":"d","content":{"text":"a close family friend chosen to help guide and support a child"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A twin is a sibling born at the same time as you, from the same birth."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a7e94f39fae6e8af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a parent's wife who is not your birth mother?"},
+      "options": [
+        {"id":"a","content":{"text":"stepmother"},"isCorrect":true},
+        {"id":"b","content":{"text":"stepfather"},"isCorrect":false},
+        {"id":"c","content":{"text":"godmother"},"isCorrect":false},
+        {"id":"d","content":{"text":"guardian"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A stepmother is a parent's wife who is not your birth mother."},
+      "difficultyTier": "easy",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ced2c008a658fdd5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a stepmother?"},
+      "options": [
+        {"id":"a","content":{"text":"a close family friend chosen to help guide and support a child"},"isCorrect":false},
+        {"id":"b","content":{"text":"a parent's husband who is not your birth father"},"isCorrect":false},
+        {"id":"c","content":{"text":"a parent's wife who is not your birth mother"},"isCorrect":true},
+        {"id":"d","content":{"text":"an adult responsible for taking care of a child, who may or may not be a birth parent"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A stepmother is a parent's wife who is not your birth mother."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2694d0ccd45d73c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a parent's husband who is not your birth father?"},
+      "options": [
+        {"id":"a","content":{"text":"stepfather"},"isCorrect":true},
+        {"id":"b","content":{"text":"godmother"},"isCorrect":false},
+        {"id":"c","content":{"text":"guardian"},"isCorrect":false},
+        {"id":"d","content":{"text":"mother"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A stepfather is a parent's husband who is not your birth father."},
+      "difficultyTier": "easy",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5e04339eeb98f124",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a stepfather?"},
+      "options": [
+        {"id":"a","content":{"text":"a female parent who helps take care of her children"},"isCorrect":false},
+        {"id":"b","content":{"text":"a close family friend chosen to help guide and support a child"},"isCorrect":false},
+        {"id":"c","content":{"text":"an adult responsible for taking care of a child, who may or may not be a birth parent"},"isCorrect":false},
+        {"id":"d","content":{"text":"a parent's husband who is not your birth father"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A stepfather is a parent's husband who is not your birth father."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c2288313c3675664",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is a close family friend chosen to help guide and support a child?"},
+      "options": [
+        {"id":"a","content":{"text":"godmother"},"isCorrect":true},
+        {"id":"b","content":{"text":"guardian"},"isCorrect":false},
+        {"id":"c","content":{"text":"mother"},"isCorrect":false},
+        {"id":"d","content":{"text":"father"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A godmother is a close family friend chosen to help guide and support a child."},
+      "difficultyTier": "easy",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3e443fb633fd1e44",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a godmother?"},
+      "options": [
+        {"id":"a","content":{"text":"an adult responsible for taking care of a child, who may or may not be a birth parent"},"isCorrect":false},
+        {"id":"b","content":{"text":"a close family friend chosen to help guide and support a child"},"isCorrect":true},
+        {"id":"c","content":{"text":"a female parent who helps take care of her children"},"isCorrect":false},
+        {"id":"d","content":{"text":"a male parent who helps take care of his children"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A godmother is a close family friend chosen to help guide and support a child."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_814f13aa741d048a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who is an adult responsible for taking care of a child, who may or may not be a birth parent?"},
+      "options": [
+        {"id":"a","content":{"text":"guardian"},"isCorrect":true},
+        {"id":"b","content":{"text":"mother"},"isCorrect":false},
+        {"id":"c","content":{"text":"father"},"isCorrect":false},
+        {"id":"d","content":{"text":"grandmother"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A guardian is an adult responsible for taking care of a child, who may or may not be a birth parent."},
+      "difficultyTier": "easy",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dbfc626b2bf6a5b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a guardian?"},
+      "options": [
+        {"id":"a","content":{"text":"an adult who takes care of a child"},"isCorrect":true},
+        {"id":"b","content":{"text":"a female parent who helps take care of her children"},"isCorrect":false},
+        {"id":"c","content":{"text":"a male parent who helps take care of his children"},"isCorrect":false},
+        {"id":"d","content":{"text":"a mother's or father's mother"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A guardian is an adult responsible for taking care of a child, who may or may not be a birth parent."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1c0a8e27dba19778",
+      "questionType": "true_false",
+      "prompt": {"text":"A family with one parent is still a real family."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — families come in many shapes and sizes, and a one-parent family is just as real as any other."},
+      "difficultyTier": "easy",
+      "tags": ["family","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fa72e3bf7058013e",
+      "questionType": "true_false",
+      "prompt": {"text":"A family can include grandparents who help raise the children."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — many families include grandparents as caregivers."},
+      "difficultyTier": "easy",
+      "tags": ["family","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_63da9dfa174754ec",
+      "questionType": "true_false",
+      "prompt": {"text":"Only people who look alike can be part of the same family."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — families can include people who look very different from each other, including adopted family members."},
+      "difficultyTier": "medium",
+      "tags": ["family","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_381397121d0f1ef2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a way family members can show they care about each other?"},
+      "options": [
+        {"id":"a","content":{"text":"Ignoring each other"},"isCorrect":false},
+        {"id":"b","content":{"text":"Helping out and spending time together"},"isCorrect":true},
+        {"id":"c","content":{"text":"Not talking to each other"},"isCorrect":false},
+        {"id":"d","content":{"text":"Keeping secrets that hurt others"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Families show they care by helping each other and spending time together."},
+      "difficultyTier": "easy",
+      "tags": ["family","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

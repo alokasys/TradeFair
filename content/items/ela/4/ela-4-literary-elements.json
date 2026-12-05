@@ -1,0 +1,423 @@
+{
+  "skillId": "ela-4-literary-elements",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_333637f24c9138c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The problem a character must solve in a story is called the:"},
+      "options": [
+        {"id":"a","content":{"text":"theme"},"isCorrect":false},
+        {"id":"b","content":{"text":"setting"},"isCorrect":false},
+        {"id":"c","content":{"text":"plot"},"isCorrect":false},
+        {"id":"d","content":{"text":"conflict"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Conflict is the main problem or struggle in a story that the character must overcome."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","conflict"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d71575bcb51094b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the SETTING of a story include?"},
+      "options": [
+        {"id":"a","content":{"text":"Who the characters in the story are"},"isCorrect":false},
+        {"id":"b","content":{"text":"The problem in the story"},"isCorrect":false},
+        {"id":"c","content":{"text":"When and where the story takes place"},"isCorrect":true},
+        {"id":"d","content":{"text":"The lesson of the story"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Setting = the time and place in which a story takes place."},
+      "difficultyTier": "easy",
+      "tags": ["literary-elements","setting"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d6ca6d8a937781d7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Maya was nervous about her first swim meet. Her legs felt shaky as she stood on the diving block at the pool. When the whistle blew, she dove in and swam her hardest. She didn’t win first place, but she was proud of her personal best time.\" Who is the main character in this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Priya"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rusty the fox"},"isCorrect":false},
+        {"id":"c","content":{"text":"Leo and Ben"},"isCorrect":false},
+        {"id":"d","content":{"text":"Maya"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The character is: Maya."},
+      "difficultyTier": "easy",
+      "tags": ["literary-elements","character","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fd968c934f786ed7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Maya was nervous about her first swim meet. Her legs felt shaky as she stood on the diving block at the pool. When the whistle blew, she dove in and swam her hardest. She didn’t win first place, but she was proud of her personal best time.\" Where does this story take place (the setting)?"},
+      "options": [
+        {"id":"a","content":{"text":"A campsite at night"},"isCorrect":false},
+        {"id":"b","content":{"text":"A forest during and after a storm"},"isCorrect":false},
+        {"id":"c","content":{"text":"A classroom working on a group project"},"isCorrect":false},
+        {"id":"d","content":{"text":"A swimming pool at a swim meet"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The setting is: a swimming pool at a swim meet."},
+      "difficultyTier": "easy",
+      "tags": ["literary-elements","setting","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8e5f48628d4088f0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Maya was nervous about her first swim meet. Her legs felt shaky as she stood on the diving block at the pool. When the whistle blew, she dove in and swam her hardest. She didn’t win first place, but she was proud of her personal best time.\" What is the main problem (conflict) in this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Leo and Ben disagree about what topic to pick for their project"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rusty is lost and separated from his family"},"isCorrect":false},
+        {"id":"c","content":{"text":"Maya feels nervous and must overcome her fear to compete"},"isCorrect":true},
+        {"id":"d","content":{"text":"Priya forgot her flashlight and worries about seeing in the dark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The conflict is: Maya feels nervous and must overcome her fear to compete."},
+      "difficultyTier": "easy",
+      "tags": ["literary-elements","conflict","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c6e06b488df03262",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Maya was nervous about her first swim meet. Her legs felt shaky as she stood on the diving block at the pool. When the whistle blew, she dove in and swam her hardest. She didn’t win first place, but she was proud of her personal best time.\" How is the problem resolved at the end of the story?"},
+      "options": [
+        {"id":"a","content":{"text":"Rusty follows familiar scents and finds his way back to his family"},"isCorrect":false},
+        {"id":"b","content":{"text":"Maya swims her best time and feels proud, even without winning"},"isCorrect":true},
+        {"id":"c","content":{"text":"They listen to each other and combine their ideas into one project"},"isCorrect":false},
+        {"id":"d","content":{"text":"Her dad teaches her to use the campfire and stars for light"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The resolution is: Maya swims her best time and feels proud, even without winning."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","resolution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0ef63bf5ebc4c867",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Deep in the forest, a young fox named Rusty got separated from his family during a storm. He wandered for hours, cold and scared, until he found a hollow log to shelter in. The next morning, he followed familiar scents back to his den, where his family was waiting.\" Who is the main character in this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Maya"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rusty the fox"},"isCorrect":true},
+        {"id":"c","content":{"text":"Leo and Ben"},"isCorrect":false},
+        {"id":"d","content":{"text":"Priya"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The character is: Rusty the fox."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","character","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_be69e60c4321f58a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Deep in the forest, a young fox named Rusty got separated from his family during a storm. He wandered for hours, cold and scared, until he found a hollow log to shelter in. The next morning, he followed familiar scents back to his den, where his family was waiting.\" Where does this story take place (the setting)?"},
+      "options": [
+        {"id":"a","content":{"text":"A classroom working on a group project"},"isCorrect":false},
+        {"id":"b","content":{"text":"A swimming pool at a swim meet"},"isCorrect":false},
+        {"id":"c","content":{"text":"A forest during and after a storm"},"isCorrect":true},
+        {"id":"d","content":{"text":"A campsite at night"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The setting is: a forest during and after a storm."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","setting","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b3e3533f3fa97f8e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Deep in the forest, a young fox named Rusty got separated from his family during a storm. He wandered for hours, cold and scared, until he found a hollow log to shelter in. The next morning, he followed familiar scents back to his den, where his family was waiting.\" What is the main problem (conflict) in this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Maya feels nervous and must overcome her fear to compete"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rusty is lost and separated from his family"},"isCorrect":true},
+        {"id":"c","content":{"text":"Leo and Ben disagree about what topic to pick for their project"},"isCorrect":false},
+        {"id":"d","content":{"text":"Priya forgot her flashlight and worries about seeing in the dark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The conflict is: Rusty is lost and separated from his family."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","conflict","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_06510c01b97d3e44",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Deep in the forest, a young fox named Rusty got separated from his family during a storm. He wandered for hours, cold and scared, until he found a hollow log to shelter in. The next morning, he followed familiar scents back to his den, where his family was waiting.\" How is the problem resolved at the end of the story?"},
+      "options": [
+        {"id":"a","content":{"text":"They listen to each other and combine their ideas into one project"},"isCorrect":false},
+        {"id":"b","content":{"text":"Maya swims her best time and feels proud, even without winning"},"isCorrect":false},
+        {"id":"c","content":{"text":"Rusty follows familiar scents and finds his way back to his family"},"isCorrect":true},
+        {"id":"d","content":{"text":"Her dad teaches her to use the campfire and stars for light"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The resolution is: Rusty follows familiar scents and finds his way back to his family."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","resolution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7cefd596e848b7eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The class was assigned a group science project, but Leo and his partner Ben kept disagreeing about what topic to choose. After arguing for days, they finally sat down, listened to each other’s ideas, and combined them into a project about volcanoes and earthquakes.\" Who is the main character in this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Rusty the fox"},"isCorrect":false},
+        {"id":"b","content":{"text":"Maya"},"isCorrect":false},
+        {"id":"c","content":{"text":"Leo and Ben"},"isCorrect":true},
+        {"id":"d","content":{"text":"Priya"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The character is: Leo and Ben."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","character","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f3141dc4f3382af9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The class was assigned a group science project, but Leo and his partner Ben kept disagreeing about what topic to choose. After arguing for days, they finally sat down, listened to each other’s ideas, and combined them into a project about volcanoes and earthquakes.\" Where does this story take place (the setting)?"},
+      "options": [
+        {"id":"a","content":{"text":"A forest during and after a storm"},"isCorrect":false},
+        {"id":"b","content":{"text":"A swimming pool at a swim meet"},"isCorrect":false},
+        {"id":"c","content":{"text":"A classroom working on a group project"},"isCorrect":true},
+        {"id":"d","content":{"text":"A campsite at night"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The setting is: a classroom working on a group project."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","setting","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_97aadf0bb2a805ce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The class was assigned a group science project, but Leo and his partner Ben kept disagreeing about what topic to choose. After arguing for days, they finally sat down, listened to each other’s ideas, and combined them into a project about volcanoes and earthquakes.\" What is the main problem (conflict) in this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Rusty is lost and separated from his family"},"isCorrect":false},
+        {"id":"b","content":{"text":"Maya feels nervous and must overcome her fear to compete"},"isCorrect":false},
+        {"id":"c","content":{"text":"Leo and Ben disagree about what topic to pick for their project"},"isCorrect":true},
+        {"id":"d","content":{"text":"Priya forgot her flashlight and worries about seeing in the dark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The conflict is: Leo and Ben disagree about what topic to pick for their project."},
+      "difficultyTier": "easy",
+      "tags": ["literary-elements","conflict","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a9f3377b11373004",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The class was assigned a group science project, but Leo and his partner Ben kept disagreeing about what topic to choose. After arguing for days, they finally sat down, listened to each other’s ideas, and combined them into a project about volcanoes and earthquakes.\" How is the problem resolved at the end of the story?"},
+      "options": [
+        {"id":"a","content":{"text":"Her dad teaches her to use the campfire and stars for light"},"isCorrect":false},
+        {"id":"b","content":{"text":"Maya swims her best time and feels proud, even without winning"},"isCorrect":false},
+        {"id":"c","content":{"text":"Rusty follows familiar scents and finds his way back to his family"},"isCorrect":false},
+        {"id":"d","content":{"text":"They listen to each other and combine their ideas into one project"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The resolution is: They listen to each other and combine their ideas into one project."},
+      "difficultyTier": "easy",
+      "tags": ["literary-elements","resolution","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6f7ffbeb536af6cd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"On a camping trip, Priya realized she had forgotten her flashlight just as the sun began to set. Without light, she worried she wouldn’t be able to find her way around the campsite. Her dad showed her how to use the campfire and stars to see and find her way.\" Who is the main character in this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Priya"},"isCorrect":true},
+        {"id":"b","content":{"text":"Maya"},"isCorrect":false},
+        {"id":"c","content":{"text":"Rusty the fox"},"isCorrect":false},
+        {"id":"d","content":{"text":"Leo and Ben"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The character is: Priya."},
+      "difficultyTier": "easy",
+      "tags": ["literary-elements","character","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7467f9746171af6d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"On a camping trip, Priya realized she had forgotten her flashlight just as the sun began to set. Without light, she worried she wouldn’t be able to find her way around the campsite. Her dad showed her how to use the campfire and stars to see and find her way.\" Where does this story take place (the setting)?"},
+      "options": [
+        {"id":"a","content":{"text":"A campsite at night"},"isCorrect":true},
+        {"id":"b","content":{"text":"A swimming pool at a swim meet"},"isCorrect":false},
+        {"id":"c","content":{"text":"A forest during and after a storm"},"isCorrect":false},
+        {"id":"d","content":{"text":"A classroom working on a group project"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The setting is: a campsite at night."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","setting","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9d997dc2ed0571a6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"On a camping trip, Priya realized she had forgotten her flashlight just as the sun began to set. Without light, she worried she wouldn’t be able to find her way around the campsite. Her dad showed her how to use the campfire and stars to see and find her way.\" What is the main problem (conflict) in this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Priya forgot her flashlight and worries about seeing in the dark"},"isCorrect":true},
+        {"id":"b","content":{"text":"Maya feels nervous and must overcome her fear to compete"},"isCorrect":false},
+        {"id":"c","content":{"text":"Rusty is lost and separated from his family"},"isCorrect":false},
+        {"id":"d","content":{"text":"Leo and Ben disagree about what topic to pick for their project"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The conflict is: Priya forgot her flashlight and worries about seeing in the dark."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","conflict","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7df1aadc775e744f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"On a camping trip, Priya realized she had forgotten her flashlight just as the sun began to set. Without light, she worried she wouldn’t be able to find her way around the campsite. Her dad showed her how to use the campfire and stars to see and find her way.\" How is the problem resolved at the end of the story?"},
+      "options": [
+        {"id":"a","content":{"text":"Her dad teaches her to use the campfire and stars for light"},"isCorrect":true},
+        {"id":"b","content":{"text":"Maya swims her best time and feels proud, even without winning"},"isCorrect":false},
+        {"id":"c","content":{"text":"Rusty follows familiar scents and finds his way back to his family"},"isCorrect":false},
+        {"id":"d","content":{"text":"They listen to each other and combine their ideas into one project"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The resolution is: Her dad teaches her to use the campfire and stars for light."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","resolution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a9d4887dcf12244c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Marcus wanted to join the school band, but he had never played an instrument before and worried he would embarrass himself at tryouts. He practiced the trumpet every day after school for a month. At tryouts, his hard work showed, and he earned a spot in the band.\" Who is the main character in this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Marcus"},"isCorrect":true},
+        {"id":"b","content":{"text":"Maya"},"isCorrect":false},
+        {"id":"c","content":{"text":"Rusty the fox"},"isCorrect":false},
+        {"id":"d","content":{"text":"Leo and Ben"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The character is: Marcus."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","character","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_962d545ecab47217",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Marcus wanted to join the school band, but he had never played an instrument before and worried he would embarrass himself at tryouts. He practiced the trumpet every day after school for a month. At tryouts, his hard work showed, and he earned a spot in the band.\" Where does this story take place (the setting)?"},
+      "options": [
+        {"id":"a","content":{"text":"A swimming pool at a swim meet"},"isCorrect":false},
+        {"id":"b","content":{"text":"A school preparing for band tryouts"},"isCorrect":true},
+        {"id":"c","content":{"text":"A forest during and after a storm"},"isCorrect":false},
+        {"id":"d","content":{"text":"A classroom working on a group project"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The setting is: a school preparing for band tryouts."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","setting","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a20ed61ae25ba6ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Marcus wanted to join the school band, but he had never played an instrument before and worried he would embarrass himself at tryouts. He practiced the trumpet every day after school for a month. At tryouts, his hard work showed, and he earned a spot in the band.\" What is the main problem (conflict) in this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Leo and Ben disagree about what topic to pick for their project"},"isCorrect":false},
+        {"id":"b","content":{"text":"Maya feels nervous and must overcome her fear to compete"},"isCorrect":false},
+        {"id":"c","content":{"text":"Rusty is lost and separated from his family"},"isCorrect":false},
+        {"id":"d","content":{"text":"Marcus has never played an instrument and worries about embarrassing himself"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The conflict is: Marcus has never played an instrument and worries about embarrassing himself."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","conflict","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a1fa9e24491f5b52",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Marcus wanted to join the school band, but he had never played an instrument before and worried he would embarrass himself at tryouts. He practiced the trumpet every day after school for a month. At tryouts, his hard work showed, and he earned a spot in the band.\" How is the problem resolved at the end of the story?"},
+      "options": [
+        {"id":"a","content":{"text":"They listen to each other and combine their ideas into one project"},"isCorrect":false},
+        {"id":"b","content":{"text":"Maya swims her best time and feels proud, even without winning"},"isCorrect":false},
+        {"id":"c","content":{"text":"Rusty follows familiar scents and finds his way back to his family"},"isCorrect":false},
+        {"id":"d","content":{"text":"Marcus practices daily and earns a spot in the band"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The resolution is: Marcus practices daily and earns a spot in the band."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","resolution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_40e811eaa5a15e61",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"During a class trip to the aquarium, Zoe got separated from her group while looking at the jellyfish tank. She felt scared but remembered her teacher’s advice to stay in one place and ask an employee for help. An aquarium worker in a blue shirt helped her find her class again.\" Who is the main character in this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Zoe"},"isCorrect":true},
+        {"id":"b","content":{"text":"Maya"},"isCorrect":false},
+        {"id":"c","content":{"text":"Rusty the fox"},"isCorrect":false},
+        {"id":"d","content":{"text":"Leo and Ben"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The character is: Zoe."},
+      "difficultyTier": "easy",
+      "tags": ["literary-elements","character","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6ad75293adbad420",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"During a class trip to the aquarium, Zoe got separated from her group while looking at the jellyfish tank. She felt scared but remembered her teacher’s advice to stay in one place and ask an employee for help. An aquarium worker in a blue shirt helped her find her class again.\" Where does this story take place (the setting)?"},
+      "options": [
+        {"id":"a","content":{"text":"A classroom working on a group project"},"isCorrect":false},
+        {"id":"b","content":{"text":"A swimming pool at a swim meet"},"isCorrect":false},
+        {"id":"c","content":{"text":"A forest during and after a storm"},"isCorrect":false},
+        {"id":"d","content":{"text":"An aquarium during a class trip"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The setting is: an aquarium during a class trip."},
+      "difficultyTier": "easy",
+      "tags": ["literary-elements","setting","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cc1e77e92e940860",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"During a class trip to the aquarium, Zoe got separated from her group while looking at the jellyfish tank. She felt scared but remembered her teacher’s advice to stay in one place and ask an employee for help. An aquarium worker in a blue shirt helped her find her class again.\" What is the main problem (conflict) in this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Rusty is lost and separated from his family"},"isCorrect":false},
+        {"id":"b","content":{"text":"Maya feels nervous and must overcome her fear to compete"},"isCorrect":false},
+        {"id":"c","content":{"text":"Zoe gets separated from her class and feels scared"},"isCorrect":true},
+        {"id":"d","content":{"text":"Leo and Ben disagree about what topic to pick for their project"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The conflict is: Zoe gets separated from her class and feels scared."},
+      "difficultyTier": "easy",
+      "tags": ["literary-elements","conflict","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0a4920c27390342f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"During a class trip to the aquarium, Zoe got separated from her group while looking at the jellyfish tank. She felt scared but remembered her teacher’s advice to stay in one place and ask an employee for help. An aquarium worker in a blue shirt helped her find her class again.\" How is the problem resolved at the end of the story?"},
+      "options": [
+        {"id":"a","content":{"text":"Maya swims her best time and feels proud, even without winning"},"isCorrect":false},
+        {"id":"b","content":{"text":"She stays put and asks an employee for help, who reunites her with her class"},"isCorrect":true},
+        {"id":"c","content":{"text":"Rusty follows familiar scents and finds his way back to his family"},"isCorrect":false},
+        {"id":"d","content":{"text":"They listen to each other and combine their ideas into one project"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The resolution is: She stays put and asks an employee for help, who reunites her with her class."},
+      "difficultyTier": "medium",
+      "tags": ["literary-elements","resolution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

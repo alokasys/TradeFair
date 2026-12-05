@@ -1,0 +1,103 @@
+{
+  "skillId": "math-4-angles",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_44d74ddb69eda8b2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A right angle measures how many degrees?"},
+      "options": [
+        {"id":"a","content":{"text":"45°"},"isCorrect":false},
+        {"id":"b","content":{"text":"90°"},"isCorrect":true},
+        {"id":"c","content":{"text":"180°"},"isCorrect":false},
+        {"id":"d","content":{"text":"360°"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A right angle always measures exactly 90 degrees."},
+      "difficultyTier": "easy",
+      "tags": ["geometry","angles"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_264d264641060128",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An angle that is less than 90° is called a(n) ___."},
+      "options": [
+        {"id":"a","content":{"text":"obtuse angle"},"isCorrect":false},
+        {"id":"b","content":{"text":"right angle"},"isCorrect":false},
+        {"id":"c","content":{"text":"acute angle"},"isCorrect":true},
+        {"id":"d","content":{"text":"straight angle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An acute angle is less than 90 degrees."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","angles"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8b2a839cddff8bac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of angle is 135°?"},
+      "options": [
+        {"id":"a","content":{"text":"Acute"},"isCorrect":false},
+        {"id":"b","content":{"text":"Right"},"isCorrect":false},
+        {"id":"c","content":{"text":"Obtuse"},"isCorrect":true},
+        {"id":"d","content":{"text":"Straight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"135° > 90° but < 180°, so it is an obtuse angle."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","angles"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_dbf102ebb10f5cd1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A straight angle measures how many degrees?"},
+      "options": [
+        {"id":"a","content":{"text":"90°"},"isCorrect":false},
+        {"id":"b","content":{"text":"180°"},"isCorrect":true},
+        {"id":"c","content":{"text":"270°"},"isCorrect":false},
+        {"id":"d","content":{"text":"360°"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A straight angle forms a straight line and measures exactly 180°."},
+      "difficultyTier": "easy",
+      "tags": ["geometry","angles"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6c75c62f81abc75b",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these are acute angles (less than 90°)? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"30°"},"isCorrect":true},
+        {"id":"b","content":{"text":"90°"},"isCorrect":false},
+        {"id":"c","content":{"text":"45°"},"isCorrect":true},
+        {"id":"d","content":{"text":"120°"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"30° and 45° are both less than 90°, so they are acute. (90° is a right angle, not acute. 120° is obtuse.)"},
+      "difficultyTier": "medium",
+      "tags": ["geometry","angles"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d158571e47d7f6ab",
+      "questionType": "matching",
+      "prompt": {"text":"Match each angle measure to its type."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"90°"},"rightId":"r0","rightContent":{"text":"Right angle"}},
+        {"leftId":"l1","leftContent":{"text":"45°"},"rightId":"r1","rightContent":{"text":"Acute angle"}},
+        {"leftId":"l2","leftContent":{"text":"150°"},"rightId":"r2","rightContent":{"text":"Obtuse angle"}}
+      ],
+      "explanation": {"text":"90° is a right angle. Angles less than 90° are acute. Angles between 90° and 180° are obtuse."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","angles"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

@@ -1,0 +1,1092 @@
+{
+  "skillId": "ela-5-punctuation-spelling",
+  "subject": "ela",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_52be8a4963bc3170",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about packing for camp uses commas correctly in a series?"},
+      "options": [
+        {"id":"a","content":{"text":"We packed a tent a lantern and two sleeping bags."},"isCorrect":false},
+        {"id":"b","content":{"text":"We packed a tent, a lantern and, two sleeping bags."},"isCorrect":false},
+        {"id":"c","content":{"text":"We packed a tent, a lantern, and two sleeping bags."},"isCorrect":true},
+        {"id":"d","content":{"text":"We packed, a tent, a lantern, and two sleeping bags."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Commas separate the items in a list of three or more: a tent, a lantern, and two sleeping bags. No comma goes before the first item or after \"and.\""},
+      "hint": {"text":"Find the items in the list. Commas go between them."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","commas-series"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_154fce1e022f0455",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about a fruit salad needs commas to separate items in a series?"},
+      "options": [
+        {"id":"a","content":{"text":"The fruit salad was sweet and fresh and cold."},"isCorrect":false},
+        {"id":"b","content":{"text":"The salad had green grapes and sweet melon."},"isCorrect":false},
+        {"id":"c","content":{"text":"The salad had grapes melon berries and kiwi."},"isCorrect":true},
+        {"id":"d","content":{"text":"We ate the fruit salad after our long lunch."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Only the first sentence lists three or more items (grapes, melon, berries and kiwi), so it needs commas between them. Two items joined by \"and\" need no comma."},
+      "hint": {"text":"Look for a list of three or more things."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","commas-series"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8f20a1ad78ffb9d3",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences use commas correctly to separate items in a series? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"I need eggs, flour, and sugar."},"isCorrect":true},
+        {"id":"b","content":{"text":"We hiked, swam, and fished all week."},"isCorrect":true},
+        {"id":"c","content":{"text":"We hiked swam, and fished all week."},"isCorrect":false},
+        {"id":"d","content":{"text":"I need, eggs flour and sugar."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"In a correct series, a comma comes after each item except the last. No comma goes between the verb and the first item."},
+      "hint": {"text":"Check that every item before the last is followed by a comma."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","commas-series"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1a31ba7389f59293",
+      "questionType": "true_false",
+      "prompt": {"text":"In a list of three or more items, commas separate the items."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Commas keep the items in a list apart, so a reader can tell where one ends and the next begins: pencils, paper, and glue."},
+      "hint": {"text":"Think of a shopping list written in a sentence."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","commas-series"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_72b36b57b9b6d6f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the field trip uses commas correctly in a series of actions?"},
+      "options": [
+        {"id":"a","content":{"text":"We rode, the bus, toured the museum and ate lunch in the park."},"isCorrect":false},
+        {"id":"b","content":{"text":"We rode the bus, toured the museum, and ate lunch in the park."},"isCorrect":true},
+        {"id":"c","content":{"text":"We rode the bus, toured, the museum, and ate lunch in the park."},"isCorrect":false},
+        {"id":"d","content":{"text":"We rode the bus toured the museum, and ate lunch in the park."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The series has three actions: rode the bus, toured the museum, ate lunch in the park. Commas go between the actions, not inside them."},
+      "hint": {"text":"Find where each action begins and ends."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","commas-series"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_12f2aa096c2caf46",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about Saturday chores uses commas correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"On Saturday I swept dusted, and vacuumed."},"isCorrect":false},
+        {"id":"b","content":{"text":"On Saturday, I, swept, dusted, and vacuumed."},"isCorrect":false},
+        {"id":"c","content":{"text":"On Saturday I swept, dusted, and vacuumed."},"isCorrect":true},
+        {"id":"d","content":{"text":"On Saturday I swept, dusted and, vacuumed."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Commas separate the three chores: swept, dusted, and vacuumed. There is no comma between \"I\" and the verbs, or after \"and.\""},
+      "hint": {"text":"Which words are the items in the list?"},
+      "difficultyTier": "easy",
+      "tags": ["conventions","commas-series"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cfec2fc79998cf60",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about recess uses a comma correctly after the introductory words?"},
+      "options": [
+        {"id":"a","content":{"text":"After recess, we went back to class."},"isCorrect":true},
+        {"id":"b","content":{"text":"After recess we went back, to class."},"isCorrect":false},
+        {"id":"c","content":{"text":"After, recess we went back to class."},"isCorrect":false},
+        {"id":"d","content":{"text":"After recess we, went back to class."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"After recess\" introduces the sentence, so the comma comes right after it, before the main part: we went back to class."},
+      "hint": {"text":"Where does the opening part end and the main sentence begin?"},
+      "difficultyTier": "easy",
+      "tags": ["conventions","commas-introductory"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1d5ff7a7b4b25666",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about baking needs a comma after its introductory part?"},
+      "options": [
+        {"id":"a","content":{"text":"We took the cookies out when the timer beeped."},"isCorrect":false},
+        {"id":"b","content":{"text":"When the timer beeped we took the cookies out."},"isCorrect":true},
+        {"id":"c","content":{"text":"The timer beeped loudly in the kitchen."},"isCorrect":false},
+        {"id":"d","content":{"text":"We ate the warm cookies with milk."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"When the timer beeped\" is an introductory clause, so it needs a comma before \"we.\" When the same clause comes at the end, no comma is needed."},
+      "hint": {"text":"Look for a sentence that starts with a \"when\" part before the main idea."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","commas-introductory"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1f6310f2ae5d48d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does the comma belong? However the game was canceled because of rain."},
+      "options": [
+        {"id":"a","content":{"text":"after \"However\""},"isCorrect":true},
+        {"id":"b","content":{"text":"after \"game\""},"isCorrect":false},
+        {"id":"c","content":{"text":"after \"because\""},"isCorrect":false},
+        {"id":"d","content":{"text":"after \"canceled\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"An introductory word like \"However\" is followed by a comma: \"However, the game was canceled.\""},
+      "hint": {"text":"Which word introduces the sentence?"},
+      "difficultyTier": "medium",
+      "tags": ["conventions","commas-introductory"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_77145df4e3e75343",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the singer uses a comma correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"Smiling, at the crowd the singer began her song."},"isCorrect":false},
+        {"id":"b","content":{"text":"Smiling at the crowd the singer, began her song."},"isCorrect":false},
+        {"id":"c","content":{"text":"Smiling at the crowd, the singer began her song."},"isCorrect":true},
+        {"id":"d","content":{"text":"Smiling at the crowd the singer began, her song."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Smiling at the crowd\" is an introductory phrase that describes the singer, so the comma goes after the whole phrase."},
+      "hint": {"text":"Find the whole opening phrase before the subject, \"the singer.\""},
+      "difficultyTier": "hard",
+      "tags": ["conventions","commas-introductory"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1534a3f25d6addfe",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences need a comma after the introductory part? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"School closed early because it was snowing."},"isCorrect":false},
+        {"id":"b","content":{"text":"You can catch the bus if you hurry."},"isCorrect":false},
+        {"id":"c","content":{"text":"Finally we reached the top of the hill."},"isCorrect":true},
+        {"id":"d","content":{"text":"If you hurry you can catch the bus."},"isCorrect":true},
+        {"id":"e","content":{"text":"Because it was snowing school closed early."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Each correct choice starts with an introductory part (Because it was snowing, Finally, If you hurry) that needs a comma. When \"because\" or \"if\" parts come last, no comma is needed."},
+      "hint": {"text":"Which sentences start with a part that comes before the main idea?"},
+      "difficultyTier": "hard",
+      "tags": ["conventions","commas-introductory"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6d0ac18fcdef5330",
+      "questionType": "true_false",
+      "prompt": {"text":"A comma usually follows an introductory clause, as in: When the rain stopped, we went outside."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"When the rain stopped\" introduces the main clause, \"we went outside,\" so a comma separates them."},
+      "hint": {"text":"Find the part before the main idea."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","commas-introductory"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a66f783bce1443c7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the experiment is punctuated correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"Before the experiment began we put, on safety goggles."},"isCorrect":false},
+        {"id":"b","content":{"text":"Before, the experiment began we put on safety goggles."},"isCorrect":false},
+        {"id":"c","content":{"text":"Before the experiment began, we put on safety goggles."},"isCorrect":true},
+        {"id":"d","content":{"text":"Before the experiment, began we put on safety goggles."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Before the experiment began\" is the introductory clause, and the comma goes after all of it, before \"we.\""},
+      "hint": {"text":"The introductory part has its own subject and verb. Where does it end?"},
+      "difficultyTier": "hard",
+      "tags": ["conventions","commas-introductory"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_87371927de550af5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the late bus uses a comma correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"Unfortunately the bus, was late again."},"isCorrect":false},
+        {"id":"b","content":{"text":"Unfortunately, the bus was late again."},"isCorrect":true},
+        {"id":"c","content":{"text":"Unfortunately the bus was, late again."},"isCorrect":false},
+        {"id":"d","content":{"text":"Unfortunately the, bus was late again."},"isCorrect":false}
+      ],
+      "explanation": {"text":"An introductory word that comments on the whole sentence, like \"Unfortunately,\" is followed by a comma."},
+      "hint": {"text":"Which word sets up the rest of the sentence?"},
+      "difficultyTier": "easy",
+      "tags": ["conventions","commas-introductory"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4eeb8268aa042d26",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about a lost puppy uses a comma correctly after an introductory clause?"},
+      "options": [
+        {"id":"a","content":{"text":"As soon as we opened the gate the puppy, ran out."},"isCorrect":false},
+        {"id":"b","content":{"text":"As soon as we opened, the gate the puppy ran out."},"isCorrect":false},
+        {"id":"c","content":{"text":"As soon as, we opened the gate the puppy ran out."},"isCorrect":false},
+        {"id":"d","content":{"text":"As soon as we opened the gate, the puppy ran out."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"As soon as we opened the gate\" is the introductory clause. The comma comes after \"gate,\" before the main clause \"the puppy ran out.\""},
+      "hint": {"text":"The introductory clause ends just before the subject of the main clause."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","commas-introductory"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4fd605ba3fe70dc6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Someone asks, \"Would you like more juice?\" Which reply uses a comma correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"Yes, thank, you."},"isCorrect":false},
+        {"id":"b","content":{"text":"Yes, thank you."},"isCorrect":true},
+        {"id":"c","content":{"text":"Yes thank you."},"isCorrect":false},
+        {"id":"d","content":{"text":"Yes thank, you."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A comma sets off \"yes\" or \"no\" at the start of a reply: \"Yes, thank you.\""},
+      "hint": {"text":"Where does \"yes\" end and the rest of the reply begin?"},
+      "difficultyTier": "easy",
+      "tags": ["conventions","commas-address-tags"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.C"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c37efe89924af428",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question to Steve uses a comma correctly to show he is being spoken to?"},
+      "options": [
+        {"id":"a","content":{"text":"Is that, you Steve?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Is that you Steve?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Is that you, Steve?"},"isCorrect":true},
+        {"id":"d","content":{"text":"Is, that you Steve?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you speak directly to someone, a comma sets off their name: \"Is that you, Steve?\""},
+      "hint": {"text":"Find the name of the person being spoken to."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","commas-address-tags"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.C"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7b040ca9f72ddf10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the weather uses a comma correctly with a tag question?"},
+      "options": [
+        {"id":"a","content":{"text":"It's cold today isn't it?"},"isCorrect":false},
+        {"id":"b","content":{"text":"It's cold, today isn't it?"},"isCorrect":false},
+        {"id":"c","content":{"text":"It's cold today isn't, it?"},"isCorrect":false},
+        {"id":"d","content":{"text":"It's cold today, isn't it?"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A tag question, like \"isn't it?\", is added to the end of a statement. A comma separates it from the statement."},
+      "hint": {"text":"Find the short question added at the end."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","commas-address-tags"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8f24a12b1425a314",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does the comma matter in \"Let's eat, Grandma!\"?"},
+      "options": [
+        {"id":"a","content":{"text":"It shows the speaker is talking to Grandma."},"isCorrect":true},
+        {"id":"b","content":{"text":"It shows that the sentence is a question."},"isCorrect":false},
+        {"id":"c","content":{"text":"It lists two separate things to eat."},"isCorrect":false},
+        {"id":"d","content":{"text":"It shows that Grandma is the food."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The comma sets off Grandma as the person being spoken to. Without it, \"Let's eat Grandma!\" sounds like Grandma is dinner."},
+      "hint": {"text":"Read the sentence with and without the comma."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","commas-address-tags"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a8f09287edb4badc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence uses commas correctly to set off the person being spoken to?"},
+      "options": [
+        {"id":"a","content":{"text":"I think Mr. Lopez that, the answer is ten."},"isCorrect":false},
+        {"id":"b","content":{"text":"I think Mr. Lopez, that the answer is ten."},"isCorrect":false},
+        {"id":"c","content":{"text":"I think, Mr. Lopez that the answer is ten."},"isCorrect":false},
+        {"id":"d","content":{"text":"I think, Mr. Lopez, that the answer is ten."},"isCorrect":true}
+      ],
+      "explanation": {"text":"When a name comes in the middle of a sentence, a comma goes before and after it: \"I think, Mr. Lopez, that...\""},
+      "hint": {"text":"A name in the middle of a sentence needs a comma on each side."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","commas-address-tags"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f987ca2159d391a0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which reply about the lost sneakers uses a comma correctly after \"no\"?"},
+      "options": [
+        {"id":"a","content":{"text":"No, I haven't seen your sneakers."},"isCorrect":true},
+        {"id":"b","content":{"text":"No I haven't seen your sneakers."},"isCorrect":false},
+        {"id":"c","content":{"text":"No I, haven't seen your sneakers."},"isCorrect":false},
+        {"id":"d","content":{"text":"No I haven't, seen your sneakers."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A comma sets off \"no\" at the start of a sentence: \"No, I haven't seen your sneakers.\""},
+      "hint": {"text":"Where does \"no\" end?"},
+      "difficultyTier": "easy",
+      "tags": ["conventions","commas-address-tags"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.C"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d91c98c2b201ef91",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences need a comma? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"You finished your book didn't you?"},"isCorrect":true},
+        {"id":"b","content":{"text":"Yes I will help you."},"isCorrect":true},
+        {"id":"c","content":{"text":"I will help you tomorrow."},"isCorrect":false},
+        {"id":"d","content":{"text":"Please pass the salt to Kayla."},"isCorrect":false},
+        {"id":"e","content":{"text":"Kayla please pass the salt."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"\"Yes,\" a name used to speak to someone (Kayla) and a tag question (\"didn't you?\") each need a comma. \"To Kayla\" is not speaking to her, so no comma is needed."},
+      "hint": {"text":"Look for yes or no, a person being spoken to, and a question tagged on the end."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","commas-address-tags"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bb0b2027d92a64ab",
+      "questionType": "true_false",
+      "prompt": {"text":"In \"Thanks for the help, Dad,\" the comma sets off the name of the person being spoken to."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The speaker is talking to Dad, so a comma sets off his name."},
+      "hint": {"text":"Who is being spoken to?"},
+      "difficultyTier": "easy",
+      "tags": ["conventions","commas-address-tags"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.C"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_88fda0da40a0d956",
+      "questionType": "matching",
+      "prompt": {"text":"Match each sentence with the reason for its comma."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Yes, I can come."},"rightId":"r0","rightContent":{"text":"after yes or no"}},
+        {"leftId":"l1","leftContent":{"text":"Ben, wait for me!"},"rightId":"r1","rightContent":{"text":"to show who is spoken to"}},
+        {"leftId":"l2","leftContent":{"text":"You like tacos, don't you?"},"rightId":"r2","rightContent":{"text":"before a tag question"}},
+        {"leftId":"l3","leftContent":{"text":"After lunch, we read."},"rightId":"r3","rightContent":{"text":"after an introductory part"}}
+      ],
+      "explanation": {"text":"Commas separate \"yes\" or \"no,\" the name of the person spoken to, a tag question and an introductory part from the rest of the sentence."},
+      "hint": {"text":"Look at what comes right before or after each comma."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","commas-address-tags"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3e6c26f497365fdc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about agreeing with Jamal uses commas correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"Well, Jamal I think you're right."},"isCorrect":false},
+        {"id":"b","content":{"text":"Well, Jamal, I think you're right."},"isCorrect":true},
+        {"id":"c","content":{"text":"Well Jamal I, think you're right."},"isCorrect":false},
+        {"id":"d","content":{"text":"Well Jamal, I think you're right."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Well\" is an introductory word, and Jamal is being spoken to, so commas go after \"Well\" and after \"Jamal.\""},
+      "hint": {"text":"Set off the opening word and the name of the person spoken to."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","commas-address-tags"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_073e532753c1c1b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question about going to Kayla's house uses a comma correctly with a name?"},
+      "options": [
+        {"id":"a","content":{"text":"Mom, can I go to Kayla's house?"},"isCorrect":true},
+        {"id":"b","content":{"text":"Mom can, I go to Kayla's house?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Mom can I go, to Kayla's house?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Mom can I go to Kayla's house?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The speaker is talking to Mom, so a comma follows her name: \"Mom, can I go?\" Kayla is only mentioned, not spoken to."},
+      "hint": {"text":"Which person is being spoken to?"},
+      "difficultyTier": "easy",
+      "tags": ["conventions","commas-address-tags"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.C"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_23be36426690aad0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which ending correctly finishes the sentence with a tag question? You finished the puzzle___"},
+      "options": [
+        {"id":"a","content":{"text":", didn't you."},"isCorrect":false},
+        {"id":"b","content":{"text":" didn't, you?"},"isCorrect":false},
+        {"id":"c","content":{"text":", didn't you?"},"isCorrect":true},
+        {"id":"d","content":{"text":"didn't you?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A tag question needs a comma before it and a question mark at the end: \"You finished the puzzle, didn't you?\""},
+      "hint": {"text":"A tag question needs two marks: one before it and one at the end."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","commas-address-tags"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7bbf65eedf4b7fe8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which kind of title belongs in quotation marks?"},
+      "options": [
+        {"id":"a","content":{"text":"the title of a poem"},"isCorrect":true},
+        {"id":"b","content":{"text":"the title of a movie"},"isCorrect":false},
+        {"id":"c","content":{"text":"the title of a book"},"isCorrect":false},
+        {"id":"d","content":{"text":"the title of a magazine"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Short works, like poems, songs, short stories and articles, go in quotation marks. Long works, like books, movies and magazines, are in italics or underlined."},
+      "hint": {"text":"Is it a short work or a long one?"},
+      "difficultyTier": "medium",
+      "tags": ["conventions","titles"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.D"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6f64a68fa6c9d63b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which kind of title should be in italics, or underlined when handwritten?"},
+      "options": [
+        {"id":"a","content":{"text":"the title of a novel"},"isCorrect":true},
+        {"id":"b","content":{"text":"the title of a short story"},"isCorrect":false},
+        {"id":"c","content":{"text":"the title of a song"},"isCorrect":false},
+        {"id":"d","content":{"text":"the title of a news article"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A novel is a long, complete work, so its title goes in italics, or is underlined by hand. Short stories, songs and articles go in quotation marks."},
+      "hint": {"text":"Long works get italics. Which of these is a whole book?"},
+      "difficultyTier": "medium",
+      "tags": ["conventions","titles"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.D"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_16588a94318003a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about a favorite poem writes the title correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"My favorite poem is \"the road not taken.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"My favorite poem is \"The Road Not Taken.\""},"isCorrect":true},
+        {"id":"c","content":{"text":"My favorite poem is The Road Not Taken."},"isCorrect":false},
+        {"id":"d","content":{"text":"My favorite poem is \"The Road not taken\"."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A poem's title goes in quotation marks, its important words are capitalized and the period goes inside the closing mark."},
+      "hint": {"text":"Check three things: the marks, the capital letters and where the period goes."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","titles"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.D"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_98ada167b52ace0e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the assembly writes the song title correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"We sang \"This Land Is Your Land at the assembly.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"We sang \"This Land Is Your Land\" at the assembly."},"isCorrect":true},
+        {"id":"c","content":{"text":"We sang This Land Is Your Land at the assembly."},"isCorrect":false},
+        {"id":"d","content":{"text":"We sang \"this land is your land\" at the assembly."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A song is a short work, so its title goes in quotation marks, with the important words capitalized. The quotation marks surround only the title."},
+      "hint": {"text":"Which words are the title, and how are short works marked?"},
+      "difficultyTier": "hard",
+      "tags": ["conventions","titles"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.D"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_aa4aa83a4e105f97",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which titles belong in quotation marks? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a chapter in a book"},"isCorrect":true},
+        {"id":"b","content":{"text":"a short story"},"isCorrect":true},
+        {"id":"c","content":{"text":"a movie"},"isCorrect":false},
+        {"id":"d","content":{"text":"a newspaper article"},"isCorrect":true},
+        {"id":"e","content":{"text":"the name of a newspaper"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Chapters, articles and short stories are parts or short works, so they go in quotation marks. A movie and a newspaper are whole works, so they go in italics."},
+      "hint": {"text":"Is each one a part of something bigger, or a whole work?"},
+      "difficultyTier": "medium",
+      "tags": ["conventions","titles"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.D"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c828693d378b194c",
+      "questionType": "true_false",
+      "prompt": {"text":"When you handwrite the title of a book, you underline it."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Book titles are in italics when typed. Since you can't write in italics by hand, you underline them instead."},
+      "hint": {"text":"What do you do by hand instead of italics?"},
+      "difficultyTier": "easy",
+      "tags": ["conventions","titles"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.D"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c1a408369460fa89",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ana is typing a report about the book Charlotte's Web. How should she show the title?"},
+      "options": [
+        {"id":"a","content":{"text":"in parentheses"},"isCorrect":false},
+        {"id":"b","content":{"text":"in quotation marks"},"isCorrect":false},
+        {"id":"c","content":{"text":"in all capital letters"},"isCorrect":false},
+        {"id":"d","content":{"text":"in italics"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A book is a long work, so when typed its title goes in italics."},
+      "hint": {"text":"Is a book a long work or a short work?"},
+      "difficultyTier": "easy",
+      "tags": ["conventions","titles"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.D"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_27b308cb7728a972",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: Our class read the article \"Saving Sea Turtles\" in the magazine Ranger Rick. Which part should be in italics?"},
+      "options": [
+        {"id":"a","content":{"text":"the article"},"isCorrect":false},
+        {"id":"b","content":{"text":"Saving Sea Turtles"},"isCorrect":false},
+        {"id":"c","content":{"text":"Our class"},"isCorrect":false},
+        {"id":"d","content":{"text":"Ranger Rick"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A magazine is a whole publication, so its name goes in italics. The article is a short piece inside it, so it is already in quotation marks."},
+      "hint": {"text":"Which title names a whole publication?"},
+      "difficultyTier": "hard",
+      "tags": ["conventions","titles"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.D"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_34b852eb786709fe",
+      "questionType": "true_false",
+      "prompt": {"text":"The title of a short story should be written in italics."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A short story is a short work, so its title goes in quotation marks. Italics are for long works like books and movies."},
+      "hint": {"text":"Is a short story a long work or a short one?"},
+      "difficultyTier": "medium",
+      "tags": ["conventions","titles"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.D"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c169a0c46c00984c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How should you write the title of a poem in a report?"},
+      "options": [
+        {"id":"a","content":{"text":"in italics"},"isCorrect":false},
+        {"id":"b","content":{"text":"in all capital letters"},"isCorrect":false},
+        {"id":"c","content":{"text":"in quotation marks"},"isCorrect":true},
+        {"id":"d","content":{"text":"with no marks at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A poem is a short work, so its title goes in quotation marks."},
+      "hint": {"text":"Short works get one kind of mark; long works get another."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","titles"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.D"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9d2824fe01ffb9db",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add -ing to the word 'begin.' Write the new word."},
+      "answer": {"acceptedValues":["beginning"],"displayAnswer":"beginning"},
+      "explanation": {"text":"Begin is stressed on its last syllable (be-GIN) and ends in one vowel and one consonant, so the n doubles: beginning."},
+      "hint": {"text":"Say \"begin.\" Which syllable is stressed? That decides whether the last consonant doubles."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_28bcaaf799840d26",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add -ed to the word 'visit.' Write the new word."},
+      "answer": {"acceptedValues":["visited"],"displayAnswer":"visited"},
+      "explanation": {"text":"Visit is stressed on its first syllable (VIS-it), so the t does not double: visited."},
+      "hint": {"text":"Say \"visit.\" Is the last syllable stressed?"},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_239ece414d6b9bb2",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add -ed to the word 'prefer.' Write the new word."},
+      "answer": {"acceptedValues":["preferred"],"displayAnswer":"preferred"},
+      "explanation": {"text":"Prefer is stressed on its last syllable (pre-FER) and ends in one vowel and one consonant, so the r doubles: preferred."},
+      "hint": {"text":"Say \"prefer.\" Which syllable is stressed?"},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_50b60f23f923d5bc",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add -able to the word 'enjoy.' Write the new word."},
+      "answer": {"acceptedValues":["enjoyable"],"displayAnswer":"enjoyable"},
+      "explanation": {"text":"Enjoy ends in a vowel and y, so the y stays: enjoy + able = enjoyable."},
+      "hint": {"text":"Is the letter before the y a vowel or a consonant?"},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_86c5f9facaa0189e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Write the plural of the word 'potato.'"},
+      "answer": {"acceptedValues":["potatoes"],"displayAnswer":"potatoes"},
+      "explanation": {"text":"Potato ends in a consonant and o, and it takes -es for its plural: potatoes."},
+      "hint": {"text":"Some words that end in o add -es instead of -s."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_abcfa5ade9d53edc",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Write the plural of the word 'knife.'"},
+      "answer": {"acceptedValues":["knives"],"displayAnswer":"knives"},
+      "explanation": {"text":"Knife changes its f to v and adds -es in the plural: knives. You can hear the v sound."},
+      "hint": {"text":"Say \"one knife, two ___.\" Do you hear an f or a v?"},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8d18c0473ab4d998",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add -ous to the word 'danger.' Write the new word."},
+      "answer": {"acceptedValues":["dangerous"],"displayAnswer":"dangerous"},
+      "explanation": {"text":"Danger ends in a consonant, so -ous is simply added: danger + ous = dangerous."},
+      "hint": {"text":"Write the whole base word, then the suffix."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_dbe908843d5855e9",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add -ly to the word 'gentle.' Write the new word."},
+      "answer": {"acceptedValues":["gently"],"displayAnswer":"gently"},
+      "explanation": {"text":"When a word ends in consonant + le, drop the le and add -ly: gentle becomes gently."},
+      "hint": {"text":"Words that end in -le change before -ly. Say the new word and listen."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b24a219e0b33748b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? It is ___ to wear a seat belt in the car."},
+      "options": [
+        {"id":"a","content":{"text":"nessesary"},"isCorrect":false},
+        {"id":"b","content":{"text":"necessary"},"isCorrect":true},
+        {"id":"c","content":{"text":"necesary"},"isCorrect":false},
+        {"id":"d","content":{"text":"neccessary"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Necessary has one c and two s's: ne-ces-sar-y."},
+      "hint": {"text":"Count the c's and the s's."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_057c522bb92d9f33",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? Please keep the books and magazines ___."},
+      "options": [
+        {"id":"a","content":{"text":"seprate"},"isCorrect":false},
+        {"id":"b","content":{"text":"separete"},"isCorrect":false},
+        {"id":"c","content":{"text":"separate"},"isCorrect":true},
+        {"id":"d","content":{"text":"seperate"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Separate has \"a rat\" in the middle: sep-a-rate. Many people write an e where the first a belongs."},
+      "hint": {"text":"There is \"a rat\" in this word."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9da84a02bec97169",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? I hope to ___ a letter from my pen pal."},
+      "options": [
+        {"id":"a","content":{"text":"recieve"},"isCorrect":false},
+        {"id":"b","content":{"text":"receeve"},"isCorrect":false},
+        {"id":"c","content":{"text":"resieve"},"isCorrect":false},
+        {"id":"d","content":{"text":"receive"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Receive follows the rule \"i before e, except after c\": the letters after c are e-i."},
+      "hint": {"text":"Remember: \"i before e, except after c.\""},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9e4573e0f5be7801",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? Our ___ brought us tomatoes from her garden."},
+      "options": [
+        {"id":"a","content":{"text":"nieghbor"},"isCorrect":false},
+        {"id":"b","content":{"text":"naybor"},"isCorrect":false},
+        {"id":"c","content":{"text":"neighber"},"isCorrect":false},
+        {"id":"d","content":{"text":"neighbor"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Neighbor has \"ei\" saying long a, as in weigh, followed by a silent gh: n-e-i-g-h-b-o-r."},
+      "hint": {"text":"This word has the same ei sound as \"weigh.\""},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7162d9bca82d0ab8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? The ___ makes laws for the country."},
+      "options": [
+        {"id":"a","content":{"text":"guvernment"},"isCorrect":false},
+        {"id":"b","content":{"text":"goverment"},"isCorrect":false},
+        {"id":"c","content":{"text":"govermint"},"isCorrect":false},
+        {"id":"d","content":{"text":"government"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Government comes from govern + ment. People often drop the n they don't say clearly."},
+      "hint": {"text":"Start with the verb govern, then add -ment."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5a4dce1c2b8b2ae6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? We had an ___ time at the party."},
+      "options": [
+        {"id":"a","content":{"text":"excellent"},"isCorrect":true},
+        {"id":"b","content":{"text":"excellant"},"isCorrect":false},
+        {"id":"c","content":{"text":"excelent"},"isCorrect":false},
+        {"id":"d","content":{"text":"exellent"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Excellent has a c and two l's, and ends in -ent: ex-cel-lent."},
+      "hint": {"text":"Look at the double letters and the last three letters."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_04f759fd9ef6eeb6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? Write your home ___ on the envelope."},
+      "options": [
+        {"id":"a","content":{"text":"address"},"isCorrect":true},
+        {"id":"b","content":{"text":"adresss"},"isCorrect":false},
+        {"id":"c","content":{"text":"addres"},"isCorrect":false},
+        {"id":"d","content":{"text":"adress"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Address has two d's and two s's: ad-dress."},
+      "hint": {"text":"Look for double letters in both syllables."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0104048c8520d8cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? Mark the date of the game on the ___."},
+      "options": [
+        {"id":"a","content":{"text":"calandar"},"isCorrect":false},
+        {"id":"b","content":{"text":"calendar"},"isCorrect":true},
+        {"id":"c","content":{"text":"calindar"},"isCorrect":false},
+        {"id":"d","content":{"text":"calender"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Calendar ends in -ar, not -er: cal-en-dar."},
+      "hint": {"text":"The last syllable is spelled like the end of \"dollar.\""},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9b1b693b892397ba",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these words are spelled correctly? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"suprise"},"isCorrect":false},
+        {"id":"b","content":{"text":"knowlege"},"isCorrect":false},
+        {"id":"c","content":{"text":"familiar"},"isCorrect":true},
+        {"id":"d","content":{"text":"knowledge"},"isCorrect":true},
+        {"id":"e","content":{"text":"surprise"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Surprise has an r after the u (sur-prise), and knowledge has a d before the ge (know-ledge)."},
+      "hint": {"text":"Say each word slowly and listen for every sound."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c25b9fb26cb8683e",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"receive\" follows the rule \"i before e, except after c.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In receive, the letters come right after c, so e comes before i: rec-ei-ve."},
+      "hint": {"text":"Look at the letter before the e and i."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7141efe34a81135f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Write the plural of the word 'hero.'"},
+      "answer": {"acceptedValues":["heroes"],"displayAnswer":"heroes"},
+      "explanation": {"text":"Hero ends in a consonant and o, and takes -es in the plural: heroes."},
+      "hint": {"text":"Like potato, this word adds -es."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e81bc25c96e6daa5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? We went to a fancy ___ for dinner."},
+      "options": [
+        {"id":"a","content":{"text":"restaurant"},"isCorrect":true},
+        {"id":"b","content":{"text":"restaraunt"},"isCorrect":false},
+        {"id":"c","content":{"text":"resturant"},"isCorrect":false},
+        {"id":"d","content":{"text":"restarant"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Restaurant has \"au\" in its last syllable: res-tau-rant. People often skip the a or put it in the wrong place."},
+      "hint": {"text":"The last syllable has the letters a-u."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ed06a3b4b9658afa",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add -ful to the word 'thank.' Write the new word."},
+      "answer": {"acceptedValues":["thankful"],"displayAnswer":"thankful"},
+      "explanation": {"text":"The suffix -ful has only one l. Thank + ful = thankful."},
+      "hint": {"text":"How many l's are in the suffix -ful?"},
+      "difficultyTier": "easy",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.E"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b7cb713bff16cceb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about art supplies uses commas correctly in a series?"},
+      "options": [
+        {"id":"a","content":{"text":"Bring scissors glue sticks, markers, and paper."},"isCorrect":false},
+        {"id":"b","content":{"text":"Bring, scissors, glue sticks, markers, and paper."},"isCorrect":false},
+        {"id":"c","content":{"text":"Bring scissors, glue, sticks, markers, and paper."},"isCorrect":false},
+        {"id":"d","content":{"text":"Bring scissors, glue sticks, markers, and paper."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The list has four items: scissors, glue sticks, markers and paper. \"Glue sticks\" is one item, so no comma goes between its two words."},
+      "hint": {"text":"Decide which words belong together as one item before placing commas."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","commas-series"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a74dbb31b31e3e83",
+      "questionType": "true_false",
+      "prompt": {"text":"The sentence \"We saw lions, tigers, and bears\" uses commas correctly in a series."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Commas separate the three animals in the list: lions, tigers, and bears."},
+      "hint": {"text":"Count the items and the commas between them."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","commas-series"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.2.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "skillId": "math-2-even-odd",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_fb62e37af853c1f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is 14 even or odd?"},
+      "options": [
+        {"id":"a","content":{"text":"Even"},"isCorrect":true},
+        {"id":"b","content":{"text":"Odd"},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both"},"isCorrect":false}
+      ],
+      "explanation": {"text":"14 is even because it ends in 4, and it can be split into two equal groups of 7."},
+      "difficultyTier": "easy",
+      "tags": ["even-odd"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2ce3150944451a6a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which number is odd?"},
+      "options": [
+        {"id":"a","content":{"text":"12"},"isCorrect":false},
+        {"id":"b","content":{"text":"16"},"isCorrect":false},
+        {"id":"c","content":{"text":"21"},"isCorrect":true},
+        {"id":"d","content":{"text":"30"},"isCorrect":false}
+      ],
+      "explanation": {"text":"21 is odd because it cannot be split into two equal groups. 12, 16, and 30 are all even."},
+      "difficultyTier": "easy",
+      "tags": ["even-odd"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d1f61aa05007c301",
+      "questionType": "true_false",
+      "prompt": {"text":"Every number that ends in 0, 2, 4, 6, or 8 is even."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! A number is even if its ones digit is 0, 2, 4, 6, or 8."},
+      "difficultyTier": "medium",
+      "tags": ["even-odd","rule"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

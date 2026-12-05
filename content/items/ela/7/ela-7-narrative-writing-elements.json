@@ -1,0 +1,118 @@
+{
+  "skillId": "ela-7-narrative-writing-elements",
+  "subject": "ela",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_b0bc0422f1a839d5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is \"dialogue\" in narrative writing?"},
+      "options": [
+        {"id":"a","content":{"text":"A character's private thoughts, without quotation marks"},"isCorrect":false},
+        {"id":"b","content":{"text":"The narrator's description of the setting"},"isCorrect":false},
+        {"id":"c","content":{"text":"Characters' spoken words, in quotation marks"},"isCorrect":true},
+        {"id":"d","content":{"text":"A list of the characters at the start of a play"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dialogue is conversation between characters, shown with quotation marks. Example: \"We have to leave now,\" Maria whispered urgently."},
+      "difficultyTier": "easy",
+      "tags": ["narrative-writing-elements","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ff3f28fb77a3fff8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is \"pacing\" in narrative writing?"},
+      "options": [
+        {"id":"a","content":{"text":"The order in which a story's events are told"},"isCorrect":false},
+        {"id":"b","content":{"text":"The point of view a story is told from"},"isCorrect":false},
+        {"id":"c","content":{"text":"The number of chapters in a story"},"isCorrect":false},
+        {"id":"d","content":{"text":"How quickly or slowly the events of a story unfold"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pacing is how quickly or slowly the events of a story unfold. Example: short, choppy sentences during an action scene speed up the pacing"},
+      "difficultyTier": "easy",
+      "tags": ["narrative-writing-elements","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1ab95754b72fe152",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is \"sensory description\" in narrative writing?"},
+      "options": [
+        {"id":"a","content":{"text":"Details about sights, sounds, smells, tastes, and touch"},"isCorrect":true},
+        {"id":"b","content":{"text":"Details about what a character thinks and feels"},"isCorrect":false},
+        {"id":"c","content":{"text":"Words that compare two things using like or as"},"isCorrect":false},
+        {"id":"d","content":{"text":"Facts about when and where the story happens"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sensory description is details that appeal to the five senses to help readers imagine a scene. Example: the sharp smell of smoke and the crackle of burning wood filled the air"},
+      "difficultyTier": "easy",
+      "tags": ["narrative-writing-elements","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b3e2f18aed1f8d26",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The narrative technique where a scene that interrupts the present story to show an event from the past is called ____."},
+      "answer": {"acceptedValues":["flashback"],"displayAnswer":"flashback"},
+      "explanation": {"text":"Flashback is a scene that interrupts the present story to show an event from the past."},
+      "difficultyTier": "medium",
+      "tags": ["narrative-writing-elements","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_25886db42ca19422",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The narrative technique where hints the author gives about events that will happen later in the story is called ____."},
+      "answer": {"acceptedValues":["foreshadowing"],"displayAnswer":"foreshadowing"},
+      "explanation": {"text":"Foreshadowing is hints the author gives about events that will happen later in the story."},
+      "difficultyTier": "medium",
+      "tags": ["narrative-writing-elements","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_670c482878c025a6",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The narrative technique where a character’s private thoughts, shown directly to the reader is called ____."},
+      "answer": {"acceptedValues":["internal monologue"],"displayAnswer":"internal monologue"},
+      "explanation": {"text":"Internal monologue is a character’s private thoughts, shown directly to the reader."},
+      "difficultyTier": "medium",
+      "tags": ["narrative-writing-elements","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1b602fe5a731d888",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The narrative technique where vivid, descriptive language that creates a strong mental picture for the reader is called ____."},
+      "answer": {"acceptedValues":["imagery"],"displayAnswer":"imagery"},
+      "explanation": {"text":"Imagery is vivid, descriptive language that creates a strong mental picture for the reader."},
+      "difficultyTier": "medium",
+      "tags": ["narrative-writing-elements","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_38e47b58b3f35d16",
+      "questionType": "matching",
+      "prompt": {"text":"Match each narrative writing technique to its definition."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"dialogue"},"rightId":"r0","rightContent":{"text":"conversation between characters, shown with quotation marks"}},
+        {"leftId":"l1","leftContent":{"text":"pacing"},"rightId":"r1","rightContent":{"text":"how quickly or slowly the events of a story unfold"}},
+        {"leftId":"l2","leftContent":{"text":"sensory description"},"rightId":"r2","rightContent":{"text":"details that appeal to the five senses to help readers imagine a scene"}},
+        {"leftId":"l3","leftContent":{"text":"flashback"},"rightId":"r3","rightContent":{"text":"a scene that interrupts the present story to show an event from the past"}},
+        {"leftId":"l4","leftContent":{"text":"foreshadowing"},"rightId":"r4","rightContent":{"text":"hints the author gives about events that will happen later in the story"}},
+        {"leftId":"l5","leftContent":{"text":"internal monologue"},"rightId":"r5","rightContent":{"text":"a character’s private thoughts, shown directly to the reader"}},
+        {"leftId":"l6","leftContent":{"text":"imagery"},"rightId":"r6","rightContent":{"text":"vivid, descriptive language that creates a strong mental picture for the reader"}}
+      ],
+      "explanation": {"text":"Skilled writers use these techniques to build tension, develop characters, and keep readers engaged."},
+      "difficultyTier": "medium",
+      "tags": ["narrative-writing-elements","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

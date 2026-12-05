@@ -1,0 +1,805 @@
+{
+  "skillId": "sci-K-plant-parts",
+  "subject": "science",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_17dc6785b33538fd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which part of a plant soaks up water from the soil?"},
+      "options": [
+        {"id":"a","content":{"text":"Leaves"},"isCorrect":false},
+        {"id":"b","content":{"text":"Stem"},"isCorrect":false},
+        {"id":"c","content":{"text":"Roots"},"isCorrect":true},
+        {"id":"d","content":{"text":"Flower"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Roots grow underground and absorb water and nutrients from the soil."},
+      "difficultyTier": "easy",
+      "tags": ["plants","roots"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_28caeb71dc3daa90",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do plants need to grow?"},
+      "options": [
+        {"id":"a","content":{"text":"Water and darkness"},"isCorrect":false},
+        {"id":"b","content":{"text":"Water and sunlight"},"isCorrect":true},
+        {"id":"c","content":{"text":"Soil and no water"},"isCorrect":false},
+        {"id":"d","content":{"text":"Air and no sunlight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Plants need sunlight, water, air, and soil to grow."},
+      "difficultyTier": "easy",
+      "tags": ["plants","needs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6c58f9793536292f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which part of a plant makes food using sunlight?"},
+      "options": [
+        {"id":"a","content":{"text":"Roots"},"isCorrect":false},
+        {"id":"b","content":{"text":"Stem"},"isCorrect":false},
+        {"id":"c","content":{"text":"Leaves"},"isCorrect":true},
+        {"id":"d","content":{"text":"Flower"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Leaves contain chlorophyll and use sunlight to make food through photosynthesis."},
+      "difficultyTier": "medium",
+      "tags": ["plants","photosynthesis"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_263ce2f909dcc180",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which part of a plant soaks up water and nutrients from the soil, and holds the plant in place?"},
+      "options": [
+        {"id":"a","content":{"text":"root"},"isCorrect":true},
+        {"id":"b","content":{"text":"stem"},"isCorrect":false},
+        {"id":"c","content":{"text":"leaf"},"isCorrect":false},
+        {"id":"d","content":{"text":"flower"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The root soaks up water and nutrients from the soil, and holds the plant in place."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b16021e8cfbee499",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the root of a plant do?"},
+      "options": [
+        {"id":"a","content":{"text":"uses sunlight to make food for the plant"},"isCorrect":false},
+        {"id":"b","content":{"text":"supports the plant and carries water from the roots up to the leaves"},"isCorrect":false},
+        {"id":"c","content":{"text":"soaks up water and nutrients from the soil, and holds the plant in place"},"isCorrect":true},
+        {"id":"d","content":{"text":"makes seeds so new plants can grow"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The root soaks up water and nutrients from the soil, and holds the plant in place."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2053e9142748e6d1",
+      "questionType": "true_false",
+      "prompt": {"text":"The root is found underground, below the soil."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — the root is found underground, below the soil."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a0d6925cf9411a51",
+      "questionType": "true_false",
+      "prompt": {"text":"The root is found between the roots and the leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — that describes a different part. The root is found underground, below the soil."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_349a7a00d7d5564c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which part of a plant supports the plant and carries water from the roots up to the leaves?"},
+      "options": [
+        {"id":"a","content":{"text":"leaf"},"isCorrect":false},
+        {"id":"b","content":{"text":"stem"},"isCorrect":true},
+        {"id":"c","content":{"text":"flower"},"isCorrect":false},
+        {"id":"d","content":{"text":"root"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The stem supports the plant and carries water from the roots up to the leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3352d1eba4dcae76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the stem of a plant do?"},
+      "options": [
+        {"id":"a","content":{"text":"makes seeds so new plants can grow"},"isCorrect":false},
+        {"id":"b","content":{"text":"uses sunlight to make food for the plant"},"isCorrect":false},
+        {"id":"c","content":{"text":"supports the plant and carries water from the roots up to the leaves"},"isCorrect":true},
+        {"id":"d","content":{"text":"soaks up water and nutrients from the soil, and holds the plant in place"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The stem supports the plant and carries water from the roots up to the leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_418e838d3a10107c",
+      "questionType": "true_false",
+      "prompt": {"text":"The stem is found between the roots and the leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — the stem is found between the roots and the leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cb74304bbf85539b",
+      "questionType": "true_false",
+      "prompt": {"text":"The stem is found attached to the stem."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — that describes a different part. The stem is found between the roots and the leaves."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e2f632f34a7a2663",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which part of a plant uses sunlight to make food for the plant?"},
+      "options": [
+        {"id":"a","content":{"text":"stem"},"isCorrect":false},
+        {"id":"b","content":{"text":"flower"},"isCorrect":false},
+        {"id":"c","content":{"text":"root"},"isCorrect":false},
+        {"id":"d","content":{"text":"leaf"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The leaf uses sunlight to make food for the plant."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a2e2d1173edaa597",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the leaf of a plant do?"},
+      "options": [
+        {"id":"a","content":{"text":"uses sunlight to make food for the plant"},"isCorrect":true},
+        {"id":"b","content":{"text":"makes seeds so new plants can grow"},"isCorrect":false},
+        {"id":"c","content":{"text":"soaks up water and nutrients from the soil, and holds the plant in place"},"isCorrect":false},
+        {"id":"d","content":{"text":"supports the plant and carries water from the roots up to the leaves"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The leaf uses sunlight to make food for the plant."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c52cb04875571271",
+      "questionType": "true_false",
+      "prompt": {"text":"The leaf is found attached to the stem."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — the leaf is found attached to the stem."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4d98079510a27504",
+      "questionType": "true_false",
+      "prompt": {"text":"The leaf is found at the top of many plants."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — that describes a different part. The leaf is found attached to the stem."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2bb15c04e2d73e1a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which part of a plant makes seeds so new plants can grow?"},
+      "options": [
+        {"id":"a","content":{"text":"root"},"isCorrect":false},
+        {"id":"b","content":{"text":"flower"},"isCorrect":true},
+        {"id":"c","content":{"text":"stem"},"isCorrect":false},
+        {"id":"d","content":{"text":"leaf"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The flower makes seeds so new plants can grow."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cb9476741637fe73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the flower of a plant do?"},
+      "options": [
+        {"id":"a","content":{"text":"makes seeds so new plants can grow"},"isCorrect":true},
+        {"id":"b","content":{"text":"soaks up water and nutrients from the soil, and holds the plant in place"},"isCorrect":false},
+        {"id":"c","content":{"text":"supports the plant and carries water from the roots up to the leaves"},"isCorrect":false},
+        {"id":"d","content":{"text":"uses sunlight to make food for the plant"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The flower makes seeds so new plants can grow."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1a87368d3d09efdd",
+      "questionType": "true_false",
+      "prompt": {"text":"The flower is found at the top of many plants."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — the flower is found at the top of many plants."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_99ba22c9890326c2",
+      "questionType": "true_false",
+      "prompt": {"text":"The flower is found underground, below the soil."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — that describes a different part. The flower is found at the top of many plants."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e12b69f5e80648c7",
+      "questionType": "true_false",
+      "prompt": {"text":"Plants need sunlight to grow."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — plants use sunlight, along with water, air, and soil, to grow and make food."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","needs","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_60223ad379eea9cf",
+      "questionType": "true_false",
+      "prompt": {"text":"A plant can grow just fine with no water at all."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — without water, a plant will wilt and eventually die. Water is one of a plant’s basic needs."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","needs","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_40b3df548bef5162",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What might happen to a plant kept in a dark closet with no sunlight?"},
+      "options": [
+        {"id":"a","content":{"text":"It would grow faster than normal"},"isCorrect":false},
+        {"id":"b","content":{"text":"Nothing would change"},"isCorrect":false},
+        {"id":"c","content":{"text":"It would turn into a different kind of plant"},"isCorrect":false},
+        {"id":"d","content":{"text":"It could not make food and would weaken"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Plants use sunlight to make their own food. Without it, a plant cannot make enough food and will weaken."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","needs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_06697dc1050b1fc4",
+      "questionType": "matching",
+      "prompt": {"text":"Match each plant part to what it does."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"root"},"rightId":"r0","rightContent":{"text":"soaks up water and nutrients from the soil, and holds the plant in place"}},
+        {"leftId":"l1","leftContent":{"text":"stem"},"rightId":"r1","rightContent":{"text":"supports the plant and carries water from the roots up to the leaves"}},
+        {"leftId":"l2","leftContent":{"text":"leaf"},"rightId":"r2","rightContent":{"text":"uses sunlight to make food for the plant"}},
+        {"leftId":"l3","leftContent":{"text":"flower"},"rightId":"r3","rightContent":{"text":"makes seeds so new plants can grow"}}
+      ],
+      "explanation": {"text":"Each part of a plant has its own job: roots take in water, the stem carries it up, leaves make food from sunlight, and flowers make seeds."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4cb1e00211cc6455",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a sunflower, which part soaks up water and nutrients from the soil, and holds the plant in place?"},
+      "options": [
+        {"id":"a","content":{"text":"flower"},"isCorrect":false},
+        {"id":"b","content":{"text":"stem"},"isCorrect":false},
+        {"id":"c","content":{"text":"leaf"},"isCorrect":false},
+        {"id":"d","content":{"text":"root"},"isCorrect":true}
+      ],
+      "explanation": {"text":"On a sunflower, just like any plant, the root soaks up water and nutrients from the soil, and holds the plant in place."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dc22338401cfa41c",
+      "questionType": "true_false",
+      "prompt": {"text":"A sunflower has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a sunflower, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2737b7647af7b362",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a oak tree, which part supports the plant and carries water from the roots up to the leaves?"},
+      "options": [
+        {"id":"a","content":{"text":"flower"},"isCorrect":false},
+        {"id":"b","content":{"text":"leaf"},"isCorrect":false},
+        {"id":"c","content":{"text":"stem"},"isCorrect":true},
+        {"id":"d","content":{"text":"root"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a oak tree, just like any plant, the stem supports the plant and carries water from the roots up to the leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8a1bba1d65b45b55",
+      "questionType": "true_false",
+      "prompt": {"text":"A oak tree has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a oak tree, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d77af13ccd9fd39f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a rose bush, which part uses sunlight to make food for the plant?"},
+      "options": [
+        {"id":"a","content":{"text":"leaf"},"isCorrect":true},
+        {"id":"b","content":{"text":"flower"},"isCorrect":false},
+        {"id":"c","content":{"text":"root"},"isCorrect":false},
+        {"id":"d","content":{"text":"stem"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a rose bush, just like any plant, the leaf uses sunlight to make food for the plant."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5f1777d7620945fb",
+      "questionType": "true_false",
+      "prompt": {"text":"A rose bush has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a rose bush, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c631f9936a59e338",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a carrot plant, which part makes seeds so new plants can grow?"},
+      "options": [
+        {"id":"a","content":{"text":"stem"},"isCorrect":false},
+        {"id":"b","content":{"text":"root"},"isCorrect":false},
+        {"id":"c","content":{"text":"flower"},"isCorrect":true},
+        {"id":"d","content":{"text":"leaf"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a carrot plant, just like any plant, the flower makes seeds so new plants can grow."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4d3e49544f36e73d",
+      "questionType": "true_false",
+      "prompt": {"text":"A carrot plant has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a carrot plant, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_434d515e8d33dc24",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a apple tree, which part soaks up water and nutrients from the soil, and holds the plant in place?"},
+      "options": [
+        {"id":"a","content":{"text":"flower"},"isCorrect":false},
+        {"id":"b","content":{"text":"leaf"},"isCorrect":false},
+        {"id":"c","content":{"text":"root"},"isCorrect":true},
+        {"id":"d","content":{"text":"stem"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a apple tree, just like any plant, the root soaks up water and nutrients from the soil, and holds the plant in place."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e84d88064111dd14",
+      "questionType": "true_false",
+      "prompt": {"text":"A apple tree has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a apple tree, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_75d1926ec3a74e4e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a cactus, which part supports the plant and carries water from the roots up to the leaves?"},
+      "options": [
+        {"id":"a","content":{"text":"flower"},"isCorrect":false},
+        {"id":"b","content":{"text":"stem"},"isCorrect":true},
+        {"id":"c","content":{"text":"root"},"isCorrect":false},
+        {"id":"d","content":{"text":"leaf"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a cactus, just like any plant, the stem supports the plant and carries water from the roots up to the leaves."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b0acebb642033634",
+      "questionType": "true_false",
+      "prompt": {"text":"A cactus has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a cactus, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4be0aea0ce0d6592",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a tulip, which part uses sunlight to make food for the plant?"},
+      "options": [
+        {"id":"a","content":{"text":"leaf"},"isCorrect":true},
+        {"id":"b","content":{"text":"root"},"isCorrect":false},
+        {"id":"c","content":{"text":"stem"},"isCorrect":false},
+        {"id":"d","content":{"text":"flower"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a tulip, just like any plant, the leaf uses sunlight to make food for the plant."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4d4455ba2f92c01b",
+      "questionType": "true_false",
+      "prompt": {"text":"A tulip has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a tulip, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_70277f504aab5779",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a corn plant, which part makes seeds so new plants can grow?"},
+      "options": [
+        {"id":"a","content":{"text":"flower"},"isCorrect":true},
+        {"id":"b","content":{"text":"stem"},"isCorrect":false},
+        {"id":"c","content":{"text":"leaf"},"isCorrect":false},
+        {"id":"d","content":{"text":"root"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a corn plant, just like any plant, the flower makes seeds so new plants can grow."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b4a5f574ed0f9e21",
+      "questionType": "true_false",
+      "prompt": {"text":"A corn plant has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a corn plant, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_60b6d694c4a2371e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a daisy, which part soaks up water and nutrients from the soil, and holds the plant in place?"},
+      "options": [
+        {"id":"a","content":{"text":"leaf"},"isCorrect":false},
+        {"id":"b","content":{"text":"flower"},"isCorrect":false},
+        {"id":"c","content":{"text":"stem"},"isCorrect":false},
+        {"id":"d","content":{"text":"root"},"isCorrect":true}
+      ],
+      "explanation": {"text":"On a daisy, just like any plant, the root soaks up water and nutrients from the soil, and holds the plant in place."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4098a6a3e867133d",
+      "questionType": "true_false",
+      "prompt": {"text":"A daisy has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a daisy, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_98d0fc05a4958777",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a pine tree, which part supports the plant and carries water from the roots up to the leaves?"},
+      "options": [
+        {"id":"a","content":{"text":"root"},"isCorrect":false},
+        {"id":"b","content":{"text":"stem"},"isCorrect":true},
+        {"id":"c","content":{"text":"leaf"},"isCorrect":false},
+        {"id":"d","content":{"text":"flower"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a pine tree, just like any plant, the stem supports the plant and carries water from the roots up to the leaves."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1b9c7b66ee875dfd",
+      "questionType": "true_false",
+      "prompt": {"text":"A pine tree has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a pine tree, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ac28e56273a8c163",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a tomato plant, which part uses sunlight to make food for the plant?"},
+      "options": [
+        {"id":"a","content":{"text":"leaf"},"isCorrect":true},
+        {"id":"b","content":{"text":"stem"},"isCorrect":false},
+        {"id":"c","content":{"text":"flower"},"isCorrect":false},
+        {"id":"d","content":{"text":"root"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a tomato plant, just like any plant, the leaf uses sunlight to make food for the plant."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8d7dd740019f0eb0",
+      "questionType": "true_false",
+      "prompt": {"text":"A tomato plant has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a tomato plant, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c2c2b578c2ad72da",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a strawberry plant, which part makes seeds so new plants can grow?"},
+      "options": [
+        {"id":"a","content":{"text":"root"},"isCorrect":false},
+        {"id":"b","content":{"text":"leaf"},"isCorrect":false},
+        {"id":"c","content":{"text":"flower"},"isCorrect":true},
+        {"id":"d","content":{"text":"stem"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a strawberry plant, just like any plant, the flower makes seeds so new plants can grow."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7b56d5e31988d162",
+      "questionType": "true_false",
+      "prompt": {"text":"A strawberry plant has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a strawberry plant, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8c2e5d47687a5b8f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a maple tree, which part soaks up water and nutrients from the soil, and holds the plant in place?"},
+      "options": [
+        {"id":"a","content":{"text":"stem"},"isCorrect":false},
+        {"id":"b","content":{"text":"root"},"isCorrect":true},
+        {"id":"c","content":{"text":"leaf"},"isCorrect":false},
+        {"id":"d","content":{"text":"flower"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a maple tree, just like any plant, the root soaks up water and nutrients from the soil, and holds the plant in place."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_59c32dc3e830c2a3",
+      "questionType": "true_false",
+      "prompt": {"text":"A maple tree has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a maple tree, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2b529b2d280f0c81",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a bean plant, which part supports the plant and carries water from the roots up to the leaves?"},
+      "options": [
+        {"id":"a","content":{"text":"flower"},"isCorrect":false},
+        {"id":"b","content":{"text":"leaf"},"isCorrect":false},
+        {"id":"c","content":{"text":"stem"},"isCorrect":true},
+        {"id":"d","content":{"text":"root"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a bean plant, just like any plant, the stem supports the plant and carries water from the roots up to the leaves."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6c2ce9b3d971d249",
+      "questionType": "true_false",
+      "prompt": {"text":"A bean plant has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a bean plant, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_70cb3697baf16a36",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a pumpkin vine, which part uses sunlight to make food for the plant?"},
+      "options": [
+        {"id":"a","content":{"text":"stem"},"isCorrect":false},
+        {"id":"b","content":{"text":"flower"},"isCorrect":false},
+        {"id":"c","content":{"text":"root"},"isCorrect":false},
+        {"id":"d","content":{"text":"leaf"},"isCorrect":true}
+      ],
+      "explanation": {"text":"On a pumpkin vine, just like any plant, the leaf uses sunlight to make food for the plant."},
+      "difficultyTier": "medium",
+      "tags": ["plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ae6a7a977ca1e4e0",
+      "questionType": "true_false",
+      "prompt": {"text":"A pumpkin vine has a stem that supports it and carries water up to its leaves."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — every plant, including a pumpkin vine, has a stem that supports it and carries water to its leaves."},
+      "difficultyTier": "easy",
+      "tags": ["plant-parts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

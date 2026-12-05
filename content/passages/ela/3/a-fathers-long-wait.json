@@ -1,0 +1,134 @@
+{
+  "id": "a-fathers-long-wait",
+  "skillId": "ela-3-reading-informational",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "title": "A Father's Long Wait",
+  "kind": "informational",
+  "source": {"type":"original","author":"mindmesh-ca","aiAssisted":true},
+  "paragraphs": [
+    "Emperor penguins live in Antarctica, the coldest place on Earth. They are the largest penguins in the world. An adult can stand almost four feet tall.",
+    "Most animals have their babies in spring, when the weather is warm. Emperor penguins are different. They lay their eggs at the start of the Antarctic winter, when it is dark much of the day and the wind is bitter cold.",
+    "The mother penguin lays one egg. Then she carefully passes it to the father, and she walks off to the ocean to eat. She may be gone for about two months.",
+    "The father keeps the egg on top of his feet. A warm flap of skin covers it like a blanket. For about two months, he does not eat at all. He just stands and waits, keeping the egg off the frozen ground.",
+    "To stay warm, thousands of fathers crowd together in a huddle. The penguins in the middle stay warm, while those on the edge feel the wind. The birds slowly shuffle, so each one takes a turn in the warm center and a turn on the cold outside.",
+    "When the chick hatches, the mother comes back with a belly full of food for it. Now the hungry father can finally walk to the sea to eat. The parents will take turns feeding their chick for months to come."
+  ],
+  "items": [
+    {
+      "id": "q_d343a51c4cd10b2b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does the father penguin keep the egg?"},
+      "options": [
+        {"id":"a","content":{"text":"on top of his feet"},"isCorrect":true},
+        {"id":"b","content":{"text":"in a nest of rocks"},"isCorrect":false},
+        {"id":"c","content":{"text":"under the snow"},"isCorrect":false},
+        {"id":"d","content":{"text":"in the ocean water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 4 says the father keeps the egg on top of his feet, under a warm flap of skin."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.1"],
+      "dok": 1,
+      "hint": {"text":"Look at paragraph 4."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d5d19b8489905ad8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Paragraph 2 says \"Emperor penguins are different.\" How are they different from most animals?"},
+      "options": [
+        {"id":"a","content":{"text":"They lay eggs at the start of winter."},"isCorrect":true},
+        {"id":"b","content":{"text":"They lay eggs at the start of spring."},"isCorrect":false},
+        {"id":"c","content":{"text":"They lay eggs in the warm ocean."},"isCorrect":false},
+        {"id":"d","content":{"text":"They lay many eggs at one time."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Most animals have babies in spring. Emperor penguins lay their eggs at the start of the Antarctic winter."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.8"],
+      "dok": 2,
+      "hint": {"text":"What season do most animals have babies in?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ae958b8924d86a55",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In paragraph 5, what is a huddle?"},
+      "options": [
+        {"id":"a","content":{"text":"a warm flap of skin over an egg"},"isCorrect":false},
+        {"id":"b","content":{"text":"a tight group pressed close together"},"isCorrect":true},
+        {"id":"c","content":{"text":"a long walk to the ocean"},"isCorrect":false},
+        {"id":"d","content":{"text":"a nest made of snow"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 5 says thousands of fathers crowd together in a huddle to stay warm."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.4"],
+      "dok": 1,
+      "hint": {"text":"What do the fathers do to stay warm?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8020ac34976e15f1",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these events in order."},
+      "items": [
+        {"id":"a","content":{"text":"The mother lays one egg."},"correctPosition":0},
+        {"id":"b","content":{"text":"The mother passes the egg to the father."},"correctPosition":1},
+        {"id":"c","content":{"text":"The father keeps the egg warm for about two months."},"correctPosition":2},
+        {"id":"d","content":{"text":"The chick hatches and the mother returns."},"correctPosition":3},
+        {"id":"e","content":{"text":"The father walks to the sea to eat."},"correctPosition":4}
+      ],
+      "explanation": {"text":"Paragraph 3 tells of the egg and the handoff, paragraph 4 the long wait, and paragraph 6 the hatching, the mother coming back and the father leaving to eat."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.3"],
+      "dok": 2,
+      "hint": {"text":"The father eats only after someone comes back."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_93b748104c8336c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do the penguins slowly shuffle in their huddle?"},
+      "options": [
+        {"id":"a","content":{"text":"so they can walk to the ocean to eat"},"isCorrect":false},
+        {"id":"b","content":{"text":"so the eggs roll into the center"},"isCorrect":false},
+        {"id":"c","content":{"text":"so the mothers can find them"},"isCorrect":false},
+        {"id":"d","content":{"text":"so each one gets a turn in the warm middle"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Paragraph 5 says the birds slowly shuffle, so each one takes a turn in the warm center and a turn on the cold outside."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.8"],
+      "dok": 3,
+      "hint": {"text":"Which penguins in a huddle are warmest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_22348993a8261b27",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The author writes that the father \"just stands and waits\" for two months without eating. What does the author want readers to think about the father?"},
+      "options": [
+        {"id":"a","content":{"text":"He is lazy and does not help the mother."},"isCorrect":false},
+        {"id":"b","content":{"text":"He would rather be swimming in the sea."},"isCorrect":false},
+        {"id":"c","content":{"text":"He works hard and gives up a lot for his chick."},"isCorrect":true},
+        {"id":"d","content":{"text":"He does not care much about the egg."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Two months without food, standing in bitter cold to keep the egg off the ice: these details show the author admires how much the father gives for his chick."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.6"],
+      "dok": 3,
+      "hint": {"text":"Would it be easy to go two months without eating?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

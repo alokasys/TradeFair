@@ -1,0 +1,1136 @@
+{
+  "skillId": "ela-4-decoding-multisyllable",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_24688486428a2fca",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you divide the word \"napkin\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"na-pkin"},"isCorrect":false},
+        {"id":"b","content":{"text":"nap-kin"},"isCorrect":true},
+        {"id":"c","content":{"text":"n-apkin"},"isCorrect":false},
+        {"id":"d","content":{"text":"napk-in"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When two consonants sit between two vowels, divide between the consonants: nap-kin. Each syllable has one vowel sound."},
+      "hint": {"text":"Find the two consonants between the vowels a and i. Split between them."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a6b579ca36126922",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you divide the word \"tiger\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"t-iger"},"isCorrect":false},
+        {"id":"b","content":{"text":"tig-er"},"isCorrect":false},
+        {"id":"c","content":{"text":"tige-r"},"isCorrect":false},
+        {"id":"d","content":{"text":"ti-ger"},"isCorrect":true}
+      ],
+      "explanation": {"text":"With one consonant between two vowels, first try dividing before it: ti-ger. The first syllable ends in a vowel, so the i is long, which matches how we say tiger."},
+      "hint": {"text":"Try ending the first syllable with the vowel. Does the i say its name?"},
+      "difficultyTier": "medium",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1d370fc96cb929e7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you divide the word \"robin\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"robi-n"},"isCorrect":false},
+        {"id":"b","content":{"text":"r-obin"},"isCorrect":false},
+        {"id":"c","content":{"text":"rob-in"},"isCorrect":true},
+        {"id":"d","content":{"text":"ro-bin"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Try ro-bin first: the o would be long, as in \"row.\" That is not how we say robin, so move the break after the b: rob-in, with a short o."},
+      "hint": {"text":"Try ending the first syllable with the o. Does that match how you say the bird's name?"},
+      "difficultyTier": "hard",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1dfd2fa5ec6ac9d7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you divide the word \"table\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"t-able"},"isCorrect":false},
+        {"id":"b","content":{"text":"tabl-e"},"isCorrect":false},
+        {"id":"c","content":{"text":"tab-le"},"isCorrect":false},
+        {"id":"d","content":{"text":"ta-ble"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When a word ends in a consonant plus -le, that consonant goes with -le to make the last syllable: ta-ble."},
+      "hint": {"text":"Count back three letters from the end: consonant + l + e makes one syllable."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3ba28dd420967eb0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has a first syllable that ends with a consonant and has a short vowel sound?"},
+      "options": [
+        {"id":"a","content":{"text":"paper"},"isCorrect":false},
+        {"id":"b","content":{"text":"music"},"isCorrect":false},
+        {"id":"c","content":{"text":"baby"},"isCorrect":false},
+        {"id":"d","content":{"text":"basket"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Basket divides as bas-ket. The first syllable is closed by the s, so the a is short. Pa-per, mu-sic and ba-by start with open syllables and long vowels."},
+      "hint": {"text":"Divide each word. Which first syllable ends with a consonant?"},
+      "difficultyTier": "medium",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_75188140bdff4ded",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many syllables are in the word \"butterfly\"?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":true},
+        {"id":"b","content":{"text":"5"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Butterfly has three vowel sounds, so it has three syllables: but-ter-fly."},
+      "hint": {"text":"Clap as you say the word slowly."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9ec1495be5c84d62",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many syllables are in the word \"information\"?"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":true},
+        {"id":"c","content":{"text":"3"},"isCorrect":false},
+        {"id":"d","content":{"text":"2"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Information has four syllables: in-for-ma-tion. The ending -tion is one syllable."},
+      "hint": {"text":"Clap each part. Remember that -tion is one syllable."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_362a486068e3aef8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many syllables are in the word \"elephant\"?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":true},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"1"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Elephant has three syllables: el-e-phant. Each syllable has one vowel sound."},
+      "hint": {"text":"Say it slowly and count the vowel sounds."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bf340fedc4e720e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many syllables are in the word \"caterpillar\"?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":true},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"5"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Caterpillar has four syllables: cat-er-pil-lar."},
+      "hint": {"text":"Tap your desk for each part as you say it."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d6cb461e9a95903d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"The magician did an incredible trick,\" how do you break \"incredible\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"in-cred-i-ble"},"isCorrect":true},
+        {"id":"b","content":{"text":"inc-red-ible"},"isCorrect":false},
+        {"id":"c","content":{"text":"incr-ed-i-ble"},"isCorrect":false},
+        {"id":"d","content":{"text":"in-cre-dib-le"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Start with the prefix in-, then the closed syllable cred, the single vowel i and the consonant-le syllable ble: in-cred-i-ble."},
+      "hint": {"text":"Take off the prefix first. Then look for a consonant + le ending."},
+      "difficultyTier": "hard",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ed42cbb4848b839b",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which words have three syllables? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"animal"},"isCorrect":true},
+        {"id":"b","content":{"text":"basket"},"isCorrect":false},
+        {"id":"c","content":{"text":"remember"},"isCorrect":true},
+        {"id":"d","content":{"text":"banana"},"isCorrect":true},
+        {"id":"e","content":{"text":"window"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Ba-na-na, an-i-mal and re-mem-ber each have three syllables. Win-dow and bas-ket have two."},
+      "hint": {"text":"Clap each word and count the beats."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cdddb10a442d2f93",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the syllables in order to make a word that names an animal that lived long ago."},
+      "items": [
+        {"id":"a","content":{"text":"di"},"correctPosition":0},
+        {"id":"b","content":{"text":"no"},"correctPosition":1},
+        {"id":"c","content":{"text":"saur"},"correctPosition":2}
+      ],
+      "explanation": {"text":"Di-no-saur names an animal from long ago. Reading it one syllable at a time makes a long word easier."},
+      "hint": {"text":"Try each order out loud until it makes a real word."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a3d0252d60524352",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you divide the word \"rainbow\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"rai-nbow"},"isCorrect":false},
+        {"id":"b","content":{"text":"ra-inbow"},"isCorrect":false},
+        {"id":"c","content":{"text":"rainb-ow"},"isCorrect":false},
+        {"id":"d","content":{"text":"rain-bow"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Rainbow is a compound word, so divide it between the two smaller words: rain-bow. A vowel team like ai stays together."},
+      "hint": {"text":"Look for two small words inside."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_478ebf2a542eac24",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you divide the word \"garden\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"ga-rden"},"isCorrect":false},
+        {"id":"b","content":{"text":"gar-den"},"isCorrect":true},
+        {"id":"c","content":{"text":"gard-en"},"isCorrect":false},
+        {"id":"d","content":{"text":"g-arden"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In gar-den, the r stays with the a because \"ar\" makes one sound. Then split between the two consonants r and d."},
+      "hint": {"text":"Keep the \"ar\" together, then split between the consonants."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fb08f491ec374cc5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you divide the word \"puzzle\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"p-uzzle"},"isCorrect":false},
+        {"id":"b","content":{"text":"pu-zzle"},"isCorrect":false},
+        {"id":"c","content":{"text":"puz-zle"},"isCorrect":true},
+        {"id":"d","content":{"text":"puzz-le"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Split between the double consonants: puz-zle. The last syllable is consonant + le, and the first is closed, so the u is short."},
+      "hint": {"text":"Split between the two z's."},
+      "difficultyTier": "hard",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e7e62a907c39636f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you divide the word \"silent\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"si-lent"},"isCorrect":true},
+        {"id":"b","content":{"text":"sile-nt"},"isCorrect":false},
+        {"id":"c","content":{"text":"sil-ent"},"isCorrect":false},
+        {"id":"d","content":{"text":"s-ilent"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Try dividing before the l first: si-lent. The first syllable ends with a vowel, so the i is long, which matches how we say silent."},
+      "hint": {"text":"Try ending the first syllable with the vowel. Does the i say its name?"},
+      "difficultyTier": "hard",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b8209d3f7e0701e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you divide the word \"cabin\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"cab-in"},"isCorrect":true},
+        {"id":"b","content":{"text":"c-abin"},"isCorrect":false},
+        {"id":"c","content":{"text":"cabi-n"},"isCorrect":false},
+        {"id":"d","content":{"text":"ca-bin"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Try ca-bin first: the a would be long, like \"cape.\" We say cabin with a short a, so divide after the b: cab-in."},
+      "hint": {"text":"Try ending the first syllable with the a. Is the a long or short when you say \"cabin\"?"},
+      "difficultyTier": "hard",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9f4ffb5eeceb277f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"The scientist looked at the cells through a microscope,\" how many syllables are in \"microscope\"?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":true},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"5"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Microscope has three syllables: mi-cro-scope. The e at the end is silent."},
+      "hint": {"text":"Count the vowel sounds you hear. Is the final e heard?"},
+      "difficultyTier": "medium",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_248fa20d63ebcd94",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which syllable gets more stress (is said with more force) in the word \"begin\"?"},
+      "options": [
+        {"id":"a","content":{"text":"the second syllable, gin"},"isCorrect":true},
+        {"id":"b","content":{"text":"the first syllable, be"},"isCorrect":false},
+        {"id":"c","content":{"text":"both syllables the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"the letter n at the end"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We say be-GIN, pushing harder on the second syllable. Knowing the stress helps you read a new word correctly."},
+      "hint": {"text":"Say \"begin\" and listen for the louder part."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_89ed67347102af4f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In \"Please record the show for me,\" which syllable of \"record\" gets more stress?"},
+      "options": [
+        {"id":"a","content":{"text":"both syllables the same"},"isCorrect":false},
+        {"id":"b","content":{"text":"the second syllable: re-CORD"},"isCorrect":true},
+        {"id":"c","content":{"text":"neither syllable"},"isCorrect":false},
+        {"id":"d","content":{"text":"the first syllable: REC-ord"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Record is a verb here, so it is said re-CORD. As a noun, as in \"a world record,\" it is said REC-ord. The sentence tells you which to use."},
+      "hint": {"text":"Is \"record\" an action in this sentence, or a thing?"},
+      "difficultyTier": "hard",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2c0b86c957b25e79",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which part of the word \"unbreakable\" is the base word?"},
+      "options": [
+        {"id":"a","content":{"text":"un"},"isCorrect":false},
+        {"id":"b","content":{"text":"able"},"isCorrect":false},
+        {"id":"c","content":{"text":"unbreak"},"isCorrect":false},
+        {"id":"d","content":{"text":"break"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Take off the prefix un- and the suffix -able, and the base word break is left."},
+      "hint": {"text":"Cover the beginning and ending parts."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b7b3b202940de220",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which choice shows the parts of the word \"disagreement\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dis + agree + ment"},"isCorrect":true},
+        {"id":"b","content":{"text":"di + sag + reement"},"isCorrect":false},
+        {"id":"c","content":{"text":"dis + agreem + ent"},"isCorrect":false},
+        {"id":"d","content":{"text":"disa + gree + ment"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Disagreement has a prefix, dis-, a base word, agree, and a suffix, -ment. Finding the parts helps you read and understand the word."},
+      "hint": {"text":"Look for a prefix at the start and a suffix at the end."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_655f5496bff8dbb2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which choice shows the word \"carefully\" broken into its base word and suffixes?"},
+      "options": [
+        {"id":"a","content":{"text":"car + eful + ly"},"isCorrect":false},
+        {"id":"b","content":{"text":"care + ful + ly"},"isCorrect":true},
+        {"id":"c","content":{"text":"care + f + ully"},"isCorrect":false},
+        {"id":"d","content":{"text":"ca + ref + ully"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Carefully is care + ful + ly. Each suffix adds meaning: careful means full of care, and carefully means in a careful way."},
+      "hint": {"text":"Start by finding the base word at the front."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d7f252061f7c7bd6",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the word parts in order to make a word that means \"not able to be seen.\""},
+      "items": [
+        {"id":"a","content":{"text":"in"},"correctPosition":0},
+        {"id":"b","content":{"text":"vis"},"correctPosition":1},
+        {"id":"c","content":{"text":"ible"},"correctPosition":2}
+      ],
+      "explanation": {"text":"In- means not, vis means see, and -ible means able to be: invisible."},
+      "hint": {"text":"Which part means \"not\"? Put it first."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7971e99ef4598c62",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the word parts in order to make a word that means \"not giving any help.\""},
+      "items": [
+        {"id":"a","content":{"text":"un"},"correctPosition":0},
+        {"id":"b","content":{"text":"help"},"correctPosition":1},
+        {"id":"c","content":{"text":"ful"},"correctPosition":2}
+      ],
+      "explanation": {"text":"Un- means not, help is the base word and -ful means full of: unhelpful."},
+      "hint": {"text":"Start with the part that means \"not.\""},
+      "difficultyTier": "medium",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_774583ca874166f6",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add the prefix 'dis-' to the word 'appear.' Write the new word."},
+      "answer": {"acceptedValues":["disappear"],"displayAnswer":"disappear"},
+      "explanation": {"text":"Dis- is added to the front of the base word without changing either part: dis + appear. The word has one s and two p's."},
+      "hint": {"text":"Write the prefix, then the whole base word right after it."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5078c289e305e24e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"What is the base word in 'happiness'? Write it."},
+      "answer": {"acceptedValues":["happy"],"displayAnswer":"happy"},
+      "explanation": {"text":"Take off the suffix -ness to get \"happi.\" The i was a y before the suffix was added, so the base word is happy."},
+      "hint": {"text":"Take off -ness. Remember that an i before a suffix can stand for a y."},
+      "difficultyTier": "hard",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fc24cb2982ff2e0a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"What is the base word in 'replanting'? Write it."},
+      "answer": {"acceptedValues":["plant"],"displayAnswer":"plant"},
+      "explanation": {"text":"Take off the prefix re- and the suffix -ing to find the base word, plant. Replanting means planting again."},
+      "hint": {"text":"Cover the prefix at the start and the suffix at the end."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_378986b79f37453f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is made of a prefix, a base word and a suffix?"},
+      "options": [
+        {"id":"a","content":{"text":"unkind"},"isCorrect":false},
+        {"id":"b","content":{"text":"kind"},"isCorrect":false},
+        {"id":"c","content":{"text":"unkindness"},"isCorrect":true},
+        {"id":"d","content":{"text":"kindly"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Unkindness is un- (prefix) + kind (base word) + -ness (suffix). Kindly has only a suffix, and unkind has only a prefix."},
+      "hint": {"text":"Look for a part added at the front and a part added at the end."},
+      "difficultyTier": "hard",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7d938fabad9e532f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the word \"preheat.\" What does the prefix pre- tell you about the word?"},
+      "options": [
+        {"id":"a","content":{"text":"It is not done at all."},"isCorrect":false},
+        {"id":"b","content":{"text":"It happens before something else."},"isCorrect":true},
+        {"id":"c","content":{"text":"It happens again and again."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is done in a wrong way."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pre- means before. To preheat an oven is to heat it before you put the food in."},
+      "hint": {"text":"Think of other words with pre-, like preview."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a29aff28266939d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has a suffix that means \"without\"?"},
+      "options": [
+        {"id":"a","content":{"text":"unafraid"},"isCorrect":false},
+        {"id":"b","content":{"text":"fearless"},"isCorrect":true},
+        {"id":"c","content":{"text":"fear"},"isCorrect":false},
+        {"id":"d","content":{"text":"fearful"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The suffix -less means without, so fearless means without fear. -ful means full of."},
+      "hint": {"text":"Look for an ending that means \"without.\""},
+      "difficultyTier": "medium",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4802674adc32fbf7",
+      "questionType": "matching",
+      "prompt": {"text":"Match each word part with its meaning."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"re-"},"rightId":"r0","rightContent":{"text":"again"}},
+        {"leftId":"l1","leftContent":{"text":"un-"},"rightId":"r1","rightContent":{"text":"not"}},
+        {"leftId":"l2","leftContent":{"text":"-ful"},"rightId":"r2","rightContent":{"text":"full of"}},
+        {"leftId":"l3","leftContent":{"text":"-less"},"rightId":"r3","rightContent":{"text":"without"}}
+      ],
+      "explanation": {"text":"Knowing common prefixes and suffixes helps you read and understand long words, like rewrite, unkind, hopeful and hopeless."},
+      "hint": {"text":"Think of a word you know with each part, like redo or helpless."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c691e4e013c03fbd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"The ship was unsinkable,\" which choice shows how to read the long word in parts?"},
+      "options": [
+        {"id":"a","content":{"text":"unsin + k + able"},"isCorrect":false},
+        {"id":"b","content":{"text":"uns + ink + able"},"isCorrect":false},
+        {"id":"c","content":{"text":"un + sinka + ble"},"isCorrect":false},
+        {"id":"d","content":{"text":"un + sink + able"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Find the prefix un-, the base word sink and the suffix -able. Then read the parts together: un-sink-a-ble, meaning not able to sink."},
+      "hint": {"text":"Find a base word you know in the middle."},
+      "difficultyTier": "hard",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cf45fec578354cc6",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which words have a prefix that means \"not\"? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"dishonest"},"isCorrect":true},
+        {"id":"b","content":{"text":"unfair"},"isCorrect":true},
+        {"id":"c","content":{"text":"impossible"},"isCorrect":true},
+        {"id":"d","content":{"text":"preview"},"isCorrect":false},
+        {"id":"e","content":{"text":"repaint"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Un-, im- and dis- can all mean not: unfair, impossible and dishonest. Re- means again and pre- means before."},
+      "hint": {"text":"Remove the first part of each word. Does the meaning flip to its opposite?"},
+      "difficultyTier": "hard",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5e69ea0a762e523c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add the suffix '-ful' to the word 'beauty.' Write the new word."},
+      "answer": {"acceptedValues":["beautiful"],"displayAnswer":"beautiful"},
+      "explanation": {"text":"Beauty ends in a consonant and y, so the y changes to i before the suffix: beauti + ful = beautiful."},
+      "hint": {"text":"What happens to a final y after a consonant when you add a suffix?"},
+      "difficultyTier": "hard",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_84944796d5797ab9",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"rewrite\" is made of the prefix re- and the base word write."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Re- is a prefix that means again, so rewrite means write again."},
+      "hint": {"text":"Cover the first two letters. What word is left?"},
+      "difficultyTier": "medium",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3b9b493465d7ea11",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which word do the letters \"ch\" sound like the k in \"kite\"?"},
+      "options": [
+        {"id":"a","content":{"text":"lunch"},"isCorrect":false},
+        {"id":"b","content":{"text":"chorus"},"isCorrect":true},
+        {"id":"c","content":{"text":"cheese"},"isCorrect":false},
+        {"id":"d","content":{"text":"chair"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In chorus, ch stands for the k sound. In chair, cheese and lunch, ch makes its usual sound, as in \"chip.\""},
+      "hint": {"text":"Say each word aloud and listen to the ch."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_61137c2979102968",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which word do the letters \"ch\" sound like the sh in \"shoe\"?"},
+      "options": [
+        {"id":"a","content":{"text":"chin"},"isCorrect":false},
+        {"id":"b","content":{"text":"school"},"isCorrect":false},
+        {"id":"c","content":{"text":"chef"},"isCorrect":true},
+        {"id":"d","content":{"text":"catch"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In chef, ch stands for the sh sound. Chin and catch use the usual ch sound, and school uses the k sound."},
+      "hint": {"text":"Say each word aloud. Which one starts like \"ship\"?"},
+      "difficultyTier": "medium",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4c696a9d77adce56",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which word does the letter g sound like the j in \"jam\"?"},
+      "options": [
+        {"id":"a","content":{"text":"giant"},"isCorrect":true},
+        {"id":"b","content":{"text":"wagon"},"isCorrect":false},
+        {"id":"c","content":{"text":"gate"},"isCorrect":false},
+        {"id":"d","content":{"text":"goat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When g comes before e, i or y, it often makes the soft j sound, as in giant. In goat, gate and wagon, g makes its hard sound."},
+      "hint": {"text":"Look at the letter right after the g."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a7db9ff389151e48",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which word does the letter c sound like the s in \"sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"city"},"isCorrect":true},
+        {"id":"b","content":{"text":"cat"},"isCorrect":false},
+        {"id":"c","content":{"text":"cup"},"isCorrect":false},
+        {"id":"d","content":{"text":"cot"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When c comes before e, i or y, it usually makes the soft s sound, as in city. Before a, o or u, it makes the k sound."},
+      "hint": {"text":"Look at the vowel right after the c."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0b9627c85cd55856",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the same vowel sound as \"boat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"snow"},"isCorrect":true},
+        {"id":"b","content":{"text":"cow"},"isCorrect":false},
+        {"id":"c","content":{"text":"bat"},"isCorrect":false},
+        {"id":"d","content":{"text":"boot"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The oa in boat and the ow in snow both make the long o sound. The ow in cow makes a different sound."},
+      "hint": {"text":"Say each word and listen for the sound in \"boat.\""},
+      "difficultyTier": "easy",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_789ec36a237bf4cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"though\"?"},
+      "options": [
+        {"id":"a","content":{"text":"tough"},"isCorrect":false},
+        {"id":"b","content":{"text":"through"},"isCorrect":false},
+        {"id":"c","content":{"text":"go"},"isCorrect":true},
+        {"id":"d","content":{"text":"cough"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The letters ough can make many sounds. In though, ough says long o, so it rhymes with go. Tough, through and cough each say ough differently."},
+      "hint": {"text":"Do not trust the spelling. Say each word out loud."},
+      "difficultyTier": "hard",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a8f2b568f6f85a8a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the same \"ough\" sound as \"rough\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bough"},"isCorrect":false},
+        {"id":"b","content":{"text":"dough"},"isCorrect":false},
+        {"id":"c","content":{"text":"tough"},"isCorrect":true},
+        {"id":"d","content":{"text":"through"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In rough and tough, ough sounds like \"uff.\" In dough it says long o, in through it says \"oo\" and in bough it says \"ow.\""},
+      "hint": {"text":"Say \"rough,\" then say each choice. Which one ends the same way?"},
+      "difficultyTier": "hard",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e3834f14daf8207d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the word \"knight,\" which letters are silent?"},
+      "options": [
+        {"id":"a","content":{"text":"k, g and h"},"isCorrect":true},
+        {"id":"b","content":{"text":"n, i and t"},"isCorrect":false},
+        {"id":"c","content":{"text":"k and t"},"isCorrect":false},
+        {"id":"d","content":{"text":"g and t"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Knight sounds like \"nite.\" The k, g and h are silent; you hear only n, long i and t."},
+      "hint": {"text":"Say the word. Which letters do you not hear?"},
+      "difficultyTier": "medium",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c59884137fe2f827",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has a silent b?"},
+      "options": [
+        {"id":"a","content":{"text":"land"},"isCorrect":false},
+        {"id":"b","content":{"text":"lamp"},"isCorrect":false},
+        {"id":"c","content":{"text":"lamb"},"isCorrect":true},
+        {"id":"d","content":{"text":"last"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In lamb, the b after m is silent. In lamp, land and last, every consonant is heard."},
+      "hint": {"text":"Say each word and listen for the last letter."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7b255c15192989f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has a silent w?"},
+      "options": [
+        {"id":"a","content":{"text":"twin"},"isCorrect":false},
+        {"id":"b","content":{"text":"window"},"isCorrect":false},
+        {"id":"c","content":{"text":"wrist"},"isCorrect":true},
+        {"id":"d","content":{"text":"swim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When w comes before r at the start of a word, it is silent, as in wrist. You hear the w in swim, window and twin."},
+      "hint": {"text":"Look for a w that comes right before an r."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f003c6c885e08ece",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which word do the letters \"ph\" sound like the f in \"fish\"?"},
+      "options": [
+        {"id":"a","content":{"text":"photo"},"isCorrect":true},
+        {"id":"b","content":{"text":"loophole"},"isCorrect":false},
+        {"id":"c","content":{"text":"uphill"},"isCorrect":false},
+        {"id":"d","content":{"text":"shepherd"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In photo, ph makes the f sound. In uphill, shepherd and loophole, the p and h belong to different parts of the word, so they do not make the f sound."},
+      "hint": {"text":"Look for a ph that does not sit between two parts of a word."},
+      "difficultyTier": "hard",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1694d33cf6aa4e18",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which word do the letters \"ea\" make the short e sound in \"bed\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bread"},"isCorrect":true},
+        {"id":"b","content":{"text":"team"},"isCorrect":false},
+        {"id":"c","content":{"text":"leaf"},"isCorrect":false},
+        {"id":"d","content":{"text":"bead"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In bread, ea makes the short e sound. In bead, team and leaf, ea makes the long e sound."},
+      "hint": {"text":"Say each word. Which one sounds like \"bed\" in the middle?"},
+      "difficultyTier": "medium",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d8b47b0d8f098a88",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which word do the letters \"ow\" sound like the ow in \"cow\"?"},
+      "options": [
+        {"id":"a","content":{"text":"snow"},"isCorrect":false},
+        {"id":"b","content":{"text":"show"},"isCorrect":false},
+        {"id":"c","content":{"text":"crowd"},"isCorrect":true},
+        {"id":"d","content":{"text":"grow"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The letters ow can sound like \"ow\" in cow, as in crowd, or like long o, as in snow, grow and show."},
+      "hint": {"text":"Say each word and listen for the sound in \"cow.\""},
+      "difficultyTier": "medium",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3cc0cc8701aaf0ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which word does the letter y make the long i sound in \"kite\"?"},
+      "options": [
+        {"id":"a","content":{"text":"happy"},"isCorrect":false},
+        {"id":"b","content":{"text":"gym"},"isCorrect":false},
+        {"id":"c","content":{"text":"yellow"},"isCorrect":false},
+        {"id":"d","content":{"text":"cry"},"isCorrect":true}
+      ],
+      "explanation": {"text":"At the end of a one-syllable word, y often says long i, as in cry. In happy it says long e, in yellow it is a consonant and in gym it says short i."},
+      "hint": {"text":"Listen to the y in each word."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bfa10b563afce40d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word ends with the \"shun\" sound, as in \"nation\"?"},
+      "options": [
+        {"id":"a","content":{"text":"lemon"},"isCorrect":false},
+        {"id":"b","content":{"text":"lotion"},"isCorrect":true},
+        {"id":"c","content":{"text":"cousin"},"isCorrect":false},
+        {"id":"d","content":{"text":"button"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ending -tion usually says \"shun,\" as in lotion and nation. Lemon, button and cousin end with different sounds."},
+      "hint": {"text":"Look for the letters that usually spell the \"shun\" sound."},
+      "difficultyTier": "hard",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_10f3f9d6d65159f5",
+      "questionType": "true_false",
+      "prompt": {"text":"In the word \"gentle,\" the letter g makes the same sound as the j in \"jump.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"G before e often makes the soft j sound, as in gentle and gem."},
+      "hint": {"text":"Look at the letter after the g."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b85fac6d7f1a3533",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the same vowel sound as \"food\"?"},
+      "options": [
+        {"id":"a","content":{"text":"foot"},"isCorrect":false},
+        {"id":"b","content":{"text":"good"},"isCorrect":false},
+        {"id":"c","content":{"text":"book"},"isCorrect":false},
+        {"id":"d","content":{"text":"blue"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The oo in food and the ue in blue make the same long \"oo\" sound. In good, foot and book, oo makes a shorter sound."},
+      "hint": {"text":"Say \"food,\" then each choice. Listen to the middle sound."},
+      "difficultyTier": "hard",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6b6d752ee121631a",
+      "questionType": "matching",
+      "prompt": {"text":"Match each word with a word that has the same vowel sound."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"bread"},"rightId":"r0","rightContent":{"text":"bed"}},
+        {"leftId":"l1","leftContent":{"text":"rain"},"rightId":"r1","rightContent":{"text":"cake"}},
+        {"leftId":"l2","leftContent":{"text":"field"},"rightId":"r2","rightContent":{"text":"tree"}},
+        {"leftId":"l3","leftContent":{"text":"soup"},"rightId":"r3","rightContent":{"text":"moon"}}
+      ],
+      "explanation": {"text":"Different spellings can make the same sound: ea in bread is short e, ai in rain is long a, ie in field is long e and ou in soup is \"oo.\""},
+      "hint": {"text":"Say each pair out loud and listen to the vowel sound."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f2de2687922a3654",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has a vowel sound that is changed by the letter r?"},
+      "options": [
+        {"id":"a","content":{"text":"bead"},"isCorrect":false},
+        {"id":"b","content":{"text":"bite"},"isCorrect":false},
+        {"id":"c","content":{"text":"bid"},"isCorrect":false},
+        {"id":"d","content":{"text":"bird"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In bird, the r changes the i so it does not sound short or long. In bid, bead and bite, the vowels make their short or long sounds."},
+      "hint": {"text":"Look for a vowel followed by r."},
+      "difficultyTier": "hard",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_414eea40e0253028",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many syllables are in the word \"pumpkin\"?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":false},
+        {"id":"c","content":{"text":"1"},"isCorrect":false},
+        {"id":"d","content":{"text":"2"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pumpkin has two vowel sounds, so it has two syllables: pump-kin."},
+      "hint": {"text":"Clap as you say the word."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2d4fdcf1feb4a02a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has a silent k?"},
+      "options": [
+        {"id":"a","content":{"text":"kick"},"isCorrect":false},
+        {"id":"b","content":{"text":"kite"},"isCorrect":false},
+        {"id":"c","content":{"text":"keep"},"isCorrect":false},
+        {"id":"d","content":{"text":"knee"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When k comes before n at the start of a word, it is silent, as in knee. You hear the k in kite, kick and keep."},
+      "hint": {"text":"Look for a k that comes right before an n."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","letter-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_597e65eec97d3205",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you divide the word \"sunset\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"su-nset"},"isCorrect":false},
+        {"id":"b","content":{"text":"suns-et"},"isCorrect":false},
+        {"id":"c","content":{"text":"sun-set"},"isCorrect":true},
+        {"id":"d","content":{"text":"s-unset"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sunset is a compound word made of sun and set, so divide it between the two smaller words."},
+      "hint": {"text":"Look for two small words inside."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5934980bc6a085d1",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"rainbow\" has two syllables."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rainbow has two vowel sounds, ai and ow, so it has two syllables: rain-bow."},
+      "hint": {"text":"Clap the word as you say it."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","syllables"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_71a3531b51822a1b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"The explorers reached the mountaintop at dawn,\" which smaller words make up \"mountaintop\"?"},
+      "options": [
+        {"id":"a","content":{"text":"mountai + ntop"},"isCorrect":false},
+        {"id":"b","content":{"text":"moun + tai + ntop"},"isCorrect":false},
+        {"id":"c","content":{"text":"mountain + top"},"isCorrect":true},
+        {"id":"d","content":{"text":"mount + ain + top"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mountaintop is a compound word: mountain + top. Spotting the smaller words helps you read a long word quickly."},
+      "hint": {"text":"Look for two words you already know."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8e5819df69577807",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add the suffix '-ion' to the word 'decorate.' Write the new word."},
+      "answer": {"acceptedValues":["decoration"],"displayAnswer":"decoration"},
+      "explanation": {"text":"Decorate ends in a silent e, so drop the e before adding -ion: decorat + ion = decoration."},
+      "hint": {"text":"What happens to a final silent e when you add a suffix that starts with a vowel?"},
+      "difficultyTier": "hard",
+      "tags": ["phonics","word-parts"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.4.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

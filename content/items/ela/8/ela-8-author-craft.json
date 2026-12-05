@@ -1,0 +1,87 @@
+{
+  "skillId": "ela-8-author-craft",
+  "subject": "ela",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_a716b927ac25c02a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When comparing the structure of two texts on the same topic, a reader should consider:"},
+      "options": [
+        {"id":"a","content":{"text":"Which of the two texts was published first"},"isCorrect":false},
+        {"id":"b","content":{"text":"Which text is longer and has more pages in it"},"isCorrect":false},
+        {"id":"c","content":{"text":"How each text is organized and how that shapes meaning"},"isCorrect":true},
+        {"id":"d","content":{"text":"Which author is more famous"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Comparing text structures reveals how organizational choices (chronological, cause-effect, compare-contrast, etc.) shape how readers understand the content."},
+      "difficultyTier": "hard",
+      "tags": ["author-craft","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ed90ff15181444f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A text with a \"chronological structure\" organizes its information how?"},
+      "options": [
+        {"id":"a","content":{"text":"explains how one event leads to another"},"isCorrect":false},
+        {"id":"b","content":{"text":"organizes events in the order they happened over time"},"isCorrect":true},
+        {"id":"c","content":{"text":"examines similarities and differences between two or more things"},"isCorrect":false},
+        {"id":"d","content":{"text":"presents an issue and then explains how it was or could be solved"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A chronological structure organizes events in the order they happened over time."},
+      "difficultyTier": "medium",
+      "tags": ["author-craft","text-structure","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5ab4768b47de1349",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A text with a \"cause-and-effect structure\" organizes its information how?"},
+      "options": [
+        {"id":"a","content":{"text":"explains how one event leads to another"},"isCorrect":true},
+        {"id":"b","content":{"text":"examines similarities and differences between two or more things"},"isCorrect":false},
+        {"id":"c","content":{"text":"presents an issue and then explains how it was or could be solved"},"isCorrect":false},
+        {"id":"d","content":{"text":"organizes events in the order they happened over time"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cause-and-effect structure explains how one event leads to another."},
+      "difficultyTier": "medium",
+      "tags": ["author-craft","text-structure","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7b5692036a7ddeff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A text with a \"compare-and-contrast structure\" organizes its information how?"},
+      "options": [
+        {"id":"a","content":{"text":"explains how one event leads to another"},"isCorrect":false},
+        {"id":"b","content":{"text":"presents an issue and then explains how it was or could be solved"},"isCorrect":false},
+        {"id":"c","content":{"text":"organizes events in the order they happened over time"},"isCorrect":false},
+        {"id":"d","content":{"text":"examines similarities and differences between two or more things"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A compare-and-contrast structure examines similarities and differences between two or more things."},
+      "difficultyTier": "medium",
+      "tags": ["author-craft","text-structure","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5a693c9d13db7bd0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A text with a \"problem-and-solution structure\" organizes its information how?"},
+      "options": [
+        {"id":"a","content":{"text":"examines similarities and differences between two or more things"},"isCorrect":false},
+        {"id":"b","content":{"text":"organizes events in the order they happened over time"},"isCorrect":false},
+        {"id":"c","content":{"text":"explains how one event leads to another"},"isCorrect":false},
+        {"id":"d","content":{"text":"presents an issue and then explains how it was or could be solved"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A problem-and-solution structure presents an issue and then explains how it was or could be solved."},
+      "difficultyTier": "medium",
+      "tags": ["author-craft","text-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

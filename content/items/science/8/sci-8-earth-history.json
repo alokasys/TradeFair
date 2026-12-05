@@ -1,0 +1,103 @@
+{
+  "skillId": "sci-8-earth-history",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_296a1ecd48e05c1a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The geologic time scale divides Earth’s 4.6-billion-year history based on:"},
+      "options": [
+        {"id":"a","content":{"text":"The number of volcanoes active each year"},"isCorrect":false},
+        {"id":"b","content":{"text":"Written records kept by early humans"},"isCorrect":false},
+        {"id":"c","content":{"text":"Major changes in rock layers and fossils"},"isCorrect":true},
+        {"id":"d","content":{"text":"How long each continent has existed"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Scientists mark the boundaries of eras and periods where rock layers and fossils show big changes, like a mass extinction."},
+      "difficultyTier": "hard",
+      "tags": ["earth-history","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b07a15a04a80486c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Rock layers (strata) are generally deposited with the:"},
+      "options": [
+        {"id":"a","content":{"text":"No particular order from top to bottom"},"isCorrect":false},
+        {"id":"b","content":{"text":"Youngest layers on the bottom"},"isCorrect":false},
+        {"id":"c","content":{"text":"All layers forming at the exact same time"},"isCorrect":false},
+        {"id":"d","content":{"text":"Oldest layers on the bottom, youngest on top"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Each new layer settles on top of the ones already there, so the deepest layers are usually the oldest."},
+      "difficultyTier": "hard",
+      "tags": ["earth-history","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e9ddae172709b291",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils found in rock layers help scientists determine:"},
+      "options": [
+        {"id":"a","content":{"text":"Nothing useful"},"isCorrect":false},
+        {"id":"b","content":{"text":"The exact weather on a specific day millions of years ago"},"isCorrect":false},
+        {"id":"c","content":{"text":"The relative age of the rock and what life existed at that time"},"isCorrect":true},
+        {"id":"d","content":{"text":"The color the rocks were when they formed"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fossils show what lived when a layer formed, and comparing layers shows which rocks are older or younger."},
+      "difficultyTier": "hard",
+      "tags": ["earth-history","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f5406dfcfc304a93",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A mass extinction event refers to:"},
+      "options": [
+        {"id":"a","content":{"text":"A single animal dying of old age"},"isCorrect":false},
+        {"id":"b","content":{"text":"A fast die-off of a large share of species"},"isCorrect":true},
+        {"id":"c","content":{"text":"A die-off that happens every single year"},"isCorrect":false},
+        {"id":"d","content":{"text":"An event that affects one species"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a mass extinction, a large share of Earth's species dies out in a short time, like the dinosaurs 66 million years ago."},
+      "difficultyTier": "hard",
+      "tags": ["earth-history","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9d33c564eea0a941",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Law of Superposition states that in undisturbed rock layers:"},
+      "options": [
+        {"id":"a","content":{"text":"Younger layers are found below older layers"},"isCorrect":false},
+        {"id":"b","content":{"text":"Older layers are found below younger layers"},"isCorrect":true},
+        {"id":"c","content":{"text":"All layers formed at the same instant"},"isCorrect":false},
+        {"id":"d","content":{"text":"Layer order tells you nothing about age"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Layers stack up over time, so in undisturbed rock the lower layers formed first and are older."},
+      "difficultyTier": "hard",
+      "tags": ["earth-history","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_52d035918889796a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An index fossil is useful to geologists because it:"},
+      "options": [
+        {"id":"a","content":{"text":"Is found in a single place on Earth"},"isCorrect":false},
+        {"id":"b","content":{"text":"Comes from a species that is still alive"},"isCorrect":false},
+        {"id":"c","content":{"text":"Is the oldest fossil that was ever found"},"isCorrect":false},
+        {"id":"d","content":{"text":"Lived widely but briefly, so it dates rock layers"},"isCorrect":true}
+      ],
+      "explanation": {"text":"An index fossil comes from a species that was widespread but lived for a short time, so finding it pins a layer to that time."},
+      "difficultyTier": "hard",
+      "tags": ["earth-history","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

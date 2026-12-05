@@ -1,0 +1,231 @@
+{
+  "skillId": "ela-3-context-clues-adv",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_b37a34fbcc2c53de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The word \"enormous\" in \"The enormous elephant could barely fit through the gate\" means:"},
+      "options": [
+        {"id":"a","content":{"text":"tiny"},"isCorrect":false},
+        {"id":"b","content":{"text":"scary"},"isCorrect":false},
+        {"id":"c","content":{"text":"very large"},"isCorrect":true},
+        {"id":"d","content":{"text":"hungry"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Context clues: an elephant that barely fits through a gate must be very large. \"Enormous\" means very large."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","vocabulary"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f06d023f0b19c854",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Use context clues: \"She was famished after the long hike, so she ate three sandwiches.\" What does \"famished\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"tired"},"isCorrect":false},
+        {"id":"b","content":{"text":"very hungry"},"isCorrect":true},
+        {"id":"c","content":{"text":"lost"},"isCorrect":false},
+        {"id":"d","content":{"text":"proud"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Someone who eats three sandwiches after a long hike is very hungry. \"Famished\" means extremely hungry."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","vocabulary"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e43779c3bae2a1c5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the sentence, what does \"excavated\" most likely mean: \"The archaeologist carefully excavated the ancient ruins, uncovering pottery buried for centuries.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Painted brightly"},"isCorrect":false},
+        {"id":"b","content":{"text":"Dug out carefully"},"isCorrect":true},
+        {"id":"c","content":{"text":"Sold quickly"},"isCorrect":false},
+        {"id":"d","content":{"text":"Walked past"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Uncovering pottery that was buried for centuries takes digging, so excavated means dug out carefully."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_15739967bd86a9a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the sentence, what does \"meticulous\" most likely mean: \"Her meticulous notes included every single detail, with nothing left out.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Very short"},"isCorrect":false},
+        {"id":"b","content":{"text":"Careless and messy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Extremely careful and detailed"},"isCorrect":true},
+        {"id":"d","content":{"text":"Written in a different language"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sentence's context points to \"meticulous\" meaning extremely careful and detailed."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b64b5a57dcd9a3e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the sentence, what does \"skeptical\" most likely mean: \"The crowd was skeptical of the salesman’s wild claims and did not believe him.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Silent and paying close attention"},"isCorrect":false},
+        {"id":"b","content":{"text":"Trusting and ready to believe"},"isCorrect":false},
+        {"id":"c","content":{"text":"Excited and cheering loudly"},"isCorrect":false},
+        {"id":"d","content":{"text":"Doubtful or not easily convinced"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The crowd did not believe the salesman, so skeptical means doubtful, or not easily convinced."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_97f572ea4694db27",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the sentence, what does \"dilapidated\" most likely mean: \"The old bridge was so dilapidated that the city closed it to traffic.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Painted a bright, cheerful color"},"isCorrect":false},
+        {"id":"b","content":{"text":"Brand new and freshly built"},"isCorrect":false},
+        {"id":"c","content":{"text":"Falling apart or in poor condition"},"isCorrect":true},
+        {"id":"d","content":{"text":"Wide enough for four lanes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The city closed the bridge to traffic, a clue that it was unsafe: falling apart, or in poor condition."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e4ef75498f7d48b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the sentence, what does \"identical\" most likely mean: \"The twins were practically identical, making it hard to tell them apart.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Unusually quiet"},"isCorrect":false},
+        {"id":"b","content":{"text":"Not alike at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"Very tall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Exactly the same"},"isCorrect":true}
+      ],
+      "explanation": {"text":"It was hard to tell the twins apart, so identical means exactly the same."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_69c758a00a82b9ae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the sentence, what does \"persistent\" most likely mean: \"His persistent questions eventually got him the answer he needed.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Giving up after the first try"},"isCorrect":false},
+        {"id":"b","content":{"text":"Continuing firmly despite difficulty"},"isCorrect":true},
+        {"id":"c","content":{"text":"Quiet and hard to hear"},"isCorrect":false},
+        {"id":"d","content":{"text":"Rude and unkind to others"},"isCorrect":false}
+      ],
+      "explanation": {"text":"His questions eventually got him the answer, so he kept on asking: persistent means continuing firmly despite difficulty."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d95c1ff9c66cf7a2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the sentence, what does \"garnished\" most likely mean: \"The chef garnished the plate with a sprig of mint for decoration.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Cleared the food off the plate"},"isCorrect":false},
+        {"id":"b","content":{"text":"Broke into small pieces"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cooked slowly for many hours"},"isCorrect":false},
+        {"id":"d","content":{"text":"Decorated or added a finishing touch"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The mint was added for decoration, so garnished means decorated, or added a finishing touch."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a20dd5c71eee846c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the sentence, what does \"lurking\" most likely mean: \"The detective was suspicious of the stranger lurking near the door.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Dancing joyfully in the hall"},"isCorrect":false},
+        {"id":"b","content":{"text":"Waiting or hiding in a sneaky way"},"isCorrect":true},
+        {"id":"c","content":{"text":"Singing loudly to the crowd"},"isCorrect":false},
+        {"id":"d","content":{"text":"Running away as fast as possible"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The detective was suspicious of the stranger, a clue that lurking means waiting or hiding in a sneaky way."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6b59aa77fa6a29dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the sentence, what does \"reluctant\" most likely mean: \"The students were reluctant to go outside in the freezing cold.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Quiet and still"},"isCorrect":false},
+        {"id":"b","content":{"text":"Extremely eager"},"isCorrect":false},
+        {"id":"c","content":{"text":"Very loud"},"isCorrect":false},
+        {"id":"d","content":{"text":"Unwilling or hesitant"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Freezing cold is a reason not to go outside, so reluctant means unwilling or hesitant."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_37e2fa760fd12f54",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the sentence, what does \"fragile\" most likely mean: \"The ancient manuscript was so fragile that the museum handled it with gloves.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Heavy and hard to lift"},"isCorrect":false},
+        {"id":"b","content":{"text":"Tough and hard to tear"},"isCorrect":false},
+        {"id":"c","content":{"text":"Brightly colored and shiny"},"isCorrect":false},
+        {"id":"d","content":{"text":"Easily broken or damaged"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The museum handled the manuscript with gloves to protect it, so fragile means easily broken or damaged."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4cb36f1516b9d837",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the sentence, what does \"candid\" most likely mean: \"The coach gave the team a candid assessment, telling them exactly what they needed to improve.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Extremely quiet"},"isCorrect":false},
+        {"id":"b","content":{"text":"Dishonest and misleading"},"isCorrect":false},
+        {"id":"c","content":{"text":"Honest and direct"},"isCorrect":true},
+        {"id":"d","content":{"text":"Overly complimentary"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sentence's context points to \"candid\" meaning honest and direct."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a950c1bbb783c0e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the sentence, what does \"summit\" most likely mean: \"The hikers were relieved to finally reach the summit after a long climb.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A deep cave inside a mountain"},"isCorrect":false},
+        {"id":"b","content":{"text":"The base of a mountain"},"isCorrect":false},
+        {"id":"c","content":{"text":"A low valley between two hills"},"isCorrect":false},
+        {"id":"d","content":{"text":"The highest point of a mountain"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The hikers reached the summit after a long climb, so it is the top: the highest point of a mountain."},
+      "difficultyTier": "medium",
+      "tags": ["context-clues","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

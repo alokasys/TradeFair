@@ -1,0 +1,431 @@
+{
+  "skillId": "ss-4-colonial-america",
+  "subject": "social_studies",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_37c6171da31c0d1a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The 13 original colonies were established by which European country?"},
+      "options": [
+        {"id":"a","content":{"text":"France (New France)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spain (New Spain)"},"isCorrect":false},
+        {"id":"c","content":{"text":"England (Britain)"},"isCorrect":true},
+        {"id":"d","content":{"text":"The Netherlands"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The 13 original American colonies were English (British) colonies along the eastern coast of North America."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","US-history"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4a7c8659d666eb83",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Declaration of Independence was signed in which year?"},
+      "options": [
+        {"id":"a","content":{"text":"1620"},"isCorrect":false},
+        {"id":"b","content":{"text":"1776"},"isCorrect":true},
+        {"id":"c","content":{"text":"1812"},"isCorrect":false},
+        {"id":"d","content":{"text":"1865"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Declaration of Independence was signed on July 4, 1776, declaring the colonies independent from Britain."},
+      "difficultyTier": "easy",
+      "tags": ["US-history","independence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9777c39cc2ae9cf8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What was the main reason colonists wanted independence from Britain?"},
+      "options": [
+        {"id":"a","content":{"text":"They wanted their own king"},"isCorrect":false},
+        {"id":"b","content":{"text":"Taxation without representation"},"isCorrect":true},
+        {"id":"c","content":{"text":"They wanted to be part of France"},"isCorrect":false},
+        {"id":"d","content":{"text":"Britain was too far away"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A major cause of the Revolution was that colonists were taxed by Britain but had no representatives in the British Parliament."},
+      "difficultyTier": "medium",
+      "tags": ["US-history","causes-of-revolution"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8af2afc75dd7043d",
+      "questionType": "true_false",
+      "prompt": {"text":"Massachusetts was one of the original 13 English colonies."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Massachusetts was one of the 13 original colonies."},
+      "difficultyTier": "easy",
+      "tags": ["colonial-history","thirteen-colonies","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_23aef43fe04a6c79",
+      "questionType": "true_false",
+      "prompt": {"text":"New Hampshire was one of the original 13 English colonies."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"New Hampshire was one of the 13 original colonies."},
+      "difficultyTier": "easy",
+      "tags": ["colonial-history","thirteen-colonies","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9684692b7300228b",
+      "questionType": "true_false",
+      "prompt": {"text":"Connecticut was one of the original 13 English colonies."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Connecticut was one of the 13 original colonies."},
+      "difficultyTier": "easy",
+      "tags": ["colonial-history","thirteen-colonies","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1d627065ba62c8a0",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: Rhode Island was one of the 13 original ____ colonies (name the country that established them)."},
+      "answer": {"acceptedValues":["english","british"],"displayAnswer":"English"},
+      "explanation": {"text":"Rhode Island was one of the 13 original English (British) colonies in America."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","thirteen-colonies","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_af427e2d5cae3d5a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: New York was one of the 13 original ____ colonies (name the country that established them)."},
+      "answer": {"acceptedValues":["english","british"],"displayAnswer":"English"},
+      "explanation": {"text":"New York was one of the 13 original English (British) colonies in America."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","thirteen-colonies","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f36832d6785d0a77",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: New Jersey was one of the 13 original ____ colonies (name the country that established them)."},
+      "answer": {"acceptedValues":["english","british"],"displayAnswer":"English"},
+      "explanation": {"text":"New Jersey was one of the 13 original English (British) colonies in America."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","thirteen-colonies","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2a8bb718bc7fd077",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: Pennsylvania was one of the 13 original ____ colonies (name the country that established them)."},
+      "answer": {"acceptedValues":["english","british"],"displayAnswer":"English"},
+      "explanation": {"text":"Pennsylvania was one of the 13 original English (British) colonies in America."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","thirteen-colonies","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d0ecd71d03871374",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: Delaware was one of the 13 original ____ colonies (name the country that established them)."},
+      "answer": {"acceptedValues":["english","british"],"displayAnswer":"English"},
+      "explanation": {"text":"Delaware was one of the 13 original English (British) colonies in America."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","thirteen-colonies","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6e5a7518ef7f82b6",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: Maryland was one of the 13 original ____ colonies (name the country that established them)."},
+      "answer": {"acceptedValues":["english","british"],"displayAnswer":"English"},
+      "explanation": {"text":"Maryland was one of the 13 original English (British) colonies in America."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","thirteen-colonies","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_caafb553a63fe266",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: Virginia was one of the 13 original ____ colonies (name the country that established them)."},
+      "answer": {"acceptedValues":["english","british"],"displayAnswer":"English"},
+      "explanation": {"text":"Virginia was one of the 13 original English (British) colonies in America."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","thirteen-colonies","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_22cb32d4ff7e2967",
+      "questionType": "true_false",
+      "prompt": {"text":"North Carolina was one of the original 13 English colonies."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"North Carolina was one of the 13 original colonies."},
+      "difficultyTier": "easy",
+      "tags": ["colonial-history","thirteen-colonies","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f44155db1b0533c",
+      "questionType": "true_false",
+      "prompt": {"text":"South Carolina was one of the original 13 English colonies."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"South Carolina was one of the 13 original colonies."},
+      "difficultyTier": "easy",
+      "tags": ["colonial-history","thirteen-colonies","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0eee5332c485089d",
+      "questionType": "true_false",
+      "prompt": {"text":"Georgia was one of the original 13 English colonies."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Georgia was one of the 13 original colonies."},
+      "difficultyTier": "easy",
+      "tags": ["colonial-history","thirteen-colonies","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0cea870ab86e06e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In what year did this happen: Jamestown founded?"},
+      "options": [
+        {"id":"a","content":{"text":"1620"},"isCorrect":false},
+        {"id":"b","content":{"text":"1607"},"isCorrect":true},
+        {"id":"c","content":{"text":"1763"},"isCorrect":false},
+        {"id":"d","content":{"text":"1773"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Jamestown founded happened in 1607 — the first permanent English colony in America was established in Virginia."},
+      "difficultyTier": "easy",
+      "tags": ["colonial-history","timeline","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_801c30fae3bc60e1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In what year did this happen: Pilgrims land at Plymouth?"},
+      "options": [
+        {"id":"a","content":{"text":"1607"},"isCorrect":false},
+        {"id":"b","content":{"text":"1620"},"isCorrect":true},
+        {"id":"c","content":{"text":"1763"},"isCorrect":false},
+        {"id":"d","content":{"text":"1773"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pilgrims land at Plymouth happened in 1620 — colonists seeking religious freedom arrived on the Mayflower."},
+      "difficultyTier": "easy",
+      "tags": ["colonial-history","timeline","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a143423f6de3f881",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In what year did this happen: French and Indian War ends?"},
+      "options": [
+        {"id":"a","content":{"text":"1607"},"isCorrect":false},
+        {"id":"b","content":{"text":"1763"},"isCorrect":true},
+        {"id":"c","content":{"text":"1620"},"isCorrect":false},
+        {"id":"d","content":{"text":"1773"},"isCorrect":false}
+      ],
+      "explanation": {"text":"French and Indian War ends happened in 1763 — Britain won but was deeply in debt, leading it to tax the colonies more."},
+      "difficultyTier": "easy",
+      "tags": ["colonial-history","timeline","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b12bc12b0baa6ed3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In 1773, colonists protested British taxes by dumping tea into Boston Harbor. What event does this describe?"},
+      "options": [
+        {"id":"a","content":{"text":"French and Indian War ends"},"isCorrect":false},
+        {"id":"b","content":{"text":"Jamestown founded"},"isCorrect":false},
+        {"id":"c","content":{"text":"Pilgrims land at Plymouth"},"isCorrect":false},
+        {"id":"d","content":{"text":"Boston Tea Party"},"isCorrect":true}
+      ],
+      "explanation": {"text":"This describes: Boston Tea Party (1773) — colonists protested British taxes by dumping tea into Boston Harbor."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","timeline","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5aa9e5d13c20a2dc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In 1776, the colonies formally declared independence from Britain. What event does this describe?"},
+      "options": [
+        {"id":"a","content":{"text":"Jamestown colony founded in Virginia"},"isCorrect":false},
+        {"id":"b","content":{"text":"Declaration of Independence signed"},"isCorrect":true},
+        {"id":"c","content":{"text":"Pilgrims land at Plymouth"},"isCorrect":false},
+        {"id":"d","content":{"text":"French and Indian War ends"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On July 4, 1776, the Continental Congress adopted the Declaration of Independence, announcing the colonies were free of Britain."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","timeline","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c69b0cb7cd9966fb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In 1783, the Treaty of Paris recognized the United States as an independent nation. What event does this describe?"},
+      "options": [
+        {"id":"a","content":{"text":"French and Indian War ends"},"isCorrect":false},
+        {"id":"b","content":{"text":"Jamestown founded"},"isCorrect":false},
+        {"id":"c","content":{"text":"Pilgrims land at Plymouth"},"isCorrect":false},
+        {"id":"d","content":{"text":"American Revolution ends"},"isCorrect":true}
+      ],
+      "explanation": {"text":"This describes: American Revolution ends (1783) — the Treaty of Paris recognized the United States as an independent nation."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","timeline","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_65d31098b7e8eef6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In 1787, delegates agreed on the framework of laws that still governs the United States today. What event does this describe?"},
+      "options": [
+        {"id":"a","content":{"text":"Pilgrims land at Plymouth"},"isCorrect":false},
+        {"id":"b","content":{"text":"Jamestown founded"},"isCorrect":false},
+        {"id":"c","content":{"text":"U.S. Constitution signed"},"isCorrect":true},
+        {"id":"d","content":{"text":"French and Indian War ends"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This describes: U.S. Constitution signed (1787) — delegates agreed on the framework of laws that still governs the United States today."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","timeline","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_44f36b89b7b9d86d",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these events in colonial American history in the correct chronological order."},
+      "items": [
+        {"id":"a","content":{"text":"Jamestown founded"},"correctPosition":0},
+        {"id":"b","content":{"text":"Pilgrims land at Plymouth"},"correctPosition":1},
+        {"id":"c","content":{"text":"French and Indian War ends"},"correctPosition":2},
+        {"id":"d","content":{"text":"Boston Tea Party"},"correctPosition":3},
+        {"id":"e","content":{"text":"Declaration of Independence signed"},"correctPosition":4},
+        {"id":"f","content":{"text":"American Revolution ends"},"correctPosition":5},
+        {"id":"g","content":{"text":"U.S. Constitution signed"},"correctPosition":6}
+      ],
+      "explanation": {"text":"In order: Jamestown founded (1607), then Pilgrims land at Plymouth (1620), then French and Indian War ends (1763), then Boston Tea Party (1773), then Declaration of Independence signed (1776), then American Revolution ends (1783), then U.S. Constitution signed (1787)."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","timeline","sequence","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_66dab1147082ba62",
+      "questionType": "true_false",
+      "prompt": {"text":"This was a real cause of the American Revolution: Taxation without representation (colonists were taxed but had no voice in British Parliament)"},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Taxation without representation (colonists were taxed but had no voice in British Parliament) was a genuine cause that led colonists to seek independence."},
+      "difficultyTier": "easy",
+      "tags": ["colonial-history","revolution-causes","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2cbca870cc021622",
+      "questionType": "true_false",
+      "prompt": {"text":"This was a real cause of the American Revolution: The Stamp Act and other taxes placed on everyday goods and paper items"},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Stamp Act and other taxes placed on everyday goods and paper items was a genuine cause that led colonists to seek independence."},
+      "difficultyTier": "easy",
+      "tags": ["colonial-history","revolution-causes","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b1a4830ac6765fb0",
+      "questionType": "true_false",
+      "prompt": {"text":"This was a real cause of the American Revolution: British troops being stationed in colonial cities, which colonists resented"},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"British troops being stationed in colonial cities, which colonists resented was a genuine cause that led colonists to seek independence."},
+      "difficultyTier": "easy",
+      "tags": ["colonial-history","revolution-causes","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6cfb9ba46f1e557f",
+      "questionType": "true_false",
+      "prompt": {"text":"This was a real cause of the American Revolution: Colonists wanting more control over their own local government and laws"},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Colonists wanting more control over their own local government and laws was a genuine cause that led colonists to seek independence."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","revolution-causes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_235bc4717c86fe25",
+      "questionType": "true_false",
+      "prompt": {"text":"This was a real cause of the American Revolution: The Boston Massacre, where British soldiers killed colonists during a confrontation"},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Boston Massacre, where British soldiers killed colonists during a confrontation was a genuine cause that led colonists to seek independence."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","revolution-causes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9cbac0cd9470247b",
+      "questionType": "true_false",
+      "prompt": {"text":"This was a real cause of the American Revolution: The Intolerable Acts, harsh British laws passed to punish Massachusetts after the Boston Tea Party"},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Intolerable Acts, harsh British laws passed to punish Massachusetts after the Boston Tea Party was a genuine cause that led colonists to seek independence."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-history","revolution-causes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

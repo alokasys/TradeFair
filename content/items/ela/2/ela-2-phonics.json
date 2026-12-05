@@ -1,0 +1,1147 @@
+{
+  "skillId": "ela-2-phonics",
+  "subject": "ela",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_dfda23e66228b674",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has a long i sound?"},
+      "options": [
+        {"id":"a","content":{"text":"big"},"isCorrect":false},
+        {"id":"b","content":{"text":"bit"},"isCorrect":false},
+        {"id":"c","content":{"text":"bike"},"isCorrect":true},
+        {"id":"d","content":{"text":"fin"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In bike, the i says its name: long i. The e at the end is silent. Big, bit and fin have a short i."},
+      "difficultyTier": "easy",
+      "tags": ["long-short"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"In which word does the i say its own name?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6a08eb815548ff89",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has a short e sound?"},
+      "options": [
+        {"id":"a","content":{"text":"bead"},"isCorrect":false},
+        {"id":"b","content":{"text":"beet"},"isCorrect":false},
+        {"id":"c","content":{"text":"beam"},"isCorrect":false},
+        {"id":"d","content":{"text":"best"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Best has the short e sound, as in bed. In bead, beet and beam, the two vowels make a long e."},
+      "difficultyTier": "medium",
+      "tags": ["long-short"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Which word sounds like \"bed\" in the middle?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d71a475859286cc9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has a long u sound?"},
+      "options": [
+        {"id":"a","content":{"text":"cut"},"isCorrect":false},
+        {"id":"b","content":{"text":"cute"},"isCorrect":true},
+        {"id":"c","content":{"text":"cup"},"isCorrect":false},
+        {"id":"d","content":{"text":"club"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In cute, the u says its name. The silent e at the end makes it long. Cut, cup and club have a short u."},
+      "difficultyTier": "easy",
+      "tags": ["long-short"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Say each word. In which one does the u say its own name?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3f082da53b7bcfd3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has a short o sound?"},
+      "options": [
+        {"id":"a","content":{"text":"cloak"},"isCorrect":false},
+        {"id":"b","content":{"text":"close"},"isCorrect":false},
+        {"id":"c","content":{"text":"clothes"},"isCorrect":false},
+        {"id":"d","content":{"text":"clock"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Clock has the short o sound, as in hot. In cloak, close and clothes, the o says its name."},
+      "difficultyTier": "medium",
+      "tags": ["long-short"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Which word sounds like \"hot\" in the middle?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_53daab6c6b2c9217",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has a long a sound?"},
+      "options": [
+        {"id":"a","content":{"text":"plan"},"isCorrect":false},
+        {"id":"b","content":{"text":"plant"},"isCorrect":false},
+        {"id":"c","content":{"text":"planet"},"isCorrect":false},
+        {"id":"d","content":{"text":"plane"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In plane, the silent e makes the a say its name. Plan, plant and planet have a short a."},
+      "difficultyTier": "easy",
+      "tags": ["long-short"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Say each word. In which one does the a say its own name?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b0e9cbef7b6cfc16",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap the words with a long vowel sound."},
+      "options": [
+        {"id":"a","content":{"text":"kite"},"isCorrect":true},
+        {"id":"b","content":{"text":"kit"},"isCorrect":false},
+        {"id":"c","content":{"text":"rope"},"isCorrect":true},
+        {"id":"d","content":{"text":"gas"},"isCorrect":false},
+        {"id":"e","content":{"text":"gate"},"isCorrect":true},
+        {"id":"f","content":{"text":"rod"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Gate, kite and rope end in a silent e, so their vowels say their names. Gas, kit and rod have short vowels."},
+      "difficultyTier": "medium",
+      "tags": ["long-short"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"In which words does the vowel say its own name?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_67866d9b91ff1941",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap the words with a short vowel sound."},
+      "options": [
+        {"id":"a","content":{"text":"cub"},"isCorrect":true},
+        {"id":"b","content":{"text":"cube"},"isCorrect":false},
+        {"id":"c","content":{"text":"hat"},"isCorrect":true},
+        {"id":"d","content":{"text":"pin"},"isCorrect":true},
+        {"id":"e","content":{"text":"pine"},"isCorrect":false},
+        {"id":"f","content":{"text":"hate"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Hat, pin and cub have short vowels. Adding a silent e makes hate, pine and cube, with long vowels."},
+      "difficultyTier": "medium",
+      "tags": ["long-short"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Say each word. Which ones have a quick, short vowel sound?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b309f238755a4a03",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Adding e to the end of \"tap\" makes \"tape\". What happens to the a?"},
+      "options": [
+        {"id":"a","content":{"text":"It changes from long to short."},"isCorrect":false},
+        {"id":"b","content":{"text":"It stays the same."},"isCorrect":false},
+        {"id":"c","content":{"text":"It changes from short to long."},"isCorrect":true},
+        {"id":"d","content":{"text":"It becomes silent."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e makes the vowel before it say its name, so the short a in tap becomes the long a in tape."},
+      "difficultyTier": "hard",
+      "tags": ["long-short"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Say \"tap\" and then \"tape\". Listen to the a."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_aa9009e4e2d55c64",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the same vowel team sound as \"rain\"?"},
+      "options": [
+        {"id":"a","content":{"text":"ran"},"isCorrect":false},
+        {"id":"b","content":{"text":"play"},"isCorrect":true},
+        {"id":"c","content":{"text":"read"},"isCorrect":false},
+        {"id":"d","content":{"text":"ride"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ai in rain and the ay in play both make the long a sound. Ran has a short a."},
+      "difficultyTier": "easy",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 1,
+      "hint": {"text":"Say \"rain\" and then each word. Listen to the vowel sound in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6806f2d82b228aba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the same vowel team sound as \"boat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cow"},"isCorrect":false},
+        {"id":"b","content":{"text":"cot"},"isCorrect":false},
+        {"id":"c","content":{"text":"snow"},"isCorrect":true},
+        {"id":"d","content":{"text":"but"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The oa in boat and the ow in snow both make the long o sound. The ow in cow makes a different sound."},
+      "difficultyTier": "medium",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 1,
+      "hint": {"text":"Say \"boat\" and then each word. Listen to the vowel sound in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2ac92408b88db8f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the same vowel team sound as \"moon\"?"},
+      "options": [
+        {"id":"a","content":{"text":"book"},"isCorrect":false},
+        {"id":"b","content":{"text":"spoon"},"isCorrect":true},
+        {"id":"c","content":{"text":"mom"},"isCorrect":false},
+        {"id":"d","content":{"text":"moan"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The oo in moon and spoon make the same sound. The oo in book makes a different, shorter sound."},
+      "difficultyTier": "medium",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 1,
+      "hint": {"text":"Say \"moon\" and then each word. Listen to the vowel sound in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f73906d04feffd0c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the same vowel team sound as \"coin\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cone"},"isCorrect":false},
+        {"id":"b","content":{"text":"can"},"isCorrect":false},
+        {"id":"c","content":{"text":"boy"},"isCorrect":true},
+        {"id":"d","content":{"text":"corn"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The oi in coin and the oy in boy make the same sound."},
+      "difficultyTier": "easy",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 1,
+      "hint": {"text":"Say \"coin\" and then each word. Listen to the vowel sound in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a16df1d51e36925a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the same vowel team sound as \"night\"?"},
+      "options": [
+        {"id":"a","content":{"text":"knit"},"isCorrect":false},
+        {"id":"b","content":{"text":"net"},"isCorrect":false},
+        {"id":"c","content":{"text":"nut"},"isCorrect":false},
+        {"id":"d","content":{"text":"kite"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The igh in night and the i with a silent e in kite both make the long i sound."},
+      "difficultyTier": "medium",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 1,
+      "hint": {"text":"Say \"night\" and then each word. Listen to the vowel sound in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_856d04d40cdb2e5d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the same vowel team sound as \"saw\"?"},
+      "options": [
+        {"id":"a","content":{"text":"clay"},"isCorrect":false},
+        {"id":"b","content":{"text":"clue"},"isCorrect":false},
+        {"id":"c","content":{"text":"claw"},"isCorrect":true},
+        {"id":"d","content":{"text":"close"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The aw in saw and the aw in claw make the same sound."},
+      "difficultyTier": "easy",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 1,
+      "hint": {"text":"Say \"saw\" and then each word. Listen to the vowel sound in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_890ac5a950863a2e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the same vowel team sound as \"cloud\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cold"},"isCorrect":false},
+        {"id":"b","content":{"text":"could"},"isCorrect":false},
+        {"id":"c","content":{"text":"house"},"isCorrect":true},
+        {"id":"d","content":{"text":"clod"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ou in cloud and in house make the same sound. The ou in could makes a different sound."},
+      "difficultyTier": "hard",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 1,
+      "hint": {"text":"Say \"cloud\" and then each word. Listen to the vowel sound in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1c631b80fbc06634",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the same vowel team sound as \"new\"?"},
+      "options": [
+        {"id":"a","content":{"text":"blue"},"isCorrect":true},
+        {"id":"b","content":{"text":"now"},"isCorrect":false},
+        {"id":"c","content":{"text":"net"},"isCorrect":false},
+        {"id":"d","content":{"text":"nod"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ew in new and the ue in blue make the same sound."},
+      "difficultyTier": "medium",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 1,
+      "hint": {"text":"Say \"new\" and then each word. Listen to the vowel sound in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_102ab3349b84c844",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the same vowel team sound as \"feet\"?"},
+      "options": [
+        {"id":"a","content":{"text":"fat"},"isCorrect":false},
+        {"id":"b","content":{"text":"team"},"isCorrect":true},
+        {"id":"c","content":{"text":"feather"},"isCorrect":false},
+        {"id":"d","content":{"text":"fit"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ee in feet and the ea in team both make the long e sound. The ea in feather makes a short e."},
+      "difficultyTier": "easy",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 1,
+      "hint": {"text":"Say \"feet\" and then each word. Listen to the vowel sound in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_20bc94b0ca9bbeff",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap the words where \"ow\" sounds like the ow in \"snow\"."},
+      "options": [
+        {"id":"a","content":{"text":"slow"},"isCorrect":true},
+        {"id":"b","content":{"text":"cow"},"isCorrect":false},
+        {"id":"c","content":{"text":"town"},"isCorrect":false},
+        {"id":"d","content":{"text":"bowl"},"isCorrect":true},
+        {"id":"e","content":{"text":"grow"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"In grow, bowl and slow, ow makes the long o sound, as in snow. In cow and town it makes a different sound."},
+      "difficultyTier": "hard",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 2,
+      "hint": {"text":"Say each word. Does the ow sound like snow or like cow?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_da0f3054cf7af7a5",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap the words where \"oo\" sounds like the oo in \"moon\"."},
+      "options": [
+        {"id":"a","content":{"text":"pool"},"isCorrect":true},
+        {"id":"b","content":{"text":"foot"},"isCorrect":false},
+        {"id":"c","content":{"text":"book"},"isCorrect":false},
+        {"id":"d","content":{"text":"zoo"},"isCorrect":true},
+        {"id":"e","content":{"text":"food"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"In food, pool and zoo, oo sounds like moon. In book and foot it makes a shorter sound."},
+      "difficultyTier": "hard",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 2,
+      "hint": {"text":"Say each word. Does the oo sound like moon or like book?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0a7ba1c68b89eee0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letters make the long e sound in \"beach\"?"},
+      "options": [
+        {"id":"a","content":{"text":"be"},"isCorrect":false},
+        {"id":"b","content":{"text":"ch"},"isCorrect":false},
+        {"id":"c","content":{"text":"ac"},"isCorrect":false},
+        {"id":"d","content":{"text":"ea"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The vowel team ea makes the long e sound in beach. The ch makes the sound at the end."},
+      "difficultyTier": "easy",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 1,
+      "hint": {"text":"Find the two vowels next to each other."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e428c89bd519fcb7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letters make the long a sound in \"day\"?"},
+      "options": [
+        {"id":"a","content":{"text":"ay"},"isCorrect":true},
+        {"id":"b","content":{"text":"da"},"isCorrect":false},
+        {"id":"c","content":{"text":"d"},"isCorrect":false},
+        {"id":"d","content":{"text":"dy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The vowel team ay makes the long a sound in day."},
+      "difficultyTier": "easy",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 1,
+      "hint": {"text":"Which letters work together to make the a say its name?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_832ba0ed2ccd4890",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letters make the long i sound in \"light\"?"},
+      "options": [
+        {"id":"a","content":{"text":"igh"},"isCorrect":true},
+        {"id":"b","content":{"text":"li"},"isCorrect":false},
+        {"id":"c","content":{"text":"gh"},"isCorrect":false},
+        {"id":"d","content":{"text":"ht"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In light, the three letters igh work together to make the long i sound. The gh is silent."},
+      "difficultyTier": "medium",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 1,
+      "hint": {"text":"Three letters work together to make the i say its name."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0139318e868b4010",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the vowel team \"oi\"?"},
+      "options": [
+        {"id":"a","content":{"text":"soul"},"isCorrect":false},
+        {"id":"b","content":{"text":"sail"},"isCorrect":false},
+        {"id":"c","content":{"text":"seal"},"isCorrect":false},
+        {"id":"d","content":{"text":"soil"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Soil is spelled s-o-i-l, with the vowel team oi."},
+      "difficultyTier": "easy",
+      "tags": ["vowel-teams"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.B"],
+      "dok": 1,
+      "hint": {"text":"Look at the two letters in the middle of each word."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e1c745b3f88f65b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled right? \"We rode in a ___ on the lake.\""},
+      "options": [
+        {"id":"a","content":{"text":"bote"},"isCorrect":false},
+        {"id":"b","content":{"text":"bowt"},"isCorrect":false},
+        {"id":"c","content":{"text":"baot"},"isCorrect":false},
+        {"id":"d","content":{"text":"boat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Boat spells its long o sound with the vowel team oa."},
+      "difficultyTier": "medium",
+      "tags": ["irregular-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.F"],
+      "dok": 1,
+      "hint": {"text":"Which vowel team makes the long o in \"goat\"?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3e5208ccd408cbd9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you split \"paper\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"pa-per"},"isCorrect":true},
+        {"id":"b","content":{"text":"pap-er"},"isCorrect":false},
+        {"id":"c","content":{"text":"p-aper"},"isCorrect":false},
+        {"id":"d","content":{"text":"pape-r"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pa-per splits after the a, so the first syllable ends with a long a that says its name."},
+      "difficultyTier": "medium",
+      "tags": ["syllables"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.C"],
+      "dok": 2,
+      "hint": {"text":"Clap the word. Each clap is one syllable, and each syllable has one vowel sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7477802b4963bf87",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you split \"robot\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"ro-bot"},"isCorrect":true},
+        {"id":"b","content":{"text":"rob-ot"},"isCorrect":false},
+        {"id":"c","content":{"text":"r-obot"},"isCorrect":false},
+        {"id":"d","content":{"text":"robo-t"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ro-bot splits after the o, so the first syllable has a long o."},
+      "difficultyTier": "medium",
+      "tags": ["syllables"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.C"],
+      "dok": 2,
+      "hint": {"text":"Clap the word. Each clap is one syllable, and each syllable has one vowel sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_990f8b9da4ea1849",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you split \"rainbow\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"ra-inbow"},"isCorrect":false},
+        {"id":"b","content":{"text":"rain-bow"},"isCorrect":true},
+        {"id":"c","content":{"text":"rainb-ow"},"isCorrect":false},
+        {"id":"d","content":{"text":"r-ainbow"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rainbow is two words, rain and bow. A vowel team like ai stays together in one syllable."},
+      "difficultyTier": "easy",
+      "tags": ["syllables"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.C"],
+      "dok": 2,
+      "hint": {"text":"Clap the word. Each clap is one syllable, and each syllable has one vowel sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5d573236f7e52392",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you split \"tiger\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"tig-er"},"isCorrect":false},
+        {"id":"b","content":{"text":"ti-ger"},"isCorrect":true},
+        {"id":"c","content":{"text":"t-iger"},"isCorrect":false},
+        {"id":"d","content":{"text":"tige-r"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ti-ger splits after the i, so the first syllable has a long i."},
+      "difficultyTier": "medium",
+      "tags": ["syllables"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.C"],
+      "dok": 2,
+      "hint": {"text":"Clap the word. Each clap is one syllable, and each syllable has one vowel sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2631d47f3b2cc213",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you split \"music\" into syllables?"},
+      "options": [
+        {"id":"a","content":{"text":"mus-ic"},"isCorrect":false},
+        {"id":"b","content":{"text":"m-usic"},"isCorrect":false},
+        {"id":"c","content":{"text":"musi-c"},"isCorrect":false},
+        {"id":"d","content":{"text":"mu-sic"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Mu-sic splits after the u, so the first syllable has a long u."},
+      "difficultyTier": "hard",
+      "tags": ["syllables"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.C"],
+      "dok": 2,
+      "hint": {"text":"Clap the word. Each clap is one syllable, and each syllable has one vowel sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_58dbc43e54951b02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which syllable in \"baby\" has the long a sound?"},
+      "options": [
+        {"id":"a","content":{"text":"ba"},"isCorrect":true},
+        {"id":"b","content":{"text":"by"},"isCorrect":false},
+        {"id":"c","content":{"text":"bab"},"isCorrect":false},
+        {"id":"d","content":{"text":"aby"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Baby splits into ba-by. The first syllable, ba, ends with a long a."},
+      "difficultyTier": "medium",
+      "tags": ["syllables"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.C"],
+      "dok": 2,
+      "hint": {"text":"Clap \"baby\". Which clap has the a?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1a6799dc281cd8bc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has a long o in its first syllable?"},
+      "options": [
+        {"id":"a","content":{"text":"often"},"isCorrect":false},
+        {"id":"b","content":{"text":"otter"},"isCorrect":false},
+        {"id":"c","content":{"text":"object"},"isCorrect":false},
+        {"id":"d","content":{"text":"open"},"isCorrect":true}
+      ],
+      "explanation": {"text":"O-pen splits after the o, so the o says its name. Often, otter and object start with a short o."},
+      "difficultyTier": "hard",
+      "tags": ["syllables"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.C"],
+      "dok": 2,
+      "hint": {"text":"Say the first syllable of each word. Does the o say its name?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cd6973db1beee950",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many syllables are in \"pancake\"?"},
+      "options": [
+        {"id":"a","content":{"text":"1"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":true},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pancake has two syllables: pan-cake."},
+      "difficultyTier": "easy",
+      "tags": ["syllables"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.C"],
+      "dok": 1,
+      "hint": {"text":"Clap as you say it."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d63064052afadd9b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shows the parts of \"unhappy\"?"},
+      "options": [
+        {"id":"a","content":{"text":"unh + appy"},"isCorrect":false},
+        {"id":"b","content":{"text":"u + nhappy"},"isCorrect":false},
+        {"id":"c","content":{"text":"un + happy"},"isCorrect":true},
+        {"id":"d","content":{"text":"unhap + py"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Unhappy is the prefix un- plus the base word happy."},
+      "difficultyTier": "easy",
+      "tags": ["word-parts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.D"],
+      "dok": 2,
+      "hint": {"text":"Look for a word part at the start or the end, and a whole word in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8257e24009c7cc3c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shows the parts of \"replay\"?"},
+      "options": [
+        {"id":"a","content":{"text":"rep + lay"},"isCorrect":false},
+        {"id":"b","content":{"text":"r + eplay"},"isCorrect":false},
+        {"id":"c","content":{"text":"re + play"},"isCorrect":true},
+        {"id":"d","content":{"text":"repl + ay"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Replay is the prefix re- plus the base word play."},
+      "difficultyTier": "easy",
+      "tags": ["word-parts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.D"],
+      "dok": 2,
+      "hint": {"text":"Look for a word part at the start or the end, and a whole word in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d7ad8bf762a34e13",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shows the parts of \"careful\"?"},
+      "options": [
+        {"id":"a","content":{"text":"car + eful"},"isCorrect":false},
+        {"id":"b","content":{"text":"c + areful"},"isCorrect":false},
+        {"id":"c","content":{"text":"care + ful"},"isCorrect":true},
+        {"id":"d","content":{"text":"caref + ul"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Careful is the base word care plus the suffix -ful."},
+      "difficultyTier": "medium",
+      "tags": ["word-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.D"],
+      "dok": 2,
+      "hint": {"text":"Look for a word part at the start or the end, and a whole word in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_47f549fd46dcf5fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shows the parts of \"quickly\"?"},
+      "options": [
+        {"id":"a","content":{"text":"qui + ckly"},"isCorrect":false},
+        {"id":"b","content":{"text":"quick + ly"},"isCorrect":true},
+        {"id":"c","content":{"text":"q + uickly"},"isCorrect":false},
+        {"id":"d","content":{"text":"quic + kly"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Quickly is the base word quick plus the suffix -ly."},
+      "difficultyTier": "medium",
+      "tags": ["word-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.D"],
+      "dok": 2,
+      "hint": {"text":"Look for a word part at the start or the end, and a whole word in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_834491c314a61147",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shows the parts of \"kindness\"?"},
+      "options": [
+        {"id":"a","content":{"text":"kin + dness"},"isCorrect":false},
+        {"id":"b","content":{"text":"kind + ness"},"isCorrect":true},
+        {"id":"c","content":{"text":"k + indness"},"isCorrect":false},
+        {"id":"d","content":{"text":"kindn + ess"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Kindness is the base word kind plus the suffix -ness."},
+      "difficultyTier": "medium",
+      "tags": ["word-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.D"],
+      "dok": 2,
+      "hint": {"text":"Look for a word part at the start or the end, and a whole word in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8d65bdf23cfa0fd3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shows all three parts of \"unpacked\"?"},
+      "options": [
+        {"id":"a","content":{"text":"un + pack + ed"},"isCorrect":true},
+        {"id":"b","content":{"text":"unp + ack + ed"},"isCorrect":false},
+        {"id":"c","content":{"text":"u + npack + ed"},"isCorrect":false},
+        {"id":"d","content":{"text":"un + pa + cked"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Unpacked has the prefix un-, the base word pack and the ending -ed."},
+      "difficultyTier": "hard",
+      "tags": ["word-parts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.D"],
+      "dok": 2,
+      "hint": {"text":"Find the start part, the end part and the word in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e03377865b4aa53c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT start with a prefix?"},
+      "options": [
+        {"id":"a","content":{"text":"uncle"},"isCorrect":true},
+        {"id":"b","content":{"text":"unlock"},"isCorrect":false},
+        {"id":"c","content":{"text":"redo"},"isCorrect":false},
+        {"id":"d","content":{"text":"unfair"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Uncle begins with the letters u-n, but \"cle\" is not a word, so un is not a prefix there. Unlock, redo and unfair are prefix + base word."},
+      "difficultyTier": "hard",
+      "tags": ["word-parts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.D"],
+      "dok": 2,
+      "hint": {"text":"Cover the first two letters. Is a real word left?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8291d2a5baa8680c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT start with the prefix re-?"},
+      "options": [
+        {"id":"a","content":{"text":"reread"},"isCorrect":false},
+        {"id":"b","content":{"text":"ready"},"isCorrect":true},
+        {"id":"c","content":{"text":"refill"},"isCorrect":false},
+        {"id":"d","content":{"text":"rewrite"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ready starts with r-e, but \"ady\" is not a word. Reread, refill and rewrite are re- plus a base word."},
+      "difficultyTier": "hard",
+      "tags": ["word-parts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.D"],
+      "dok": 2,
+      "hint": {"text":"Cover the r-e. Is a real word left?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f8ed4f432185b71e",
+      "questionType": "matching",
+      "prompt": {"text":"Match each word to its base word: helpful, unkind, rewrite, softly."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"helpful"},"rightId":"r0","rightContent":{"text":"help"}},
+        {"leftId":"l1","leftContent":{"text":"unkind"},"rightId":"r1","rightContent":{"text":"kind"}},
+        {"leftId":"l2","leftContent":{"text":"rewrite"},"rightId":"r2","rightContent":{"text":"write"}},
+        {"leftId":"l3","leftContent":{"text":"softly"},"rightId":"r3","rightContent":{"text":"soft"}}
+      ],
+      "explanation": {"text":"Take off the prefix or suffix to find each base word: help, kind, write and soft."},
+      "difficultyTier": "medium",
+      "tags": ["word-parts"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.D"],
+      "dok": 2,
+      "hint": {"text":"Cover the word part at the start or the end."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_598c6cd5fb381a4d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has both a prefix and a suffix?"},
+      "options": [
+        {"id":"a","content":{"text":"helpful"},"isCorrect":false},
+        {"id":"b","content":{"text":"unhappy"},"isCorrect":false},
+        {"id":"c","content":{"text":"helper"},"isCorrect":false},
+        {"id":"d","content":{"text":"unhelpful"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Unhelpful has the prefix un-, the base word help and the suffix -ful."},
+      "difficultyTier": "medium",
+      "tags": ["word-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.D"],
+      "dok": 2,
+      "hint": {"text":"Look for a word part at the start AND at the end."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6631dbab08ba7d22",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the base word in \"disagree\"?"},
+      "options": [
+        {"id":"a","content":{"text":"agree"},"isCorrect":true},
+        {"id":"b","content":{"text":"dis"},"isCorrect":false},
+        {"id":"c","content":{"text":"sagree"},"isCorrect":false},
+        {"id":"d","content":{"text":"disa"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Disagree is the prefix dis- plus the base word agree."},
+      "difficultyTier": "medium",
+      "tags": ["word-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.D"],
+      "dok": 2,
+      "hint": {"text":"Cover the prefix dis-."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_abd0b26d3c8564b7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read \"preheat\" in parts. Which is right?"},
+      "options": [
+        {"id":"a","content":{"text":"preh-eat"},"isCorrect":false},
+        {"id":"b","content":{"text":"p-reheat"},"isCorrect":false},
+        {"id":"c","content":{"text":"pre-heat"},"isCorrect":true},
+        {"id":"d","content":{"text":"prehe-at"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Preheat is the prefix pre- plus the base word heat."},
+      "difficultyTier": "medium",
+      "tags": ["word-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.D"],
+      "dok": 2,
+      "hint": {"text":"Find the prefix first, then the word that is left."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2f46cf5c4bf4520a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which word does \"ea\" sound like the ea in \"bread\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bead"},"isCorrect":false},
+        {"id":"b","content":{"text":"seat"},"isCorrect":false},
+        {"id":"c","content":{"text":"team"},"isCorrect":false},
+        {"id":"d","content":{"text":"head"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In bread and head, ea makes a short e sound. In bead, seat and team it makes a long e."},
+      "difficultyTier": "hard",
+      "tags": ["two-sounds"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.E"],
+      "dok": 2,
+      "hint": {"text":"Say \"bread\". Which word has that same short sound?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2ca86033c31914b4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which word does \"ow\" sound like the ow in \"cow\"?"},
+      "options": [
+        {"id":"a","content":{"text":"snow"},"isCorrect":false},
+        {"id":"b","content":{"text":"grow"},"isCorrect":false},
+        {"id":"c","content":{"text":"town"},"isCorrect":true},
+        {"id":"d","content":{"text":"bowl"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In cow and town, ow sounds like \"ouch\". In snow, grow and bowl it makes a long o."},
+      "difficultyTier": "medium",
+      "tags": ["two-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.E"],
+      "dok": 2,
+      "hint": {"text":"Say \"cow\". Which word has that same sound?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_73ed502117d76c95",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which word does \"oo\" sound like the oo in \"book\"?"},
+      "options": [
+        {"id":"a","content":{"text":"moon"},"isCorrect":false},
+        {"id":"b","content":{"text":"foot"},"isCorrect":true},
+        {"id":"c","content":{"text":"food"},"isCorrect":false},
+        {"id":"d","content":{"text":"pool"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In book and foot, oo makes a short sound. In moon, food and pool it makes a long sound."},
+      "difficultyTier": "medium",
+      "tags": ["two-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.E"],
+      "dok": 2,
+      "hint": {"text":"Say \"book\". Which word has that same sound?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d840ef33e1fc6c38",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which word does the letter c sound like /s/?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":false},
+        {"id":"b","content":{"text":"cup"},"isCorrect":false},
+        {"id":"c","content":{"text":"cold"},"isCorrect":false},
+        {"id":"d","content":{"text":"city"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Before an i or an e, c usually sounds like /s/, as in city. Before a, u and o it sounds like /k/."},
+      "difficultyTier": "medium",
+      "tags": ["two-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.E"],
+      "dok": 2,
+      "hint": {"text":"Which letter comes right after the c?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_034fa1adf7bd6ad3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which word does the letter g sound like /j/?"},
+      "options": [
+        {"id":"a","content":{"text":"gem"},"isCorrect":true},
+        {"id":"b","content":{"text":"go"},"isCorrect":false},
+        {"id":"c","content":{"text":"gate"},"isCorrect":false},
+        {"id":"d","content":{"text":"gum"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before an e, g often sounds like /j/, as in gem. Before o, a and u it sounds like /g/."},
+      "difficultyTier": "medium",
+      "tags": ["two-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.E"],
+      "dok": 2,
+      "hint": {"text":"Which letter comes right after the g?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bcc17c3e5c304117",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair has the same vowel spelling but different vowel sounds?"},
+      "options": [
+        {"id":"a","content":{"text":"rain and train"},"isCorrect":false},
+        {"id":"b","content":{"text":"bread and bead"},"isCorrect":true},
+        {"id":"c","content":{"text":"book and look"},"isCorrect":false},
+        {"id":"d","content":{"text":"cow and how"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bread and bead both use ea, but bread has a short e and bead has a long e. Each other pair sounds the same."},
+      "difficultyTier": "hard",
+      "tags": ["two-sounds"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.E"],
+      "dok": 2,
+      "hint": {"text":"Say each pair. Do the vowels sound alike?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_99bed11f3968010a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two words rhyme even though they are spelled differently?"},
+      "options": [
+        {"id":"a","content":{"text":"cow and snow"},"isCorrect":false},
+        {"id":"b","content":{"text":"blue and shoe"},"isCorrect":true},
+        {"id":"c","content":{"text":"head and bead"},"isCorrect":false},
+        {"id":"d","content":{"text":"good and food"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Blue and shoe rhyme, but one uses ue and the other oe. The other pairs are spelled alike but don't rhyme."},
+      "difficultyTier": "hard",
+      "tags": ["two-sounds"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.E"],
+      "dok": 2,
+      "hint": {"text":"Say each pair out loud. Which pair rhymes?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6b1a699be7ecc507",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The letters \"ow\" can make two sounds. Which word has the same sound as \"show\"?"},
+      "options": [
+        {"id":"a","content":{"text":"blow"},"isCorrect":true},
+        {"id":"b","content":{"text":"brown"},"isCorrect":false},
+        {"id":"c","content":{"text":"how"},"isCorrect":false},
+        {"id":"d","content":{"text":"owl"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Show and blow both have the long o sound. Brown, how and owl use the other ow sound."},
+      "difficultyTier": "medium",
+      "tags": ["two-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.E"],
+      "dok": 2,
+      "hint": {"text":"Say \"show\". Which word sounds like it at the end?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_93900fd85cb68eed",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled right? \"My friend ___ hello to me.\""},
+      "options": [
+        {"id":"a","content":{"text":"sed"},"isCorrect":false},
+        {"id":"b","content":{"text":"sayd"},"isCorrect":false},
+        {"id":"c","content":{"text":"said"},"isCorrect":true},
+        {"id":"d","content":{"text":"sade"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Said is spelled s-a-i-d, even though it sounds like \"sed\". You have to remember it."},
+      "difficultyTier": "easy",
+      "tags": ["irregular-words"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.F"],
+      "dok": 1,
+      "hint": {"text":"Picture the word the way you have seen it in books. Which spelling looks right?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_aff88687993139d3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled right? \"I have a best ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"friend"},"isCorrect":true},
+        {"id":"b","content":{"text":"frend"},"isCorrect":false},
+        {"id":"c","content":{"text":"freind"},"isCorrect":false},
+        {"id":"d","content":{"text":"frind"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Friend is spelled f-r-i-e-n-d. The i is silent, so you have to remember it."},
+      "difficultyTier": "medium",
+      "tags": ["irregular-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.F"],
+      "dok": 1,
+      "hint": {"text":"Picture the word the way you have seen it in books. Which spelling looks right?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_54758e508d61c321",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled right? \"There are many ___ at the park.\""},
+      "options": [
+        {"id":"a","content":{"text":"people"},"isCorrect":true},
+        {"id":"b","content":{"text":"peeple"},"isCorrect":false},
+        {"id":"c","content":{"text":"pepole"},"isCorrect":false},
+        {"id":"d","content":{"text":"peple"},"isCorrect":false}
+      ],
+      "explanation": {"text":"People is spelled p-e-o-p-l-e. The o is silent."},
+      "difficultyTier": "hard",
+      "tags": ["irregular-words"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.F"],
+      "dok": 1,
+      "hint": {"text":"Picture the word the way you have seen it in books. Which spelling looks right?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c74c0594d4833db3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled right? \"I went inside ___ it was raining.\""},
+      "options": [
+        {"id":"a","content":{"text":"becuz"},"isCorrect":false},
+        {"id":"b","content":{"text":"because"},"isCorrect":true},
+        {"id":"c","content":{"text":"becawse"},"isCorrect":false},
+        {"id":"d","content":{"text":"beacuse"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Because is spelled b-e-c-a-u-s-e."},
+      "difficultyTier": "hard",
+      "tags": ["irregular-words"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.F"],
+      "dok": 1,
+      "hint": {"text":"Picture the word the way you have seen it in books. Which spelling looks right?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d11e046e2dd9d2ce",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Type the word that means \"one more time\": \"Please read it ___.\""},
+      "answer": {"acceptedValues":["again"],"displayAnswer":"again"},
+      "explanation": {"text":"Again means one more time. It is spelled a-g-a-i-n, even though it can sound like \"agen\"."},
+      "difficultyTier": "hard",
+      "tags": ["irregular-words"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.F"],
+      "dok": 1,
+      "hint": {"text":"Picture the word the way you have seen it in books."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c942e9639e10c5af",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Type the word for what you do at a funny joke: \"The joke made us ___.\""},
+      "answer": {"acceptedValues":["laugh"],"displayAnswer":"laugh"},
+      "explanation": {"text":"Laugh is spelled l-a-u-g-h. The gh sounds like /f/."},
+      "difficultyTier": "hard",
+      "tags": ["irregular-words"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.F"],
+      "dok": 1,
+      "hint": {"text":"Picture the word the way you have seen it in books."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fe543964866d6f92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT sound the way it is spelled?"},
+      "options": [
+        {"id":"a","content":{"text":"said"},"isCorrect":true},
+        {"id":"b","content":{"text":"sad"},"isCorrect":false},
+        {"id":"c","content":{"text":"sand"},"isCorrect":false},
+        {"id":"d","content":{"text":"sat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Said sounds like \"sed\", not \"sayd\". Sad, sand and sat sound the way they look."},
+      "difficultyTier": "medium",
+      "tags": ["irregular-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.F"],
+      "dok": 2,
+      "hint": {"text":"Sound out each word. Which one comes out wrong?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_32a27a82c32c96a8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with the others: does, goes, toes, nose?"},
+      "options": [
+        {"id":"a","content":{"text":"goes"},"isCorrect":false},
+        {"id":"b","content":{"text":"toes"},"isCorrect":false},
+        {"id":"c","content":{"text":"nose"},"isCorrect":false},
+        {"id":"d","content":{"text":"does"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Does sounds like \"duz\". Goes, toes and nose all end with the long o sound."},
+      "difficultyTier": "medium",
+      "tags": ["irregular-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.2.3.F"],
+      "dok": 2,
+      "hint": {"text":"Say each word. Which one sounds different?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

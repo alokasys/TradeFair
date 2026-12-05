@@ -1,0 +1,136 @@
+{
+  "id": "the-village-blacksmith",
+  "skillId": "ela-4-reading-literature",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "title": "The Village Blacksmith",
+  "kind": "poem",
+  "attribution": "A poem by Henry Wadsworth Longfellow (1841)",
+  "source": {"type":"public-domain","author":"Henry Wadsworth Longfellow","work":"Ballads and Other Poems (first published 1841), from The Poetical Works of Henry Wadsworth Longfellow (Frederick Warne, 1889)","published":1841,"url":"https://www.gutenberg.org/ebooks/78406"},
+  "paragraphs": [
+    "Under a spreading chestnut-tree\nThe village smithy stands;\nThe smith, a mighty man is he,\nWith large and sinewy hands;\nAnd the muscles of his brawny arms\nAre strong as iron bands.",
+    "His hair is crisp, and black, and long,\nHis face is like the tan;\nHis brow is wet with honest sweat,\nHe earns whate’er he can,\nAnd looks the whole world in the face,\nFor he owes not any man.",
+    "Week in, week out, from morn till night,\nYou can hear his bellows blow;\nYou can hear him swing his heavy sledge,\nWith measured beat and slow,\nLike a sexton ringing the village bell,\nWhen the evening sun is low.",
+    "And children coming home from school\nLook in at the open door;\nThey love to see the flaming forge,\nAnd hear the bellows roar,\nAnd catch the burning sparks that fly\nLike chaff from a threshing-floor.",
+    "He goes on Sunday to the church,\nAnd sits among his boys;\nHe hears the parson pray and preach,\nHe hears his daughter’s voice,\nSinging in the village choir,\nAnd it makes his heart rejoice.",
+    "It sounds to him like her mother’s voice,\nSinging in Paradise!\nHe needs must think of her once more,\nHow in the grave she lies;\nAnd with his hard, rough hand he wipes\nA tear out of his eyes.",
+    "Toiling—rejoicing—sorrowing,\nOnward through life he goes;\nEach morning sees some task begin,\nEach evening sees it close;\nSomething attempted, something done,\nHas earned a night’s repose.",
+    "Thanks, thanks to thee, my worthy friend,\nFor the lesson thou hast taught!\nThus at the flaming forge of life\nOur fortunes must be wrought;\nThus on its sounding anvil shaped\nEach burning deed and thought."
+  ],
+  "items": [
+    {
+      "id": "q_64c139dbcd7450ae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does the blacksmith work?"},
+      "options": [
+        {"id":"a","content":{"text":"in a church beside the village"},"isCorrect":false},
+        {"id":"b","content":{"text":"in a smithy under a chestnut tree"},"isCorrect":true},
+        {"id":"c","content":{"text":"in a school at the end of the road"},"isCorrect":false},
+        {"id":"d","content":{"text":"in a mill beside a running river"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Stanza 1 begins, \"Under a spreading chestnut-tree / The village smithy stands.\""},
+      "difficultyTier": "easy",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.1"],
+      "dok": 1,
+      "hint": {"text":"Read the first two lines."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_076ad55648012144",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How is the poem built?"},
+      "options": [
+        {"id":"a","content":{"text":"eight paragraphs that do not rhyme"},"isCorrect":false},
+        {"id":"b","content":{"text":"a list of characters and their speeches"},"isCorrect":false},
+        {"id":"c","content":{"text":"eight stanzas of six lines each"},"isCorrect":true},
+        {"id":"d","content":{"text":"one long stanza of fifty lines"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each of the eight stanzas has six lines, and the second, fourth and sixth lines rhyme, as \"stands,\" \"hands\" and \"bands\" do in stanza 1."},
+      "difficultyTier": "medium",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.5"],
+      "dok": 2,
+      "hint": {"text":"Count the lines in one stanza."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ecb7a420ee870c57",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"He looks the whole world in the face, / For he owes not any man\" (stanza 2). What does this tell you about the blacksmith?"},
+      "options": [
+        {"id":"a","content":{"text":"He is rude and stares at strangers on the road."},"isCorrect":false},
+        {"id":"b","content":{"text":"He is honest and proud that he pays his own way."},"isCorrect":true},
+        {"id":"c","content":{"text":"He has lent money to everyone in the village."},"isCorrect":false},
+        {"id":"d","content":{"text":"He is too busy to talk with anyone at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Owing no one means he pays for what he has. Because of that, he can meet anyone's eyes without shame."},
+      "difficultyTier": "medium",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.3"],
+      "dok": 2,
+      "hint": {"text":"Why might someone who owes money look away?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9d5e76bf2c41e67a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does the blacksmith wipe a tear in stanza 6?"},
+      "options": [
+        {"id":"a","content":{"text":"Sparks from the forge have flown into his eyes."},"isCorrect":false},
+        {"id":"b","content":{"text":"His daughter's singing reminds him of his wife, who died."},"isCorrect":true},
+        {"id":"c","content":{"text":"He is sad that his work is so long and hard."},"isCorrect":false},
+        {"id":"d","content":{"text":"His sons have left the village to find work."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In stanza 5 he hears his daughter in the choir. Stanza 6 says it sounds like her mother's voice, and he thinks of her lying in her grave."},
+      "difficultyTier": "hard",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.3"],
+      "dok": 2,
+      "hint": {"text":"Whose voice does the singing remind him of?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ddad59e0ddeb9fbc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In stanza 7, \"Something attempted, something done, / Has earned a night's repose.\" What does \"repose\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"pay"},"isCorrect":false},
+        {"id":"b","content":{"text":"song"},"isCorrect":false},
+        {"id":"c","content":{"text":"meal"},"isCorrect":false},
+        {"id":"d","content":{"text":"rest"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Each evening sees his task close, and the work he has done earns him a night of rest."},
+      "difficultyTier": "medium",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.4"],
+      "dok": 2,
+      "hint": {"text":"What do people do at night after a hard day?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_828ec726e8801a33",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What lesson does the speaker take from the blacksmith in stanza 8?"},
+      "options": [
+        {"id":"a","content":{"text":"Every child should learn to be a village blacksmith."},"isCorrect":false},
+        {"id":"b","content":{"text":"We shape our lives by our work, as a smith shapes iron."},"isCorrect":true},
+        {"id":"c","content":{"text":"It is better to work at night than during the day."},"isCorrect":false},
+        {"id":"d","content":{"text":"Sparks from a forge can be dangerous to children."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Stanza 8 thanks the smith for \"the lesson thou hast taught\": at the \"forge of life,\" our fortunes are wrought and each deed is shaped, like iron on an anvil."},
+      "difficultyTier": "hard",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.2"],
+      "dok": 3,
+      "hint": {"text":"What is \"the flaming forge of life\"?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "skillId": "sci-4-electricity-basics",
+  "subject": "science",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_ca82830ac9ea4246",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"For electricity to flow, a circuit must be:"},
+      "options": [
+        {"id":"a","content":{"text":"Open (with a gap)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Broken in one place"},"isCorrect":false},
+        {"id":"c","content":{"text":"Closed (complete)"},"isCorrect":true},
+        {"id":"d","content":{"text":"Made of plastic"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Electricity only flows in a closed (complete) circuit. An open circuit has a break and electricity cannot flow."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","circuits"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b4c0863b8ddc961d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which material is a good conductor of electricity?"},
+      "options": [
+        {"id":"a","content":{"text":"Wood"},"isCorrect":false},
+        {"id":"b","content":{"text":"Plastic"},"isCorrect":false},
+        {"id":"c","content":{"text":"Rubber"},"isCorrect":false},
+        {"id":"d","content":{"text":"Copper wire"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Metals like copper are good conductors — they allow electricity to flow through them easily."},
+      "difficultyTier": "easy",
+      "tags": ["electricity","conductors"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ef74d1c1f691a56b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a switch do in a circuit?"},
+      "options": [
+        {"id":"a","content":{"text":"Makes new electricity"},"isCorrect":false},
+        {"id":"b","content":{"text":"Stores electricity"},"isCorrect":false},
+        {"id":"c","content":{"text":"Opens or closes the circuit"},"isCorrect":true},
+        {"id":"d","content":{"text":"Changes the direction of electricity"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A switch controls whether a circuit is open (off) or closed (on), thereby controlling electricity flow."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","circuits","switches"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5b990c035eea1c4c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is copper wire a good conductor of electricity, or an insulator?"},
+      "options": [
+        {"id":"a","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"b","content":{"text":"Insulator"},"isCorrect":false},
+        {"id":"c","content":{"text":"Conductor"},"isCorrect":true},
+        {"id":"d","content":{"text":"Both equally"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Copper wire is a conductor — it lets electricity flow through it."},
+      "difficultyTier": "easy",
+      "tags": ["electricity","conductors","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9b92bcb332dca92d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is aluminum foil a good conductor of electricity, or an insulator?"},
+      "options": [
+        {"id":"a","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"b","content":{"text":"Insulator"},"isCorrect":false},
+        {"id":"c","content":{"text":"Conductor"},"isCorrect":true},
+        {"id":"d","content":{"text":"Both equally"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Aluminum foil is a conductor — it lets electricity flow through it."},
+      "difficultyTier": "easy",
+      "tags": ["electricity","conductors","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f2c0d41268ea42fa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is iron nail a good conductor of electricity, or an insulator?"},
+      "options": [
+        {"id":"a","content":{"text":"Both equally"},"isCorrect":false},
+        {"id":"b","content":{"text":"Insulator"},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Conductor"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Iron nail is a conductor — it lets electricity flow through it."},
+      "difficultyTier": "easy",
+      "tags": ["electricity","conductors","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_54e70ec36ebc952a",
+      "questionType": "true_false",
+      "prompt": {"text":"Silver is an insulator of electricity."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Silver is actually a conductor."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","conductors","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a2c39ae014115fdb",
+      "questionType": "true_false",
+      "prompt": {"text":"Wood is a conductor of electricity."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Wood is actually an insulator."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","conductors","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eb01e73bc21db4c0",
+      "questionType": "true_false",
+      "prompt": {"text":"Rubber is a conductor of electricity."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Rubber is actually an insulator."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","conductors","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_57dbd9603123be2c",
+      "questionType": "true_false",
+      "prompt": {"text":"Plastic is a conductor of electricity."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Plastic is actually an insulator."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","conductors","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7d2a281a0108114b",
+      "questionType": "true_false",
+      "prompt": {"text":"Glass is a conductor of electricity."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Glass is actually an insulator."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","conductors","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d820e2b9cceb42c8",
+      "questionType": "true_false",
+      "prompt": {"text":"Dry paper is a conductor of electricity."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Dry paper is actually an insulator."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","conductors","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f755f6759b34af7c",
+      "questionType": "true_false",
+      "prompt": {"text":"Gold is an insulator of electricity."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Gold is actually a conductor."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","conductors","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ff0e43c4a57c46ae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is steel paperclip a good conductor of electricity, or an insulator?"},
+      "options": [
+        {"id":"a","content":{"text":"Insulator"},"isCorrect":false},
+        {"id":"b","content":{"text":"Conductor"},"isCorrect":true},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both equally"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Steel paperclip is a conductor — it lets electricity flow through it."},
+      "difficultyTier": "easy",
+      "tags": ["electricity","conductors","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9a99dac8a18482d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is cotton string a good conductor of electricity, or an insulator?"},
+      "options": [
+        {"id":"a","content":{"text":"Insulator"},"isCorrect":true},
+        {"id":"b","content":{"text":"Conductor"},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both equally"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cotton string is an insulator — it blocks electricity from flowing through it."},
+      "difficultyTier": "easy",
+      "tags": ["electricity","conductors","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e46b9244ae53a309",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is ceramic plate a good conductor of electricity, or an insulator?"},
+      "options": [
+        {"id":"a","content":{"text":"Both equally"},"isCorrect":false},
+        {"id":"b","content":{"text":"Conductor"},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Insulator"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Ceramic plate is an insulator — it blocks electricity from flowing through it."},
+      "difficultyTier": "easy",
+      "tags": ["electricity","conductors","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e6b32c1394dc5ca0",
+      "questionType": "true_false",
+      "prompt": {"text":"Saltwater is an insulator of electricity."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Saltwater is actually a conductor."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","conductors","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9ce4e4acbf8b4a96",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a closed circuit?"},
+      "options": [
+        {"id":"a","content":{"text":"A complete loop that electricity can flow through"},"isCorrect":true},
+        {"id":"b","content":{"text":"A loop with a gap that stops electricity"},"isCorrect":false},
+        {"id":"c","content":{"text":"A battery with its ends covered"},"isCorrect":false},
+        {"id":"d","content":{"text":"A wire that is wrapped in plastic"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A closed circuit is a complete loop with no breaks, so electricity can flow."},
+      "difficultyTier": "easy",
+      "tags": ["electricity","circuits","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5db39133f5606cef",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is an open circuit?"},
+      "options": [
+        {"id":"a","content":{"text":"A complete loop electricity flows through"},"isCorrect":false},
+        {"id":"b","content":{"text":"A loop with a gap that stops electricity"},"isCorrect":true},
+        {"id":"c","content":{"text":"A battery with its ends covered"},"isCorrect":false},
+        {"id":"d","content":{"text":"A wire that is wrapped in plastic"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An open circuit has a gap or break, so electricity can't flow around the loop and a bulb in it stays off."},
+      "difficultyTier": "easy",
+      "tags": ["electricity","circuits","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e7b931febde370b8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a switch?"},
+      "options": [
+        {"id":"a","content":{"text":"A part that makes new electricity"},"isCorrect":false},
+        {"id":"b","content":{"text":"A part that stores electricity"},"isCorrect":false},
+        {"id":"c","content":{"text":"A part that glows when electricity flows"},"isCorrect":false},
+        {"id":"d","content":{"text":"A part that opens or closes a circuit"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A switch is a part that opens or closes a circuit to turn the flow of electricity on or off."},
+      "difficultyTier": "easy",
+      "tags": ["electricity","circuits","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9e09b1e3f4e43ebd",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The term for \"a material that allows electricity to flow through it easily\" is ____."},
+      "answer": {"acceptedValues":["conductor"],"displayAnswer":"conductor"},
+      "explanation": {"text":"Conductor means a material that allows electricity to flow through it easily."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","circuits","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_df209ab18a4e647e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The term for \"a material that does not allow electricity to flow through it\" is ____."},
+      "answer": {"acceptedValues":["insulator"],"displayAnswer":"insulator"},
+      "explanation": {"text":"Insulator means a material that does not allow electricity to flow through it."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","circuits","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ef2065c021b8380d",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The term for \"a source of electrical energy for a circuit\" is ____."},
+      "answer": {"acceptedValues":["battery"],"displayAnswer":"battery"},
+      "explanation": {"text":"Battery means a source of electrical energy for a circuit."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","circuits","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7460f94285be07b4",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The term for \"a circuit with only one path, so if one part stops working the whole circuit stops\" is ____."},
+      "answer": {"acceptedValues":["series circuit"],"displayAnswer":"series circuit"},
+      "explanation": {"text":"Series circuit means a circuit with only one path, so if one part stops working the whole circuit stops."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","circuits","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e74b9c4adfcb454c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The term for \"a circuit with more than one path, so current can keep flowing even if one path breaks\" is ____."},
+      "answer": {"acceptedValues":["parallel circuit"],"displayAnswer":"parallel circuit"},
+      "explanation": {"text":"Parallel circuit means a circuit with more than one path, so current can keep flowing even if one path breaks."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","circuits","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_94e5b776d77255e5",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The term for \"a safety part that breaks the circuit automatically if too much current flows through it\" is ____."},
+      "answer": {"acceptedValues":["fuse"],"displayAnswer":"fuse"},
+      "explanation": {"text":"Fuse means a safety part that breaks the circuit automatically if too much current flows through it."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","circuits","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f45db611aae01784",
+      "questionType": "matching",
+      "prompt": {"text":"Match each circuit term to its meaning."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"closed circuit"},"rightId":"r0","rightContent":{"text":"a complete loop with no breaks, so electricity can flow"}},
+        {"leftId":"l1","leftContent":{"text":"open circuit"},"rightId":"r1","rightContent":{"text":"a circuit with a break in it, so electricity cannot flow"}},
+        {"leftId":"l2","leftContent":{"text":"switch"},"rightId":"r2","rightContent":{"text":"a part that opens or closes a circuit to turn the flow of electricity on or off"}},
+        {"leftId":"l3","leftContent":{"text":"conductor"},"rightId":"r3","rightContent":{"text":"a material that allows electricity to flow through it easily"}},
+        {"leftId":"l4","leftContent":{"text":"insulator"},"rightId":"r4","rightContent":{"text":"a material that does not allow electricity to flow through it"}},
+        {"leftId":"l5","leftContent":{"text":"battery"},"rightId":"r5","rightContent":{"text":"a source of electrical energy for a circuit"}},
+        {"leftId":"l6","leftContent":{"text":"series circuit"},"rightId":"r6","rightContent":{"text":"a circuit with only one path, so if one part stops working the whole circuit stops"}},
+        {"leftId":"l7","leftContent":{"text":"parallel circuit"},"rightId":"r7","rightContent":{"text":"a circuit with more than one path, so current can keep flowing even if one path breaks"}},
+        {"leftId":"l8","leftContent":{"text":"fuse"},"rightId":"r8","rightContent":{"text":"a safety part that breaks the circuit automatically if too much current flows through it"}}
+      ],
+      "explanation": {"text":"Understanding these terms helps you explain how electricity flows through a circuit."},
+      "difficultyTier": "medium",
+      "tags": ["electricity","circuits","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

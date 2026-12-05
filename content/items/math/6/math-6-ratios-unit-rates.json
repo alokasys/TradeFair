@@ -1,0 +1,103 @@
+{
+  "skillId": "math-6-ratios-unit-rates",
+  "subject": "math",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_eed43ebdd5ff3ec7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A recipe uses 2 cups of flour for every 3 cups of sugar. What is the ratio of flour to sugar?"},
+      "options": [
+        {"id":"a","content":{"text":"2:3"},"isCorrect":true},
+        {"id":"b","content":{"text":"3:2"},"isCorrect":false},
+        {"id":"c","content":{"text":"2:5"},"isCorrect":false},
+        {"id":"d","content":{"text":"5:3"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ratio compares flour to sugar in the order given: 2 to 3, written 2:3."},
+      "difficultyTier": "easy",
+      "tags": ["ratios"],
+      "irt": {"a":1,"b":-1.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b6cdfc25d9e9e2ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If a car travels 120 miles in 3 hours, what is its unit rate in miles per hour?"},
+      "options": [
+        {"id":"a","content":{"text":"30"},"isCorrect":false},
+        {"id":"b","content":{"text":"40"},"isCorrect":true},
+        {"id":"c","content":{"text":"60"},"isCorrect":false},
+        {"id":"d","content":{"text":"360"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Unit rate = 120 ÷ 3 = 40 miles per hour."},
+      "difficultyTier": "easy",
+      "tags": ["unit-rate"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_1a6b9ac5225816f5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A store sells 5 apples for $2.50. What is the unit price per apple?"},
+      "options": [
+        {"id":"a","content":{"text":"$0.40"},"isCorrect":false},
+        {"id":"b","content":{"text":"$0.50"},"isCorrect":true},
+        {"id":"c","content":{"text":"$2.00"},"isCorrect":false},
+        {"id":"d","content":{"text":"$12.50"},"isCorrect":false}
+      ],
+      "explanation": {"text":"$2.50 ÷ 5 = $0.50 per apple."},
+      "difficultyTier": "medium",
+      "tags": ["unit-rate","money"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7594a147d85aa841",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"There are 12 boys and 18 girls in a class of 30 students. What is the ratio of boys to total students?"},
+      "options": [
+        {"id":"a","content":{"text":"2:3"},"isCorrect":false},
+        {"id":"b","content":{"text":"2:5"},"isCorrect":true},
+        {"id":"c","content":{"text":"3:5"},"isCorrect":false},
+        {"id":"d","content":{"text":"12:18"},"isCorrect":false}
+      ],
+      "explanation": {"text":"12 boys out of 30 total simplifies to 2:5."},
+      "difficultyTier": "medium",
+      "tags": ["ratios","simplifying"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b3f47691c3418c45",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A runner covers 400 meters in 80 seconds. What is her unit rate in meters per second?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"5"},"isCorrect":true},
+        {"id":"c","content":{"text":"8"},"isCorrect":false},
+        {"id":"d","content":{"text":"32000"},"isCorrect":false}
+      ],
+      "explanation": {"text":"400 ÷ 80 = 5 meters per second."},
+      "difficultyTier": "medium",
+      "tags": ["unit-rate"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_423ca3004fbf4de3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A recipe uses a ratio of 3 cups flour to 4 cups sugar. If you use 9 cups of flour, how much sugar do you need to keep the same ratio?"},
+      "options": [
+        {"id":"a","content":{"text":"6"},"isCorrect":false},
+        {"id":"b","content":{"text":"10"},"isCorrect":false},
+        {"id":"c","content":{"text":"12"},"isCorrect":true},
+        {"id":"d","content":{"text":"13"},"isCorrect":false}
+      ],
+      "explanation": {"text":"9 ÷ 3 = 3, so scale sugar by 3 as well: 4 × 3 = 12 cups."},
+      "difficultyTier": "hard",
+      "tags": ["ratios","scaling"],
+      "irt": {"a":1,"b":1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

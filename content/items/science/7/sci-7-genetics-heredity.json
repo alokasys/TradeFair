@@ -1,0 +1,171 @@
+{
+  "skillId": "sci-7-genetics-heredity",
+  "subject": "science",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_24913ec301b3d069",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"gene\" mean in genetics?"},
+      "options": [
+        {"id":"a","content":{"text":"A feature, like eye color or height"},"isCorrect":false},
+        {"id":"b","content":{"text":"A chart for predicting offspring"},"isCorrect":false},
+        {"id":"c","content":{"text":"The passing of traits to offspring"},"isCorrect":false},
+        {"id":"d","content":{"text":"A piece of DNA that codes for a trait"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A gene is a section of DNA with the instructions for one trait, like a code for eye color."},
+      "difficultyTier": "easy",
+      "tags": ["genetics-heredity","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5d7c59aebdf8258a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"trait\" mean in genetics?"},
+      "options": [
+        {"id":"a","content":{"text":"A piece of DNA that codes for a trait"},"isCorrect":false},
+        {"id":"b","content":{"text":"A feature, like eye color or height"},"isCorrect":true},
+        {"id":"c","content":{"text":"A chart for predicting offspring"},"isCorrect":false},
+        {"id":"d","content":{"text":"The passing of traits to offspring"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A trait is a characteristic an organism has, like eye color or height. Genes carry the instructions for traits."},
+      "difficultyTier": "easy",
+      "tags": ["genetics-heredity","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_692c87d32626367b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"heredity\" mean in genetics?"},
+      "options": [
+        {"id":"a","content":{"text":"A piece of DNA that codes for a trait"},"isCorrect":false},
+        {"id":"b","content":{"text":"A chart for predicting offspring's traits"},"isCorrect":false},
+        {"id":"c","content":{"text":"The passing of traits from parents to offspring"},"isCorrect":true},
+        {"id":"d","content":{"text":"A feature, like eye color or height"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Heredity is how traits pass from parents to their offspring through genes."},
+      "difficultyTier": "easy",
+      "tags": ["genetics-heredity","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2a2f79f13d1b0d7e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The genetics term for \"the molecule that carries genetic instructions in living things\" is ____."},
+      "answer": {"acceptedValues":["dna"],"displayAnswer":"DNA"},
+      "explanation": {"text":"\"DNA\" means the molecule that carries genetic instructions in living things."},
+      "difficultyTier": "medium",
+      "tags": ["genetics-heredity","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f682076ab8143a75",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The genetics term for \"a trait that will show up even if only one copy of the gene is inherited\" is ____."},
+      "answer": {"acceptedValues":["dominant trait"],"displayAnswer":"dominant trait"},
+      "explanation": {"text":"\"dominant trait\" means a trait that will show up even if only one copy of the gene is inherited."},
+      "difficultyTier": "medium",
+      "tags": ["genetics-heredity","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_50c84d9dcef4b6a9",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The genetics term for \"a trait that only shows up if two copies of the gene are inherited\" is ____."},
+      "answer": {"acceptedValues":["recessive trait"],"displayAnswer":"recessive trait"},
+      "explanation": {"text":"\"recessive trait\" means a trait that only shows up if two copies of the gene are inherited."},
+      "difficultyTier": "medium",
+      "tags": ["genetics-heredity","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6242439f7a082ee5",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The genetics term for \"a change in a gene’s DNA sequence, which can be helpful, harmful, or have no effect\" is ____."},
+      "answer": {"acceptedValues":["mutation"],"displayAnswer":"mutation"},
+      "explanation": {"text":"\"mutation\" means a change in a gene’s DNA sequence, which can be helpful, harmful, or have no effect."},
+      "difficultyTier": "medium",
+      "tags": ["genetics-heredity","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8c5ec0b3f7109865",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The genetics term for \"the children or young produced by parent organisms\" is ____."},
+      "answer": {"acceptedValues":["offspring"],"displayAnswer":"offspring"},
+      "explanation": {"text":"\"offspring\" means the children or young produced by parent organisms."},
+      "difficultyTier": "medium",
+      "tags": ["genetics-heredity","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_30111a481e9c9114",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The genetics term for \"the actual genetic makeup (gene combination) an organism has for a trait\" is ____."},
+      "answer": {"acceptedValues":["genotype"],"displayAnswer":"genotype"},
+      "explanation": {"text":"\"genotype\" means the actual genetic makeup (gene combination) an organism has for a trait."},
+      "difficultyTier": "medium",
+      "tags": ["genetics-heredity","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_580c1ca9070f6e94",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The genetics term for \"the physical, observable expression of a trait, like its actual eye color\" is ____."},
+      "answer": {"acceptedValues":["phenotype"],"displayAnswer":"phenotype"},
+      "explanation": {"text":"\"phenotype\" means the physical, observable expression of a trait, like its actual eye color."},
+      "difficultyTier": "medium",
+      "tags": ["genetics-heredity","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_16950b2d9b437ad6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"Punnett square\" mean in genetics?"},
+      "options": [
+        {"id":"a","content":{"text":"A piece of DNA that codes for a trait"},"isCorrect":false},
+        {"id":"b","content":{"text":"The passing of traits to offspring"},"isCorrect":false},
+        {"id":"c","content":{"text":"A feature, like eye color or height"},"isCorrect":false},
+        {"id":"d","content":{"text":"A chart that predicts offspring's genes"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A Punnett square is a grid that shows every way the parents' genes can combine, so you can predict the chances of each trait."},
+      "difficultyTier": "easy",
+      "tags": ["genetics-heredity","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7ce775d6638cdbdf",
+      "questionType": "matching",
+      "prompt": {"text":"Match each genetics term to its meaning."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"gene"},"rightId":"r0","rightContent":{"text":"a piece of DNA that carries instructions for a specific trait"}},
+        {"leftId":"l1","leftContent":{"text":"trait"},"rightId":"r1","rightContent":{"text":"a characteristic of an organism, like eye color or height"}},
+        {"leftId":"l2","leftContent":{"text":"heredity"},"rightId":"r2","rightContent":{"text":"the passing of traits from parents to offspring"}},
+        {"leftId":"l3","leftContent":{"text":"DNA"},"rightId":"r3","rightContent":{"text":"the molecule that carries genetic instructions in living things"}},
+        {"leftId":"l4","leftContent":{"text":"dominant trait"},"rightId":"r4","rightContent":{"text":"a trait that will show up even if only one copy of the gene is inherited"}},
+        {"leftId":"l5","leftContent":{"text":"recessive trait"},"rightId":"r5","rightContent":{"text":"a trait that only shows up if two copies of the gene are inherited"}},
+        {"leftId":"l6","leftContent":{"text":"mutation"},"rightId":"r6","rightContent":{"text":"a change in a gene’s DNA sequence, which can be helpful, harmful, or have no effect"}},
+        {"leftId":"l7","leftContent":{"text":"offspring"},"rightId":"r7","rightContent":{"text":"the children or young produced by parent organisms"}},
+        {"leftId":"l8","leftContent":{"text":"genotype"},"rightId":"r8","rightContent":{"text":"the actual genetic makeup (gene combination) an organism has for a trait"}},
+        {"leftId":"l9","leftContent":{"text":"phenotype"},"rightId":"r9","rightContent":{"text":"the physical, observable expression of a trait, like its actual eye color"}},
+        {"leftId":"l10","leftContent":{"text":"Punnett square"},"rightId":"r10","rightContent":{"text":"a chart used to predict the possible gene combinations of offspring"}}
+      ],
+      "explanation": {"text":"Understanding these terms helps explain how traits are passed from parents to offspring."},
+      "difficultyTier": "medium",
+      "tags": ["genetics-heredity","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

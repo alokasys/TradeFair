@@ -1,0 +1,114 @@
+{
+  "skillId": "math-1-add-within-10",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_8fae098e63ca000a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"4 + 3 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"6"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":true},
+        {"id":"c","content":{"text":"8"},"isCorrect":false},
+        {"id":"d","content":{"text":"9"},"isCorrect":false}
+      ],
+      "explanation": {"text":"4 + 3 = 7. Count on from 4: 5, 6, 7."},
+      "difficultyTier": "easy",
+      "tags": ["addition","within-10"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5da22b699350b742",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"There are 5 red balls and 4 blue balls. How many balls in total?"},
+      "options": [
+        {"id":"a","content":{"text":"8"},"isCorrect":false},
+        {"id":"b","content":{"text":"9"},"isCorrect":true},
+        {"id":"c","content":{"text":"10"},"isCorrect":false},
+        {"id":"d","content":{"text":"7"},"isCorrect":false}
+      ],
+      "explanation": {"text":"5 + 4 = 9."},
+      "difficultyTier": "easy",
+      "tags": ["addition","word-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b6a17d03cb7c0d36",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"6 + __ = 10"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":true},
+        {"id":"c","content":{"text":"5"},"isCorrect":false},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"6 + 4 = 10. You need 4 more to get from 6 to 10."},
+      "difficultyTier": "medium",
+      "tags": ["addition","missing-number"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e4d6563d8234303c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is 7 + 0?"},
+      "options": [
+        {"id":"a","content":{"text":"0"},"isCorrect":false},
+        {"id":"b","content":{"text":"6"},"isCorrect":false},
+        {"id":"c","content":{"text":"7"},"isCorrect":true},
+        {"id":"d","content":{"text":"8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Adding zero does not change a number. 7 + 0 = 7."},
+      "difficultyTier": "easy",
+      "tags": ["addition","identity"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_28622ed927340b23",
+      "questionType": "fill_blank",
+      "prompt": {"text":"5 + 2 = ___"},
+      "answer": {"acceptedValues":["7"],"displayAnswer":"7"},
+      "explanation": {"text":"5 + 2 = 7. Count on from 5: 6, 7."},
+      "difficultyTier": "easy",
+      "tags": ["addition","within-10"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9644361d74eb74ec",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these add up to 8? Select all that are correct."},
+      "options": [
+        {"id":"a","content":{"text":"5 + 3"},"isCorrect":true},
+        {"id":"b","content":{"text":"6 + 1"},"isCorrect":false},
+        {"id":"c","content":{"text":"4 + 4"},"isCorrect":true},
+        {"id":"d","content":{"text":"7 + 0"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"5 + 3 = 8 and 4 + 4 = 8. (6 + 1 = 7 and 7 + 0 = 7, not 8.)"},
+      "difficultyTier": "medium",
+      "tags": ["addition","within-10","fact-families"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_1a5753dd00ac04d5",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these addition sums (all within 10) in order from smallest to largest."},
+      "items": [
+        {"id":"a","content":{"text":"2 + 1"},"correctPosition":0},
+        {"id":"b","content":{"text":"3 + 3"},"correctPosition":1},
+        {"id":"c","content":{"text":"4 + 5"},"correctPosition":2}
+      ],
+      "explanation": {"text":"2 + 1 = 3, 3 + 3 = 6, 4 + 5 = 9. In order: 3, 6, 9."},
+      "difficultyTier": "medium",
+      "tags": ["addition","within-10","ordering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

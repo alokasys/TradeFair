@@ -1,0 +1,945 @@
+{
+  "skillId": "sci-6-thermal-design",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_17dc9667524825b2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which way does thermal energy flow on its own?"},
+      "options": [
+        {"id":"a","content":{"text":"from smaller objects to larger objects"},"isCorrect":false},
+        {"id":"b","content":{"text":"from cooler objects to warmer objects"},"isCorrect":false},
+        {"id":"c","content":{"text":"from warmer objects to cooler objects"},"isCorrect":true},
+        {"id":"d","content":{"text":"from lighter objects to heavier objects"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Thermal energy moves from hot to cold until the temperatures even out. \"Cold\" doesn't flow; heat does."},
+      "hint": {"text":"Why does a cold drink warm up on a hot day?"},
+      "difficultyTier": "easy",
+      "tags": ["heat-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_55a70ffd1f9a2b8e",
+      "questionType": "matching",
+      "prompt": {"text":"Match each way thermal energy moves with an example."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"conduction"},"rightId":"r0","rightContent":{"text":"a metal spoon heats up in hot soup"}},
+        {"leftId":"l1","leftContent":{"text":"convection"},"rightId":"r1","rightContent":{"text":"warm air rises from a heater and cool air sinks"}},
+        {"leftId":"l2","leftContent":{"text":"radiation"},"rightId":"r2","rightContent":{"text":"sunlight warms your face"}}
+      ],
+      "explanation": {"text":"Conduction is transfer by touch, convection is transfer by moving fluids like air or water, and radiation travels as light or infrared waves."},
+      "hint": {"text":"Which one needs touching?"},
+      "difficultyTier": "easy",
+      "tags": ["heat-transfer"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_15dcbf5cdd252251",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You hold a cold can of juice, and your hand feels cold. What is happening?"},
+      "options": [
+        {"id":"a","content":{"text":"No energy is moving between the hand and can."},"isCorrect":false},
+        {"id":"b","content":{"text":"Thermal energy is flowing from your hand into the can."},"isCorrect":true},
+        {"id":"c","content":{"text":"Cold is flowing from the can into your hand."},"isCorrect":false},
+        {"id":"d","content":{"text":"The can is making new cold energy inside it."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Your hand is warmer, so thermal energy leaves it and enters the can. Your hand feels cold because it is losing heat."},
+      "hint": {"text":"Which object is warmer?"},
+      "difficultyTier": "medium",
+      "tags": ["heat-transfer"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c63578b85d9efdd4",
+      "questionType": "true_false",
+      "prompt": {"text":"Thermal energy can move through empty space as radiation, which is how sunlight warms Earth."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Radiation doesn't need matter to travel through, so the Sun's energy crosses space to reach us."},
+      "hint": {"text":"What is between the Sun and Earth?"},
+      "difficultyTier": "easy",
+      "tags": ["heat-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5843d819c82f20c1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pot of soup sits on a stove. The soup at the bottom heats up, rises, and cooler soup sinks to take its place. What kind of transfer is this?"},
+      "options": [
+        {"id":"a","content":{"text":"convection"},"isCorrect":true},
+        {"id":"b","content":{"text":"insulation"},"isCorrect":false},
+        {"id":"c","content":{"text":"conduction"},"isCorrect":false},
+        {"id":"d","content":{"text":"radiation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Convection is heat carried by a moving fluid. Warm soup rises and cool soup sinks, making a current."},
+      "hint": {"text":"The soup itself is moving."},
+      "difficultyTier": "easy",
+      "tags": ["heat-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_beb50f4fda5a3c71",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a metal park bench feel colder than a wooden bench on a cool morning, even though both are the same temperature?"},
+      "options": [
+        {"id":"a","content":{"text":"Metal benches stay colder than the air around them all day."},"isCorrect":false},
+        {"id":"b","content":{"text":"Metal conducts heat away from your skin faster than wood does."},"isCorrect":true},
+        {"id":"c","content":{"text":"Wood makes its own heat, so wooden benches stay warmer."},"isCorrect":false},
+        {"id":"d","content":{"text":"The metal bench has more cold stored inside it than wood."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Both benches match the air temperature. Metal pulls thermal energy from your skin faster, so it feels colder."},
+      "hint": {"text":"Which material carries heat away from your skin faster?"},
+      "difficultyTier": "hard",
+      "tags": ["heat-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2eb7639659efaeaa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a thermal insulator?"},
+      "options": [
+        {"id":"a","content":{"text":"a material that speeds up the flow of heat"},"isCorrect":false},
+        {"id":"b","content":{"text":"a material that slows the flow of thermal energy"},"isCorrect":true},
+        {"id":"c","content":{"text":"a material that makes its own heat"},"isCorrect":false},
+        {"id":"d","content":{"text":"a material that keeps things heavy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Insulators, like foam, wool and air, slow heat transfer. They keep hot things hot and cold things cold."},
+      "hint": {"text":"What does a winter coat do?"},
+      "difficultyTier": "easy",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2d93529d266a7238",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a thermal conductor?"},
+      "options": [
+        {"id":"a","content":{"text":"a material that stops thermal energy from moving"},"isCorrect":false},
+        {"id":"b","content":{"text":"a material that makes cold energy from heat"},"isCorrect":false},
+        {"id":"c","content":{"text":"a material that lets thermal energy flow through it easily"},"isCorrect":true},
+        {"id":"d","content":{"text":"a material that keeps its temperature the same"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Conductors, like copper, aluminum and iron, let heat pass through quickly."},
+      "hint": {"text":"Why do cooking pots use metal?"},
+      "difficultyTier": "easy",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_367a9653535c2a18",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these are good thermal insulators? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"foam"},"isCorrect":true},
+        {"id":"b","content":{"text":"aluminum"},"isCorrect":false},
+        {"id":"c","content":{"text":"copper"},"isCorrect":false},
+        {"id":"d","content":{"text":"wool"},"isCorrect":true},
+        {"id":"e","content":{"text":"iron"},"isCorrect":false},
+        {"id":"f","content":{"text":"still, trapped air"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Foam, wool and trapped air slow heat transfer. Metals like copper, aluminum and iron conduct heat well."},
+      "hint": {"text":"Which would you wrap a cold drink in to keep it cold?"},
+      "difficultyTier": "easy",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5adacb73e2f37102",
+      "questionType": "true_false",
+      "prompt": {"text":"Metals are generally good conductors of heat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Metals let thermal energy flow through quickly, which is why a metal spoon gets hot in soup."},
+      "hint": {"text":"What happens to a metal spoon left in hot cocoa?"},
+      "difficultyTier": "easy",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ae7fad45fc9a51f2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do many good insulators, like foam, wool and down feathers, work well?"},
+      "options": [
+        {"id":"a","content":{"text":"They are colder than the air, so they cool things down."},"isCorrect":false},
+        {"id":"b","content":{"text":"They are very heavy, so heat has trouble moving through all that weight."},"isCorrect":false},
+        {"id":"c","content":{"text":"They trap lots of tiny pockets of still air, which slows heat transfer."},"isCorrect":true},
+        {"id":"d","content":{"text":"They are shiny on the inside, which bounces back the cold."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Air that can't move is a poor conductor. Trapping it in tiny pockets stops convection too."},
+      "hint": {"text":"What is inside foam and fluffy fabrics?"},
+      "difficultyTier": "medium",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c6f574b7111dc0d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cooking pot has a metal body and a plastic handle. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"Both materials are conductors, so the pot heats up evenly."},"isCorrect":false},
+        {"id":"b","content":{"text":"Both materials are insulators, so the pot stays cool to touch."},"isCorrect":false},
+        {"id":"c","content":{"text":"Metal conducts heat to the food, and plastic insulates your hand."},"isCorrect":true},
+        {"id":"d","content":{"text":"Metal insulates the food, and plastic conducts heat to your hand."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The design uses a conductor where heat transfer should be fast and an insulator where it should be slow."},
+      "hint": {"text":"Where do you want heat to flow, and where not?"},
+      "difficultyTier": "medium",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0c182db410c2074f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student places spoons made of metal, wood and plastic in the same cup of hot water. After 2 minutes, which spoon's handle is likely to feel warmest?"},
+      "options": [
+        {"id":"a","content":{"text":"the plastic spoon"},"isCorrect":false},
+        {"id":"b","content":{"text":"the wooden spoon"},"isCorrect":false},
+        {"id":"c","content":{"text":"All three feel the same."},"isCorrect":false},
+        {"id":"d","content":{"text":"the metal spoon"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Metal is the best conductor of the three, so heat travels up its handle fastest."},
+      "hint": {"text":"Which material is a conductor?"},
+      "difficultyTier": "hard",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_56fe6327014d9062",
+      "questionType": "ordering",
+      "prompt": {"text":"A test measures how fast heat moves through rods of different materials. Put the rods in order from fastest to slowest heat transfer."},
+      "items": [
+        {"id":"a","content":{"text":"copper"},"correctPosition":0},
+        {"id":"b","content":{"text":"iron"},"correctPosition":1},
+        {"id":"c","content":{"text":"glass"},"correctPosition":2},
+        {"id":"d","content":{"text":"wood"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Copper conducts heat very well, iron less well, glass poorly and wood even more poorly."},
+      "hint": {"text":"Metals first; which metal is used for wiring and pans?"},
+      "difficultyTier": "medium",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_546a9fe9b114c3b0",
+      "questionType": "true_false",
+      "prompt": {"text":"A wool sweater keeps you warm because wool makes its own heat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Wool doesn't make heat. It slows the loss of your body's heat by trapping air."},
+      "hint": {"text":"Where does the warmth come from?"},
+      "difficultyTier": "medium",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_aacb03c57843f0f0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Some windows have two panes of glass with a thin layer of trapped air or gas between them. How does this help a house in winter?"},
+      "options": [
+        {"id":"a","content":{"text":"The air between the panes makes new heat for the house."},"isCorrect":false},
+        {"id":"b","content":{"text":"Two panes let cold air flow out of the house more easily."},"isCorrect":false},
+        {"id":"c","content":{"text":"The extra glass lets more sunlight heat the house's floors."},"isCorrect":false},
+        {"id":"d","content":{"text":"The trapped layer slows heat from leaving through the window."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Gas trapped between the panes is a poor conductor, so less thermal energy escapes than through a single pane."},
+      "hint": {"text":"Is trapped air a conductor or an insulator?"},
+      "difficultyTier": "hard",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6557ce962ad528ad",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do oven mitts protect your hands when you take a hot pan out of the oven?"},
+      "options": [
+        {"id":"a","content":{"text":"They make the pan lighter so you can hold it for less time."},"isCorrect":false},
+        {"id":"b","content":{"text":"Their thick, padded material slows heat from reaching your skin."},"isCorrect":true},
+        {"id":"c","content":{"text":"They are made of metal, which keeps heat away from your skin."},"isCorrect":false},
+        {"id":"d","content":{"text":"They cool the pan down quickly so it stops being hot."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Oven mitts are insulators. Their padding traps air and slows the flow of heat to your hand."},
+      "hint": {"text":"Are mitts conductors or insulators?"},
+      "difficultyTier": "easy",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_81d79fc0a84bab88",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two car seats are made of the same material, one black and one white. Which gets hotter in a car parked in the sun?"},
+      "options": [
+        {"id":"a","content":{"text":"Both get equally hot."},"isCorrect":false},
+        {"id":"b","content":{"text":"the white seat"},"isCorrect":false},
+        {"id":"c","content":{"text":"the black seat"},"isCorrect":true},
+        {"id":"d","content":{"text":"Neither gets any warmer."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dark colors absorb more sunlight and turn it into thermal energy. Light colors reflect more of it."},
+      "hint": {"text":"Which color absorbs more light?"},
+      "difficultyTier": "easy",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0c3bced4c2fca3ff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An igloo is built from blocks of packed snow. How can snow walls help keep the people inside warm?"},
+      "options": [
+        {"id":"a","content":{"text":"Snow makes its own heat as it slowly melts on the inside of the walls."},"isCorrect":false},
+        {"id":"b","content":{"text":"Snow reflects the people's body heat back out through the doorway."},"isCorrect":false},
+        {"id":"c","content":{"text":"Packed snow holds trapped air, so body heat escapes slowly through the walls."},"isCorrect":true},
+        {"id":"d","content":{"text":"Snow conducts heat quickly, so warmth from outside flows in faster."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Snow is full of tiny air pockets, which make it a good insulator, even though it is cold."},
+      "hint": {"text":"What is trapped between snowflakes?"},
+      "difficultyTier": "medium",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a4433a8433a4644a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wants to design a box that keeps an ice cube from melting as long as possible. What is the main goal?"},
+      "options": [
+        {"id":"a","content":{"text":"to slow the flow of thermal energy into the box"},"isCorrect":true},
+        {"id":"b","content":{"text":"to speed up the flow of thermal energy into the box"},"isCorrect":false},
+        {"id":"c","content":{"text":"to let as much sunlight reach the ice as possible"},"isCorrect":false},
+        {"id":"d","content":{"text":"to make the ice cube give off more cold"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Melting happens as heat flows into the ice, so the box should be designed to minimize heat transfer."},
+      "hint": {"text":"What makes ice melt?"},
+      "difficultyTier": "medium",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e98fb73f0613abe2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which design would best keep an ice cube from melting?"},
+      "options": [
+        {"id":"a","content":{"text":"a thin metal can with no lid, set in a sunny window all day"},"isCorrect":false},
+        {"id":"b","content":{"text":"a black plastic cup with holes poked in it to let air in"},"isCorrect":false},
+        {"id":"c","content":{"text":"a glass jar with a loose lid, set on top of a warm oven"},"isCorrect":false},
+        {"id":"d","content":{"text":"a foam box lined with foil, with a tight lid, kept out of the sun"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Foam slows conduction, the tight lid stops warm air moving in, foil reflects radiation, and shade cuts sunlight."},
+      "hint": {"text":"Look for insulation, a seal and protection from the sun."},
+      "difficultyTier": "hard",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fff77f58b3483ca6",
+      "questionType": "multi_select",
+      "prompt": {"text":"A team is designing a lunch box that keeps food cold. Which features would help? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a shiny outside that reflects sunlight"},"isCorrect":true},
+        {"id":"b","content":{"text":"air vents on the sides"},"isCorrect":false},
+        {"id":"c","content":{"text":"thick foam walls"},"isCorrect":true},
+        {"id":"d","content":{"text":"a lid that seals tightly"},"isCorrect":true},
+        {"id":"e","content":{"text":"thin metal walls"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Foam slows conduction, a seal stops warm air from getting in, and a shiny surface reflects radiation. Metal walls and vents let heat in."},
+      "hint": {"text":"Which features slow heat from getting in?"},
+      "difficultyTier": "hard",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0242c72d650bb1d1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A solar cooker is meant to get as hot as possible in sunlight. Which design choice helps most?"},
+      "options": [
+        {"id":"a","content":{"text":"shiny reflectors aimed at a dark pot"},"isCorrect":true},
+        {"id":"b","content":{"text":"a thin plastic pot on wet grass"},"isCorrect":false},
+        {"id":"c","content":{"text":"a white pot sitting in the shade"},"isCorrect":false},
+        {"id":"d","content":{"text":"a pot with no cover in the wind"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Reflectors gather more sunlight, and a dark pot absorbs it well. This design maximizes heat transfer to the food."},
+      "hint": {"text":"What collects and absorbs the most sunlight?"},
+      "difficultyTier": "medium",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_53676d73faa17f53",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is the inside of a solar cooker's pot usually painted black?"},
+      "options": [
+        {"id":"a","content":{"text":"Black paint is lighter, so the cooker is easier to carry."},"isCorrect":false},
+        {"id":"b","content":{"text":"Dark surfaces absorb more sunlight and turn it into thermal energy."},"isCorrect":true},
+        {"id":"c","content":{"text":"Dark surfaces reflect sunlight away so the food won't burn."},"isCorrect":false},
+        {"id":"d","content":{"text":"Black paint keeps the sunlight from ever reaching the food."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dark colors absorb most of the light that hits them, so the pot heats up faster."},
+      "hint": {"text":"Do you feel hotter in a black or a white shirt on a sunny day?"},
+      "difficultyTier": "hard",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ba2ba0d6c64b61c5",
+      "questionType": "true_false",
+      "prompt": {"text":"Covering a solar cooker with clear plastic or glass helps it get hotter."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The cover lets sunlight in and traps the warm air, so heat doesn't escape by convection."},
+      "hint": {"text":"Think of a car parked in the sun with its windows closed."},
+      "difficultyTier": "medium",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_06c3e50f5e4fb3e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does a thermos keep soup hot for hours?"},
+      "options": [
+        {"id":"a","content":{"text":"Its walls have almost no air between them, which slows conduction and convection."},"isCorrect":true},
+        {"id":"b","content":{"text":"Its walls heat the soup up with a small battery built into the bottom."},"isCorrect":false},
+        {"id":"c","content":{"text":"Its walls let the cold air out so the soup stays warmer inside."},"isCorrect":false},
+        {"id":"d","content":{"text":"Its walls are thin metal, which conducts heat back into the soup."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A thermos has two walls with a vacuum between them. With almost no matter to carry it, very little heat can leave by conduction or convection."},
+      "hint": {"text":"What is between the two walls of a thermos?"},
+      "difficultyTier": "hard",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_eeb70696289a1586",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cardboard sleeve is slipped around a hot paper coffee cup. What does the sleeve do?"},
+      "options": [
+        {"id":"a","content":{"text":"It slows heat from the cup reaching the person's hand."},"isCorrect":true},
+        {"id":"b","content":{"text":"It keeps the coffee from spilling onto a table."},"isCorrect":false},
+        {"id":"c","content":{"text":"It speeds up heat leaving the cup into the air."},"isCorrect":false},
+        {"id":"d","content":{"text":"It makes the coffee inside the cup get hotter."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The cardboard and its air gaps act as insulation between the hot cup and your hand."},
+      "hint": {"text":"Is the sleeve an insulator or a conductor?"},
+      "difficultyTier": "easy",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f0f88b8af73698eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A computer chip gets very hot, so engineers attach a metal heat sink with many thin fins. Why do they use metal with lots of fins?"},
+      "options": [
+        {"id":"a","content":{"text":"Metal cools the chip by making cold, and the fins spread it."},"isCorrect":false},
+        {"id":"b","content":{"text":"Metal conducts heat away, and the fins give more surface to pass it to the air."},"isCorrect":true},
+        {"id":"c","content":{"text":"Metal makes the chip lighter, and the fins keep dust off of it."},"isCorrect":false},
+        {"id":"d","content":{"text":"Metal insulates the chip, and the fins trap the hot air close to it."},"isCorrect":false}
+      ],
+      "explanation": {"text":"This design maximizes heat transfer: the metal carries heat away from the chip, and the large surface area of the fins releases it."},
+      "hint": {"text":"Here the goal is to move heat away quickly."},
+      "difficultyTier": "hard",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_40a0b3b72c6ca8fd",
+      "questionType": "matching",
+      "prompt": {"text":"Match each device with whether it is designed to speed up or slow down heat transfer."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a solar cooker"},"rightId":"r0","rightContent":{"text":"speed up heat transfer into food"}},
+        {"leftId":"l1","leftContent":{"text":"a picnic cooler"},"rightId":"r1","rightContent":{"text":"slow heat from getting in"}},
+        {"leftId":"l2","leftContent":{"text":"a winter jacket"},"rightId":"r2","rightContent":{"text":"slow heat from leaving the body"}},
+        {"leftId":"l3","leftContent":{"text":"a metal frying pan"},"rightId":"r3","rightContent":{"text":"speed up heat transfer from the stove"}}
+      ],
+      "explanation": {"text":"Some devices maximize heat transfer (cookers, pans) and others minimize it (coolers, jackets)."},
+      "hint": {"text":"Does the device want heat to move fast or slow?"},
+      "difficultyTier": "medium",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0292badd2a56f574",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team builds a hand warmer that must stay warm in a pocket for an hour. Which wrapping would work best around the warm pack?"},
+      "options": [
+        {"id":"a","content":{"text":"a layer of felt, then a thin outer cloth"},"isCorrect":true},
+        {"id":"b","content":{"text":"a single sheet of aluminum foil"},"isCorrect":false},
+        {"id":"c","content":{"text":"a wet paper towel around the pack"},"isCorrect":false},
+        {"id":"d","content":{"text":"nothing at all, so heat reaches the hand"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Felt traps air and slows heat loss, so the pack stays warm longer while still warming the hand through the cloth."},
+      "hint": {"text":"Which choice slows heat loss but still lets some through?"},
+      "difficultyTier": "hard",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d58affd1f94b185f",
+      "questionType": "true_false",
+      "prompt": {"text":"A white roof keeps a house cooler in summer than a black roof does."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light colors reflect more sunlight, so less energy is absorbed and turned into heat."},
+      "hint": {"text":"Which color absorbs more sunlight?"},
+      "difficultyTier": "hard",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7a1bbd6d734cccd0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are the insides of many coolers lined with a shiny material?"},
+      "options": [
+        {"id":"a","content":{"text":"Shiny surfaces conduct heat to the food faster."},"isCorrect":false},
+        {"id":"b","content":{"text":"Shiny surfaces make the food look much colder."},"isCorrect":false},
+        {"id":"c","content":{"text":"Shiny surfaces reflect heat radiation away from the food."},"isCorrect":true},
+        {"id":"d","content":{"text":"Shiny surfaces make the cooler weigh much less."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Shiny surfaces reflect infrared radiation, which reduces one way heat gets in."},
+      "hint": {"text":"What do mirrors do to light?"},
+      "difficultyTier": "medium",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d93afd840c140793",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A greenhouse should stay warm on a cold, sunny day. Which change would help it hold heat best after the sun sets?"},
+      "options": [
+        {"id":"a","content":{"text":"replacing its glass walls with thin metal sheets"},"isCorrect":false},
+        {"id":"b","content":{"text":"opening all of its windows as soon as it gets dark"},"isCorrect":false},
+        {"id":"c","content":{"text":"removing the dark soil and covering the floor with ice"},"isCorrect":false},
+        {"id":"d","content":{"text":"covering it at night with an insulating blanket"},"isCorrect":true}
+      ],
+      "explanation": {"text":"An insulating cover slows the heat stored during the day from escaping at night."},
+      "hint": {"text":"How would you keep yourself warm at night?"},
+      "difficultyTier": "hard",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_92ac12868443c833",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"People in cold places sometimes wear several thin layers instead of one thick one. Why can this work well?"},
+      "options": [
+        {"id":"a","content":{"text":"Thin layers make their own heat when rubbed."},"isCorrect":false},
+        {"id":"b","content":{"text":"Layers let cold air reach the skin faster."},"isCorrect":false},
+        {"id":"c","content":{"text":"Air trapped between the layers adds insulation."},"isCorrect":true},
+        {"id":"d","content":{"text":"Thin layers are better heat conductors."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each layer traps still air, and air is a good insulator."},
+      "hint": {"text":"What is trapped between the layers?"},
+      "difficultyTier": "medium",
+      "tags": ["thermal-design"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_94147c55d3aa3d74",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team tests three cup designs by filling each with hot water. What should they measure to compare them?"},
+      "options": [
+        {"id":"a","content":{"text":"the water's temperature in each cup every 5 minutes"},"isCorrect":true},
+        {"id":"b","content":{"text":"the color of each cup before and after the test is done"},"isCorrect":false},
+        {"id":"c","content":{"text":"the weight of each empty cup before any water is added"},"isCorrect":false},
+        {"id":"d","content":{"text":"how many students like each cup the best after the test"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Temperature over time shows how fast each cup lets thermal energy escape."},
+      "hint": {"text":"What changes when hot water cools?"},
+      "difficultyTier": "medium",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f6f4cb14f743b31c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"To test which insulated box keeps ice frozen longest, which variables should be kept the same in every trial?"},
+      "options": [
+        {"id":"a","content":{"text":"nothing, because changing many things makes the test more interesting"},"isCorrect":false},
+        {"id":"b","content":{"text":"the size of the ice cube, the starting temperature and where the boxes are placed"},"isCorrect":true},
+        {"id":"c","content":{"text":"the material each box is made of, because that is what's being tested"},"isCorrect":false},
+        {"id":"d","content":{"text":"the amount of time each box is tested, but nothing else at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a fair test, only the box material changes. Ice size, starting temperature and location must stay the same."},
+      "hint": {"text":"What is being tested, and what should stay the same?"},
+      "difficultyTier": "hard",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ed703d43cf311912",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Hot water in three cups starts at 80°C. After 20 minutes, the foam cup is at 65°C, the paper cup at 50°C and the metal cup at 40°C. Which cup is the best insulator?"},
+      "options": [
+        {"id":"a","content":{"text":"the metal cup"},"isCorrect":false},
+        {"id":"b","content":{"text":"They insulate equally well."},"isCorrect":false},
+        {"id":"c","content":{"text":"the foam cup"},"isCorrect":true},
+        {"id":"d","content":{"text":"the paper cup"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The foam cup lost the least heat (15°C), so it slowed thermal energy transfer the most."},
+      "hint": {"text":"Which cup lost the fewest degrees?"},
+      "difficultyTier": "hard",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_61916141da3a1dc2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Three ice cubes of the same size are placed in three boxes. The ice melts in 40 minutes in a cardboard box, 95 minutes in a foam box and 25 minutes in a metal box. What conclusion is supported?"},
+      "options": [
+        {"id":"a","content":{"text":"Cardboard and foam slowed heat transfer about the same."},"isCorrect":false},
+        {"id":"b","content":{"text":"The material made no difference to how fast the ice melted."},"isCorrect":false},
+        {"id":"c","content":{"text":"Metal slowed heat transfer the most of the three materials."},"isCorrect":false},
+        {"id":"d","content":{"text":"Foam slowed heat transfer the most of the three materials."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The ice lasted longest in foam, so foam let the least thermal energy in."},
+      "hint": {"text":"Longest melting time means slowest heat transfer."},
+      "difficultyTier": "hard",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5265d7f6da0e8d63",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two solar cookers are tested side by side for 30 minutes. Cooker A heats water from 20°C to 55°C. Cooker B heats it from 20°C to 40°C. Which statement is supported?"},
+      "options": [
+        {"id":"a","content":{"text":"Neither cooker transferred any energy to the water."},"isCorrect":false},
+        {"id":"b","content":{"text":"Cooker A transferred thermal energy to the water faster."},"isCorrect":true},
+        {"id":"c","content":{"text":"Both cookers transferred energy at the same rate."},"isCorrect":false},
+        {"id":"d","content":{"text":"Cooker B transferred thermal energy to the water faster."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cooker A raised the temperature 35°C and Cooker B 20°C in the same time, so A transferred energy faster."},
+      "hint": {"text":"Which water temperature rose more?"},
+      "difficultyTier": "hard",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_680db22ee2055d51",
+      "questionType": "true_false",
+      "prompt": {"text":"When testing insulated cups, each cup should start with the same amount of water at the same temperature."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Keeping those the same makes the test fair, so any difference comes from the cup design."},
+      "hint": {"text":"What makes a test fair?"},
+      "difficultyTier": "medium",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_887cccc58ec74af6",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order for testing a design that keeps cocoa hot."},
+      "items": [
+        {"id":"a","content":{"text":"Pour the same amount of hot cocoa into each container."},"correctPosition":0},
+        {"id":"b","content":{"text":"Measure the starting temperature of each."},"correctPosition":1},
+        {"id":"c","content":{"text":"Measure each temperature again every 10 minutes."},"correctPosition":2},
+        {"id":"d","content":{"text":"Compare how much each container cooled."},"correctPosition":3}
+      ],
+      "explanation": {"text":"A fair test starts each container the same, measures over time, and then compares the results."},
+      "hint": {"text":"Start with filling the containers."},
+      "difficultyTier": "medium",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_650782a32e7338c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student's insulated box design kept ice frozen for 60 minutes. The goal is 90 minutes. What is the best next step?"},
+      "options": [
+        {"id":"a","content":{"text":"paint the box a new color without changing anything else"},"isCorrect":false},
+        {"id":"b","content":{"text":"test a smaller ice cube so it seems to last longer"},"isCorrect":false},
+        {"id":"c","content":{"text":"give up, since the box didn't reach the goal on the first test"},"isCorrect":false},
+        {"id":"d","content":{"text":"add more insulation or seal gaps, then test it again"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Engineers improve designs and test again. Adding insulation or sealing air leaks addresses the cause of the heat getting in."},
+      "hint": {"text":"What would slow heat from getting in?"},
+      "difficultyTier": "medium",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fba61dfe7bc49c36",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team tests coolers made of two materials. After 2 hours, the ice in the plastic cooler has melted 30 percent and in the foam cooler 10 percent. Cost is $4 for plastic and $9 for foam, and the budget is $10. Which material should they choose, and why?"},
+      "options": [
+        {"id":"a","content":{"text":"plastic, because it is cheaper even though more ice melted"},"isCorrect":false},
+        {"id":"b","content":{"text":"plastic, because 30 percent melted is better than 10 percent"},"isCorrect":false},
+        {"id":"c","content":{"text":"neither, because some ice melted in both of the coolers"},"isCorrect":false},
+        {"id":"d","content":{"text":"foam, because it slowed melting most and still fits the budget"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Foam performed better and stays within the $10 budget, so it is the best choice."},
+      "hint": {"text":"Check both the results and the budget."},
+      "difficultyTier": "hard",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 3,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6b47291fba119ec6",
+      "questionType": "true_false",
+      "prompt": {"text":"A good insulator stops thermal energy transfer completely."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Insulators slow heat transfer but don't stop it. Even in the best cooler, ice eventually melts."},
+      "hint": {"text":"Does ice in a cooler ever melt?"},
+      "difficultyTier": "hard",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_46ca500813e730c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should a team test each cooler design more than once?"},
+      "options": [
+        {"id":"a","content":{"text":"to change the cooler's material between each of the trials"},"isCorrect":false},
+        {"id":"b","content":{"text":"to use up the extra ice that the team bought for the test"},"isCorrect":false},
+        {"id":"c","content":{"text":"to make the ice melt faster in every one of the coolers"},"isCorrect":false},
+        {"id":"d","content":{"text":"to make sure the results are consistent and not caused by chance"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Repeated trials show whether a result is reliable."},
+      "hint": {"text":"Could one trial be unusual?"},
+      "difficultyTier": "medium",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a85dae03df23d152",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team wraps a cup of hot water in aluminum foil, expecting it to stay hot longer. It cools almost as fast as an unwrapped cup. What is the best explanation?"},
+      "options": [
+        {"id":"a","content":{"text":"Thin foil conducts heat well, so it adds little insulation by itself."},"isCorrect":true},
+        {"id":"b","content":{"text":"Foil blocks the cold from reaching the water, but too slowly."},"isCorrect":false},
+        {"id":"c","content":{"text":"Foil makes new heat, but not enough to keep the water warm."},"isCorrect":false},
+        {"id":"d","content":{"text":"The test was wrong, since foil keeps any drink hot."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Foil reflects some radiation, but as a thin metal it conducts heat easily. Without trapped air, it is a poor insulator."},
+      "hint": {"text":"Is aluminum a conductor or an insulator?"},
+      "difficultyTier": "hard",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3654930fd04a256d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which tool should a team use to test how well a cup keeps water hot?"},
+      "options": [
+        {"id":"a","content":{"text":"a balance"},"isCorrect":false},
+        {"id":"b","content":{"text":"a thermometer"},"isCorrect":true},
+        {"id":"c","content":{"text":"a magnifying glass"},"isCorrect":false},
+        {"id":"d","content":{"text":"a ruler"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A thermometer measures temperature, which shows how fast the water is losing thermal energy."},
+      "hint": {"text":"Which tool measures how hot something is?"},
+      "difficultyTier": "easy",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_01f562e23f6c3a0b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A design is meant to keep a drink cold. Which result would show it works well?"},
+      "options": [
+        {"id":"a","content":{"text":"The drink warms up very slowly compared with an unwrapped drink."},"isCorrect":true},
+        {"id":"b","content":{"text":"The drink's temperature rises quickly in the first minutes."},"isCorrect":false},
+        {"id":"c","content":{"text":"The drink ends up at the same temperature as the room."},"isCorrect":false},
+        {"id":"d","content":{"text":"The drink warms up faster than one with no wrapping."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Comparing with an unwrapped drink shows how much the design slows heat transfer."},
+      "hint": {"text":"What should happen to the drink's temperature?"},
+      "difficultyTier": "medium",
+      "tags": ["thermal-testing"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f73b1cafbe03bd43",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which material would be the best choice for the walls of a box meant to keep ice frozen?"},
+      "options": [
+        {"id":"a","content":{"text":"a single layer of glass"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sheet of copper"},"isCorrect":false},
+        {"id":"c","content":{"text":"thin aluminum"},"isCorrect":false},
+        {"id":"d","content":{"text":"thick foam"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Foam is an insulator with lots of trapped air, so it slows heat from reaching the ice."},
+      "hint": {"text":"Which one is an insulator?"},
+      "difficultyTier": "easy",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4e2b549443280e48",
+      "questionType": "true_false",
+      "prompt": {"text":"A metal pan is a good choice for cooking because metal lets heat flow quickly to the food."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Metal conducts heat well, so heat moves from the stove through the pan into the food."},
+      "hint": {"text":"Is metal a conductor or an insulator?"},
+      "difficultyTier": "easy",
+      "tags": ["conductors-insulators"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-PS3-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

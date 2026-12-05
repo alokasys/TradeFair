@@ -1,0 +1,1206 @@
+{
+  "skillId": "ela-K-capitals-punctuation",
+  "subject": "ela",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_82dc462beb0a9890",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about my cat is written the right way?"},
+      "options": [
+        {"id":"a","content":{"text":"my cat is fat."},"isCorrect":false},
+        {"id":"b","content":{"text":"My Cat is fat."},"isCorrect":false},
+        {"id":"c","content":{"text":"My cat is fat."},"isCorrect":true},
+        {"id":"d","content":{"text":"my Cat is fat."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence starts with a capital letter, so \"My\" gets a capital M. \"Cat\" is in the middle of the sentence, so it stays small."},
+      "difficultyTier": "easy",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 1,
+      "hint": {"text":"Look at the first letter of each sentence."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_842e63f9734e206c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the park is written the right way?"},
+      "options": [
+        {"id":"a","content":{"text":"we go to the park."},"isCorrect":false},
+        {"id":"b","content":{"text":"We go to The park."},"isCorrect":false},
+        {"id":"c","content":{"text":"We go to the park."},"isCorrect":true},
+        {"id":"d","content":{"text":"we Go to the park."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Only the first word, \"We\", needs a capital letter. \"The\" and \"Go\" are not first, so they stay small."},
+      "difficultyTier": "easy",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 1,
+      "hint": {"text":"Which sentence has a capital letter only at the start?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_567a676c1ba4f0dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about hopping is written the right way?"},
+      "options": [
+        {"id":"a","content":{"text":"I can hop."},"isCorrect":true},
+        {"id":"b","content":{"text":"i can hop."},"isCorrect":false},
+        {"id":"c","content":{"text":"I Can hop."},"isCorrect":false},
+        {"id":"d","content":{"text":"i Can hop."},"isCorrect":false}
+      ],
+      "explanation": {"text":"When I means me, it is a capital letter. \"Can\" is not the first word, so it stays small."},
+      "difficultyTier": "easy",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 1,
+      "hint": {"text":"How do we write the word I when it means me?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_de01228b650eacf5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question about playing is written the right way?"},
+      "options": [
+        {"id":"a","content":{"text":"can I play too?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Can i play too?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Can I play too?"},"isCorrect":true},
+        {"id":"d","content":{"text":"can i play too?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Can\" is the first word, so it gets a capital C. The word I, meaning me, gets a capital too."},
+      "difficultyTier": "hard",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 2,
+      "hint": {"text":"Check two things: the first word, and the word that means me."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3293ca0ff88f62a0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about a dog and me is written the right way?"},
+      "options": [
+        {"id":"a","content":{"text":"The dog and i ran."},"isCorrect":false},
+        {"id":"b","content":{"text":"the dog and I ran."},"isCorrect":false},
+        {"id":"c","content":{"text":"The Dog and I ran."},"isCorrect":false},
+        {"id":"d","content":{"text":"The dog and I ran."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"The\" starts the sentence, so it gets a capital. I means me, so it is a capital too. \"Dog\" is in the middle and stays small."},
+      "difficultyTier": "hard",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 2,
+      "hint": {"text":"Check the first word, the word I, and the words in the middle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3800efbf0aa4f2f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about swimming is written the right way?"},
+      "options": [
+        {"id":"a","content":{"text":"Dad and i like to swim."},"isCorrect":false},
+        {"id":"b","content":{"text":"dad and I like to swim."},"isCorrect":false},
+        {"id":"c","content":{"text":"Dad and I like to swim."},"isCorrect":true},
+        {"id":"d","content":{"text":"Dad And I like to swim."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Dad\" is the first word, so it starts with a capital, and I is a capital because it means me. \"And\" stays small in the middle."},
+      "difficultyTier": "hard",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 2,
+      "hint": {"text":"Check the first word and the word that means me."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7bb7e5a2450fffc9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word needs a capital letter? \"i like my red hat.\""},
+      "options": [
+        {"id":"a","content":{"text":"like"},"isCorrect":false},
+        {"id":"b","content":{"text":"i"},"isCorrect":true},
+        {"id":"c","content":{"text":"my"},"isCorrect":false},
+        {"id":"d","content":{"text":"hat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word i is first in the sentence, and it means me. Both are reasons to write it as a capital I."},
+      "difficultyTier": "easy",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 1,
+      "hint": {"text":"Which word is first in the sentence?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_037e56654e91dea1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word needs a capital letter? \"we play with my ball.\""},
+      "options": [
+        {"id":"a","content":{"text":"we"},"isCorrect":true},
+        {"id":"b","content":{"text":"play"},"isCorrect":false},
+        {"id":"c","content":{"text":"my"},"isCorrect":false},
+        {"id":"d","content":{"text":"ball"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"we\" is the first word of the sentence, so it should start with a capital: We."},
+      "difficultyTier": "easy",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 1,
+      "hint": {"text":"Which word starts the sentence?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4b39f76cdab6beb2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word needs a capital letter? \"Mom and i bake a cake.\""},
+      "options": [
+        {"id":"a","content":{"text":"and"},"isCorrect":false},
+        {"id":"b","content":{"text":"bake"},"isCorrect":false},
+        {"id":"c","content":{"text":"i"},"isCorrect":true},
+        {"id":"d","content":{"text":"cake"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When i means me, it is written as a capital I: \"Mom and I bake a cake.\""},
+      "difficultyTier": "medium",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 1,
+      "hint": {"text":"Which word means me?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_08d91ce6288cbcf8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word needs a capital letter? \"look at the big bug.\""},
+      "options": [
+        {"id":"a","content":{"text":"at"},"isCorrect":false},
+        {"id":"b","content":{"text":"look"},"isCorrect":true},
+        {"id":"c","content":{"text":"the"},"isCorrect":false},
+        {"id":"d","content":{"text":"big"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"look\" is the first word in the sentence, so it should start with a capital L."},
+      "difficultyTier": "medium",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 1,
+      "hint": {"text":"Which word starts the sentence?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_551cd81b25c4504e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does \"The\" start with a capital in \"The cat naps.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"It is a long word."},"isCorrect":false},
+        {"id":"b","content":{"text":"It names an animal."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is the last word."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is the first word."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The first word of every sentence starts with a capital letter, and \"The\" is the first word here."},
+      "difficultyTier": "medium",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 2,
+      "hint": {"text":"Where is \"The\" in the sentence?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4478abe63a404a04",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is I a capital letter in \"Can I go?\""},
+      "options": [
+        {"id":"a","content":{"text":"It is the first word."},"isCorrect":false},
+        {"id":"b","content":{"text":"We write I as a capital."},"isCorrect":true},
+        {"id":"c","content":{"text":"It is a short word."},"isCorrect":false},
+        {"id":"d","content":{"text":"It comes before go."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word I, meaning me, is written as a capital wherever it is. Here it isn't the first word: \"Can\" is."},
+      "difficultyTier": "hard",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 2,
+      "hint": {"text":"Is I the first word here? Then what else could the reason be?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0c6d839544e4f29b",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap the sentences that are written the right way."},
+      "options": [
+        {"id":"a","content":{"text":"I see a bug."},"isCorrect":true},
+        {"id":"b","content":{"text":"The bug is red."},"isCorrect":true},
+        {"id":"c","content":{"text":"i see a bug."},"isCorrect":false},
+        {"id":"d","content":{"text":"the bug is red."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"\"I see a bug.\" and \"The bug is red.\" each start with a capital letter. The other two start with a small letter."},
+      "difficultyTier": "hard",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 2,
+      "hint": {"text":"Look at the first letter of each sentence."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0b8b946a984a0df9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ana wrote: \"my dog is big.\" What should she fix?"},
+      "options": [
+        {"id":"a","content":{"text":"Make m a capital M."},"isCorrect":true},
+        {"id":"b","content":{"text":"Make d a capital D."},"isCorrect":false},
+        {"id":"c","content":{"text":"Take out the period."},"isCorrect":false},
+        {"id":"d","content":{"text":"Make b a capital B."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"my\" is the first word, so its m should be a capital M. The other words are in the middle, and the period belongs at the end."},
+      "difficultyTier": "medium",
+      "tags": ["capitals"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.A"],
+      "dok": 2,
+      "hint": {"text":"Which word comes first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ac0b3bde847ac217",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the name of the mark at the end? \"I see a cat.\""},
+      "options": [
+        {"id":"a","content":{"text":"period"},"isCorrect":true},
+        {"id":"b","content":{"text":"question mark"},"isCorrect":false},
+        {"id":"c","content":{"text":"exclamation point"},"isCorrect":false},
+        {"id":"d","content":{"text":"comma"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The dot at the end is a period. It ends a sentence that tells something."},
+      "difficultyTier": "easy",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 1,
+      "hint": {"text":"Is it a dot, a hook with a dot, or a line with a dot?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6b8fb35eaa6f90be",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the name of the mark at the end? \"Can you see me?\""},
+      "options": [
+        {"id":"a","content":{"text":"period"},"isCorrect":false},
+        {"id":"b","content":{"text":"exclamation point"},"isCorrect":false},
+        {"id":"c","content":{"text":"comma"},"isCorrect":false},
+        {"id":"d","content":{"text":"question mark"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The mark at the end is a question mark. It ends a sentence that asks something."},
+      "difficultyTier": "easy",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 1,
+      "hint": {"text":"This sentence asks something. What mark ends an asking sentence?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a298d1297859080d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the name of the mark at the end? \"Look out!\""},
+      "options": [
+        {"id":"a","content":{"text":"exclamation point"},"isCorrect":true},
+        {"id":"b","content":{"text":"period"},"isCorrect":false},
+        {"id":"c","content":{"text":"question mark"},"isCorrect":false},
+        {"id":"d","content":{"text":"comma"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The line with a dot under it is an exclamation point. It shows strong feeling, like a shout."},
+      "difficultyTier": "medium",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 1,
+      "hint": {"text":"It is a line with a dot under it. Is someone shouting?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_10c0d7fae545c127",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which mark ends a question?"},
+      "options": [
+        {"id":"a","content":{"text":"."},"isCorrect":false},
+        {"id":"b","content":{"text":"!"},"isCorrect":false},
+        {"id":"c","content":{"text":"?"},"isCorrect":true},
+        {"id":"d","content":{"text":","},"isCorrect":false}
+      ],
+      "explanation": {"text":"A question mark (?) ends a sentence that asks something, like \"Do you like it?\""},
+      "difficultyTier": "easy",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 1,
+      "hint": {"text":"Think of the mark at the end of \"Who is it?\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f234a2bd4df7f4e7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which mark goes at the end? \"Do you like milk__\""},
+      "options": [
+        {"id":"a","content":{"text":". (period)"},"isCorrect":false},
+        {"id":"b","content":{"text":"? (question mark)"},"isCorrect":true},
+        {"id":"c","content":{"text":", (comma)"},"isCorrect":false},
+        {"id":"d","content":{"text":"! (exclamation point)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sentence asks something, so it ends with a question mark: \"Do you like milk?\""},
+      "difficultyTier": "medium",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 1,
+      "hint": {"text":"Is this sentence telling or asking?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_244937697c3fcf0a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which mark goes at the end? \"Where is my hat__\""},
+      "options": [
+        {"id":"a","content":{"text":". (period)"},"isCorrect":false},
+        {"id":"b","content":{"text":"? (question mark)"},"isCorrect":true},
+        {"id":"c","content":{"text":", (comma)"},"isCorrect":false},
+        {"id":"d","content":{"text":"! (exclamation point)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sentence starts with \"Where\" and asks something, so it ends with a question mark."},
+      "difficultyTier": "medium",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 1,
+      "hint": {"text":"Is this sentence telling or asking?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_291d8cb74f2472ce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which mark goes at the end? \"I have a red ball__\""},
+      "options": [
+        {"id":"a","content":{"text":"? (question mark)"},"isCorrect":false},
+        {"id":"b","content":{"text":", (comma)"},"isCorrect":false},
+        {"id":"c","content":{"text":". (period)"},"isCorrect":true},
+        {"id":"d","content":{"text":"no mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sentence tells something, so it ends with a period. Every sentence needs a mark at the end."},
+      "difficultyTier": "medium",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 1,
+      "hint": {"text":"Is this sentence telling or asking?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_607e962832af977a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which mark goes at the end? \"We play in the sand__\""},
+      "options": [
+        {"id":"a","content":{"text":"? (question mark)"},"isCorrect":false},
+        {"id":"b","content":{"text":", (comma)"},"isCorrect":false},
+        {"id":"c","content":{"text":"no mark"},"isCorrect":false},
+        {"id":"d","content":{"text":". (period)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The sentence tells what we do, so it ends with a period. A comma doesn't end a sentence."},
+      "difficultyTier": "medium",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 1,
+      "hint": {"text":"Is this sentence telling or asking?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c25fcd117340d782",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which mark shows strong feeling, like \"Stop!\"?"},
+      "options": [
+        {"id":"a","content":{"text":"exclamation point"},"isCorrect":true},
+        {"id":"b","content":{"text":"period"},"isCorrect":false},
+        {"id":"c","content":{"text":"question mark"},"isCorrect":false},
+        {"id":"d","content":{"text":"comma"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An exclamation point (!) shows strong feeling, like being excited, surprised or scared."},
+      "difficultyTier": "easy",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 1,
+      "hint": {"text":"Look at the mark at the end of \"Stop!\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_963a7f13b4a47618",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one is a question about cake?"},
+      "options": [
+        {"id":"a","content":{"text":"I like cake."},"isCorrect":false},
+        {"id":"b","content":{"text":"We ate cake."},"isCorrect":false},
+        {"id":"c","content":{"text":"The cake is big."},"isCorrect":false},
+        {"id":"d","content":{"text":"Do you like cake?"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Do you like cake?\" asks something, and it ends with a question mark. The others tell something."},
+      "difficultyTier": "easy",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 2,
+      "hint": {"text":"Find the sentence that asks something."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_37afc6dae56f6353",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one is a question about a dog?"},
+      "options": [
+        {"id":"a","content":{"text":"The dog can swim."},"isCorrect":false},
+        {"id":"b","content":{"text":"The dog is wet."},"isCorrect":false},
+        {"id":"c","content":{"text":"My dog swims."},"isCorrect":false},
+        {"id":"d","content":{"text":"Can the dog swim?"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Can the dog swim?\" asks something and ends with a question mark. \"The dog can swim.\" uses the same words but tells something."},
+      "difficultyTier": "medium",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 2,
+      "hint": {"text":"Look at the end mark of each one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_92ce7e34e366ecdb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one is a telling sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"Is the cat black?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Where is the cat?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Can the cat jump?"},"isCorrect":false},
+        {"id":"d","content":{"text":"The cat is black."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"The cat is black.\" tells something and ends with a period. The other three ask, so they end with a question mark."},
+      "difficultyTier": "medium",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 2,
+      "hint": {"text":"A telling sentence ends with a period."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_372d19dd4c29e9b7",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap all the questions."},
+      "options": [
+        {"id":"a","content":{"text":"That is Sam."},"isCorrect":false},
+        {"id":"b","content":{"text":"Is it hot?"},"isCorrect":true},
+        {"id":"c","content":{"text":"It is hot."},"isCorrect":false},
+        {"id":"d","content":{"text":"I like you."},"isCorrect":false},
+        {"id":"e","content":{"text":"Who is that?"},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"\"Is it hot?\" and \"Who is that?\" ask something and end with a question mark. The others tell something and end with a period."},
+      "difficultyTier": "hard",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 2,
+      "hint": {"text":"Look for sentences that ask something."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8768f886b213abc8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence asking for help has the right end mark?"},
+      "options": [
+        {"id":"a","content":{"text":"Can you help me."},"isCorrect":false},
+        {"id":"b","content":{"text":"Can you help me?"},"isCorrect":true},
+        {"id":"c","content":{"text":"Can you help me,"},"isCorrect":false},
+        {"id":"d","content":{"text":"Can you help me"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This sentence asks for help, so it needs a question mark at the end."},
+      "difficultyTier": "hard",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 2,
+      "hint": {"text":"Is the sentence asking or telling?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_94be9c6c73d5dd97",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about where you live has the right end mark?"},
+      "options": [
+        {"id":"a","content":{"text":"Where do you live."},"isCorrect":false},
+        {"id":"b","content":{"text":"Where do you live,"},"isCorrect":false},
+        {"id":"c","content":{"text":"Where do you live"},"isCorrect":false},
+        {"id":"d","content":{"text":"Where do you live?"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Where\" starts a question, so the sentence ends with a question mark."},
+      "difficultyTier": "hard",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 2,
+      "hint": {"text":"Does the sentence ask something?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b8e0b7935b735608",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the bus has the right end mark?"},
+      "options": [
+        {"id":"a","content":{"text":"The bus is big?"},"isCorrect":false},
+        {"id":"b","content":{"text":"The bus is big."},"isCorrect":true},
+        {"id":"c","content":{"text":"The bus is big,"},"isCorrect":false},
+        {"id":"d","content":{"text":"The bus is big"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sentence tells something about the bus, so it ends with a period. A comma or no mark doesn't end a sentence."},
+      "difficultyTier": "hard",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.B"],
+      "dok": 2,
+      "hint": {"text":"Is the sentence asking or telling?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ffa84f0a4ce4d11d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🐷 p_g. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"i"},"isCorrect":true},
+        {"id":"b","content":{"text":"a"},"isCorrect":false},
+        {"id":"c","content":{"text":"e"},"isCorrect":false},
+        {"id":"d","content":{"text":"o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pig has the short i sound in the middle: p-i-g."},
+      "difficultyTier": "medium",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say pig slowly. Listen to the middle sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6b411352bc977239",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🐱 c_t. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"o"},"isCorrect":false},
+        {"id":"b","content":{"text":"u"},"isCorrect":false},
+        {"id":"c","content":{"text":"a"},"isCorrect":true},
+        {"id":"d","content":{"text":"i"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cat has the short a sound in the middle: c-a-t."},
+      "difficultyTier": "easy",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say cat slowly. Listen to the middle sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_61d028ad27381a3c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🐶 d_g. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"o"},"isCorrect":true},
+        {"id":"b","content":{"text":"a"},"isCorrect":false},
+        {"id":"c","content":{"text":"i"},"isCorrect":false},
+        {"id":"d","content":{"text":"u"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dog has the short o sound in the middle: d-o-g."},
+      "difficultyTier": "medium",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say dog slowly. Listen to the middle sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c2165c891d485066",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"☀️ s_n. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"a"},"isCorrect":false},
+        {"id":"b","content":{"text":"i"},"isCorrect":false},
+        {"id":"c","content":{"text":"e"},"isCorrect":false},
+        {"id":"d","content":{"text":"u"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Sun has the short u sound in the middle: s-u-n."},
+      "difficultyTier": "medium",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say sun slowly. Listen to the middle sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8d9300fa19f6bbe6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🛏️ b_d. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"a"},"isCorrect":false},
+        {"id":"b","content":{"text":"i"},"isCorrect":false},
+        {"id":"c","content":{"text":"u"},"isCorrect":false},
+        {"id":"d","content":{"text":"e"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Bed has the short e sound in the middle: b-e-d."},
+      "difficultyTier": "hard",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say bed slowly. Listen to the middle sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_10013a770f636f65",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🐛 b_g. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"u"},"isCorrect":true},
+        {"id":"b","content":{"text":"a"},"isCorrect":false},
+        {"id":"c","content":{"text":"e"},"isCorrect":false},
+        {"id":"d","content":{"text":"i"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bug has the short u sound in the middle: b-u-g. Bag, beg and big are other words."},
+      "difficultyTier": "medium",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say bug slowly. Listen to the middle sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dfd9ea8f1a0cfb03",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🎩 h_t. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"o"},"isCorrect":false},
+        {"id":"b","content":{"text":"a"},"isCorrect":true},
+        {"id":"c","content":{"text":"u"},"isCorrect":false},
+        {"id":"d","content":{"text":"i"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hat has the short a sound in the middle: h-a-t. Hot, hut and hit are other words."},
+      "difficultyTier": "easy",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say hat slowly. Listen to the middle sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b5ef6b2ad1d08116",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🦊 f_x. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"i"},"isCorrect":false},
+        {"id":"b","content":{"text":"o"},"isCorrect":true},
+        {"id":"c","content":{"text":"a"},"isCorrect":false},
+        {"id":"d","content":{"text":"e"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fox has the short o sound in the middle: f-o-x."},
+      "difficultyTier": "medium",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say fox slowly. Listen to the middle sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5ef7d4ee32d06105",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🔟 t_n. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"a"},"isCorrect":false},
+        {"id":"b","content":{"text":"i"},"isCorrect":false},
+        {"id":"c","content":{"text":"e"},"isCorrect":true},
+        {"id":"d","content":{"text":"u"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ten has the short e sound in the middle: t-e-n. Tan and tin are other words."},
+      "difficultyTier": "hard",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say ten slowly. Listen to the middle sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d463ed425499c991",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🕸️ w_b. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"e"},"isCorrect":true},
+        {"id":"b","content":{"text":"a"},"isCorrect":false},
+        {"id":"c","content":{"text":"i"},"isCorrect":false},
+        {"id":"d","content":{"text":"o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Web has the short e sound in the middle: w-e-b."},
+      "difficultyTier": "hard",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say web slowly. Listen to the middle sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_048fb988b0f59d51",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🐱 ca_. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"p"},"isCorrect":false},
+        {"id":"b","content":{"text":"t"},"isCorrect":true},
+        {"id":"c","content":{"text":"n"},"isCorrect":false},
+        {"id":"d","content":{"text":"b"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cat ends with the /t/ sound, so the last letter is t. Cap, can and cab are other words."},
+      "difficultyTier": "easy",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say cat. Listen to the last sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a8c4049835794984",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🐷 pi_. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"n"},"isCorrect":false},
+        {"id":"b","content":{"text":"g"},"isCorrect":true},
+        {"id":"c","content":{"text":"t"},"isCorrect":false},
+        {"id":"d","content":{"text":"d"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pig ends with the /g/ sound, so the last letter is g. Pin and pit are other words."},
+      "difficultyTier": "easy",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say pig. Listen to the last sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4ad8e24d5f31e261",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🚌 bu_. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"g"},"isCorrect":false},
+        {"id":"b","content":{"text":"s"},"isCorrect":true},
+        {"id":"c","content":{"text":"n"},"isCorrect":false},
+        {"id":"d","content":{"text":"d"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bus ends with the /s/ sound, so the last letter is s. Bug, bun and bud are other words."},
+      "difficultyTier": "medium",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say bus. Listen to the last sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f86675a114376c59",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🛏️ be_. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"b"},"isCorrect":false},
+        {"id":"b","content":{"text":"t"},"isCorrect":false},
+        {"id":"c","content":{"text":"d"},"isCorrect":true},
+        {"id":"d","content":{"text":"g"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bed ends with the /d/ sound, so the last letter is d. The letter b looks like d but makes the /b/ sound."},
+      "difficultyTier": "hard",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say bed. Listen to the last sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_47cd3cdcabeca437",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"☀️ su_. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"m"},"isCorrect":false},
+        {"id":"b","content":{"text":"b"},"isCorrect":false},
+        {"id":"c","content":{"text":"g"},"isCorrect":false},
+        {"id":"d","content":{"text":"n"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Sun ends with the /n/ sound, so the last letter is n. The letter m looks a little like n but sounds different."},
+      "difficultyTier": "medium",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say sun. Listen to the last sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a3353f1734959c22",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🎩 ha_. Which letter is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"t"},"isCorrect":true},
+        {"id":"b","content":{"text":"m"},"isCorrect":false},
+        {"id":"c","content":{"text":"d"},"isCorrect":false},
+        {"id":"d","content":{"text":"s"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hat ends with the /t/ sound, so the last letter is t. Ham, had and has are other words."},
+      "difficultyTier": "easy",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say hat. Listen to the last sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b0f51d4534bc9ae1",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Type the missing letter. 🦇 b_t"},
+      "answer": {"acceptedValues":["a"],"displayAnswer":"a"},
+      "explanation": {"text":"Bat has the short a sound in the middle: b-a-t."},
+      "difficultyTier": "hard",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say bat slowly. What sound is in the middle?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b654a50bcee89f4a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Type the missing letter. 🐸 fro_"},
+      "answer": {"acceptedValues":["g"],"displayAnswer":"g"},
+      "explanation": {"text":"Frog ends with the /g/ sound, so the last letter is g."},
+      "difficultyTier": "hard",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say frog. Listen to the very last sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a077199aa7e76f8d",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Type the missing letter. 🚐 va_"},
+      "answer": {"acceptedValues":["n"],"displayAnswer":"n"},
+      "explanation": {"text":"Van ends with the /n/ sound, so the last letter is n."},
+      "difficultyTier": "hard",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say van. Listen to the very last sound."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_48c503aedb1f1a26",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Type the missing letter. 🗺️ m_p"},
+      "answer": {"acceptedValues":["a"],"displayAnswer":"a"},
+      "explanation": {"text":"Map has the short a sound in the middle: m-a-p."},
+      "difficultyTier": "hard",
+      "tags": ["letter-sounds"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.C"],
+      "dok": 1,
+      "hint": {"text":"Say map slowly. What sound is in the middle?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a2a3d79ccec47704",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🐷 Which word names the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"peg"},"isCorrect":false},
+        {"id":"b","content":{"text":"pig"},"isCorrect":true},
+        {"id":"c","content":{"text":"big"},"isCorrect":false},
+        {"id":"d","content":{"text":"pin"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pig has three sounds: /p/ /i/ /g/. Peg has a different middle sound, big starts with /b/, and pin ends with /n/."},
+      "difficultyTier": "medium",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say the animal's name slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5c451156e8865c3d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🐶 Which word names the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"dog"},"isCorrect":true},
+        {"id":"b","content":{"text":"dig"},"isCorrect":false},
+        {"id":"c","content":{"text":"log"},"isCorrect":false},
+        {"id":"d","content":{"text":"dot"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dog has three sounds: /d/ /o/ /g/. Dig has a different middle sound, log starts with /l/, and dot ends with /t/."},
+      "difficultyTier": "easy",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say the animal's name slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4dba64e9c88cbddf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"☀️ Which word names the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"sin"},"isCorrect":false},
+        {"id":"b","content":{"text":"bun"},"isCorrect":false},
+        {"id":"c","content":{"text":"sun"},"isCorrect":true},
+        {"id":"d","content":{"text":"sub"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sun has three sounds: /s/ /u/ /n/. Sin has a different middle sound, bun starts with /b/, and sub ends with /b/."},
+      "difficultyTier": "medium",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say its name slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8bd6e3e523cb890b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🛏️ Which word names the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"bad"},"isCorrect":false},
+        {"id":"b","content":{"text":"red"},"isCorrect":false},
+        {"id":"c","content":{"text":"bed"},"isCorrect":true},
+        {"id":"d","content":{"text":"beg"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bed has three sounds: /b/ /e/ /d/. Bad has a different middle sound, red starts with /r/, and beg ends with /g/."},
+      "difficultyTier": "medium",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say its name slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3c54035c4b9b2fdd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🐛 Which word names the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"big"},"isCorrect":false},
+        {"id":"b","content":{"text":"rug"},"isCorrect":false},
+        {"id":"c","content":{"text":"bug"},"isCorrect":true},
+        {"id":"d","content":{"text":"bud"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bug has three sounds: /b/ /u/ /g/. Big has a different middle sound, rug starts with /r/, and bud ends with /d/."},
+      "difficultyTier": "medium",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say its name slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ca46525e62e752cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🎩 Which word names the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"hot"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":false},
+        {"id":"c","content":{"text":"ham"},"isCorrect":false},
+        {"id":"d","content":{"text":"hat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Hat has three sounds: /h/ /a/ /t/. Hot has a different middle sound, cat starts with /k/, and ham ends with /m/."},
+      "difficultyTier": "easy",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say its name slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_177de5298e547bf3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🦊 Which word names the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"fix"},"isCorrect":false},
+        {"id":"b","content":{"text":"fox"},"isCorrect":true},
+        {"id":"c","content":{"text":"box"},"isCorrect":false},
+        {"id":"d","content":{"text":"fog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fox has the sounds /f/ /o/ /ks/. Fix has a different middle sound, box starts with /b/, and fog ends with /g/."},
+      "difficultyTier": "medium",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say the animal's name slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_26fdccdc91e2178f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🔟 Which word names the number?"},
+      "options": [
+        {"id":"a","content":{"text":"ten"},"isCorrect":true},
+        {"id":"b","content":{"text":"tin"},"isCorrect":false},
+        {"id":"c","content":{"text":"hen"},"isCorrect":false},
+        {"id":"d","content":{"text":"tan"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ten has three sounds: /t/ /e/ /n/. Tin and tan have different middle sounds, and hen starts with /h/."},
+      "difficultyTier": "hard",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say the number slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_af79850b54a65ad9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🕸️ Which word names the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"wet"},"isCorrect":false},
+        {"id":"b","content":{"text":"wib"},"isCorrect":false},
+        {"id":"c","content":{"text":"neb"},"isCorrect":false},
+        {"id":"d","content":{"text":"web"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Web has three sounds: /w/ /e/ /b/. Wet ends with /t/, wib has a different middle sound, and neb starts with /n/."},
+      "difficultyTier": "hard",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say its name slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b5e6bb72a8d4bb47",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🚌 Which word names the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"bun"},"isCorrect":false},
+        {"id":"b","content":{"text":"bus"},"isCorrect":true},
+        {"id":"c","content":{"text":"bis"},"isCorrect":false},
+        {"id":"d","content":{"text":"dus"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bus has three sounds: /b/ /u/ /s/. Bun ends with /n/, bis has a different middle sound, and dus starts with /d/."},
+      "difficultyTier": "medium",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say its name slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_86767692843b154f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🦇 Which word names the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"bet"},"isCorrect":false},
+        {"id":"b","content":{"text":"bad"},"isCorrect":false},
+        {"id":"c","content":{"text":"dat"},"isCorrect":false},
+        {"id":"d","content":{"text":"bat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Bat has three sounds: /b/ /a/ /t/. Bet has a different middle sound, bad ends with /d/, and dat starts with /d/."},
+      "difficultyTier": "hard",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say the animal's name slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e718ae361936a3a5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🐟 Which word names the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"fash"},"isCorrect":false},
+        {"id":"b","content":{"text":"dish"},"isCorrect":false},
+        {"id":"c","content":{"text":"fish"},"isCorrect":true},
+        {"id":"d","content":{"text":"fist"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fish has three sounds: /f/ /i/ /sh/, and sh spells the last one. Fash has a different middle sound, dish starts with /d/, and fist ends with /st/."},
+      "difficultyTier": "hard",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say the animal's name slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e5fd162cbe6e8132",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🗺️ Which word names the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"map"},"isCorrect":true},
+        {"id":"b","content":{"text":"mop"},"isCorrect":false},
+        {"id":"c","content":{"text":"mat"},"isCorrect":false},
+        {"id":"d","content":{"text":"nap"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Map has three sounds: /m/ /a/ /p/. Mop has a different middle sound, mat ends with /t/, and nap starts with /n/."},
+      "difficultyTier": "medium",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say its name slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b08cd4020b965ba1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"🐔 Which word names the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"hen"},"isCorrect":true},
+        {"id":"b","content":{"text":"hin"},"isCorrect":false},
+        {"id":"c","content":{"text":"men"},"isCorrect":false},
+        {"id":"d","content":{"text":"hem"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hen has three sounds: /h/ /e/ /n/. Hin has a different middle sound, men starts with /m/, and hem ends with /m/."},
+      "difficultyTier": "hard",
+      "tags": ["spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.2.D"],
+      "dok": 2,
+      "hint": {"text":"Say the bird's name slowly, one sound at a time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

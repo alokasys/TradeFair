@@ -1,0 +1,135 @@
+{
+  "skillId": "sci-8-genetics-dna",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_424034b5eab65eda",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"DNA stands for:"},
+      "options": [
+        {"id":"a","content":{"text":"Dual Natural Acid"},"isCorrect":false},
+        {"id":"b","content":{"text":"Deoxyribonucleic acid"},"isCorrect":true},
+        {"id":"c","content":{"text":"Direct Nuclear Analysis"},"isCorrect":false},
+        {"id":"d","content":{"text":"Dynamic Nucleus Agent"},"isCorrect":false}
+      ],
+      "explanation": {"text":"DNA is short for deoxyribonucleic acid, the molecule that carries genetic instructions."},
+      "difficultyTier": "medium",
+      "tags": ["genetics","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b18846a120f18445",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"DNA is shaped like a:"},
+      "options": [
+        {"id":"a","content":{"text":"Single coil (like a spring)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Double helix (twisted ladder)"},"isCorrect":true},
+        {"id":"c","content":{"text":"Flat sheet (like paper)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Straight rod (like a stick)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"DNA is a double helix: two strands twisted together like a spiral ladder, with base pairs as the rungs."},
+      "difficultyTier": "medium",
+      "tags": ["genetics","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_91deaf66372752c0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A gene is:"},
+      "options": [
+        {"id":"a","content":{"text":"A whole chromosome in the nucleus"},"isCorrect":false},
+        {"id":"b","content":{"text":"A protein that builds cell walls"},"isCorrect":false},
+        {"id":"c","content":{"text":"A type of cell found in animals"},"isCorrect":false},
+        {"id":"d","content":{"text":"A section of DNA that codes for a trait"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A gene is a section of DNA with the instructions for making a protein that shapes a trait."},
+      "difficultyTier": "medium",
+      "tags": ["genetics","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c42165cd5ec380a9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Offspring inherit their genes from:"},
+      "options": [
+        {"id":"a","content":{"text":"The environment around them"},"isCorrect":false},
+        {"id":"b","content":{"text":"Their friends"},"isCorrect":false},
+        {"id":"c","content":{"text":"Their parents"},"isCorrect":true},
+        {"id":"d","content":{"text":"Random chance with no biological source"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each parent passes on half of the offspring's genes, through the egg and the sperm."},
+      "difficultyTier": "medium",
+      "tags": ["genetics","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_860b372849d988a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"DNA is found in the:"},
+      "options": [
+        {"id":"a","content":{"text":"Plant cells but not animal cells"},"isCorrect":false},
+        {"id":"b","content":{"text":"Outer membrane of the cell"},"isCorrect":false},
+        {"id":"c","content":{"text":"Nucleus of a cell"},"isCorrect":true},
+        {"id":"d","content":{"text":"Bacteria but not in people"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In plant and animal cells, DNA is stored in the nucleus, packed into chromosomes."},
+      "difficultyTier": "medium",
+      "tags": ["genetics","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4eb353a5a361e123",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Chromosomes are:"},
+      "options": [
+        {"id":"a","content":{"text":"Coiled structures of DNA in the nucleus"},"isCorrect":true},
+        {"id":"b","content":{"text":"A type of protein unrelated to DNA"},"isCorrect":false},
+        {"id":"c","content":{"text":"Structures found outside the cell"},"isCorrect":false},
+        {"id":"d","content":{"text":"A part of the plant cell wall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Chromosomes are long DNA molecules coiled up tightly so they fit in the nucleus; most human cells have 46."},
+      "difficultyTier": "medium",
+      "tags": ["genetics","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a87be5803ce6ba6c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Each human cell (other than reproductive cells) typically contains:"},
+      "options": [
+        {"id":"a","content":{"text":"Exactly 1 chromosome"},"isCorrect":false},
+        {"id":"b","content":{"text":"46 chromosomes, arranged in 23 pairs"},"isCorrect":true},
+        {"id":"c","content":{"text":"1,000 chromosomes"},"isCorrect":false},
+        {"id":"d","content":{"text":"A different number every single day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Most human cells have 46 chromosomes in 23 pairs, one of each pair from each parent. Egg and sperm cells have 23."},
+      "difficultyTier": "medium",
+      "tags": ["genetics","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a9a343e4847c598f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sexual reproduction, which combines genes from two parents, results in offspring that are:"},
+      "options": [
+        {"id":"a","content":{"text":"A new mix, different from either parent"},"isCorrect":true},
+        {"id":"b","content":{"text":"Genetically identical to one parent"},"isCorrect":false},
+        {"id":"c","content":{"text":"Genetically identical to both parents"},"isCorrect":false},
+        {"id":"d","content":{"text":"Unrelated to either parent’s genes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each parent gives half of the offspring's genes, so the offspring gets a new mix that matches neither parent exactly."},
+      "difficultyTier": "medium",
+      "tags": ["genetics","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "skillId": "math-5-order-operations",
+  "subject": "math",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_8b0d13ef3def7607",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is 3 + 4 × 2?"},
+      "options": [
+        {"id":"a","content":{"text":"11"},"isCorrect":true},
+        {"id":"b","content":{"text":"14"},"isCorrect":false},
+        {"id":"c","content":{"text":"10"},"isCorrect":false},
+        {"id":"d","content":{"text":"24"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Multiply first: 4 × 2 = 8, then add: 3 + 8 = 11. Multiplication comes before addition."},
+      "difficultyTier": "medium",
+      "tags": ["order-of-operations","PEMDAS"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d90d2680e9874d1b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is (5 + 3) × 2?"},
+      "options": [
+        {"id":"a","content":{"text":"11"},"isCorrect":false},
+        {"id":"b","content":{"text":"16"},"isCorrect":true},
+        {"id":"c","content":{"text":"13"},"isCorrect":false},
+        {"id":"d","content":{"text":"10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Parentheses first: 5 + 3 = 8, then multiply: 8 × 2 = 16."},
+      "difficultyTier": "medium",
+      "tags": ["order-of-operations","parentheses"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ed78478b7fdea98e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is correct: 2 + 6 ÷ 2 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"5"},"isCorrect":true},
+        {"id":"c","content":{"text":"6"},"isCorrect":false},
+        {"id":"d","content":{"text":"8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Division before addition: 6 ÷ 2 = 3, then 2 + 3 = 5."},
+      "difficultyTier": "hard",
+      "tags": ["order-of-operations"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

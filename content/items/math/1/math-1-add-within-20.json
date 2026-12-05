@@ -1,0 +1,115 @@
+{
+  "skillId": "math-1-add-within-20",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_9e036754f59af5d5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"8 + 7 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"13"},"isCorrect":false},
+        {"id":"b","content":{"text":"14"},"isCorrect":false},
+        {"id":"c","content":{"text":"15"},"isCorrect":true},
+        {"id":"d","content":{"text":"16"},"isCorrect":false}
+      ],
+      "explanation": {"text":"8 + 7 = 15. Making ten helps: 8 + 2 = 10, then 10 + 5 = 15."},
+      "difficultyTier": "medium",
+      "tags": ["addition","within-20","make-ten"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6709c3b96da139f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"9 + 6 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"14"},"isCorrect":false},
+        {"id":"b","content":{"text":"15"},"isCorrect":true},
+        {"id":"c","content":{"text":"16"},"isCorrect":false},
+        {"id":"d","content":{"text":"17"},"isCorrect":false}
+      ],
+      "explanation": {"text":"9 + 6 = 15. Think: 9 + 1 = 10, then 10 + 5 = 15."},
+      "difficultyTier": "medium",
+      "tags": ["addition","within-20","make-ten"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7b3725935d3942b6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"13 + 4 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"16"},"isCorrect":false},
+        {"id":"b","content":{"text":"17"},"isCorrect":true},
+        {"id":"c","content":{"text":"18"},"isCorrect":false},
+        {"id":"d","content":{"text":"19"},"isCorrect":false}
+      ],
+      "explanation": {"text":"13 + 4 = 17. Count on from 13: 14, 15, 16, 17."},
+      "difficultyTier": "easy",
+      "tags": ["addition","within-20"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2f2997ebf5765b73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"7 + 8 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"13"},"isCorrect":false},
+        {"id":"b","content":{"text":"14"},"isCorrect":false},
+        {"id":"c","content":{"text":"15"},"isCorrect":true},
+        {"id":"d","content":{"text":"16"},"isCorrect":false}
+      ],
+      "explanation": {"text":"7 + 8 = 15. Same as 8 + 7 because addition is commutative."},
+      "difficultyTier": "medium",
+      "tags": ["addition","within-20","commutative"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_125b2bc764da7288",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"12 + 5 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"15"},"isCorrect":false},
+        {"id":"b","content":{"text":"16"},"isCorrect":false},
+        {"id":"c","content":{"text":"17"},"isCorrect":true},
+        {"id":"d","content":{"text":"18"},"isCorrect":false}
+      ],
+      "explanation": {"text":"12 + 5 = 17. Count on from 12: 13, 14, 15, 16, 17."},
+      "difficultyTier": "easy",
+      "tags": ["addition","within-20"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_80dff2d5cca70667",
+      "questionType": "fill_blank",
+      "prompt": {"text":"9 + 9 = ___"},
+      "answer": {"acceptedValues":["18"],"displayAnswer":"18"},
+      "explanation": {"text":"9 + 9 = 18. This is a doubles fact."},
+      "difficultyTier": "medium",
+      "tags": ["addition","within-20","doubles"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_387170290ea0d814",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these equal 16? Select all that are correct."},
+      "options": [
+        {"id":"a","content":{"text":"9 + 7"},"isCorrect":true},
+        {"id":"b","content":{"text":"8 + 9"},"isCorrect":false},
+        {"id":"c","content":{"text":"10 + 6"},"isCorrect":true},
+        {"id":"d","content":{"text":"7 + 8"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"9 + 7 = 16 and 10 + 6 = 16. (8 + 9 = 17 and 7 + 8 = 15, not 16.)"},
+      "difficultyTier": "hard",
+      "tags": ["addition","within-20"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

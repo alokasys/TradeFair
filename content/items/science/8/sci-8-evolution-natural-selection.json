@@ -1,0 +1,117 @@
+{
+  "skillId": "sci-8-evolution-natural-selection",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_341760bc8459b891",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Natural selection is the process by which:"},
+      "options": [
+        {"id":"a","content":{"text":"Organisms choose their own traits on purpose to survive"},"isCorrect":false},
+        {"id":"b","content":{"text":"All organisms change identically over time"},"isCorrect":false},
+        {"id":"c","content":{"text":"Organisms with helpful traits survive and reproduce more"},"isCorrect":true},
+        {"id":"d","content":{"text":"Traits stay the same across generations"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Individuals with traits that suit their environment survive and have more offspring, so those traits become more common over generations."},
+      "difficultyTier": "hard",
+      "tags": ["evolution","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_db116a345806518e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An adaptation is:"},
+      "options": [
+        {"id":"a","content":{"text":"A trait that harms the organism over time"},"isCorrect":false},
+        {"id":"b","content":{"text":"Any random trait with no effect on survival"},"isCorrect":false},
+        {"id":"c","content":{"text":"A trait that helps an organism survive and reproduce"},"isCorrect":true},
+        {"id":"d","content":{"text":"A trait that humans have but animals lack"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An adaptation is an inherited trait, like a polar bear's thick fur, that helps an organism survive and reproduce where it lives."},
+      "difficultyTier": "hard",
+      "tags": ["evolution","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_261539ab63bdb0d9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The fossil record provides evidence for evolution by showing:"},
+      "options": [
+        {"id":"a","content":{"text":"What dinosaurs ate for food"},"isCorrect":false},
+        {"id":"b","content":{"text":"That species have stayed the same over time"},"isCorrect":false},
+        {"id":"c","content":{"text":"Nothing useful about the past"},"isCorrect":false},
+        {"id":"d","content":{"text":"How species have changed over long periods of time"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Fossils in older and younger rock layers show how living things changed over millions of years, and when species appeared or died out."},
+      "difficultyTier": "hard",
+      "tags": ["evolution","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_386c3e3a38d62937",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If an environment changes suddenly, organisms that are NOT well adapted to the new conditions are more likely to:"},
+      "options": [
+        {"id":"a","content":{"text":"Be unaffected by the change"},"isCorrect":false},
+        {"id":"b","content":{"text":"Instantly transform into a better-adapted species"},"isCorrect":false},
+        {"id":"c","content":{"text":"Struggle to survive or reproduce"},"isCorrect":true},
+        {"id":"d","content":{"text":"Automatically gain new adaptations"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Organisms whose traits don't suit the new conditions find it harder to survive and reproduce, so their numbers tend to drop."},
+      "difficultyTier": "hard",
+      "tags": ["evolution","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f4ca224bddb52159",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Charles Darwin is best known for proposing:"},
+      "options": [
+        {"id":"a","content":{"text":"The modern periodic table of elements"},"isCorrect":false},
+        {"id":"b","content":{"text":"The law of universal gravitation"},"isCorrect":false},
+        {"id":"c","content":{"text":"The theory of evolution by natural selection"},"isCorrect":true},
+        {"id":"d","content":{"text":"The theory of special relativity"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Darwin's 1859 book On the Origin of Species explained how natural selection drives evolution."},
+      "difficultyTier": "hard",
+      "tags": ["evolution","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_69b67e9a87136e1a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Selective breeding, used by farmers to produce better crops or livestock, works by:"},
+      "options": [
+        {"id":"a","content":{"text":"Having no effect on offspring traits"},"isCorrect":false},
+        {"id":"b","content":{"text":"Randomly breeding any two organisms"},"isCorrect":false},
+        {"id":"c","content":{"text":"Changing an organism’s DNA directly by hand"},"isCorrect":false},
+        {"id":"d","content":{"text":"Choosing which plants or animals reproduce"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Breeders pick parents with the traits they want, like bigger fruit, so those traits become common. It works like natural selection, but people do the choosing."},
+      "difficultyTier": "hard",
+      "tags": ["evolution","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b7cca59a8de72294",
+      "questionType": "true_false",
+      "prompt": {"text":"Natural selection acts on existing variation within a population — it does not create brand-new traits out of nothing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — natural selection favors traits that already exist and vary within a population; it doesn’t invent new traits instantly."},
+      "difficultyTier": "hard",
+      "tags": ["evolution","advanced"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

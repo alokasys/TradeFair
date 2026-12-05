@@ -1,0 +1,165 @@
+{
+  "skillId": "ela-3-text-connections",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_9a1c3d1f8bd5ccfc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"A character in a story loses their favorite toy and feels very sad, just like you might feel if you lost something important to you.\" This is an example of a:"},
+      "options": [
+        {"id":"a","content":{"text":"A spelling error"},"isCorrect":false},
+        {"id":"b","content":{"text":"A random guess"},"isCorrect":false},
+        {"id":"c","content":{"text":"text-to-self"},"isCorrect":true},
+        {"id":"d","content":{"text":"A punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is a text-to-self connection: connecting the story to your own feelings or experiences."},
+      "difficultyTier": "medium",
+      "tags": ["text-connections","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dc01794062150a10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"A story about a character moving to a new school reminds you of another book you read about a character starting at a new school.\" This is an example of a:"},
+      "options": [
+        {"id":"a","content":{"text":"text-to-text"},"isCorrect":true},
+        {"id":"b","content":{"text":"A random guess"},"isCorrect":false},
+        {"id":"c","content":{"text":"A spelling error"},"isCorrect":false},
+        {"id":"d","content":{"text":"A punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is a text-to-text connection: connecting the story to another text you have read."},
+      "difficultyTier": "medium",
+      "tags": ["text-connections","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b7f3909f795e102a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"A story about a hurricane reminds you of a real hurricane you heard about on the news.\" This is an example of a:"},
+      "options": [
+        {"id":"a","content":{"text":"text-to-world"},"isCorrect":true},
+        {"id":"b","content":{"text":"A random guess"},"isCorrect":false},
+        {"id":"c","content":{"text":"A spelling error"},"isCorrect":false},
+        {"id":"d","content":{"text":"A punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is a text-to-world connection: connecting the story to something happening in the real world."},
+      "difficultyTier": "medium",
+      "tags": ["text-connections","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f7dd8880bd345064",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"A character who is nervous on their first day at a new school reminds you of how you felt on your own first day of school.\" This is an example of a:"},
+      "options": [
+        {"id":"a","content":{"text":"A punctuation mark"},"isCorrect":false},
+        {"id":"b","content":{"text":"A random guess"},"isCorrect":false},
+        {"id":"c","content":{"text":"A spelling error"},"isCorrect":false},
+        {"id":"d","content":{"text":"text-to-self"},"isCorrect":true}
+      ],
+      "explanation": {"text":"This is a text-to-self connection: connecting the story to your own feelings or experiences."},
+      "difficultyTier": "medium",
+      "tags": ["text-connections","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e091f783375a6792",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"A story about a character planting a garden reminds you of a different book where a character also grows a garden.\" This is an example of a:"},
+      "options": [
+        {"id":"a","content":{"text":"A punctuation mark"},"isCorrect":false},
+        {"id":"b","content":{"text":"A random guess"},"isCorrect":false},
+        {"id":"c","content":{"text":"A spelling error"},"isCorrect":false},
+        {"id":"d","content":{"text":"text-to-text"},"isCorrect":true}
+      ],
+      "explanation": {"text":"This is a text-to-text connection: connecting the story to another text you have read."},
+      "difficultyTier": "medium",
+      "tags": ["text-connections","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_37afefcd41d5da05",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"A story about endangered animals reminds you of a conservation project you learned about at school.\" This is an example of a:"},
+      "options": [
+        {"id":"a","content":{"text":"A random guess"},"isCorrect":false},
+        {"id":"b","content":{"text":"text-to-world"},"isCorrect":true},
+        {"id":"c","content":{"text":"A spelling error"},"isCorrect":false},
+        {"id":"d","content":{"text":"A punctuation mark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is a text-to-world connection: connecting the story to something happening in the real world."},
+      "difficultyTier": "medium",
+      "tags": ["text-connections","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3adf46f7dbbbe6f7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A \"text-to-self\" connection means:"},
+      "options": [
+        {"id":"a","content":{"text":"Relating what you read to another book"},"isCorrect":false},
+        {"id":"b","content":{"text":"Relating what you read to your own life"},"isCorrect":true},
+        {"id":"c","content":{"text":"Relating what you read to a news event"},"isCorrect":false},
+        {"id":"d","content":{"text":"Reading the text without thinking about it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text-to-self connections link the reading to your own personal experiences and feelings."},
+      "difficultyTier": "medium",
+      "tags": ["text-connections","vocabulary","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f9fdb9277165b394",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A \"text-to-text\" connection means:"},
+      "options": [
+        {"id":"a","content":{"text":"Relating what you read to another book"},"isCorrect":true},
+        {"id":"b","content":{"text":"Relating what you read to your own life"},"isCorrect":false},
+        {"id":"c","content":{"text":"Relating what you read to current events"},"isCorrect":false},
+        {"id":"d","content":{"text":"Reading the same text a second time"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text-to-text connections link the reading to other books or stories you know."},
+      "difficultyTier": "medium",
+      "tags": ["text-connections","vocabulary","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cd393c918d1bd069",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A \"text-to-world\" connection means:"},
+      "options": [
+        {"id":"a","content":{"text":"Relating what you read to your own life"},"isCorrect":false},
+        {"id":"b","content":{"text":"Relating what you read to events in the world"},"isCorrect":true},
+        {"id":"c","content":{"text":"Relating what you read to another story"},"isCorrect":false},
+        {"id":"d","content":{"text":"Memorizing the text word for word"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text-to-world connections link the reading to real-world events, places, or issues."},
+      "difficultyTier": "medium",
+      "tags": ["text-connections","vocabulary","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4a5f1e4b19471f73",
+      "questionType": "true_false",
+      "prompt": {"text":"Making connections while reading can help you understand and remember a story better."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — connecting a text to yourself, other texts, or the world helps deepen understanding."},
+      "difficultyTier": "easy",
+      "tags": ["text-connections","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

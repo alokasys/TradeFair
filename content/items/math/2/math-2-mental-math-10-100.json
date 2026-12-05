@@ -1,0 +1,71 @@
+{
+  "skillId": "math-2-mental-math-10-100",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_890c5d1353fdf31c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is 10 more than 340?"},
+      "options": [
+        {"id":"a","content":{"text":"240"},"isCorrect":false},
+        {"id":"b","content":{"text":"330"},"isCorrect":false},
+        {"id":"c","content":{"text":"350"},"isCorrect":true},
+        {"id":"d","content":{"text":"440"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Adding 10 increases the tens digit by 1: 340 + 10 = 350."},
+      "difficultyTier": "easy",
+      "tags": ["mental-math","tens"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_84d4874ef3a92a22",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is 100 less than 725?"},
+      "options": [
+        {"id":"a","content":{"text":"615"},"isCorrect":false},
+        {"id":"b","content":{"text":"625"},"isCorrect":true},
+        {"id":"c","content":{"text":"635"},"isCorrect":false},
+        {"id":"d","content":{"text":"825"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Subtracting 100 decreases the hundreds digit by 1: 725 - 100 = 625."},
+      "difficultyTier": "easy",
+      "tags": ["mental-math","hundreds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_0ed1449579f3ee03",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is 100 more than 480?"},
+      "options": [
+        {"id":"a","content":{"text":"380"},"isCorrect":false},
+        {"id":"b","content":{"text":"490"},"isCorrect":false},
+        {"id":"c","content":{"text":"580"},"isCorrect":true},
+        {"id":"d","content":{"text":"590"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Adding 100 increases the hundreds digit by 1: 480 + 100 = 580."},
+      "difficultyTier": "medium",
+      "tags": ["mental-math","hundreds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d190c32057199d35",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is 10 less than 603?"},
+      "options": [
+        {"id":"a","content":{"text":"503"},"isCorrect":false},
+        {"id":"b","content":{"text":"593"},"isCorrect":true},
+        {"id":"c","content":{"text":"602"},"isCorrect":false},
+        {"id":"d","content":{"text":"613"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Subtracting 10 decreases the tens digit by 1: 603 - 10 = 593."},
+      "difficultyTier": "medium",
+      "tags": ["mental-math","tens"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "skillId": "math-1-count-to-120",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_bf873015200e6808",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What number comes after 99?"},
+      "options": [
+        {"id":"a","content":{"text":"89"},"isCorrect":false},
+        {"id":"b","content":{"text":"100"},"isCorrect":true},
+        {"id":"c","content":{"text":"109"},"isCorrect":false},
+        {"id":"d","content":{"text":"199"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After 99 comes 100. The hundreds place begins."},
+      "difficultyTier": "medium",
+      "tags": ["counting","sequence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a2c3659969bfdf3e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which number is missing? 56, 57, 58, __, 60"},
+      "options": [
+        {"id":"a","content":{"text":"55"},"isCorrect":false},
+        {"id":"b","content":{"text":"59"},"isCorrect":true},
+        {"id":"c","content":{"text":"61"},"isCorrect":false},
+        {"id":"d","content":{"text":"65"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The missing number is 59. Counting on from 58: 59, 60."},
+      "difficultyTier": "easy",
+      "tags": ["counting","sequence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f73861dfe4a82c10",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Count forward: 118, 119, ___"},
+      "answer": {"acceptedValues":["120"],"displayAnswer":"120"},
+      "explanation": {"text":"Counting on from 119, the next number is 120."},
+      "difficultyTier": "medium",
+      "tags": ["counting","sequence"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_bf9064b7edb40572",
+      "questionType": "true_false",
+      "prompt": {"text":"100 comes right after 99 when counting."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! 99 + 1 = 100."},
+      "difficultyTier": "easy",
+      "tags": ["counting","sequence"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d8ed0facba3db8ee",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these numbers (up to 120) in order from least to greatest."},
+      "items": [
+        {"id":"a","content":{"text":"27"},"correctPosition":0},
+        {"id":"b","content":{"text":"72"},"correctPosition":1},
+        {"id":"c","content":{"text":"120"},"correctPosition":2}
+      ],
+      "explanation": {"text":"Comparing the numbers: 27 < 72 < 120."},
+      "difficultyTier": "medium",
+      "tags": ["counting","ordering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_280e0e5a096ba5a8",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these numbers are between 100 and 120? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"105"},"isCorrect":true},
+        {"id":"b","content":{"text":"98"},"isCorrect":false},
+        {"id":"c","content":{"text":"115"},"isCorrect":true},
+        {"id":"d","content":{"text":"125"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"105 and 115 are both between 100 and 120. (98 is less than 100, and 125 is greater than 120.)"},
+      "difficultyTier": "medium",
+      "tags": ["counting","comparison"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

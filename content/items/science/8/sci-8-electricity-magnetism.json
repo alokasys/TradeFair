@@ -1,0 +1,119 @@
+{
+  "skillId": "sci-8-electricity-magnetism",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_fa8c0850f83cb55a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A circuit is:"},
+      "options": [
+        {"id":"a","content":{"text":"A complete path for electric current"},"isCorrect":true},
+        {"id":"b","content":{"text":"A wire with a break in it"},"isCorrect":false},
+        {"id":"c","content":{"text":"A magnet wrapped in copper wire"},"isCorrect":false},
+        {"id":"d","content":{"text":"A unit for measuring voltage"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Current can flow only around a complete, unbroken loop from the power source and back."},
+      "difficultyTier": "hard",
+      "tags": ["electricity-magnetism","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_47eb28bf948a7eb5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a SERIES circuit, if one bulb burns out:"},
+      "options": [
+        {"id":"a","content":{"text":"That bulb goes out, but the rest stay lit"},"isCorrect":false},
+        {"id":"b","content":{"text":"All the bulbs go out"},"isCorrect":true},
+        {"id":"c","content":{"text":"The other bulbs get brighter"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nothing changes at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A series circuit has a single path, so a burned-out bulb breaks the loop and every bulb goes out."},
+      "difficultyTier": "hard",
+      "tags": ["electricity-magnetism","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6379b7b558c24d10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a PARALLEL circuit, if one bulb burns out:"},
+      "options": [
+        {"id":"a","content":{"text":"All the bulbs instantly turn off"},"isCorrect":false},
+        {"id":"b","content":{"text":"The entire circuit stops working"},"isCorrect":false},
+        {"id":"c","content":{"text":"The other bulbs stay lit"},"isCorrect":true},
+        {"id":"d","content":{"text":"The wires melt immediately"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A parallel circuit has a separate path for each bulb, so current still flows through the others when one burns out."},
+      "difficultyTier": "hard",
+      "tags": ["electricity-magnetism","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0ee709b64327ff60",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An electromagnet is created by:"},
+      "options": [
+        {"id":"a","content":{"text":"Running current through a coil around iron"},"isCorrect":true},
+        {"id":"b","content":{"text":"Rubbing a nail on a magnet"},"isCorrect":false},
+        {"id":"c","content":{"text":"Heating a magnet until it glows"},"isCorrect":false},
+        {"id":"d","content":{"text":"Connecting a battery to a light bulb"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Electric current in a coiled wire makes a magnetic field, and an iron core inside makes it much stronger."},
+      "difficultyTier": "hard",
+      "tags": ["electricity-magnetism","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5d97db003b9e3761",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A moving electric charge creates:"},
+      "options": [
+        {"id":"a","content":{"text":"Light but no magnetism"},"isCorrect":false},
+        {"id":"b","content":{"text":"Nothing at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"Heat but no magnetism"},"isCorrect":false},
+        {"id":"d","content":{"text":"A magnetic field"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Moving charges make a magnetic field. That's why current in a wire can move a compass needle, and how electromagnets work."},
+      "difficultyTier": "hard",
+      "tags": ["electricity-magnetism","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cd7604a2882786a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Voltage is best described as:"},
+      "options": [
+        {"id":"a","content":{"text":"The amount of charge that flows each second"},"isCorrect":false},
+        {"id":"b","content":{"text":"The electrical push that drives current"},"isCorrect":true},
+        {"id":"c","content":{"text":"How much a wire resists the current"},"isCorrect":false},
+        {"id":"d","content":{"text":"The color of the wire’s insulation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Voltage is the push that drives current through a circuit; a bigger voltage pushes harder. Current is how much charge actually flows."},
+      "difficultyTier": "hard",
+      "tags": ["electricity-magnetism","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cf47fb754459c1db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An insulator, unlike a conductor, is a material that:"},
+      "options": [
+        {"id":"a","content":{"text":"Is made of metal, like copper"},"isCorrect":false},
+        {"id":"b","content":{"text":"Lets electric current flow through freely"},"isCorrect":false},
+        {"id":"c","content":{"text":"Does not let current flow through easily"},"isCorrect":true},
+        {"id":"d","content":{"text":"Makes its own electricity"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Insulators like rubber and plastic resist the flow of current, which is why they cover wires to keep us safe."},
+      "difficultyTier": "hard",
+      "tags": ["electricity-magnetism","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

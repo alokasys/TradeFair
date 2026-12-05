@@ -1,0 +1,87 @@
+{
+  "skillId": "ss-6-early-writing-systems",
+  "subject": "social_studies",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_1decf5dd2050c415",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Cuneiform, developed in Mesopotamia, used:"},
+      "options": [
+        {"id":"a","content":{"text":"wedge-shaped marks pressed into clay tablets"},"isCorrect":true},
+        {"id":"b","content":{"text":"pictures and symbols representing words or sounds"},"isCorrect":false},
+        {"id":"c","content":{"text":"early characters carved into bone or turtle shell"},"isCorrect":false},
+        {"id":"d","content":{"text":"An alphabet identical to English"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cuneiform used wedge-shaped marks pressed into clay tablets."},
+      "difficultyTier": "medium",
+      "tags": ["writing-systems","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_818338a72e0ab781",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Hieroglyphics, developed in Ancient Egypt, used:"},
+      "options": [
+        {"id":"a","content":{"text":"An alphabet identical to English"},"isCorrect":false},
+        {"id":"b","content":{"text":"early characters carved into bone or turtle shell"},"isCorrect":false},
+        {"id":"c","content":{"text":"one of the first alphabets using symbols for individual sounds, which later influenced Greek and Latin letters"},"isCorrect":false},
+        {"id":"d","content":{"text":"pictures and symbols representing words or sounds"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Hieroglyphics used pictures and symbols representing words or sounds."},
+      "difficultyTier": "medium",
+      "tags": ["writing-systems","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0ef9882fd743aeb9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Oracle bone script, developed in Ancient China, used:"},
+      "options": [
+        {"id":"a","content":{"text":"An alphabet identical to English"},"isCorrect":false},
+        {"id":"b","content":{"text":"one of the first alphabets using symbols for individual sounds, which later influenced Greek and Latin letters"},"isCorrect":false},
+        {"id":"c","content":{"text":"wedge-shaped marks pressed into clay tablets"},"isCorrect":false},
+        {"id":"d","content":{"text":"early characters carved into bone or turtle shell"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Oracle bone script used early characters carved into bone or turtle shell."},
+      "difficultyTier": "medium",
+      "tags": ["writing-systems","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_94f8beeac42a459b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Phoenician alphabet, developed in Phoenicia, used:"},
+      "options": [
+        {"id":"a","content":{"text":"symbols for single sounds, an early alphabet"},"isCorrect":true},
+        {"id":"b","content":{"text":"wedge-shaped marks pressed into clay tablets"},"isCorrect":false},
+        {"id":"c","content":{"text":"pictures and symbols representing words or sounds"},"isCorrect":false},
+        {"id":"d","content":{"text":"An alphabet identical to English"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Phoenicians used one symbol for each sound, an early alphabet that later shaped Greek and Latin letters."},
+      "difficultyTier": "medium",
+      "tags": ["writing-systems","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_74af12f412d398bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The development of writing was important mainly because it allowed people to:"},
+      "options": [
+        {"id":"a","content":{"text":"Record laws, trade, and history"},"isCorrect":true},
+        {"id":"b","content":{"text":"Travel faster on new roads"},"isCorrect":false},
+        {"id":"c","content":{"text":"Build taller stone buildings"},"isCorrect":false},
+        {"id":"d","content":{"text":"Grow more crops each year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Writing let people keep records, communicate across distances, and pass knowledge to future generations."},
+      "difficultyTier": "medium",
+      "tags": ["writing-systems","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "skillId": "ss-7-government-systems",
+  "subject": "social_studies",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_a723f97c1995b8a5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a \"democracy\", how is power distributed?"},
+      "options": [
+        {"id":"a","content":{"text":"One person holds all the power"},"isCorrect":false},
+        {"id":"b","content":{"text":"A king or queen inherits power"},"isCorrect":false},
+        {"id":"c","content":{"text":"Citizens elect leaders and have a say"},"isCorrect":true},
+        {"id":"d","content":{"text":"A small group of rich families rules"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a democracy, citizens vote to elect leaders and have a direct or indirect say in government decisions."},
+      "difficultyTier": "easy",
+      "tags": ["government-systems","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d031107a2fc50974",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a \"monarchy\", how is power distributed?"},
+      "options": [
+        {"id":"a","content":{"text":"Citizens elect leaders and have a say"},"isCorrect":false},
+        {"id":"b","content":{"text":"A king or queen inherits power"},"isCorrect":true},
+        {"id":"c","content":{"text":"One person seizes all the power"},"isCorrect":false},
+        {"id":"d","content":{"text":"A small group of rich families rules"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a monarchy, power is held by a king, queen, or royal family, often passed down through generations."},
+      "difficultyTier": "easy",
+      "tags": ["government-systems","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_23934e0c97941075",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a \"dictatorship\", how is power distributed?"},
+      "options": [
+        {"id":"a","content":{"text":"Citizens elect leaders and have a say"},"isCorrect":false},
+        {"id":"b","content":{"text":"A king or queen inherits power"},"isCorrect":false},
+        {"id":"c","content":{"text":"A small group of rich families rules"},"isCorrect":false},
+        {"id":"d","content":{"text":"One person holds power without limits"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In a dictatorship, one person holds complete power, usually without free elections or limits on their authority."},
+      "difficultyTier": "easy",
+      "tags": ["government-systems","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5d90bbb46eebed38",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A government system where religious leaders or religious law control the government is called a ____."},
+      "answer": {"acceptedValues":["theocracy"],"displayAnswer":"theocracy"},
+      "explanation": {"text":"A theocracy is a government where religious leaders or religious law control the government."},
+      "difficultyTier": "medium",
+      "tags": ["government-systems","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8e81073e93dbd42d",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A government system where citizens elect representatives to make laws and decisions on their behalf is called a ____."},
+      "answer": {"acceptedValues":["republic"],"displayAnswer":"republic"},
+      "explanation": {"text":"A republic is a government where citizens elect representatives to make laws and decisions on their behalf."},
+      "difficultyTier": "medium",
+      "tags": ["government-systems","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_66c3a60a5d67a409",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A government system where power is held by a small group of people, such as wealthy families or military leaders is called a ____."},
+      "answer": {"acceptedValues":["oligarchy"],"displayAnswer":"oligarchy"},
+      "explanation": {"text":"A oligarchy is a government where power is held by a small group of people, such as wealthy families or military leaders."},
+      "difficultyTier": "medium",
+      "tags": ["government-systems","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_15775a63b4f505d3",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A government system where power is divided between a national government and smaller regional or state governments is called a ____."},
+      "answer": {"acceptedValues":["federation (federal system)","federation","federal system"],"displayAnswer":"federation (federal system)"},
+      "explanation": {"text":"A federation (federal system) is a government where power is divided between a national government and smaller regional or state governments."},
+      "difficultyTier": "medium",
+      "tags": ["government-systems","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b0ee7130c5cb0b4f",
+      "questionType": "matching",
+      "prompt": {"text":"Match each type of government to how it distributes power."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"democracy"},"rightId":"r0","rightContent":{"text":"citizens vote to elect leaders and have a direct or indirect say in government decisions"}},
+        {"leftId":"l1","leftContent":{"text":"monarchy"},"rightId":"r1","rightContent":{"text":"power is held by a king, queen, or royal family, often passed down through generations"}},
+        {"leftId":"l2","leftContent":{"text":"dictatorship"},"rightId":"r2","rightContent":{"text":"one person holds complete power, usually without free elections or limits on their authority"}},
+        {"leftId":"l3","leftContent":{"text":"theocracy"},"rightId":"r3","rightContent":{"text":"religious leaders or religious law control the government"}},
+        {"leftId":"l4","leftContent":{"text":"republic"},"rightId":"r4","rightContent":{"text":"citizens elect representatives to make laws and decisions on their behalf"}},
+        {"leftId":"l5","leftContent":{"text":"oligarchy"},"rightId":"r5","rightContent":{"text":"power is held by a small group of people, such as wealthy families or military leaders"}},
+        {"leftId":"l6","leftContent":{"text":"federation (federal system)"},"rightId":"r6","rightContent":{"text":"power is divided between a national government and smaller regional or state governments"}}
+      ],
+      "explanation": {"text":"Comparing government systems helps explain how different societies make decisions and distribute power."},
+      "difficultyTier": "medium",
+      "tags": ["government-systems","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

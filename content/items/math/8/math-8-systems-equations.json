@@ -1,0 +1,103 @@
+{
+  "skillId": "math-8-systems-equations",
+  "subject": "math",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_c1dc08caa5d8bd72",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a system of two linear equations, a solution is a point that:"},
+      "options": [
+        {"id":"a","content":{"text":"Satisfies the first equation but not the second"},"isCorrect":false},
+        {"id":"b","content":{"text":"Satisfies the second equation but not the first"},"isCorrect":false},
+        {"id":"c","content":{"text":"Satisfies both equations"},"isCorrect":true},
+        {"id":"d","content":{"text":"Satisfies neither equation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A solution to a system must make both equations true at the same time."},
+      "difficultyTier": "easy",
+      "tags": ["systems-of-equations"],
+      "irt": {"a":1,"b":-0.9,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_cb10629b6e5a48ba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve the system: y = x + 2, y = 3x. What is x?"},
+      "options": [
+        {"id":"a","content":{"text":"0.5"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":true},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"3"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Set equal: x+2=3x. Subtract x: 2=2x. Divide by 2: x=1."},
+      "difficultyTier": "medium",
+      "tags": ["systems-of-equations","substitution"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_66869208bab4b897",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve the system: y = 2x, y = x + 5. What is y?"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"8"},"isCorrect":false},
+        {"id":"c","content":{"text":"10"},"isCorrect":true},
+        {"id":"d","content":{"text":"15"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Set equal: 2x=x+5, so x=5. Then y=2×5=10."},
+      "difficultyTier": "medium",
+      "tags": ["systems-of-equations","substitution"],
+      "irt": {"a":1,"b":0.3,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_01559e514c6ea330",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two lines with the same slope but different y-intercepts have:"},
+      "options": [
+        {"id":"a","content":{"text":"One solution"},"isCorrect":false},
+        {"id":"b","content":{"text":"No solution"},"isCorrect":true},
+        {"id":"c","content":{"text":"Infinitely many solutions"},"isCorrect":false},
+        {"id":"d","content":{"text":"Two solutions"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Parallel lines (same slope, different intercept) never intersect, so there is no solution."},
+      "difficultyTier": "medium",
+      "tags": ["systems-of-equations","special-cases"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b65106bb5f3571db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve: x + y = 10, x - y = 2. What is x?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"5"},"isCorrect":false},
+        {"id":"c","content":{"text":"6"},"isCorrect":true},
+        {"id":"d","content":{"text":"8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Add the equations: 2x=12, so x=6."},
+      "difficultyTier": "hard",
+      "tags": ["systems-of-equations","elimination"],
+      "irt": {"a":1,"b":1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_0efb54ad432d46aa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve: 2x + y = 7, x - y = 2. What is y?"},
+      "options": [
+        {"id":"a","content":{"text":"1"},"isCorrect":true},
+        {"id":"b","content":{"text":"2"},"isCorrect":false},
+        {"id":"c","content":{"text":"3"},"isCorrect":false},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"From the second equation, x=2+y. Substitute: 2(2+y)+y=7 → 4+3y=7 → y=1."},
+      "difficultyTier": "hard",
+      "tags": ["systems-of-equations","substitution"],
+      "irt": {"a":1,"b":1.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

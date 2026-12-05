@@ -1,0 +1,298 @@
+{
+  "skillId": "ela-4-vocabulary-roots",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_db725ab561a068ad",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The root \"port\" means carry. What does \"transport\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"before carrying"},"isCorrect":false},
+        {"id":"b","content":{"text":"carry across"},"isCorrect":true},
+        {"id":"c","content":{"text":"not carry"},"isCorrect":false},
+        {"id":"d","content":{"text":"carry again"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Trans-\" means across. Transport = carry across."},
+      "difficultyTier": "medium",
+      "tags": ["word-roots","vocabulary"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_bae5c42a7ca7a300",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The root \"vis\" means see. What does \"invisible\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"to see again"},"isCorrect":false},
+        {"id":"b","content":{"text":"to see clearly"},"isCorrect":false},
+        {"id":"c","content":{"text":"cannot be seen"},"isCorrect":true},
+        {"id":"d","content":{"text":"very visible"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"In-\" means not. Invisible = not able to be seen."},
+      "difficultyTier": "medium",
+      "tags": ["word-roots","prefixes","vocabulary"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_760ea75fb15a17f7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the prefix \"re-\" mean, as in the word \"rewrite\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A type of punctuation"},"isCorrect":false},
+        {"id":"b","content":{"text":"A color"},"isCorrect":false},
+        {"id":"c","content":{"text":"A number greater than 100"},"isCorrect":false},
+        {"id":"d","content":{"text":"Again"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The prefix \"re-\" means \"again\" — so \"rewrite\" means to write again."},
+      "difficultyTier": "easy",
+      "tags": ["vocabulary-roots","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_de38e35837da99ba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the prefix \"un-\" mean, as in the word \"unhappy\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A color"},"isCorrect":false},
+        {"id":"b","content":{"text":"Not, opposite of"},"isCorrect":true},
+        {"id":"c","content":{"text":"A number greater than 100"},"isCorrect":false},
+        {"id":"d","content":{"text":"A type of punctuation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The prefix \"un-\" means \"not, opposite of\" — so \"unhappy\" means not happy."},
+      "difficultyTier": "easy",
+      "tags": ["vocabulary-roots","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1650882ac6d2bed1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the prefix \"pre-\" mean, as in the word \"preview\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A number greater than 100"},"isCorrect":false},
+        {"id":"b","content":{"text":"A color"},"isCorrect":false},
+        {"id":"c","content":{"text":"Before"},"isCorrect":true},
+        {"id":"d","content":{"text":"A type of punctuation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The prefix \"pre-\" means \"before\" — so \"preview\" means to view before."},
+      "difficultyTier": "easy",
+      "tags": ["vocabulary-roots","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ae4664917e974f26",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"disagree\" means \"to not agree\" because it combines the word's root with a prefix meaning \"not, opposite of\". What is that prefix?"},
+      "answer": {"acceptedValues":["dis-","dis"],"displayAnswer":"dis-"},
+      "explanation": {"text":"The prefix \"dis-\" means \"not, opposite of\", giving \"disagree\" the meaning \"to not agree\"."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_de78a1efee0f3ff8",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"misspell\" means \"to spell wrongly\" because it combines the word's root with a prefix meaning \"wrongly\". What is that prefix?"},
+      "answer": {"acceptedValues":["mis-","mis"],"displayAnswer":"mis-"},
+      "explanation": {"text":"The prefix \"mis-\" means \"wrongly\", giving \"misspell\" the meaning \"to spell wrongly\"."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_02ead4e5e04b2790",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"nonfiction\" means \"writing that is not fiction\" because it combines the word's root with a prefix meaning \"not\". What is that prefix?"},
+      "answer": {"acceptedValues":["non-","non"],"displayAnswer":"non-"},
+      "explanation": {"text":"The prefix \"non-\" means \"not\", giving \"nonfiction\" the meaning \"writing that is not fiction\"."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_deb395aa26974ff9",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"bicycle\" means \"a vehicle with two wheels\" because it combines the word's root with a prefix meaning \"two\". What is that prefix?"},
+      "answer": {"acceptedValues":["bi-","bi"],"displayAnswer":"bi-"},
+      "explanation": {"text":"The prefix \"bi-\" means \"two\", giving \"bicycle\" the meaning \"a vehicle with two wheels\"."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_96c52c331f2b1562",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"triangle\" means \"a shape with three angles\" because it combines the word's root with a prefix meaning \"three\". What is that prefix?"},
+      "answer": {"acceptedValues":["tri-","tri"],"displayAnswer":"tri-"},
+      "explanation": {"text":"The prefix \"tri-\" means \"three\", giving \"triangle\" the meaning \"a shape with three angles\"."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d696f8973200f0e0",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"joyful\" means \"full of joy\" because it combines the word's root with a suffix meaning \"full of\". What is that suffix?"},
+      "answer": {"acceptedValues":["-ful","ful"],"displayAnswer":"-ful"},
+      "explanation": {"text":"The suffix \"-ful\" means \"full of\", giving \"joyful\" the meaning \"full of joy\"."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7c75c021d09ab09e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"fearless\" means \"without fear\" because it combines the word's root with a suffix meaning \"without\". What is that suffix?"},
+      "answer": {"acceptedValues":["-less","less"],"displayAnswer":"-less"},
+      "explanation": {"text":"The suffix \"-less\" means \"without\", giving \"fearless\" the meaning \"without fear\"."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_51ba8a5e6d81b2b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the suffix \"-able\" mean, as in the word \"washable\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Able to be"},"isCorrect":true},
+        {"id":"b","content":{"text":"A color"},"isCorrect":false},
+        {"id":"c","content":{"text":"A number greater than 100"},"isCorrect":false},
+        {"id":"d","content":{"text":"A type of punctuation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The suffix \"-able\" means \"able to be\" — so \"washable\" means able to be washed."},
+      "difficultyTier": "easy",
+      "tags": ["vocabulary-roots","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8b0070664f52b30a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the suffix \"-er\" mean, as in the word \"teacher\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A number greater than 100"},"isCorrect":false},
+        {"id":"b","content":{"text":"A color"},"isCorrect":false},
+        {"id":"c","content":{"text":"One who does something"},"isCorrect":true},
+        {"id":"d","content":{"text":"A type of punctuation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The suffix \"-er\" means \"one who does something\" — so \"teacher\" means one who teaches."},
+      "difficultyTier": "easy",
+      "tags": ["vocabulary-roots","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_76446eda04e6f9ba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the suffix \"-ist\" mean, as in the word \"artist\"?"},
+      "options": [
+        {"id":"a","content":{"text":"One who does/practices something"},"isCorrect":true},
+        {"id":"b","content":{"text":"A color"},"isCorrect":false},
+        {"id":"c","content":{"text":"A number greater than 100"},"isCorrect":false},
+        {"id":"d","content":{"text":"A type of punctuation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The suffix \"-ist\" means \"one who does/practices something\" — so \"artist\" means one who creates art."},
+      "difficultyTier": "easy",
+      "tags": ["vocabulary-roots","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d33e0911bea40b41",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"quickly\" means \"done in a quick way\" because it combines the word's root with a suffix meaning \"in a certain way\". What is that suffix?"},
+      "answer": {"acceptedValues":["-ly","ly"],"displayAnswer":"-ly"},
+      "explanation": {"text":"The suffix \"-ly\" means \"in a certain way\", giving \"quickly\" the meaning \"done in a quick way\"."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_28a9278840b00690",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"celebration\" means \"the act of celebrating\" because it combines the word's root with a suffix meaning \"the act or process of\". What is that suffix?"},
+      "answer": {"acceptedValues":["-tion","tion"],"displayAnswer":"-tion"},
+      "explanation": {"text":"The suffix \"-tion\" means \"the act or process of\", giving \"celebration\" the meaning \"the act of celebrating\"."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_33c218e5b4581e4f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"interstate\" means \"between states\" because it combines the word's root with a prefix meaning \"between or among\". What is that prefix?"},
+      "answer": {"acceptedValues":["inter-","inter"],"displayAnswer":"inter-"},
+      "explanation": {"text":"The prefix \"inter-\" means \"between or among\", giving \"interstate\" the meaning \"between states\"."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d50f788b49b0724e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"superhero\" means \"a hero with abilities beyond normal humans\" because it combines the word's root with a prefix meaning \"above or beyond\". What is that prefix?"},
+      "answer": {"acceptedValues":["super-","super"],"displayAnswer":"super-"},
+      "explanation": {"text":"The prefix \"super-\" means \"above or beyond\", giving \"superhero\" the meaning \"a hero with abilities beyond normal humans\"."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4091a028537e8b09",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"kindness\" means \"the quality of being kind\" because it combines the word's root with a suffix meaning \"the state or quality of being\". What is that suffix?"},
+      "answer": {"acceptedValues":["-ness","ness"],"displayAnswer":"-ness"},
+      "explanation": {"text":"The suffix \"-ness\" means \"the state or quality of being\", giving \"kindness\" the meaning \"the quality of being kind\"."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1c1da470aeb84bb3",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"enjoyment\" means \"the state of enjoying something\" because it combines the word's root with a suffix meaning \"the result or action of\". What is that suffix?"},
+      "answer": {"acceptedValues":["-ment","ment"],"displayAnswer":"-ment"},
+      "explanation": {"text":"The suffix \"-ment\" means \"the result or action of\", giving \"enjoyment\" the meaning \"the state of enjoying something\"."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f859ece68a33e14d",
+      "questionType": "matching",
+      "prompt": {"text":"Match each prefix or suffix to its meaning."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"re-"},"rightId":"r0","rightContent":{"text":"again"}},
+        {"leftId":"l1","leftContent":{"text":"pre-"},"rightId":"r1","rightContent":{"text":"before"}},
+        {"leftId":"l2","leftContent":{"text":"mis-"},"rightId":"r2","rightContent":{"text":"wrongly"}},
+        {"leftId":"l3","leftContent":{"text":"tri-"},"rightId":"r3","rightContent":{"text":"three"}},
+        {"leftId":"l4","leftContent":{"text":"-less"},"rightId":"r4","rightContent":{"text":"without"}},
+        {"leftId":"l5","leftContent":{"text":"-er"},"rightId":"r5","rightContent":{"text":"one who does something"}},
+        {"leftId":"l6","leftContent":{"text":"-tion"},"rightId":"r6","rightContent":{"text":"the act or process of"}},
+        {"leftId":"l7","leftContent":{"text":"super-"},"rightId":"r7","rightContent":{"text":"above or beyond"}}
+      ],
+      "explanation": {"text":"Knowing common prefixes and suffixes helps you figure out the meaning of new words."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-roots","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

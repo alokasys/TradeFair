@@ -1,0 +1,975 @@
+{
+  "skillId": "sci-3-world-climates",
+  "subject": "science",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_de7f66e2ed7e4894",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the difference between weather and climate?"},
+      "options": [
+        {"id":"a","content":{"text":"Weather lasts many years; climate changes every hour or two."},"isCorrect":false},
+        {"id":"b","content":{"text":"Weather is just rain; climate is just temperature and wind."},"isCorrect":false},
+        {"id":"c","content":{"text":"Weather happens at sea; climate happens on land and in cities."},"isCorrect":false},
+        {"id":"d","content":{"text":"Weather is day to day; climate is the usual pattern over many years."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Weather is what the air is like today. Climate is the pattern of weather a place usually has over many years."},
+      "difficultyTier": "medium",
+      "tags": ["climate-vs-weather"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"Which one is about a long time?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cfb8f6a18b558065",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"It is raining in Seattle today.\" Is this about weather or climate?"},
+      "options": [
+        {"id":"a","content":{"text":"climate"},"isCorrect":false},
+        {"id":"b","content":{"text":"weather"},"isCorrect":true},
+        {"id":"c","content":{"text":"both equally"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rain today is weather: what is happening right now."},
+      "difficultyTier": "easy",
+      "tags": ["climate-vs-weather"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"Is it about one day or many years?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_61ddb83976c4b47e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"Phoenix, Arizona, is hot and dry most of the year.\" Is this about weather or climate?"},
+      "options": [
+        {"id":"a","content":{"text":"climate"},"isCorrect":true},
+        {"id":"b","content":{"text":"weather"},"isCorrect":false},
+        {"id":"c","content":{"text":"neither one"},"isCorrect":false},
+        {"id":"d","content":{"text":"a forecast"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A pattern over most of the year, every year, describes climate."},
+      "difficultyTier": "medium",
+      "tags": ["climate-vs-weather"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Is it about one day or the usual pattern?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_eb5cb0c990757655",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which climate is hot and wet all year, with rain almost every day? 🌴"},
+      "options": [
+        {"id":"a","content":{"text":"a polar region"},"isCorrect":false},
+        {"id":"b","content":{"text":"a tropical rain forest"},"isCorrect":true},
+        {"id":"c","content":{"text":"a dry desert"},"isCorrect":false},
+        {"id":"d","content":{"text":"a cold mountaintop"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Tropical rain forests near the equator are hot and rainy all year."},
+      "difficultyTier": "easy",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"Think of a jungle near the equator."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4fff64a7be0bfe52",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which climate gets very little rain? 🏜️"},
+      "options": [
+        {"id":"a","content":{"text":"a rain forest"},"isCorrect":false},
+        {"id":"b","content":{"text":"a swamp"},"isCorrect":false},
+        {"id":"c","content":{"text":"a desert"},"isCorrect":true},
+        {"id":"d","content":{"text":"a tropical island"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Deserts get very little rain each year."},
+      "difficultyTier": "easy",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"Where is it very dry?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ed8cda6583336b15",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which places have the coldest climates on Earth? 🧊"},
+      "options": [
+        {"id":"a","content":{"text":"islands near the equator"},"isCorrect":false},
+        {"id":"b","content":{"text":"deserts in Africa"},"isCorrect":false},
+        {"id":"c","content":{"text":"the North and South Poles"},"isCorrect":true},
+        {"id":"d","content":{"text":"rain forests in Brazil"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The polar regions get the least warmth from the sun and are cold all year."},
+      "difficultyTier": "easy",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"Where are the ice caps?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ec6b4609779cf052",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Places near the equator usually have what kind of climate?"},
+      "options": [
+        {"id":"a","content":{"text":"freezing all year"},"isCorrect":false},
+        {"id":"b","content":{"text":"warm all year"},"isCorrect":true},
+        {"id":"c","content":{"text":"snowy every winter"},"isCorrect":false},
+        {"id":"d","content":{"text":"cold every summer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Near the equator, sunlight is strong all year, so it stays warm."},
+      "difficultyTier": "easy",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"The equator is the middle line around Earth."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_db95486ecf43dc61",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do places high on mountains have cooler climates than places at the bottom?"},
+      "options": [
+        {"id":"a","content":{"text":"The sun is farther from the bottom."},"isCorrect":false},
+        {"id":"b","content":{"text":"The air gets colder the higher you go."},"isCorrect":true},
+        {"id":"c","content":{"text":"Mountains make their own heat at the base."},"isCorrect":false},
+        {"id":"d","content":{"text":"Rain at the top is warmer than at the base."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Air gets cooler as you go higher, so mountaintops are colder than the valleys below."},
+      "difficultyTier": "hard",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Why is there snow on top of tall mountains?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_792b600116968eae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A city has hot summers, cold winters with snow, and four clear seasons. What kind of climate is this?"},
+      "options": [
+        {"id":"a","content":{"text":"tropical"},"isCorrect":false},
+        {"id":"b","content":{"text":"temperate"},"isCorrect":true},
+        {"id":"c","content":{"text":"polar"},"isCorrect":false},
+        {"id":"d","content":{"text":"desert"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Temperate climates have warm summers, cold winters and four seasons."},
+      "difficultyTier": "medium",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"It has seasons that change during the year."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d7d16eefde229870",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A table shows a city's average temperature: January 25°F, April 50°F, July 80°F, October 55°F. Which describes its climate?"},
+      "options": [
+        {"id":"a","content":{"text":"cold winters and warm summers"},"isCorrect":true},
+        {"id":"b","content":{"text":"hot during every month of the year"},"isCorrect":false},
+        {"id":"c","content":{"text":"cold during every month of the year"},"isCorrect":false},
+        {"id":"d","content":{"text":"about the same in every season"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The numbers go from 25°F in winter to 80°F in summer, so it has cold winters and warm summers."},
+      "difficultyTier": "medium",
+      "tags": ["data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Compare January and July."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_386b80a6a7ac8ed3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A table shows a town's rain each month: 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0 inches. What is its climate most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"a rain forest climate"},"isCorrect":false},
+        {"id":"b","content":{"text":"a rainy coastal climate"},"isCorrect":false},
+        {"id":"c","content":{"text":"a swampy climate"},"isCorrect":false},
+        {"id":"d","content":{"text":"a desert climate"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Only 2 inches of rain all year means it is very dry: a desert."},
+      "difficultyTier": "medium",
+      "tags": ["data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Add up the rain."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_149f0c92adcb263b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"City A gets 80 inches of rain a year. City B gets 10 inches. Which statement is true?"},
+      "options": [
+        {"id":"a","content":{"text":"City A has a wetter climate."},"isCorrect":true},
+        {"id":"b","content":{"text":"City B has a wetter climate."},"isCorrect":false},
+        {"id":"c","content":{"text":"They have the same climate."},"isCorrect":false},
+        {"id":"d","content":{"text":"City A is a desert."},"isCorrect":false}
+      ],
+      "explanation": {"text":"80 inches is much more rain than 10 inches, so City A is wetter."},
+      "difficultyTier": "easy",
+      "tags": ["data"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"Which city gets more rain?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4be83b605d14bcdf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A family is moving to a place with long, very cold winters and short, cool summers. Where are they most likely moving?"},
+      "options": [
+        {"id":"a","content":{"text":"southern Florida"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hawaii"},"isCorrect":false},
+        {"id":"c","content":{"text":"northern Alaska"},"isCorrect":true},
+        {"id":"d","content":{"text":"the Sahara Desert"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Northern Alaska is close to the North Pole, so winters are long and very cold."},
+      "difficultyTier": "medium",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Which place is closest to a pole?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_462c1cd9bfe20ed1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does knowing a place's climate help farmers?"},
+      "options": [
+        {"id":"a","content":{"text":"They can make it rain whenever they like."},"isCorrect":false},
+        {"id":"b","content":{"text":"They can change the seasons each year."},"isCorrect":false},
+        {"id":"c","content":{"text":"They can pick crops that grow well there."},"isCorrect":true},
+        {"id":"d","content":{"text":"They can stop the wind from blowing."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Different crops need different temperatures and rain. Climate tells farmers what will grow."},
+      "difficultyTier": "medium",
+      "tags": ["information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Bananas and wheat need different weather."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3943d9cbb9f65e37",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do houses in hot desert climates often have thick walls and small windows?"},
+      "options": [
+        {"id":"a","content":{"text":"to keep snow off the roof"},"isCorrect":false},
+        {"id":"b","content":{"text":"to keep the inside cool"},"isCorrect":true},
+        {"id":"c","content":{"text":"to let in more hot sun"},"isCorrect":false},
+        {"id":"d","content":{"text":"to catch more rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Thick walls and small windows keep out the sun's heat."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"What do people in hot places need?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_914f5d28afd5b67f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do houses in snowy climates often have steep, pointed roofs? 🏠"},
+      "options": [
+        {"id":"a","content":{"text":"so the sun can warm the roof"},"isCorrect":false},
+        {"id":"b","content":{"text":"so heavy snow slides off"},"isCorrect":true},
+        {"id":"c","content":{"text":"so rain stays on the roof"},"isCorrect":false},
+        {"id":"d","content":{"text":"so birds can nest on top"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Steep roofs let snow slide off before it gets too heavy."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"What would lots of heavy snow do to a flat roof?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a981d8dc4f0f16da",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"In the Amazon rain forest, it rains over 200 days a year, and it stays warm all year.\" Which word best describes its climate?"},
+      "options": [
+        {"id":"a","content":{"text":"cold and dry"},"isCorrect":false},
+        {"id":"b","content":{"text":"cold and wet"},"isCorrect":false},
+        {"id":"c","content":{"text":"hot and wet"},"isCorrect":true},
+        {"id":"d","content":{"text":"hot and dry"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rain over 200 days and warmth all year make the climate hot and wet."},
+      "difficultyTier": "easy",
+      "tags": ["information"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"What does the text say about rain and warmth?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f673d1c13689f779",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Antarctica is the coldest, windiest and driest continent.\" Which is a surprising fact in this text?"},
+      "options": [
+        {"id":"a","content":{"text":"It is warm because it gets lots of sun."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is wet because it has a lot of rain."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is calm because it has little wind."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is a desert because it is so dry."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A desert is a place with very little rain or snow. Antarctica is so dry it counts as a desert, even though it is icy."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 3,
+      "hint": {"text":"What does \"driest\" make it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_621c98552381dfc7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two cities are at the same distance from the equator. One is on the ocean coast. One is far inland. The coastal city has milder winters. What could explain this?"},
+      "options": [
+        {"id":"a","content":{"text":"The ocean keeps the coast from getting as cold."},"isCorrect":true},
+        {"id":"b","content":{"text":"The ocean makes the coast much colder."},"isCorrect":false},
+        {"id":"c","content":{"text":"Inland cities are closer to the sun."},"isCorrect":false},
+        {"id":"d","content":{"text":"The coast gets no sunlight in winter."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Oceans warm and cool slowly, which keeps nearby land milder in winter."},
+      "difficultyTier": "hard",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 3,
+      "hint": {"text":"What is next to the coastal city?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3faff148c4262fdb",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which describe a polar climate? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"rain every day"},"isCorrect":false},
+        {"id":"b","content":{"text":"hot summers"},"isCorrect":false},
+        {"id":"c","content":{"text":"long winters"},"isCorrect":true},
+        {"id":"d","content":{"text":"ice and snow most of the year"},"isCorrect":true},
+        {"id":"e","content":{"text":"very cold"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Polar climates are very cold with long winters and lots of ice."},
+      "difficultyTier": "medium",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"Think about the North Pole."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a0cd511c6cc25ce0",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which describe a tropical rain forest climate? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"deep snow"},"isCorrect":false},
+        {"id":"b","content":{"text":"freezing winters"},"isCorrect":false},
+        {"id":"c","content":{"text":"warm all year"},"isCorrect":true},
+        {"id":"d","content":{"text":"almost no rain"},"isCorrect":false},
+        {"id":"e","content":{"text":"lots of rain"},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Rain forests are warm and wet all year."},
+      "difficultyTier": "medium",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"Think about a jungle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e313352b728e91b3",
+      "questionType": "matching",
+      "prompt": {"text":"Match each climate with how it is described."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"desert"},"rightId":"r0","rightContent":{"text":"very dry"}},
+        {"leftId":"l1","leftContent":{"text":"polar"},"rightId":"r1","rightContent":{"text":"very cold"}},
+        {"leftId":"l2","leftContent":{"text":"tropical"},"rightId":"r2","rightContent":{"text":"hot and wet"}},
+        {"leftId":"l3","leftContent":{"text":"temperate"},"rightId":"r3","rightContent":{"text":"four seasons"}}
+      ],
+      "explanation": {"text":"Each climate has its own usual pattern of temperature and rain."},
+      "difficultyTier": "medium",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Think about what each is known for."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_afd8f3cb825f0fcb",
+      "questionType": "matching",
+      "prompt": {"text":"Match each place with its usual climate."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"the Sahara"},"rightId":"r0","rightContent":{"text":"hot and dry"}},
+        {"leftId":"l1","leftContent":{"text":"Antarctica"},"rightId":"r1","rightContent":{"text":"freezing and icy"}},
+        {"leftId":"l2","leftContent":{"text":"the Amazon"},"rightId":"r2","rightContent":{"text":"hot and rainy"}},
+        {"leftId":"l3","leftContent":{"text":"Ohio"},"rightId":"r3","rightContent":{"text":"cold winters and warm summers"}}
+      ],
+      "explanation": {"text":"Climate depends on where a place is: near the poles, near the equator, inland or by the coast."},
+      "difficultyTier": "hard",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Think about where each place is."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b3ed94224778226c",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these places in order from coldest climate to warmest."},
+      "items": [
+        {"id":"a","content":{"text":"Antarctica"},"correctPosition":0},
+        {"id":"b","content":{"text":"Alaska"},"correctPosition":1},
+        {"id":"c","content":{"text":"Ohio"},"correctPosition":2},
+        {"id":"d","content":{"text":"Brazil's rain forest"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Antarctica is coldest, Alaska is cold, Ohio is temperate and the Brazilian rain forest is warm all year."},
+      "difficultyTier": "hard",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Start near a pole and move toward the equator."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7646d954e2179ca7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which tool would help you describe a city's climate?"},
+      "options": [
+        {"id":"a","content":{"text":"weather records from many years"},"isCorrect":true},
+        {"id":"b","content":{"text":"one photo of the sky today"},"isCorrect":false},
+        {"id":"c","content":{"text":"a single temperature from this morning"},"isCorrect":false},
+        {"id":"d","content":{"text":"a map of the city's streets"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Climate is the pattern over many years, so you need many years of weather data."},
+      "difficultyTier": "hard",
+      "tags": ["data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 3,
+      "hint": {"text":"Climate is about a long time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f34994227003c73e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sam says, \"It snowed in Florida once, so Florida has a snowy climate.\" What is wrong with his idea?"},
+      "options": [
+        {"id":"a","content":{"text":"One snowy day is weather, not climate."},"isCorrect":true},
+        {"id":"b","content":{"text":"Florida has the coldest climate on Earth."},"isCorrect":false},
+        {"id":"c","content":{"text":"Snow does not fall anywhere in the U.S."},"isCorrect":false},
+        {"id":"d","content":{"text":"Climate is about a single day."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Climate is the usual pattern. A rare snowy day doesn't change Florida's warm climate."},
+      "difficultyTier": "hard",
+      "tags": ["climate-vs-weather"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 3,
+      "hint": {"text":"Is one day a pattern?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_658b65f533fed687",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A graph shows monthly rain in Town X. Six months have lots of rain and six months have almost none. What does this tell you?"},
+      "options": [
+        {"id":"a","content":{"text":"Town X has the same rain every month."},"isCorrect":false},
+        {"id":"b","content":{"text":"Town X has no rain the whole year."},"isCorrect":false},
+        {"id":"c","content":{"text":"Town X has snow during every month."},"isCorrect":false},
+        {"id":"d","content":{"text":"Town X has a wet season and a dry season."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Some climates have a rainy season and a dry season instead of rain spread through the year."},
+      "difficultyTier": "hard",
+      "tags": ["data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Compare the two halves of the year."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fb218cfabb90ee58",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do people who live in cold climates wear thick coats in winter?"},
+      "options": [
+        {"id":"a","content":{"text":"to stay warm in the cold weather"},"isCorrect":true},
+        {"id":"b","content":{"text":"to stay cool in the hot sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"to keep the rain off their shoes"},"isCorrect":false},
+        {"id":"d","content":{"text":"to look like everyone else"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Thick coats trap body heat, which people need in cold climates."},
+      "difficultyTier": "easy",
+      "tags": ["information"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"What does a coat do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d63be999a3c44cae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animal is suited to a hot, dry desert climate?"},
+      "options": [
+        {"id":"a","content":{"text":"a polar bear"},"isCorrect":false},
+        {"id":"b","content":{"text":"a penguin"},"isCorrect":false},
+        {"id":"c","content":{"text":"a walrus"},"isCorrect":false},
+        {"id":"d","content":{"text":"a camel"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Camels can go a long time without water, which suits a hot, dry climate."},
+      "difficultyTier": "easy",
+      "tags": ["information"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"Which one doesn't need much water?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6a77a2cd34b65b52",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A travel guide says, \"Pack shorts and an umbrella any time of year.\" Which climate is it describing?"},
+      "options": [
+        {"id":"a","content":{"text":"a warm, rainy climate"},"isCorrect":true},
+        {"id":"b","content":{"text":"a cold, dry climate"},"isCorrect":false},
+        {"id":"c","content":{"text":"a snowy, icy climate"},"isCorrect":false},
+        {"id":"d","content":{"text":"a cool, foggy climate"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Shorts for warmth and an umbrella for rain point to a warm, rainy climate."},
+      "difficultyTier": "medium",
+      "tags": ["information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"What do shorts and an umbrella tell you?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_edfe35c93a7c2b49",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"City A: average July temperature 90°F, 2 inches of rain a year. City B: average July temperature 85°F, 60 inches of rain a year. Which city is a desert?"},
+      "options": [
+        {"id":"a","content":{"text":"City B"},"isCorrect":false},
+        {"id":"b","content":{"text":"both cities"},"isCorrect":false},
+        {"id":"c","content":{"text":"neither city"},"isCorrect":false},
+        {"id":"d","content":{"text":"City A"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A desert gets very little rain. City A gets just 2 inches a year."},
+      "difficultyTier": "medium",
+      "tags": ["data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Which city is very dry?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7a99cb742ec01cc9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"City A is 90°F in July and gets 2 inches of rain a year. City B is 85°F in July and gets 60 inches of rain a year. Which plants would grow best in City B?"},
+      "options": [
+        {"id":"a","content":{"text":"cactus plants that need little water"},"isCorrect":false},
+        {"id":"b","content":{"text":"plants that need snow to grow"},"isCorrect":false},
+        {"id":"c","content":{"text":"plants that grow on ice"},"isCorrect":false},
+        {"id":"d","content":{"text":"plants that need lots of water"},"isCorrect":true}
+      ],
+      "explanation": {"text":"City B is warm and gets lots of rain, which suits plants that need plenty of water."},
+      "difficultyTier": "hard",
+      "tags": ["data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 3,
+      "hint": {"text":"How much rain does City B get?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c825b84a58291cdf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a region's climate?"},
+      "options": [
+        {"id":"a","content":{"text":"the weather it has this afternoon"},"isCorrect":false},
+        {"id":"b","content":{"text":"the number of people who live there"},"isCorrect":false},
+        {"id":"c","content":{"text":"the weather it usually has over many years"},"isCorrect":true},
+        {"id":"d","content":{"text":"the kind of rocks under the ground"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Climate describes the typical weather of a region over a long time."},
+      "difficultyTier": "easy",
+      "tags": ["climate-vs-weather"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"It is a long-term pattern."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_12c8eb9793205ffb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question is about climate, not weather?"},
+      "options": [
+        {"id":"a","content":{"text":"Will it rain here this afternoon?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Is it windy outside right now?"},"isCorrect":false},
+        {"id":"c","content":{"text":"How hot will it get here today?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Does it usually snow here in winter?"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Usually\" asks about the long-term pattern, which is climate."},
+      "difficultyTier": "medium",
+      "tags": ["climate-vs-weather"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Look for a question about what usually happens."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2f27fb4c7957f2b8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do coastal areas near warm oceans often have mild winters?"},
+      "options": [
+        {"id":"a","content":{"text":"The ocean makes the land freeze in winter."},"isCorrect":false},
+        {"id":"b","content":{"text":"Coastal areas are close to the North Pole."},"isCorrect":false},
+        {"id":"c","content":{"text":"Warm ocean water makes snow fall more."},"isCorrect":false},
+        {"id":"d","content":{"text":"Warm water keeps the nearby air milder."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The ocean holds heat and warms the air near the coast in winter."},
+      "difficultyTier": "hard",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"What does warm water do to the air above it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6f13403224bf9128",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A plant needs a long, warm growing season and lots of rain. Which climate suits it best?"},
+      "options": [
+        {"id":"a","content":{"text":"polar"},"isCorrect":false},
+        {"id":"b","content":{"text":"desert"},"isCorrect":false},
+        {"id":"c","content":{"text":"tropical"},"isCorrect":true},
+        {"id":"d","content":{"text":"tundra"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Tropical climates are warm with lots of rain all year."},
+      "difficultyTier": "medium",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Which climate is warm and wet?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6a1776a572e48899",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Chicago's average January temperature is about 25°F. Miami's is about 68°F.\" What can you conclude?"},
+      "options": [
+        {"id":"a","content":{"text":"Miami has warmer winters than Chicago."},"isCorrect":true},
+        {"id":"b","content":{"text":"Chicago has warmer winters than Miami."},"isCorrect":false},
+        {"id":"c","content":{"text":"Both cities have the same winters."},"isCorrect":false},
+        {"id":"d","content":{"text":"Miami has snowier winters than Chicago."},"isCorrect":false}
+      ],
+      "explanation": {"text":"68°F is warmer than 25°F, so Miami's winters are warmer."},
+      "difficultyTier": "medium",
+      "tags": ["data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Compare the two January numbers."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_923c96322f171b4c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do scientists use averages from 30 years to describe a climate?"},
+      "options": [
+        {"id":"a","content":{"text":"One year shows the full pattern by itself."},"isCorrect":false},
+        {"id":"b","content":{"text":"30 years of weather is the same as one day."},"isCorrect":false},
+        {"id":"c","content":{"text":"One year can be odd; 30 years shows the pattern."},"isCorrect":true},
+        {"id":"d","content":{"text":"Averages make the weather change much faster."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A long record smooths out unusual years and shows what is typical."},
+      "difficultyTier": "hard",
+      "tags": ["data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 3,
+      "hint": {"text":"Can one strange year tell you what is normal?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3968d0132177b22d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A map shows that land near the equator is colored red for \"hot\" and land near the poles is colored blue for \"cold.\" What pattern does the map show?"},
+      "options": [
+        {"id":"a","content":{"text":"Places get colder farther from the equator."},"isCorrect":true},
+        {"id":"b","content":{"text":"Places get hotter closer to the poles."},"isCorrect":false},
+        {"id":"c","content":{"text":"All places have the same climate."},"isCorrect":false},
+        {"id":"d","content":{"text":"Climate has nothing to do with location."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Climates get colder as you move away from the equator toward the poles."},
+      "difficultyTier": "medium",
+      "tags": ["data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Compare where the red and blue are."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7ebb46b912e75f27",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do people in a rainy climate need more than people in a desert?"},
+      "options": [
+        {"id":"a","content":{"text":"ways to save every last drop of water"},"isCorrect":false},
+        {"id":"b","content":{"text":"thick coats for the long freezing cold"},"isCorrect":false},
+        {"id":"c","content":{"text":"snow shovels for the very deep snow"},"isCorrect":false},
+        {"id":"d","content":{"text":"ways to handle lots of water, like gutters"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In rainy climates, people need gutters and drains to carry away rainwater."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"What happens to all the rain?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_205fbcc6d4d24e8b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best evidence that a city has a cold climate?"},
+      "options": [
+        {"id":"a","content":{"text":"It was very cold there on one day last week."},"isCorrect":false},
+        {"id":"b","content":{"text":"Its average winter temperature is below freezing."},"isCorrect":true},
+        {"id":"c","content":{"text":"It has a big park with lots of tall trees."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is a large city with many people in it."},"isCorrect":false}
+      ],
+      "explanation": {"text":"An average over many winters shows the usual pattern, which is climate."},
+      "difficultyTier": "hard",
+      "tags": ["data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 3,
+      "hint": {"text":"Look for a pattern, not one day."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_39c4af489daecfe3",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: The usual weather of a place over many years is its ____."},
+      "answer": {"acceptedValues":["climate"],"displayAnswer":"climate"},
+      "explanation": {"text":"Climate is the long-term pattern of weather in a place."},
+      "difficultyTier": "medium",
+      "tags": ["climate-vs-weather"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"It is not \"weather.\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6928885db5eb091a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which climate has short, cool summers and long, freezing winters with little rain or snow?"},
+      "options": [
+        {"id":"a","content":{"text":"tropical"},"isCorrect":false},
+        {"id":"b","content":{"text":"tundra"},"isCorrect":true},
+        {"id":"c","content":{"text":"rain forest"},"isCorrect":false},
+        {"id":"d","content":{"text":"swamp"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The tundra is cold and dry, with short summers and long winters."},
+      "difficultyTier": "hard",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Which one is cold and near the Arctic?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1e78d56e3b177c27",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A girl in Hawaii and a boy in Minnesota both look outside in January. What are they most likely to see?"},
+      "options": [
+        {"id":"a","content":{"text":"She sees snow; he sees sunshine."},"isCorrect":false},
+        {"id":"b","content":{"text":"They both see deep snow."},"isCorrect":false},
+        {"id":"c","content":{"text":"She sees sunshine; he sees snow."},"isCorrect":true},
+        {"id":"d","content":{"text":"They both see the same thing."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hawaii has a warm climate all year. Minnesota has cold, snowy winters."},
+      "difficultyTier": "easy",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Think about each place's climate in winter."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9c2d0a5064fbc6dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which statement about climate is true?"},
+      "options": [
+        {"id":"a","content":{"text":"Different regions of the world have different climates."},"isCorrect":true},
+        {"id":"b","content":{"text":"Every region in the world has the same climate."},"isCorrect":false},
+        {"id":"c","content":{"text":"Climate changes from hour to hour each day."},"isCorrect":false},
+        {"id":"d","content":{"text":"Climate is just the weather on one day."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Regions near the poles, the equator, mountains and coasts all have different climates."},
+      "difficultyTier": "easy",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"Compare the poles and the equator."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a1eaa11cb09bda2d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A desert gets hot in the day and cold at night. Why does it cool off so much at night?"},
+      "options": [
+        {"id":"a","content":{"text":"The sun shines all night in deserts."},"isCorrect":false},
+        {"id":"b","content":{"text":"Deserts have thick clouds at night."},"isCorrect":false},
+        {"id":"c","content":{"text":"The sand makes its own cold air."},"isCorrect":false},
+        {"id":"d","content":{"text":"Dry air and no clouds let heat escape."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Without clouds or moisture to hold the heat, it escapes quickly after sunset."},
+      "difficultyTier": "hard",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"What holds heat in at night in wetter places?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fd626a499b6267cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A town has the same climate as a rain forest. Which would most likely be a problem there?"},
+      "options": [
+        {"id":"a","content":{"text":"too much rain causing floods"},"isCorrect":true},
+        {"id":"b","content":{"text":"not enough rain for any plants"},"isCorrect":false},
+        {"id":"c","content":{"text":"deep snow closing the schools"},"isCorrect":false},
+        {"id":"d","content":{"text":"ice on the roads all year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rain forest climates get lots of rain, which can cause flooding."},
+      "difficultyTier": "medium",
+      "tags": ["information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"What does a rain forest climate have a lot of?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3a389a6523e09d11",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mia wants to compare the climates of two cities. Which data should she gather?"},
+      "options": [
+        {"id":"a","content":{"text":"the number of schools and parks in each city"},"isCorrect":false},
+        {"id":"b","content":{"text":"the colors of the houses in each of the cities"},"isCorrect":false},
+        {"id":"c","content":{"text":"average temperature and rain for each month"},"isCorrect":true},
+        {"id":"d","content":{"text":"the names of the main streets in each city"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Climate is described with typical temperature and rain over the year."},
+      "difficultyTier": "medium",
+      "tags": ["data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"Which data is about weather patterns?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e975889a4fced788",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do people living in hot climates often build houses with light-colored walls?"},
+      "options": [
+        {"id":"a","content":{"text":"Light colors soak up sunlight and get hotter."},"isCorrect":false},
+        {"id":"b","content":{"text":"Light colors reflect sunlight and stay cooler."},"isCorrect":true},
+        {"id":"c","content":{"text":"Light colors keep rain from getting inside."},"isCorrect":false},
+        {"id":"d","content":{"text":"Light colors keep snow on the walls longer."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light colors bounce sunlight away, helping houses stay cooler."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 2,
+      "hint": {"text":"What does a white T-shirt feel like in the sun?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_88247ddea165070f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which climate would you expect in a place covered with ice all year?"},
+      "options": [
+        {"id":"a","content":{"text":"a hot, wet climate"},"isCorrect":false},
+        {"id":"b","content":{"text":"a warm, dry climate"},"isCorrect":false},
+        {"id":"c","content":{"text":"a very cold climate"},"isCorrect":true},
+        {"id":"d","content":{"text":"a mild, rainy climate"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ice that lasts all year means it stays below freezing most of the time: a very cold climate."},
+      "difficultyTier": "easy",
+      "tags": ["regions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"What does ice need to stay frozen?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e264106efc1e2b23",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which clothes fit a hot, dry climate best?"},
+      "options": [
+        {"id":"a","content":{"text":"a heavy coat and snow boots"},"isCorrect":false},
+        {"id":"b","content":{"text":"light, loose clothes and a hat"},"isCorrect":true},
+        {"id":"c","content":{"text":"a thick scarf and mittens"},"isCorrect":false},
+        {"id":"d","content":{"text":"a wool sweater and long johns"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light, loose clothes keep you cool, and a hat keeps off the strong sun."},
+      "difficultyTier": "easy",
+      "tags": ["information"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-ESS2-2"],
+      "dok": 1,
+      "hint": {"text":"What helps you stay cool in the sun?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "skillId": "ela-4-point-of-view",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_f854a798acaddec5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A story uses the words \"I\", \"me\", and \"my\". This is written in:"},
+      "options": [
+        {"id":"a","content":{"text":"Second person"},"isCorrect":false},
+        {"id":"b","content":{"text":"Third person limited"},"isCorrect":false},
+        {"id":"c","content":{"text":"First person"},"isCorrect":true},
+        {"id":"d","content":{"text":"Third person omniscient"},"isCorrect":false}
+      ],
+      "explanation": {"text":"First person point of view uses \"I\", \"me\", \"my\" — the narrator is a character in the story."},
+      "difficultyTier": "medium",
+      "tags": ["point-of-view","narrative"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ae8bed384d3ce079",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A story uses \"he\", \"she\", and \"they\" and the narrator knows all characters' thoughts. This is:"},
+      "options": [
+        {"id":"a","content":{"text":"First person"},"isCorrect":false},
+        {"id":"b","content":{"text":"Second person"},"isCorrect":false},
+        {"id":"c","content":{"text":"Third person limited"},"isCorrect":false},
+        {"id":"d","content":{"text":"Third person omniscient"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Third person omniscient = the all-knowing narrator who knows all characters' thoughts and feelings."},
+      "difficultyTier": "hard",
+      "tags": ["point-of-view","narrative"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_bcf0fd28bc132784",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is this sentence written in first-person or third-person point of view: \"I ran as fast as I could to catch the bus, but I still missed it by a few seconds.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Third-person"},"isCorrect":false},
+        {"id":"b","content":{"text":"First-person"},"isCorrect":true},
+        {"id":"c","content":{"text":"Second-person"},"isCorrect":false},
+        {"id":"d","content":{"text":"No point of view"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is first-person point of view — it uses \"I,\" showing the narrator is a character in the story."},
+      "difficultyTier": "easy",
+      "tags": ["point-of-view","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_37cea8553e499ad4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is this sentence written in first-person or third-person point of view: \"Sam ran as fast as he could to catch the bus, but he still missed it by a few seconds.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Second-person"},"isCorrect":false},
+        {"id":"b","content":{"text":"First-person"},"isCorrect":false},
+        {"id":"c","content":{"text":"Third-person"},"isCorrect":true},
+        {"id":"d","content":{"text":"No point of view"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is third-person point of view — it uses \"he\" and a name, showing the narrator is an outside observer."},
+      "difficultyTier": "easy",
+      "tags": ["point-of-view","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_416f000890dcf3d3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is this sentence written in first-person or third-person point of view: \"We packed our bags and headed to the airport, excited for our vacation.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Third-person"},"isCorrect":false},
+        {"id":"b","content":{"text":"First-person"},"isCorrect":true},
+        {"id":"c","content":{"text":"Second-person"},"isCorrect":false},
+        {"id":"d","content":{"text":"No point of view"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is first-person point of view — it uses \"we,\" showing the narrator is part of the group in the story."},
+      "difficultyTier": "easy",
+      "tags": ["point-of-view","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d49dd9bcec27e479",
+      "questionType": "true_false",
+      "prompt": {"text":"This sentence is written in first-person point of view: \"The twins packed their bags and headed to the airport, excited for their vacation.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — this sentence is actually third-person point of view, because it uses \"their\" and describes the twins from the outside."},
+      "difficultyTier": "medium",
+      "tags": ["point-of-view","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d6232d2bf3d4fee2",
+      "questionType": "true_false",
+      "prompt": {"text":"This sentence is written in third-person point of view: \"My hands shook as I opened the mystery box, not knowing what was inside.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — this sentence is actually first-person point of view, because it uses \"my\" and \"I,\" showing the narrator is experiencing the event directly."},
+      "difficultyTier": "medium",
+      "tags": ["point-of-view","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_589fba910a711c2e",
+      "questionType": "true_false",
+      "prompt": {"text":"This sentence is written in first-person point of view: \"Her hands shook as she opened the mystery box, not knowing what was inside.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — this sentence is actually third-person point of view, because it uses \"her\" and \"she,\" describing someone else’s experience."},
+      "difficultyTier": "medium",
+      "tags": ["point-of-view","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cae8d744419d41a2",
+      "questionType": "true_false",
+      "prompt": {"text":"This sentence is written in third-person point of view: \"I couldn’t believe my eyes when I saw the surprise party waiting for me.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — this sentence is actually first-person point of view, because it uses \"my\" and \"I,\" showing the narrator is the one experiencing the surprise."},
+      "difficultyTier": "medium",
+      "tags": ["point-of-view","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6f756bb6063f84a1",
+      "questionType": "true_false",
+      "prompt": {"text":"This sentence is written in first-person point of view: \"Jake couldn’t believe his eyes when he saw the surprise party waiting for him.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — this sentence is actually third-person point of view, because it uses \"his,\" \"he,\" and \"him,\" describing Jake from the outside."},
+      "difficultyTier": "medium",
+      "tags": ["point-of-view","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_60c1e9da89c3eb8c",
+      "questionType": "true_false",
+      "prompt": {"text":"This sentence is written in third-person point of view: \"I practiced my speech in front of the mirror until I finally felt ready.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — this sentence is actually first-person point of view, because it uses \"I\" and \"my,\" showing the narrator is telling their own story."},
+      "difficultyTier": "medium",
+      "tags": ["point-of-view","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_65c4c007082224c4",
+      "questionType": "true_false",
+      "prompt": {"text":"This sentence is written in first-person point of view: \"Olivia practiced her speech in front of the mirror until she finally felt ready.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — this sentence is actually third-person point of view, because it uses \"her\" and \"she,\" describing Olivia from the outside."},
+      "difficultyTier": "medium",
+      "tags": ["point-of-view","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eb8ae9ffebf8a7ff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is this sentence written in first-person or third-person point of view: \"We cheered loudly when our team scored the winning goal in the final minute.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Third-person"},"isCorrect":false},
+        {"id":"b","content":{"text":"First-person"},"isCorrect":true},
+        {"id":"c","content":{"text":"Second-person"},"isCorrect":false},
+        {"id":"d","content":{"text":"No point of view"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is first-person point of view — it uses \"we\" and \"our,\" showing the narrator is part of the group in the story."},
+      "difficultyTier": "easy",
+      "tags": ["point-of-view","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_86aacf1a96bb4c76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is this sentence written in first-person or third-person point of view: \"The fans cheered loudly when their team scored the winning goal in the final minute.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Second-person"},"isCorrect":false},
+        {"id":"b","content":{"text":"First-person"},"isCorrect":false},
+        {"id":"c","content":{"text":"Third-person"},"isCorrect":true},
+        {"id":"d","content":{"text":"No point of view"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is third-person point of view — it uses \"their,\" describing the fans from the outside."},
+      "difficultyTier": "easy",
+      "tags": ["point-of-view","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

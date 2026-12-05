@@ -1,0 +1,211 @@
+{
+  "skillId": "ss-2-map-skills",
+  "subject": "social_studies",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_f31c22f8d415014c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A map’s compass rose shows:"},
+      "options": [
+        {"id":"a","content":{"text":"The population of a country"},"isCorrect":false},
+        {"id":"b","content":{"text":"The real distance between two places"},"isCorrect":false},
+        {"id":"c","content":{"text":"How old the map is"},"isCorrect":false},
+        {"id":"d","content":{"text":"The directions north, south, east, and west"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A compass rose shows the four main directions, so you can tell which way is north on the map."},
+      "difficultyTier": "medium",
+      "tags": ["map-skills","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5096427cf480df41",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a compass rose, which direction is typically at the top?"},
+      "options": [
+        {"id":"a","content":{"text":"South"},"isCorrect":false},
+        {"id":"b","content":{"text":"North"},"isCorrect":true},
+        {"id":"c","content":{"text":"East"},"isCorrect":false},
+        {"id":"d","content":{"text":"West"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Most maps put north at the top, so the compass rose usually points N upward."},
+      "difficultyTier": "medium",
+      "tags": ["map-skills","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_057cd37c4631df15",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A map scale helps you figure out:"},
+      "options": [
+        {"id":"a","content":{"text":"The real distance between places"},"isCorrect":true},
+        {"id":"b","content":{"text":"What year the map was made"},"isCorrect":false},
+        {"id":"c","content":{"text":"Who drew the map and when"},"isCorrect":false},
+        {"id":"d","content":{"text":"The weather in that area"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A scale like 1 inch = 10 miles lets you measure on the map and work out the real distance."},
+      "difficultyTier": "medium",
+      "tags": ["map-skills","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_69b934c9a638b74d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A map legend (or key) tells you:"},
+      "options": [
+        {"id":"a","content":{"text":"The exact temperature"},"isCorrect":false},
+        {"id":"b","content":{"text":"The names of every person who lives there"},"isCorrect":false},
+        {"id":"c","content":{"text":"What the symbols and colors on the map mean"},"isCorrect":true},
+        {"id":"d","content":{"text":"How much the map costs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The legend, or key, explains each symbol and color, like a tent for a campground or blue for water."},
+      "difficultyTier": "medium",
+      "tags": ["map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0b82422988239034",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If a symbol on a map looks like an airplane, it most likely represents:"},
+      "options": [
+        {"id":"a","content":{"text":"An airport"},"isCorrect":true},
+        {"id":"b","content":{"text":"A hospital"},"isCorrect":false},
+        {"id":"c","content":{"text":"A river"},"isCorrect":false},
+        {"id":"d","content":{"text":"A mountain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Map symbols are small pictures of what they stand for, so an airplane shape marks an airport."},
+      "difficultyTier": "medium",
+      "tags": ["map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_86b12a9e337b5f73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A political map mainly shows:"},
+      "options": [
+        {"id":"a","content":{"text":"The weather in different places"},"isCorrect":false},
+        {"id":"b","content":{"text":"Mountains, rivers, and other landforms"},"isCorrect":false},
+        {"id":"c","content":{"text":"Borders between countries and states"},"isCorrect":true},
+        {"id":"d","content":{"text":"Ocean currents and their directions"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Political maps show human-made boundaries, the borders of countries, states, and cities, often in different colors."},
+      "difficultyTier": "medium",
+      "tags": ["map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8b5bdb84fcbf3b61",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A physical map mainly shows:"},
+      "options": [
+        {"id":"a","content":{"text":"Cities and the roads between them"},"isCorrect":false},
+        {"id":"b","content":{"text":"Bus and train routes across a city"},"isCorrect":false},
+        {"id":"c","content":{"text":"Natural features like mountains and rivers"},"isCorrect":true},
+        {"id":"d","content":{"text":"Borders between countries and states"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Physical maps show the land itself: mountains, rivers, lakes, and deserts, often using color for height."},
+      "difficultyTier": "medium",
+      "tags": ["map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5374144bf88291c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The equator is:"},
+      "options": [
+        {"id":"a","content":{"text":"A real wall built across countries"},"isCorrect":false},
+        {"id":"b","content":{"text":"An imaginary line around the middle of Earth"},"isCorrect":true},
+        {"id":"c","content":{"text":"A line from the North Pole to the South Pole"},"isCorrect":false},
+        {"id":"d","content":{"text":"The border between the U.S. and Canada"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The equator is an imaginary line circling Earth halfway between the North and South Poles."},
+      "difficultyTier": "medium",
+      "tags": ["map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4ca5b632db641076",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If you want to find a location between North and East on a compass rose, you would look toward:"},
+      "options": [
+        {"id":"a","content":{"text":"Southwest"},"isCorrect":false},
+        {"id":"b","content":{"text":"Southeast"},"isCorrect":false},
+        {"id":"c","content":{"text":"Northeast"},"isCorrect":true},
+        {"id":"d","content":{"text":"Northwest"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Northeast is halfway between north and east, so it's named for both."},
+      "difficultyTier": "medium",
+      "tags": ["map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_48d2540291e7f309",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A globe is useful because, unlike a flat map, it:"},
+      "options": [
+        {"id":"a","content":{"text":"Is easier to fold and carry around"},"isCorrect":false},
+        {"id":"b","content":{"text":"Shows the true round shape of the Earth"},"isCorrect":true},
+        {"id":"c","content":{"text":"Shows more streets and buildings"},"isCorrect":false},
+        {"id":"d","content":{"text":"Weighs less than a map"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth is round, and a globe is too, so it shows shapes and distances without the stretching a flat map needs."},
+      "difficultyTier": "medium",
+      "tags": ["map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5ae8e4e13753588c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Lines of latitude on a map or globe run:"},
+      "options": [
+        {"id":"a","content":{"text":"East to west, parallel to the equator"},"isCorrect":true},
+        {"id":"b","content":{"text":"North to south, from pole to pole"},"isCorrect":false},
+        {"id":"c","content":{"text":"Across the oceans but not land"},"isCorrect":false},
+        {"id":"d","content":{"text":"Diagonally from corner to corner"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lines of latitude circle the globe east to west, parallel to the equator, and measure how far north or south a place is."},
+      "difficultyTier": "medium",
+      "tags": ["map-skills","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_540c48bd609ccb9c",
+      "questionType": "true_false",
+      "prompt": {"text":"North, South, East, and West are the four main (cardinal) directions."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — these are the four cardinal directions shown on a compass rose."},
+      "difficultyTier": "easy",
+      "tags": ["map-skills","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_defc58eb56604209",
+      "questionType": "true_false",
+      "prompt": {"text":"South is always at the top of every map."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — by convention, most maps put North at the top, not South."},
+      "difficultyTier": "medium",
+      "tags": ["map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

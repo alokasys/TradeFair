@@ -1,0 +1,55 @@
+{
+  "skillId": "math-5-fractions-multiply",
+  "subject": "math",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_ddc8fed58e6a6053",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"1/2 × 3/4 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"3/2"},"isCorrect":false},
+        {"id":"b","content":{"text":"4/6"},"isCorrect":false},
+        {"id":"c","content":{"text":"3/8"},"isCorrect":true},
+        {"id":"d","content":{"text":"2/6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Multiply numerators and denominators: (1×3)/(2×4) = 3/8."},
+      "difficultyTier": "medium",
+      "tags": ["fractions","multiplication"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_cb2797dc207cc886",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"2/3 × 3/5 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"5/8"},"isCorrect":false},
+        {"id":"b","content":{"text":"6/8"},"isCorrect":false},
+        {"id":"c","content":{"text":"6/15"},"isCorrect":true},
+        {"id":"d","content":{"text":"10/9"},"isCorrect":false}
+      ],
+      "explanation": {"text":"(2×3)/(3×5) = 6/15 = 2/5."},
+      "difficultyTier": "hard",
+      "tags": ["fractions","multiplication"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_079c0c492262952b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A recipe uses 3/4 cup of sugar. If you make 1/2 of the recipe, how much sugar do you need?"},
+      "options": [
+        {"id":"a","content":{"text":"1/4 cup"},"isCorrect":false},
+        {"id":"b","content":{"text":"3/8 cup"},"isCorrect":true},
+        {"id":"c","content":{"text":"1/2 cup"},"isCorrect":false},
+        {"id":"d","content":{"text":"3/4 cup"},"isCorrect":false}
+      ],
+      "explanation": {"text":"3/4 × 1/2 = 3/8 cup."},
+      "difficultyTier": "hard",
+      "tags": ["fractions","word-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

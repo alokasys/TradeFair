@@ -1,0 +1,103 @@
+{
+  "skillId": "math-7-percent-applications",
+  "subject": "math",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_c7f449992adf1ac3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A meal costs $20. What is a 15% tip?"},
+      "options": [
+        {"id":"a","content":{"text":"$1.50"},"isCorrect":false},
+        {"id":"b","content":{"text":"$3.00"},"isCorrect":true},
+        {"id":"c","content":{"text":"$5.00"},"isCorrect":false},
+        {"id":"d","content":{"text":"$15.00"},"isCorrect":false}
+      ],
+      "explanation": {"text":"15% of $20 = 0.15 × 20 = $3.00."},
+      "difficultyTier": "easy",
+      "tags": ["percent","tip"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_71bfda6f89b0d3bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A $60 jacket is marked up 20%. What is the new price?"},
+      "options": [
+        {"id":"a","content":{"text":"$62"},"isCorrect":false},
+        {"id":"b","content":{"text":"$70"},"isCorrect":false},
+        {"id":"c","content":{"text":"$72"},"isCorrect":true},
+        {"id":"d","content":{"text":"$80"},"isCorrect":false}
+      ],
+      "explanation": {"text":"20% of $60 = $12. New price = $60 + $12 = $72."},
+      "difficultyTier": "medium",
+      "tags": ["percent","markup"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_1415517ca83f5713",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sales tax is 8%. What is the total cost of a $50 item including tax?"},
+      "options": [
+        {"id":"a","content":{"text":"$42"},"isCorrect":false},
+        {"id":"b","content":{"text":"$50.80"},"isCorrect":false},
+        {"id":"c","content":{"text":"$54"},"isCorrect":true},
+        {"id":"d","content":{"text":"$58"},"isCorrect":false}
+      ],
+      "explanation": {"text":"8% of $50 = $4. Total = $50 + $4 = $54."},
+      "difficultyTier": "medium",
+      "tags": ["percent","tax"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3f29bc83b6a32b0c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An $80 item is discounted 25%. What is the sale price?"},
+      "options": [
+        {"id":"a","content":{"text":"$20"},"isCorrect":false},
+        {"id":"b","content":{"text":"$55"},"isCorrect":false},
+        {"id":"c","content":{"text":"$60"},"isCorrect":true},
+        {"id":"d","content":{"text":"$65"},"isCorrect":false}
+      ],
+      "explanation": {"text":"25% of $80 = $20 off. Sale price = $80 - $20 = $60."},
+      "difficultyTier": "medium",
+      "tags": ["percent","discount"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2276eab7e68c42f2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A restaurant bill is $45. You add an 18% tip. What is the total?"},
+      "options": [
+        {"id":"a","content":{"text":"$8.10"},"isCorrect":false},
+        {"id":"b","content":{"text":"$47.70"},"isCorrect":false},
+        {"id":"c","content":{"text":"$53.10"},"isCorrect":true},
+        {"id":"d","content":{"text":"$63.00"},"isCorrect":false}
+      ],
+      "explanation": {"text":"18% of $45 = $8.10. Total = $45 + $8.10 = $53.10."},
+      "difficultyTier": "hard",
+      "tags": ["percent","tip"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c3ca07451aec2209",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A television price increased from $400 to $460. What was the percent increase?"},
+      "options": [
+        {"id":"a","content":{"text":"12%"},"isCorrect":false},
+        {"id":"b","content":{"text":"15%"},"isCorrect":true},
+        {"id":"c","content":{"text":"20%"},"isCorrect":false},
+        {"id":"d","content":{"text":"60%"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Increase = $60. Percent increase = 60÷400 = 0.15 = 15%."},
+      "difficultyTier": "hard",
+      "tags": ["percent","increase"],
+      "irt": {"a":1,"b":1.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

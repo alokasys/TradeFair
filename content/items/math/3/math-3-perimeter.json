@@ -1,0 +1,55 @@
+{
+  "skillId": "math-3-perimeter",
+  "subject": "math",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_55365c88a16b5386",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the perimeter of a rectangle with length 8 and width 3?"},
+      "options": [
+        {"id":"a","content":{"text":"11"},"isCorrect":false},
+        {"id":"b","content":{"text":"22"},"isCorrect":true},
+        {"id":"c","content":{"text":"24"},"isCorrect":false},
+        {"id":"d","content":{"text":"32"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Perimeter = 2 × (length + width) = 2 × (8 + 3) = 2 × 11 = 22."},
+      "difficultyTier": "medium",
+      "tags": ["perimeter","rectangle"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ab1e129cd151f678",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A square has a perimeter of 20 cm. What is the length of one side?"},
+      "options": [
+        {"id":"a","content":{"text":"4 cm"},"isCorrect":false},
+        {"id":"b","content":{"text":"5 cm"},"isCorrect":true},
+        {"id":"c","content":{"text":"10 cm"},"isCorrect":false},
+        {"id":"d","content":{"text":"20 cm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Perimeter of a square = 4 × side. 20 ÷ 4 = 5 cm."},
+      "difficultyTier": "medium",
+      "tags": ["perimeter","square"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b3fb9a656888b343",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A triangle has sides of 5, 7, and 9. What is the perimeter?"},
+      "options": [
+        {"id":"a","content":{"text":"16"},"isCorrect":false},
+        {"id":"b","content":{"text":"19"},"isCorrect":false},
+        {"id":"c","content":{"text":"21"},"isCorrect":true},
+        {"id":"d","content":{"text":"23"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Perimeter = sum of all sides = 5 + 7 + 9 = 21."},
+      "difficultyTier": "medium",
+      "tags": ["perimeter","triangle"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

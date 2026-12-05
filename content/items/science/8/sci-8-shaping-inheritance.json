@@ -1,0 +1,951 @@
+{
+  "skillId": "sci-8-shaping-inheritance",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_7794fa1f95d05121",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Farmers pick the cows that give the most milk and breed them. Over many generations, the herd gives more milk. What is this called?"},
+      "options": [
+        {"id":"a","content":{"text":"natural selection"},"isCorrect":false},
+        {"id":"b","content":{"text":"genetic engineering"},"isCorrect":false},
+        {"id":"c","content":{"text":"cloning"},"isCorrect":false},
+        {"id":"d","content":{"text":"selective breeding"},"isCorrect":true}
+      ],
+      "explanation": {"text":"People choosing which animals reproduce, to make a trait more common, is selective breeding, also called artificial selection."},
+      "difficultyTier": "easy",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 1,
+      "hint": {"text":"Who is doing the choosing here: nature or people?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fade2bc7e827d58f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is an example of artificial selection?"},
+      "options": [
+        {"id":"a","content":{"text":"breeding the friendliest dogs with each other"},"isCorrect":true},
+        {"id":"b","content":{"text":"birds with stronger beaks surviving a drought"},"isCorrect":false},
+        {"id":"c","content":{"text":"bacteria surviving a dose of antibiotic"},"isCorrect":false},
+        {"id":"d","content":{"text":"moths surviving better on dark tree bark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In artificial selection, people decide which organisms reproduce. The others are natural selection."},
+      "difficultyTier": "easy",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 1,
+      "hint": {"text":"Look for the choice made by people."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c207ab7af0bbf0be",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Broccoli, cabbage, kale and cauliflower were all bred from one kind of wild plant. What did the breeders do?"},
+      "options": [
+        {"id":"a","content":{"text":"mixed genes from animals into the wild plant"},"isCorrect":false},
+        {"id":"b","content":{"text":"waited for the plant to change in a single year"},"isCorrect":false},
+        {"id":"c","content":{"text":"grew the wild plant in different kinds of soil"},"isCorrect":false},
+        {"id":"d","content":{"text":"picked plants with traits they liked and bred them"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Breeders chose plants with bigger leaves, flower buds or stems and bred them over many generations, producing very different vegetables."},
+      "difficultyTier": "medium",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"How do breeders make a trait more common?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8ed6b739ed30bc42",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Teosinte, the wild ancestor of corn, has small ears with about a dozen hard kernels. Modern corn ears hold hundreds of soft kernels. How did this change happen?"},
+      "options": [
+        {"id":"a","content":{"text":"Teosinte plants chose to grow more kernels."},"isCorrect":false},
+        {"id":"b","content":{"text":"Scientists added kernel genes in a lab last year."},"isCorrect":false},
+        {"id":"c","content":{"text":"Farmers kept planting seeds from the best plants."},"isCorrect":true},
+        {"id":"d","content":{"text":"Heavy rain made the ears swell over one season."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Over thousands of years, farmers saved and replanted seeds from plants with bigger, softer ears, slowly changing the crop."},
+      "difficultyTier": "medium",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Who chose which plants made the next generation?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_faef04cff6dd2af9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Since the 1980s, much of the insulin used by people with diabetes has been made by bacteria. How is this possible?"},
+      "options": [
+        {"id":"a","content":{"text":"Bacteria in the wild make human insulin on their own."},"isCorrect":false},
+        {"id":"b","content":{"text":"Bacteria turn sugar into insulin all by themselves."},"isCorrect":false},
+        {"id":"c","content":{"text":"The bacteria were bred with human cells for years."},"isCorrect":false},
+        {"id":"d","content":{"text":"Scientists put the human insulin gene into bacteria."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Genetic engineering gave bacteria the human gene for insulin, so they make the same protein our bodies do."},
+      "difficultyTier": "medium",
+      "tags": ["genetic-engineering"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"What would bacteria need in order to make a human protein?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_38bf805aa95ac607",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Bt corn carries a gene from a soil bacterium that makes a protein harmful to certain insect pests. What is one benefit farmers report?"},
+      "options": [
+        {"id":"a","content":{"text":"The corn grows without any water."},"isCorrect":false},
+        {"id":"b","content":{"text":"The corn kills every insect it meets."},"isCorrect":false},
+        {"id":"c","content":{"text":"They can spray less insecticide."},"isCorrect":true},
+        {"id":"d","content":{"text":"The corn no longer needs sunlight."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Because the plant protects itself from certain pests, farmers often need less sprayed insecticide."},
+      "difficultyTier": "easy",
+      "tags": ["genetic-engineering"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"What does the protein do to the pests?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_393ad1f141080c20",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Golden rice was engineered to make beta-carotene, which the body turns into vitamin A. Which problem was it designed to help?"},
+      "options": [
+        {"id":"a","content":{"text":"too much rain falling on rice fields"},"isCorrect":false},
+        {"id":"b","content":{"text":"too much vitamin A in some diets"},"isCorrect":false},
+        {"id":"c","content":{"text":"rice that takes too long to cook"},"isCorrect":false},
+        {"id":"d","content":{"text":"too little vitamin A in some diets"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In places where rice is the main food, many people get too little vitamin A, which can harm eyesight and health."},
+      "difficultyTier": "easy",
+      "tags": ["genetic-engineering"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"What does beta-carotene become in the body?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0917d21335097ca0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the 1990s, a virus was wiping out papaya trees in Hawaii. Scientists made papayas that resist it by adding a gene from the virus itself. What did this technology change?"},
+      "options": [
+        {"id":"a","content":{"text":"the inherited traits of the papaya plants"},"isCorrect":true},
+        {"id":"b","content":{"text":"the weather on the Hawaiian islands"},"isCorrect":false},
+        {"id":"c","content":{"text":"the color of every papaya fruit"},"isCorrect":false},
+        {"id":"d","content":{"text":"the number of papaya seeds sold"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The added gene is passed on in the papaya's seeds, so resistance became an inherited trait."},
+      "difficultyTier": "medium",
+      "tags": ["genetic-engineering"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"What was added to the plants?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_66a4e4ef0890223f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In 1996, scientists cloned a sheep named Dolly from a single cell of an adult sheep. How did Dolly's genes compare with that sheep's genes?"},
+      "options": [
+        {"id":"a","content":{"text":"They were half that sheep's genes, as in any lamb."},"isCorrect":false},
+        {"id":"b","content":{"text":"They came from two parents, as in most lambs."},"isCorrect":false},
+        {"id":"c","content":{"text":"They were a random mix from many sheep."},"isCorrect":false},
+        {"id":"d","content":{"text":"They were a copy of that sheep's genes."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A clone is made from one individual's cell, so it has the same genes as that individual."},
+      "difficultyTier": "medium",
+      "tags": ["editing-cloning"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"How many parents does a clone have?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3cb9cfbc8a08bb8f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Apple growers make new trees of a favorite variety by attaching cut branches to young roots, a method called grafting. Why don't they just plant the seeds?"},
+      "options": [
+        {"id":"a","content":{"text":"Apple seeds can't grow into new trees at all."},"isCorrect":false},
+        {"id":"b","content":{"text":"A seed's tree may not match the parent variety."},"isCorrect":true},
+        {"id":"c","content":{"text":"Grafted trees grow fruit with no seeds inside."},"isCorrect":false},
+        {"id":"d","content":{"text":"Seeds give trees that copy the parent exactly."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each seed mixes genes from two parents, so its tree can differ from the variety. A grafted branch keeps the variety's exact genes."},
+      "difficultyTier": "hard",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"How many parents does a seed have?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d11f58f8e88ad395",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"CRISPR is a tool that lets scientists cut DNA at a chosen spot and change a gene. How is it different from selective breeding?"},
+      "options": [
+        {"id":"a","content":{"text":"It changes a chosen gene directly, in one generation."},"isCorrect":true},
+        {"id":"b","content":{"text":"It works by choosing parents over many generations."},"isCorrect":false},
+        {"id":"c","content":{"text":"It changes traits by changing what organisms eat."},"isCorrect":false},
+        {"id":"d","content":{"text":"It changes traits by moving animals to new habitats."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Selective breeding works slowly with the variation already present. Gene editing changes a specific gene directly."},
+      "difficultyTier": "hard",
+      "tags": ["editing-cloning"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Which one acts on DNA itself?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_137937a65a39c7ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Some new treatments for sickle cell disease edit a patient's own blood-forming cells and return them to the body. What kind of technology is this?"},
+      "options": [
+        {"id":"a","content":{"text":"selective breeding"},"isCorrect":false},
+        {"id":"b","content":{"text":"gene therapy"},"isCorrect":true},
+        {"id":"c","content":{"text":"vaccination"},"isCorrect":false},
+        {"id":"d","content":{"text":"cloning"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Changing a patient's genes to treat a disease is gene therapy."},
+      "difficultyTier": "medium",
+      "tags": ["editing-cloning"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 1,
+      "hint": {"text":"The treatment changes genes to treat a disease."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_22a99669d08e9939",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the 1840s, most potato farmers in Ireland grew a single variety. When a plant disease arrived, it destroyed crops across the country. What lesson about breeding does this teach?"},
+      "options": [
+        {"id":"a","content":{"text":"Growing many varieties makes crops more likely to fail."},"isCorrect":false},
+        {"id":"b","content":{"text":"Plant diseases attack wild plants but not crops."},"isCorrect":false},
+        {"id":"c","content":{"text":"Growing one variety leaves a crop open to a single disease."},"isCorrect":true},
+        {"id":"d","content":{"text":"Potato plants can't catch diseases carried by air."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Plants with the same genes share the same weaknesses, so one disease could ruin nearly every field. The famine killed about a million people."},
+      "difficultyTier": "hard",
+      "tags": ["society"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 3,
+      "hint": {"text":"What do plants of one variety share?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3d112c8a9ce78be5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Most bananas sold today are clones of one variety, so the plants all have the same genes. Why do scientists worry about this?"},
+      "options": [
+        {"id":"a","content":{"text":"Clones grow too many bananas each year."},"isCorrect":false},
+        {"id":"b","content":{"text":"One disease could harm nearly every plant."},"isCorrect":true},
+        {"id":"c","content":{"text":"Clones can't make fruit after one season."},"isCorrect":false},
+        {"id":"d","content":{"text":"Identical genes make bananas taste worse."},"isCorrect":false}
+      ],
+      "explanation": {"text":"With no genetic variety, a disease that harms one plant can harm them all. An earlier variety was nearly wiped out this way in the 1950s."},
+      "difficultyTier": "medium",
+      "tags": ["society"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"What happens when every plant has the same weakness?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2bde08c3b1404b4e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Breeders selected dogs for very flat faces. Many of these breeds now have trouble breathing. What does this show about selective breeding?"},
+      "options": [
+        {"id":"a","content":{"text":"Selective breeding can't change how dogs look."},"isCorrect":false},
+        {"id":"b","content":{"text":"Flat faces make breathing easier for dogs."},"isCorrect":false},
+        {"id":"c","content":{"text":"Selecting one trait can bring unwanted effects."},"isCorrect":true},
+        {"id":"d","content":{"text":"Breathing problems are caused by diet alone."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Breeding hard for one look also changed the airways, causing health problems."},
+      "difficultyTier": "medium",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Did breeders aim for the breathing problems?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3c273ea2512d0402",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can genetic engineering change a crop's traits faster than selective breeding?"},
+      "options": [
+        {"id":"a","content":{"text":"It inserts a gene in one step, not over generations."},"isCorrect":true},
+        {"id":"b","content":{"text":"It makes plants grow faster by giving more water."},"isCorrect":false},
+        {"id":"c","content":{"text":"It mixes plants of many kinds in one field."},"isCorrect":false},
+        {"id":"d","content":{"text":"It waits for helpful traits to show up by chance."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Selective breeding needs many generations of choosing parents. Genetic engineering adds the gene directly."},
+      "difficultyTier": "hard",
+      "tags": ["genetic-engineering"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Which method has to wait for each new generation?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8a7ed789d7db1d9b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which technology can give a plant a gene that came from a bacterium?"},
+      "options": [
+        {"id":"a","content":{"text":"selective breeding"},"isCorrect":false},
+        {"id":"b","content":{"text":"grafting"},"isCorrect":false},
+        {"id":"c","content":{"text":"composting"},"isCorrect":false},
+        {"id":"d","content":{"text":"genetic engineering"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Only genetic engineering can move a gene between very different kinds of organisms. Breeding works within a species."},
+      "difficultyTier": "easy",
+      "tags": ["genetic-engineering"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 1,
+      "hint": {"text":"Plants and bacteria can't breed with each other."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a77dc9371201935e",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are examples of humans influencing the inheritance of traits? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"cloning a prize-winning animal"},"isCorrect":true},
+        {"id":"b","content":{"text":"moving a plant into the sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"breeding hens that lay more eggs"},"isCorrect":true},
+        {"id":"d","content":{"text":"adding a gene to make rice richer in vitamins"},"isCorrect":true},
+        {"id":"e","content":{"text":"watering a garden more often"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Breeding, adding genes and cloning all change which genes are passed on. Watering and sunlight change growth, not inheritance."},
+      "difficultyTier": "easy",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Which ones change genes or which genes are passed on?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d9167959de43975d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A farmer gives a field of corn extra fertilizer, and it grows taller. Will seeds from this corn grow into taller plants without extra fertilizer?"},
+      "options": [
+        {"id":"a","content":{"text":"Yes, because tallness from fertilizer is passed on."},"isCorrect":false},
+        {"id":"b","content":{"text":"No, because the fertilizer didn't change the corn's genes."},"isCorrect":true},
+        {"id":"c","content":{"text":"Yes, because the seeds stored the extra fertilizer."},"isCorrect":false},
+        {"id":"d","content":{"text":"No, because corn seeds can't grow into new plants."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fertilizer changed how the plants grew, not their genes, so the seeds inherit nothing from it."},
+      "difficultyTier": "hard",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 3,
+      "hint": {"text":"Did the fertilizer change the genes?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0ff29ac04b4abb78",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Pet stores sell zebrafish that glow red or green because they carry a gene from a jellyfish or a coral. What technology made these fish?"},
+      "options": [
+        {"id":"a","content":{"text":"selective breeding"},"isCorrect":false},
+        {"id":"b","content":{"text":"cloning"},"isCorrect":false},
+        {"id":"c","content":{"text":"genetic engineering"},"isCorrect":true},
+        {"id":"d","content":{"text":"natural selection"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A gene was moved from another kind of animal into the fish, which only genetic engineering can do."},
+      "difficultyTier": "easy",
+      "tags": ["genetic-engineering"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 1,
+      "hint": {"text":"Can a fish breed with a jellyfish?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7b192548db264299",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A salmon was engineered with a growth gene from another fish so it reaches market size faster. Which concern might people raise?"},
+      "options": [
+        {"id":"a","content":{"text":"It would grow more slowly than wild salmon."},"isCorrect":false},
+        {"id":"b","content":{"text":"It could no longer swim in water."},"isCorrect":false},
+        {"id":"c","content":{"text":"If it escaped, it could affect wild salmon."},"isCorrect":true},
+        {"id":"d","content":{"text":"It would become a new species overnight."},"isCorrect":false}
+      ],
+      "explanation": {"text":"People worry that escaped fish could breed with or outcompete wild salmon. Such salmon are raised in tanks on land partly for this reason."},
+      "difficultyTier": "medium",
+      "tags": ["society"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"What could happen if it met wild fish?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e3d5896aa3422ad9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student is gathering information about genetically engineered crops. Which source is most reliable?"},
+      "options": [
+        {"id":"a","content":{"text":"an ad from a company that is selling the seeds"},"isCorrect":false},
+        {"id":"b","content":{"text":"a social media post that has no author named"},"isCorrect":false},
+        {"id":"c","content":{"text":"a report by scientists that other experts checked"},"isCorrect":true},
+        {"id":"d","content":{"text":"a website that sells stickers against GMO crops"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Research reviewed by other scientists is more trustworthy than sources trying to sell something or with no author."},
+      "difficultyTier": "medium",
+      "tags": ["information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Who has a reason to be careful and accurate?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ca63c4ca30d83c4a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the mid-1900s, scientists bred wheat with short, strong stems that resisted a fungus disease. Wheat harvests in some countries more than doubled. What was one effect on society?"},
+      "options": [
+        {"id":"a","content":{"text":"Fewer people could afford to buy bread."},"isCorrect":false},
+        {"id":"b","content":{"text":"More food was grown for growing populations."},"isCorrect":true},
+        {"id":"c","content":{"text":"Wheat could no longer be grown in fields."},"isCorrect":false},
+        {"id":"d","content":{"text":"Farmers stopped needing seeds to plant."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bigger harvests helped feed fast-growing populations in countries such as Mexico and India."},
+      "difficultyTier": "medium",
+      "tags": ["society"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"What happens when harvests double?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7831e3f68ff0c1d5",
+      "questionType": "ordering",
+      "prompt": {"text":"Using their dates, put these in order from earliest to latest: CRISPR gene editing (2012), selective breeding of crops (about 10,000 years ago), bacteria making human insulin (1982), cloning a sheep (1996)."},
+      "items": [
+        {"id":"a","content":{"text":"selective breeding of crops"},"correctPosition":0},
+        {"id":"b","content":{"text":"bacteria making human insulin"},"correctPosition":1},
+        {"id":"c","content":{"text":"cloning a sheep"},"correctPosition":2},
+        {"id":"d","content":{"text":"CRISPR gene editing"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Breeding is ancient. The lab technologies came in the late 1900s and early 2000s."},
+      "difficultyTier": "easy",
+      "tags": ["editing-cloning"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 1,
+      "hint": {"text":"Start with the oldest date."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_40d8a2d91f89b499",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Cattle breeders can now test a calf's DNA to predict traits like milk yield before it grows up. How does this help breeders?"},
+      "options": [
+        {"id":"a","content":{"text":"The test changes the calf's genes to add milk."},"isCorrect":false},
+        {"id":"b","content":{"text":"They can choose which animals to breed sooner."},"isCorrect":true},
+        {"id":"c","content":{"text":"The test makes the calf grow up faster."},"isCorrect":false},
+        {"id":"d","content":{"text":"They no longer need to feed the calves."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Knowing an animal's likely traits early lets breeders pick parents years sooner, speeding up selective breeding."},
+      "difficultyTier": "medium",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"What decision do breeders have to make?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ffbdaf8ed7aa0e59",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question is about the ethics of gene editing, not the science of it?"},
+      "options": [
+        {"id":"a","content":{"text":"How does the CRISPR tool find the right spot in a cell's DNA?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Should parents be allowed to choose their children's traits?"},"isCorrect":true},
+        {"id":"c","content":{"text":"Which part of the CRISPR tool cuts through the strand of DNA?"},"isCorrect":false},
+        {"id":"d","content":{"text":"How many genes are found in the DNA of a single human cell?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ethics asks what people should do. The others ask how things work, which science can answer."},
+      "difficultyTier": "medium",
+      "tags": ["society"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Which question asks \"should\"?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f4ddfe6a9afa7287",
+      "questionType": "multi_select",
+      "prompt": {"text":"A farm grows one high-yield variety on every field. Which are likely results? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a higher risk that one disease spreads everywhere"},"isCorrect":true},
+        {"id":"b","content":{"text":"less need to watch for pests"},"isCorrect":false},
+        {"id":"c","content":{"text":"more kinds of genes in the crop"},"isCorrect":false},
+        {"id":"d","content":{"text":"large harvests in good years"},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"One variety gives big harvests but no genetic variety to resist a new disease."},
+      "difficultyTier": "medium",
+      "tags": ["society"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Think about the benefits and the risks of every plant being alike."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b107d09672386ef1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A breeder crosses a tomato plant that resists disease with one that makes sweet fruit, hoping for offspring with both traits. What is this method?"},
+      "options": [
+        {"id":"a","content":{"text":"genetic engineering"},"isCorrect":false},
+        {"id":"b","content":{"text":"cross-breeding"},"isCorrect":true},
+        {"id":"c","content":{"text":"cloning"},"isCorrect":false},
+        {"id":"d","content":{"text":"gene therapy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Crossing two parents with different useful traits, then choosing offspring that have both, is cross-breeding, a kind of selective breeding."},
+      "difficultyTier": "easy",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 1,
+      "hint": {"text":"The breeder is mating two plants."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8f07454f6aa51482",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"At eight weeks old, chickens raised for meat today weigh about four times as much as chickens of the 1950s did at that age. What explains most of this change?"},
+      "options": [
+        {"id":"a","content":{"text":"chickens eating far less food than before"},"isCorrect":false},
+        {"id":"b","content":{"text":"chickens learning to grow faster from each other"},"isCorrect":false},
+        {"id":"c","content":{"text":"generations of breeding the fastest-growing birds"},"isCorrect":true},
+        {"id":"d","content":{"text":"a growth gene from a fish added to every chicken"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Most of the change came from selective breeding, with better feed and care adding the rest."},
+      "difficultyTier": "medium",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"What changed from one generation to the next?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c7be37533553dde8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A corn plant engineered to resist insects is crossed with an ordinary corn plant. Can some of the offspring resist insects?"},
+      "options": [
+        {"id":"a","content":{"text":"Yes, the added gene can be inherited like other genes."},"isCorrect":true},
+        {"id":"b","content":{"text":"No, engineered genes vanish in the next generation."},"isCorrect":false},
+        {"id":"c","content":{"text":"No, offspring get genes from the ordinary parent alone."},"isCorrect":false},
+        {"id":"d","content":{"text":"Yes, but just if they are grown inside a lab."},"isCorrect":false}
+      ],
+      "explanation": {"text":"An added gene becomes part of the plant's DNA, so it can be passed on to offspring."},
+      "difficultyTier": "hard",
+      "tags": ["genetic-engineering"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Is the added gene part of the plant's DNA?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_22a7476645e91884",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A breeder starts with hens that lay 200 eggs a year. Each generation, the average rises by 10 eggs. What is the average after 5 generations?"},
+      "answer": {"acceptedValues":["250","250 eggs"],"displayAnswer":"250"},
+      "explanation": {"text":"200 + 5 × 10 = 250 eggs a year."},
+      "difficultyTier": "easy",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 1,
+      "hint": {"text":"Add 10 for each generation."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ab9262e8163f1161",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Seeds of engineered crops are often patented. What is one effect on farmers?"},
+      "options": [
+        {"id":"a","content":{"text":"They can sell the patent to their neighbors."},"isCorrect":false},
+        {"id":"b","content":{"text":"They are given the seed for free each year."},"isCorrect":false},
+        {"id":"c","content":{"text":"They can grow nothing but engineered crops."},"isCorrect":false},
+        {"id":"d","content":{"text":"They may have to buy new seed each year."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Patent agreements often forbid saving seed to replant, so farmers buy new seed each season."},
+      "difficultyTier": "hard",
+      "tags": ["society"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Who owns the right to make the seed?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_12845f162197a4fa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a benefit of crops engineered to survive drought?"},
+      "options": [
+        {"id":"a","content":{"text":"steadier harvests in dry years"},"isCorrect":true},
+        {"id":"b","content":{"text":"more need for water in dry years"},"isCorrect":false},
+        {"id":"c","content":{"text":"fewer seeds on each plant"},"isCorrect":false},
+        {"id":"d","content":{"text":"crops that need more rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Drought-tolerant crops lose less of their harvest when rain is scarce."},
+      "difficultyTier": "easy",
+      "tags": ["genetic-engineering"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 1,
+      "hint": {"text":"What does surviving drought protect?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cea04b46d177e1d3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Pollen from an engineered crop could blow into a nearby field of wild relatives. Why does this concern some scientists?"},
+      "options": [
+        {"id":"a","content":{"text":"The wild plants would stop making pollen."},"isCorrect":false},
+        {"id":"b","content":{"text":"The added gene could spread into wild plants."},"isCorrect":true},
+        {"id":"c","content":{"text":"Pollen can't travel through the air."},"isCorrect":false},
+        {"id":"d","content":{"text":"Wild relatives would turn into the crop."},"isCorrect":false}
+      ],
+      "explanation": {"text":"If the crop pollinates its wild relatives, the added gene could pass into wild populations."},
+      "difficultyTier": "medium",
+      "tags": ["society"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"What does pollen carry?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b9b9e1a3aff4297a",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which methods change traits by choosing which organisms reproduce? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"selective breeding of dogs"},"isCorrect":true},
+        {"id":"b","content":{"text":"giving plants more fertilizer"},"isCorrect":false},
+        {"id":"c","content":{"text":"adding a gene with CRISPR"},"isCorrect":false},
+        {"id":"d","content":{"text":"breeding the sweetest strawberries"},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Breeding chooses parents. CRISPR changes genes directly, and fertilizer changes growth, not genes."},
+      "difficultyTier": "medium",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Which ones involve choosing parents?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_17aae6d8204991eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A patient's blood cells are edited to treat a disease. Will the patient's children inherit the edit?"},
+      "options": [
+        {"id":"a","content":{"text":"Yes, every change to the body is inherited."},"isCorrect":false},
+        {"id":"b","content":{"text":"Yes, blood cells are passed on to children."},"isCorrect":false},
+        {"id":"c","content":{"text":"No, the edited cells aren't egg or sperm cells."},"isCorrect":true},
+        {"id":"d","content":{"text":"No, the patient's children have no genes."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Only changes in egg or sperm cells can be passed on. Edited blood cells stay with the patient."},
+      "difficultyTier": "hard",
+      "tags": ["editing-cloning"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 3,
+      "hint": {"text":"Which cells pass genes to children?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c0a12193a4bee8d4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"All dog breeds, from Chihuahuas to Great Danes, are one species descended from wolves. What explains their huge variety of sizes and shapes?"},
+      "options": [
+        {"id":"a","content":{"text":"People bred dogs for many different traits."},"isCorrect":true},
+        {"id":"b","content":{"text":"Each breed came from a different wild ancestor."},"isCorrect":false},
+        {"id":"c","content":{"text":"Dogs changed their own size to fit their homes."},"isCorrect":false},
+        {"id":"d","content":{"text":"Wolves today come in all these sizes too."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Over thousands of years, people bred dogs for herding, guarding, hunting and company, choosing different traits each time."},
+      "difficultyTier": "medium",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Who chose which dogs had puppies?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0a4db833d11573e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"After years of growing insect-resistant crops, some pests evolved to survive them. What do farmers do to slow this?"},
+      "options": [
+        {"id":"a","content":{"text":"plant the resistant crop on every field"},"isCorrect":false},
+        {"id":"b","content":{"text":"spray more of the same protein everywhere"},"isCorrect":false},
+        {"id":"c","content":{"text":"stop watering the fields for a season"},"isCorrect":false},
+        {"id":"d","content":{"text":"plant some ordinary crops nearby as refuges"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Refuges keep non-resistant pests alive, so they mate with any resistant ones and keep resistance rare."},
+      "difficultyTier": "hard",
+      "tags": ["society"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 3,
+      "hint": {"text":"How could non-resistant pests stay common?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_55317405161cab1f",
+      "questionType": "matching",
+      "prompt": {"text":"Match each technology with an example."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"selective breeding"},"rightId":"r0","rightContent":{"text":"cows bred for more milk"}},
+        {"leftId":"l1","leftContent":{"text":"genetic engineering"},"rightId":"r1","rightContent":{"text":"bacteria making human insulin"}},
+        {"leftId":"l2","leftContent":{"text":"cloning"},"rightId":"r2","rightContent":{"text":"a sheep copied from one adult cell"}},
+        {"leftId":"l3","leftContent":{"text":"gene therapy"},"rightId":"r3","rightContent":{"text":"a patient's cells edited to treat a disease"}}
+      ],
+      "explanation": {"text":"Each technology changes inherited traits in a different way: choosing parents, adding genes, copying an individual or treating a person."},
+      "difficultyTier": "medium",
+      "tags": ["editing-cloning"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 1,
+      "hint": {"text":"Which one copies an individual exactly?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_03f0a1201fac1345",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two websites disagree about whether a genetically engineered food is safe. What should a student do?"},
+      "options": [
+        {"id":"a","content":{"text":"believe the site with the best pictures"},"isCorrect":false},
+        {"id":"b","content":{"text":"choose the site that agrees with a friend"},"isCorrect":false},
+        {"id":"c","content":{"text":"check what studies by independent scientists found"},"isCorrect":true},
+        {"id":"d","content":{"text":"trust whichever site was written first"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Comparing claims with independent research helps sort evidence from opinion."},
+      "difficultyTier": "easy",
+      "tags": ["information"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Look for evidence, not opinions."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0bbf3104fc963a03",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"People bred wolves into dogs long before anyone knew about genes or DNA. How could they change traits without that knowledge?"},
+      "options": [
+        {"id":"a","content":{"text":"They used microscopes to edit genes."},"isCorrect":false},
+        {"id":"b","content":{"text":"They chose which animals had offspring."},"isCorrect":true},
+        {"id":"c","content":{"text":"They taught each dog its new traits."},"isCorrect":false},
+        {"id":"d","content":{"text":"They fed the wolves special foods."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Choosing parents with useful traits works whether or not people understand the genes behind them."},
+      "difficultyTier": "easy",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"What can people control without a lab?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f59c2bbddf8c3051",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A wild ear of teosinte has about 12 kernels. A modern corn ear has about 600. How many times as many kernels does the modern ear have?"},
+      "answer": {"acceptedValues":["50","fifty","50 times"],"displayAnswer":"50"},
+      "explanation": {"text":"600 ÷ 12 = 50."},
+      "difficultyTier": "medium",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Divide the modern count by the wild count."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9124dffc24e26b16",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In 1950, an average U.S. dairy cow gave about 5,300 pounds of milk a year. By 2020, the average was about 23,800 pounds. About how many times as much is that?"},
+      "options": [
+        {"id":"a","content":{"text":"about 4.5 times"},"isCorrect":true},
+        {"id":"b","content":{"text":"about 2 times"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 10 times"},"isCorrect":false},
+        {"id":"d","content":{"text":"about 45 times"},"isCorrect":false}
+      ],
+      "explanation": {"text":"23,800 ÷ 5,300 is about 4.5. Breeding did much of this, along with better feed and care."},
+      "difficultyTier": "medium",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Divide the newer number by the older one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f6e03cae04d0de54",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which statement is evidence about an engineered crop's effect on society, not about the plant itself?"},
+      "options": [
+        {"id":"a","content":{"text":"The plant carries a gene that makes an insect-killing protein."},"isCorrect":false},
+        {"id":"b","content":{"text":"The plant's roots grow about as deep as ordinary corn roots."},"isCorrect":false},
+        {"id":"c","content":{"text":"The plant's seeds are the same size as other corn seeds."},"isCorrect":false},
+        {"id":"d","content":{"text":"Farm incomes in the area rose after farmers began using it."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Farm incomes describe an effect on people. The others describe the plant."},
+      "difficultyTier": "hard",
+      "tags": ["society"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 3,
+      "hint": {"text":"Which statement is about people?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ef975e00f4634535",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do selective breeding and genetic engineering have in common?"},
+      "options": [
+        {"id":"a","content":{"text":"Both let people change which traits are inherited."},"isCorrect":true},
+        {"id":"b","content":{"text":"Both take thousands of years to work."},"isCorrect":false},
+        {"id":"c","content":{"text":"Both move genes between different species."},"isCorrect":false},
+        {"id":"d","content":{"text":"Both happen without any human choices."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Both are ways people shape the traits of future generations, though they work very differently."},
+      "difficultyTier": "hard",
+      "tags": ["genetic-engineering"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Think about the goal, not the method."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9d73ca3a1588ee8a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Seedless grapes have no seeds to plant. How do growers make new seedless grape plants?"},
+      "options": [
+        {"id":"a","content":{"text":"by rooting cuttings from existing plants"},"isCorrect":true},
+        {"id":"b","content":{"text":"by planting the grapes whole in soil"},"isCorrect":false},
+        {"id":"c","content":{"text":"by planting the leaves in wet sand"},"isCorrect":false},
+        {"id":"d","content":{"text":"by crossing two of the grape seeds"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cutting grows roots and becomes a new plant with the same genes, a natural form of cloning."},
+      "difficultyTier": "medium",
+      "tags": ["editing-cloning"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"A piece of a plant can grow into a whole new plant."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_80ba0de7ea870fbc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does selective breeding work?"},
+      "options": [
+        {"id":"a","content":{"text":"Many traits are passed from parents to offspring."},"isCorrect":true},
+        {"id":"b","content":{"text":"Animals choose their own traits as they grow."},"isCorrect":false},
+        {"id":"c","content":{"text":"Traits gained during life are inherited."},"isCorrect":false},
+        {"id":"d","content":{"text":"Breeding changes genes at random each time."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Because offspring inherit traits, choosing parents with a trait makes it more common in the next generation."},
+      "difficultyTier": "easy",
+      "tags": ["selective-breeding"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"What do offspring get from their parents?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ec8b64a48db384f9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Gene editing could one day remove a disease-causing gene from embryos, so the change would pass to all their descendants. Why do many scientists urge caution?"},
+      "options": [
+        {"id":"a","content":{"text":"Edits in embryos fade after one generation."},"isCorrect":false},
+        {"id":"b","content":{"text":"Embryos don't have genes that can be edited."},"isCorrect":false},
+        {"id":"c","content":{"text":"The change would cure diseases in parents."},"isCorrect":false},
+        {"id":"d","content":{"text":"Mistakes or side effects would be passed on too."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Changes made in embryos are inherited, so any error would spread to future generations who never agreed to it."},
+      "difficultyTier": "hard",
+      "tags": ["society"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 3,
+      "hint": {"text":"What else would be passed on with the edit?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8717c6dc440b50cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Genetic engineering became possible in the 1970s, after scientists learned how to cut and join pieces of DNA. What does this show about technology and science?"},
+      "options": [
+        {"id":"a","content":{"text":"Technology must come before any discovery."},"isCorrect":false},
+        {"id":"b","content":{"text":"Discoveries about DNA had no practical use."},"isCorrect":false},
+        {"id":"c","content":{"text":"New scientific discoveries can lead to new technologies."},"isCorrect":true},
+        {"id":"d","content":{"text":"Scientists stopped studying DNA after the 1970s."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Understanding DNA came first. Tools for changing genes followed from that knowledge."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 2,
+      "hint": {"text":"Which came first: understanding DNA or changing it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_07d6382b48e6b842",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A company says its engineered fruit \"lasts longer on the shelf.\" Which evidence would best support this claim?"},
+      "options": [
+        {"id":"a","content":{"text":"a photo of the fruit in a nice-looking basket"},"isCorrect":false},
+        {"id":"b","content":{"text":"a test comparing how long both fruits stay fresh"},"isCorrect":true},
+        {"id":"c","content":{"text":"a quote from the company's own sales manager"},"isCorrect":false},
+        {"id":"d","content":{"text":"a list of all the stores that sell the fruit"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A fair test comparing the engineered fruit with an ordinary one measures the claim directly."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-5"],
+      "dok": 3,
+      "hint": {"text":"What kind of evidence measures freshness?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

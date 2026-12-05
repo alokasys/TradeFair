@@ -1,0 +1,87 @@
+{
+  "skillId": "ela-8-argument-evaluation",
+  "subject": "ela",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_55bdf333b8eecdec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this argument: \"\"Everyone I know loves this movie, so it must be the best movie ever made.\"\" What is a WEAKNESS in this reasoning?"},
+      "options": [
+        {"id":"a","content":{"text":"The argument uses too many statistics"},"isCorrect":false},
+        {"id":"b","content":{"text":"The argument is perfectly logical with no flaws"},"isCorrect":false},
+        {"id":"c","content":{"text":"It treats the opinions of a few people as proof"},"isCorrect":true},
+        {"id":"d","content":{"text":"The argument has no opinion in it at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The people you know are a small, biased group, and liking a movie is an opinion, so it can't prove the movie is the best ever made."},
+      "difficultyTier": "hard",
+      "tags": ["argument-evaluation","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a6903ab6b4c1ea7f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this argument: \"\"If we allow students to redo one assignment, soon they’ll expect to redo every assignment, and grades will become meaningless.\"\" What is a WEAKNESS in this reasoning?"},
+      "options": [
+        {"id":"a","content":{"text":"It is about a topic unrelated to grades"},"isCorrect":false},
+        {"id":"b","content":{"text":"It relies too heavily on statistics from verified studies"},"isCorrect":false},
+        {"id":"c","content":{"text":"It attacks a person instead of the idea"},"isCorrect":false},
+        {"id":"d","content":{"text":"It assumes one small change will lead to an extreme result"},"isCorrect":true}
+      ],
+      "explanation": {"text":"This is a slippery-slope argument: it jumps from one redo to every assignment and meaningless grades without showing why that would happen."},
+      "difficultyTier": "hard",
+      "tags": ["argument-evaluation","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9636c3a6550668df",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this argument: \"\"My opponent wants to raise the recycling budget, which proves she doesn’t care about taxpayers at all.\"\" What is a WEAKNESS in this reasoning?"},
+      "options": [
+        {"id":"a","content":{"text":"The argument cites too much scientific data"},"isCorrect":false},
+        {"id":"b","content":{"text":"It assumes she can't care about both recycling and taxpayers"},"isCorrect":true},
+        {"id":"c","content":{"text":"The argument contains no opinion whatsoever"},"isCorrect":false},
+        {"id":"d","content":{"text":"The argument is unrelated to the topic of budgets"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is a false choice: wanting a bigger recycling budget doesn't prove she doesn't care about taxpayers. A person can care about both."},
+      "difficultyTier": "hard",
+      "tags": ["argument-evaluation","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aeb9b1ce8abc1c4b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this argument: \"\"Dr. Lee says this supplement cures headaches, and Dr. Lee has a medical degree, so it must be true.\"\" What is a WEAKNESS in this reasoning?"},
+      "options": [
+        {"id":"a","content":{"text":"It trusts a degree instead of evidence about the supplement"},"isCorrect":true},
+        {"id":"b","content":{"text":"The argument has far too much supporting evidence"},"isCorrect":false},
+        {"id":"c","content":{"text":"It does not mention any expert"},"isCorrect":false},
+        {"id":"d","content":{"text":"It is a slippery-slope argument"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A medical degree doesn't prove this supplement works. The claim needs evidence about the supplement itself, not just Dr. Lee's credentials."},
+      "difficultyTier": "hard",
+      "tags": ["argument-evaluation","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_edd177d2c716b6b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Evaluating whether an argument’s evidence is \"sufficient\" means asking:"},
+      "options": [
+        {"id":"a","content":{"text":"Is there enough relevant evidence to support the claim?"},"isCorrect":true},
+        {"id":"b","content":{"text":"Is the evidence written in fancy language?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Is the evidence the longest part of the essay?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Does the evidence come from a famous person?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sufficient evidence means there is enough solid, relevant support for the claim — not just one weak example."},
+      "difficultyTier": "hard",
+      "tags": ["argument-evaluation","vocabulary","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

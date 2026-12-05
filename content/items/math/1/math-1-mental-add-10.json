@@ -1,0 +1,99 @@
+{
+  "skillId": "math-1-mental-add-10",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_229b6ee1f81dc185",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"45 + 10 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"35"},"isCorrect":false},
+        {"id":"b","content":{"text":"54"},"isCorrect":false},
+        {"id":"c","content":{"text":"55"},"isCorrect":true},
+        {"id":"d","content":{"text":"56"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Adding 10 increases the tens digit by 1. 45 + 10 = 55."},
+      "difficultyTier": "easy",
+      "tags": ["mental-math","tens"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_80a24ca231f253b2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"73 - 10 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"63"},"isCorrect":true},
+        {"id":"b","content":{"text":"64"},"isCorrect":false},
+        {"id":"c","content":{"text":"72"},"isCorrect":false},
+        {"id":"d","content":{"text":"83"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Subtracting 10 decreases the tens digit by 1. 73 - 10 = 63."},
+      "difficultyTier": "easy",
+      "tags": ["mental-math","tens"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b34071772a48583c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is 10 more than 28?"},
+      "options": [
+        {"id":"a","content":{"text":"18"},"isCorrect":false},
+        {"id":"b","content":{"text":"29"},"isCorrect":false},
+        {"id":"c","content":{"text":"38"},"isCorrect":true},
+        {"id":"d","content":{"text":"48"},"isCorrect":false}
+      ],
+      "explanation": {"text":"10 more than 28 is 38. The tens digit goes from 2 to 3."},
+      "difficultyTier": "easy",
+      "tags": ["mental-math","tens"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9eeaba3adcdfe66f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is 10 less than 90?"},
+      "options": [
+        {"id":"a","content":{"text":"70"},"isCorrect":false},
+        {"id":"b","content":{"text":"79"},"isCorrect":false},
+        {"id":"c","content":{"text":"80"},"isCorrect":true},
+        {"id":"d","content":{"text":"89"},"isCorrect":false}
+      ],
+      "explanation": {"text":"10 less than 90 is 80. The tens digit goes from 9 to 8."},
+      "difficultyTier": "easy",
+      "tags": ["mental-math","tens"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4f56cacdd2b05939",
+      "questionType": "fill_blank",
+      "prompt": {"text":"62 + 10 = ___"},
+      "answer": {"acceptedValues":["72"],"displayAnswer":"72"},
+      "explanation": {"text":"Adding 10 increases the tens digit by 1. 62 + 10 = 72."},
+      "difficultyTier": "easy",
+      "tags": ["mental-math","tens"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6042092c65c7b9d2",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these equal 55? Select all that are correct."},
+      "options": [
+        {"id":"a","content":{"text":"45 + 10"},"isCorrect":true},
+        {"id":"b","content":{"text":"65 - 10"},"isCorrect":true},
+        {"id":"c","content":{"text":"35 + 10"},"isCorrect":false},
+        {"id":"d","content":{"text":"50 + 10"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"45 + 10 = 55 and 65 - 10 = 55. (35 + 10 = 45 and 50 + 10 = 60, not 55.)"},
+      "difficultyTier": "medium",
+      "tags": ["mental-math","tens"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

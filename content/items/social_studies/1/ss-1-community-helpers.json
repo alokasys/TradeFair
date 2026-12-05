@@ -1,0 +1,420 @@
+{
+  "skillId": "ss-1-community-helpers",
+  "subject": "social_studies",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_5a4c982585eaf87c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a firefighter do to help the community?"},
+      "options": [
+        {"id":"a","content":{"text":"Teaches students in a school"},"isCorrect":false},
+        {"id":"b","content":{"text":"Delivers mail to every house"},"isCorrect":false},
+        {"id":"c","content":{"text":"Puts out fires and rescues people"},"isCorrect":true},
+        {"id":"d","content":{"text":"Sells food at a grocery store"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Firefighters protect the community by putting out fires and rescuing people in emergencies."},
+      "difficultyTier": "easy",
+      "tags": ["community-helpers"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ccc6cf147c57ad70",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who should you call in an emergency in the United States?"},
+      "options": [
+        {"id":"a","content":{"text":"411"},"isCorrect":false},
+        {"id":"b","content":{"text":"911"},"isCorrect":true},
+        {"id":"c","content":{"text":"311"},"isCorrect":false},
+        {"id":"d","content":{"text":"611"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In the U.S., 9-1-1 is the emergency number that connects you to police, fire, and medical services."},
+      "difficultyTier": "easy",
+      "tags": ["community-helpers","safety"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a4fc08b49c338521",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A doctor helps people by:"},
+      "options": [
+        {"id":"a","content":{"text":"Building houses and schools"},"isCorrect":false},
+        {"id":"b","content":{"text":"Diagnosing and treating illness"},"isCorrect":true},
+        {"id":"c","content":{"text":"Delivering packages to homes"},"isCorrect":false},
+        {"id":"d","content":{"text":"Teaching children to read"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Doctors are community helpers who keep people healthy by treating illnesses and injuries."},
+      "difficultyTier": "easy",
+      "tags": ["community-helpers"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e2af06b256e72611",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a police officer do to help the community?"},
+      "options": [
+        {"id":"a","content":{"text":"Puts out fires and rescues people in danger"},"isCorrect":false},
+        {"id":"b","content":{"text":"Keeps people safe and helps them follow laws"},"isCorrect":true},
+        {"id":"c","content":{"text":"Delivers letters and packages to homes"},"isCorrect":false},
+        {"id":"d","content":{"text":"Teaches children to read and write"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A police officer keeps people safe and makes sure laws are followed."},
+      "difficultyTier": "easy",
+      "tags": ["community-helpers","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e381685c05ac1112",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a doctor do to help the community?"},
+      "options": [
+        {"id":"a","content":{"text":"Puts out fires and rescues people in danger"},"isCorrect":false},
+        {"id":"b","content":{"text":"Examines and treats people who are sick or hurt"},"isCorrect":true},
+        {"id":"c","content":{"text":"Delivers letters and packages to homes"},"isCorrect":false},
+        {"id":"d","content":{"text":"Drives a bus to take people places"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A doctor examines and treats people who are sick or hurt."},
+      "difficultyTier": "easy",
+      "tags": ["community-helpers","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0a45358074c809b9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses a whiteboard and books. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"Teacher"},"isCorrect":true},
+        {"id":"b","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"c","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"d","content":{"text":"doctor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A teacher uses a whiteboard and books to help the community: helps students learn new things."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a64fdce6587a8eb5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses a mail bag and a mail truck. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"b","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"c","content":{"text":"Mail carrier"},"isCorrect":true},
+        {"id":"d","content":{"text":"doctor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mail carrier uses a mail bag and a mail truck to help the community: delivers letters and packages to homes."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_39961c031c9fa91f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses a tractor. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"b","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"c","content":{"text":"Farmer"},"isCorrect":true},
+        {"id":"d","content":{"text":"doctor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A farmer uses a tractor to help the community: grows crops and raises animals that become our food."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_77af357e5506eeb0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses a library card system. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"doctor"},"isCorrect":false},
+        {"id":"b","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"c","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Librarian"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A librarian uses a library card system to help the community: helps people find books and takes care of the library."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_99ea009cd9f9a01e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses a toothbrush model and dental tools. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"doctor"},"isCorrect":false},
+        {"id":"b","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"c","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Dentist"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A dentist uses a toothbrush model and dental tools to help the community: takes care of people’s teeth."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_35321dc2214b1e57",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses a hard hat and tools. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"Construction worker"},"isCorrect":true},
+        {"id":"b","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"c","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"d","content":{"text":"doctor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A construction worker uses a hard hat and tools to help the community: builds houses, schools, and roads."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_80a0e7b196260e48",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses animal medical tools. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"Veterinarian"},"isCorrect":true},
+        {"id":"b","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"c","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"d","content":{"text":"doctor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A veterinarian uses animal medical tools to help the community: takes care of sick or hurt animals."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c3a700e022cf329d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a bus driver do to help the community?"},
+      "options": [
+        {"id":"a","content":{"text":"Drives a bus to take people where they need to go"},"isCorrect":true},
+        {"id":"b","content":{"text":"Flies an airplane full of passengers"},"isCorrect":false},
+        {"id":"c","content":{"text":"Delivers letters and packages to homes"},"isCorrect":false},
+        {"id":"d","content":{"text":"Keeps people safe and helps them follow laws"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A bus driver drives a bus to safely take people where they need to go."},
+      "difficultyTier": "easy",
+      "tags": ["community-helpers","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6a75da5ac6533290",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a crossing guard do to help the community?"},
+      "options": [
+        {"id":"a","content":{"text":"Stay home"},"isCorrect":false},
+        {"id":"b","content":{"text":"Nothing — they just relax all day"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sell toys"},"isCorrect":false},
+        {"id":"d","content":{"text":"Helps people safely cross busy streets"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A crossing guard helps people safely cross busy streets."},
+      "difficultyTier": "easy",
+      "tags": ["community-helpers","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_92a554da7869e0b6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a nurse do to help the community?"},
+      "options": [
+        {"id":"a","content":{"text":"Teaches children to read and write"},"isCorrect":false},
+        {"id":"b","content":{"text":"Puts out fires and rescues people in danger"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cares for sick or injured people alongside doctors"},"isCorrect":true},
+        {"id":"d","content":{"text":"Delivers letters and packages to homes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A nurse cares for sick or injured people alongside doctors."},
+      "difficultyTier": "easy",
+      "tags": ["community-helpers","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_601081dae4bf3204",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses an ambulance. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"doctor"},"isCorrect":false},
+        {"id":"b","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"c","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Paramedic"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A paramedic uses an ambulance to help the community: rushes to emergencies to give first aid and take people to the hospital."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_891ea890ad976774",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses a prescription label. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"Pharmacist"},"isCorrect":true},
+        {"id":"b","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"c","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"d","content":{"text":"doctor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A pharmacist uses a prescription label to help the community: prepares and explains the medicine a doctor has prescribed."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9960037e1188df2c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses wire cutters and a voltage tester. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"Electrician"},"isCorrect":true},
+        {"id":"b","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"c","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"d","content":{"text":"doctor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A electrician uses wire cutters and a voltage tester to help the community: installs and fixes the wires that bring electricity to buildings."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a05263a1e3ec17bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses a wrench. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"doctor"},"isCorrect":false},
+        {"id":"b","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"c","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Plumber"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A plumber uses a wrench to help the community: fixes pipes so water flows correctly and leaks get repaired."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e47d07dc2c597e52",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses a garbage truck. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"Garbage collector"},"isCorrect":true},
+        {"id":"b","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"c","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"d","content":{"text":"doctor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A garbage collector uses a garbage truck to help the community: picks up trash so neighborhoods stay clean."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b4dea926fb0b82ee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses a rescue float and a whistle. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Lifeguard"},"isCorrect":true},
+        {"id":"c","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"d","content":{"text":"doctor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A lifeguard uses a rescue float and a whistle to help the community: watches swimmers at a pool or beach and helps if someone is in trouble."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_765ee1f795b47daf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A community helper usually carries or uses an oven and mixing bowls. Which job is this?"},
+      "options": [
+        {"id":"a","content":{"text":"police officer"},"isCorrect":false},
+        {"id":"b","content":{"text":"firefighter"},"isCorrect":false},
+        {"id":"c","content":{"text":"Baker"},"isCorrect":true},
+        {"id":"d","content":{"text":"doctor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A baker uses an oven and mixing bowls to help the community: bakes bread, cakes, and other food for people to buy and eat."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ced805e734f28fef",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a pilot do to help the community?"},
+      "options": [
+        {"id":"a","content":{"text":"Drives a bus along a route in town"},"isCorrect":false},
+        {"id":"b","content":{"text":"Steers a ship across the ocean"},"isCorrect":false},
+        {"id":"c","content":{"text":"Delivers letters and packages to homes"},"isCorrect":false},
+        {"id":"d","content":{"text":"Flies an airplane to take people places"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A pilot flies an airplane to take people or goods safely to another place."},
+      "difficultyTier": "easy",
+      "tags": ["community-helpers","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b8be6ceb1d22fb0b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a judge do to help the community?"},
+      "options": [
+        {"id":"a","content":{"text":"Writes new laws for the whole country to follow"},"isCorrect":false},
+        {"id":"b","content":{"text":"Arrests people who break the law"},"isCorrect":false},
+        {"id":"c","content":{"text":"Listens to both sides and decides what is fair"},"isCorrect":true},
+        {"id":"d","content":{"text":"Keeps records of who lives in town"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A judge listens to both sides of a disagreement and decides what is fair."},
+      "difficultyTier": "easy",
+      "tags": ["community-helpers","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_67136733ba96a2bd",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Who should you call in an emergency in the United States? Dial ____."},
+      "answer": {"acceptedValues":["911","9-1-1","nine one one"],"displayAnswer":"911"},
+      "explanation": {"text":"In the U.S., 9-1-1 is the emergency number that connects you to police, fire, and medical help."},
+      "difficultyTier": "easy",
+      "tags": ["community-helpers","safety","standard"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e91c61a529cdf0a4",
+      "questionType": "matching",
+      "prompt": {"text":"Match each community helper to what they do."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"firefighter"},"rightId":"r0","rightContent":{"text":"puts out fires and rescues people in emergencies"}},
+        {"leftId":"l1","leftContent":{"text":"teacher"},"rightId":"r1","rightContent":{"text":"helps students learn new things"}},
+        {"leftId":"l2","leftContent":{"text":"dentist"},"rightId":"r2","rightContent":{"text":"takes care of people’s teeth"}},
+        {"leftId":"l3","leftContent":{"text":"crossing guard"},"rightId":"r3","rightContent":{"text":"helps people safely cross busy streets"}},
+        {"leftId":"l4","leftContent":{"text":"pharmacist"},"rightId":"r4","rightContent":{"text":"prepares and explains the medicine a doctor has prescribed"}},
+        {"leftId":"l5","leftContent":{"text":"lifeguard"},"rightId":"r5","rightContent":{"text":"watches swimmers at a pool or beach and helps if someone is in trouble"}}
+      ],
+      "explanation": {"text":"Every community helper has a job that keeps the community safe, healthy, or running smoothly."},
+      "difficultyTier": "medium",
+      "tags": ["community-helpers","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

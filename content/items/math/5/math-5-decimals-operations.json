@@ -1,0 +1,55 @@
+{
+  "skillId": "math-5-decimals-operations",
+  "subject": "math",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_8fe986700036461e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"3.6 + 2.4 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"5.0"},"isCorrect":false},
+        {"id":"b","content":{"text":"6.0"},"isCorrect":true},
+        {"id":"c","content":{"text":"6.10"},"isCorrect":false},
+        {"id":"d","content":{"text":"5.10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"3.6 + 2.4 = 6.0. Line up the decimal points and add."},
+      "difficultyTier": "easy",
+      "tags": ["decimals","addition"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d0a2f3ce224651b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"8.5 - 3.7 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"4.2"},"isCorrect":false},
+        {"id":"b","content":{"text":"4.8"},"isCorrect":true},
+        {"id":"c","content":{"text":"5.2"},"isCorrect":false},
+        {"id":"d","content":{"text":"5.8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"8.5 - 3.7 = 4.8."},
+      "difficultyTier": "medium",
+      "tags": ["decimals","subtraction"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2ef7d3de8fe3c8f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"0.4 × 0.3 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"0.12"},"isCorrect":true},
+        {"id":"b","content":{"text":"1.2"},"isCorrect":false},
+        {"id":"c","content":{"text":"0.07"},"isCorrect":false},
+        {"id":"d","content":{"text":"0.012"},"isCorrect":false}
+      ],
+      "explanation": {"text":"0.4 × 0.3 = 0.12. Multiply 4 × 3 = 12, then place decimal 2 places from right."},
+      "difficultyTier": "hard",
+      "tags": ["decimals","multiplication"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

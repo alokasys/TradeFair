@@ -1,0 +1,69 @@
+{
+  "skillId": "math-K-shapes-2d",
+  "subject": "math",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_00cc4cc74b70947a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A shape with 3 sides is called a ___."},
+      "options": [
+        {"id":"a","content":{"text":"square"},"isCorrect":false},
+        {"id":"b","content":{"text":"triangle"},"isCorrect":true},
+        {"id":"c","content":{"text":"circle"},"isCorrect":false},
+        {"id":"d","content":{"text":"rectangle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A triangle has exactly 3 sides and 3 corners."},
+      "difficultyTier": "easy",
+      "tags": ["shapes","2D"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3d5b7b7b55de2344",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sides does a square have?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":true},
+        {"id":"c","content":{"text":"5"},"isCorrect":false},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A square has 4 equal sides."},
+      "difficultyTier": "easy",
+      "tags": ["shapes","2D"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7640d87b97b7d6a9",
+      "questionType": "true_false",
+      "prompt": {"text":"A circle has corners."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A circle has no sides and no corners. It is perfectly round."},
+      "difficultyTier": "easy",
+      "tags": ["shapes","2D"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_696e36bb1e3302c2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shape looks like a door?"},
+      "options": [
+        {"id":"a","content":{"text":"circle"},"isCorrect":false},
+        {"id":"b","content":{"text":"triangle"},"isCorrect":false},
+        {"id":"c","content":{"text":"rectangle"},"isCorrect":true},
+        {"id":"d","content":{"text":"hexagon"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A door is shaped like a rectangle — it has 4 sides with two longer sides and two shorter sides."},
+      "difficultyTier": "easy",
+      "tags": ["shapes","real-world"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

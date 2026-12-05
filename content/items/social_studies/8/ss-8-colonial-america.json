@@ -1,0 +1,103 @@
+{
+  "skillId": "ss-8-colonial-america",
+  "subject": "social_studies",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_40a777562e3b3e61",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The 13 colonies are often grouped into which three regions?"},
+      "options": [
+        {"id":"a","content":{"text":"New England, Middle, and Southern colonies"},"isCorrect":true},
+        {"id":"b","content":{"text":"North, South, and Central colonies"},"isCorrect":false},
+        {"id":"c","content":{"text":"Eastern, Western, and Northern colonies"},"isCorrect":false},
+        {"id":"d","content":{"text":"Coastal, Mountain, and Desert colonies"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Historians group the colonies by region: New England, the Middle colonies, and the Southern colonies, each with its own economy."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-america","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cb705f05f7477774",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The New England colonies’ economy relied heavily on:"},
+      "options": [
+        {"id":"a","content":{"text":"Large plantations growing cotton"},"isCorrect":false},
+        {"id":"b","content":{"text":"Fishing, shipbuilding, and trade"},"isCorrect":true},
+        {"id":"c","content":{"text":"Mining gold exclusively"},"isCorrect":false},
+        {"id":"d","content":{"text":"Oil production"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rocky soil and long winters made farming hard, so New England turned to fishing, shipbuilding, and trade."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-america","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_af9b93a98770dddc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Southern colonies’ economy relied heavily on:"},
+      "options": [
+        {"id":"a","content":{"text":"Fishing and building ships"},"isCorrect":false},
+        {"id":"b","content":{"text":"Plantations growing tobacco and rice"},"isCorrect":true},
+        {"id":"c","content":{"text":"Small family farms and grain mills"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fur trading with Native nations"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Warm weather and rich soil let the Southern colonies grow cash crops like tobacco, rice, and indigo on large plantations."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-america","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c5d121ad6daa5070",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Many colonists came to America seeking:"},
+      "options": [
+        {"id":"a","content":{"text":"A way to avoid farming forever"},"isCorrect":false},
+        {"id":"b","content":{"text":"Religious freedom and opportunity"},"isCorrect":true},
+        {"id":"c","content":{"text":"A short vacation abroad"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nothing in particular"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Groups like the Pilgrims and Quakers sought religious freedom, and many others came for land and a chance at a better living."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-america","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b8ffc4549473a93b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Middle colonies (like Pennsylvania and New York) were known for:"},
+      "options": [
+        {"id":"a","content":{"text":"Having very few people living there"},"isCorrect":false},
+        {"id":"b","content":{"text":"Fishing, with little farming at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"Rich farmland and very diverse populations"},"isCorrect":true},
+        {"id":"d","content":{"text":"An economy based mostly on mining"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Middle colonies grew so much grain they were called the breadbasket colonies, and they drew settlers from many countries."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-america","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7cb5124ff0f2c076",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Indentured servitude in the colonies was a system where:"},
+      "options": [
+        {"id":"a","content":{"text":"Servants owned the land they worked"},"isCorrect":false},
+        {"id":"b","content":{"text":"Workers were paid high wages immediately"},"isCorrect":false},
+        {"id":"c","content":{"text":"A person worked for years to pay for passage"},"isCorrect":true},
+        {"id":"d","content":{"text":"Workers served for a single day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Indentured servants worked for a set number of years, often four to seven, to pay for their passage, and then were freed."},
+      "difficultyTier": "medium",
+      "tags": ["colonial-america","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

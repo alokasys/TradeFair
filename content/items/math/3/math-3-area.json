@@ -1,0 +1,55 @@
+{
+  "skillId": "math-3-area",
+  "subject": "math",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_4dc1423bd3276106",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rectangle is 4 units wide and 3 units tall. What is its area?"},
+      "options": [
+        {"id":"a","content":{"text":"7 square units"},"isCorrect":false},
+        {"id":"b","content":{"text":"10 square units"},"isCorrect":false},
+        {"id":"c","content":{"text":"12 square units"},"isCorrect":true},
+        {"id":"d","content":{"text":"14 square units"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Area = length × width = 4 × 3 = 12 square units."},
+      "difficultyTier": "medium",
+      "tags": ["area","rectangle"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a20c998435e47e98",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A square has sides of 5 cm. What is its area?"},
+      "options": [
+        {"id":"a","content":{"text":"10 sq cm"},"isCorrect":false},
+        {"id":"b","content":{"text":"20 sq cm"},"isCorrect":false},
+        {"id":"c","content":{"text":"25 sq cm"},"isCorrect":true},
+        {"id":"d","content":{"text":"30 sq cm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Area of a square = side × side = 5 × 5 = 25 square centimeters."},
+      "difficultyTier": "medium",
+      "tags": ["area","square"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3a0d8479c31377a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which has a greater area: a 6×4 rectangle or a 5×5 square?"},
+      "options": [
+        {"id":"a","content":{"text":"6×4 rectangle"},"isCorrect":false},
+        {"id":"b","content":{"text":"5×5 square"},"isCorrect":true},
+        {"id":"c","content":{"text":"They are equal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Need more information"},"isCorrect":false}
+      ],
+      "explanation": {"text":"6 × 4 = 24 sq units, 5 × 5 = 25 sq units. The square has a greater area."},
+      "difficultyTier": "hard",
+      "tags": ["area","compare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

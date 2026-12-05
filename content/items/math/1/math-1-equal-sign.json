@@ -1,0 +1,96 @@
+{
+  "skillId": "math-1-equal-sign",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_b7ffcc745cefb817",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which equation is TRUE?"},
+      "options": [
+        {"id":"a","content":{"text":"3 + 4 = 8"},"isCorrect":false},
+        {"id":"b","content":{"text":"5 + 2 = 7"},"isCorrect":true},
+        {"id":"c","content":{"text":"6 + 1 = 6"},"isCorrect":false},
+        {"id":"d","content":{"text":"9 + 0 = 10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"5 + 2 = 7 is true. (3 + 4 = 7, not 8. 6 + 1 = 7, not 6. 9 + 0 = 9, not 10.)"},
+      "difficultyTier": "medium",
+      "tags": ["equal-sign","true-false"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f8fd871c85856e0d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which symbol means \"the same amount as\"?"},
+      "options": [
+        {"id":"a","content":{"text":"+"},"isCorrect":false},
+        {"id":"b","content":{"text":"-"},"isCorrect":false},
+        {"id":"c","content":{"text":"="},"isCorrect":true},
+        {"id":"d","content":{"text":">"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The equal sign (=) means \"the same amount as\" on both sides."},
+      "difficultyTier": "easy",
+      "tags": ["equal-sign","vocabulary"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6f04a1ddb5d0b5b8",
+      "questionType": "true_false",
+      "prompt": {"text":"8 = 5 + 3 is a true equation, even though the 8 comes first."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! The equal sign means both sides have the same amount — it does not matter which side the single number is on. 5 + 3 = 8."},
+      "difficultyTier": "medium",
+      "tags": ["equal-sign"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_406de8b3e46f839f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"What number makes this equation true? 6 + 2 = ___ + 3"},
+      "answer": {"acceptedValues":["5"],"displayAnswer":"5"},
+      "explanation": {"text":"6 + 2 = 8, so the missing number plus 3 must also equal 8. 8 - 3 = 5."},
+      "difficultyTier": "hard",
+      "tags": ["equal-sign","missing-number"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_eb31874ec2f6d8aa",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these equations are true? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"2 + 5 = 7"},"isCorrect":true},
+        {"id":"b","content":{"text":"9 = 4 + 4"},"isCorrect":false},
+        {"id":"c","content":{"text":"3 + 3 = 6"},"isCorrect":true},
+        {"id":"d","content":{"text":"10 = 12 - 1"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"2 + 5 = 7 is true, and 3 + 3 = 6 is true. (4 + 4 = 8, not 9. 12 - 1 = 11, not 10.)"},
+      "difficultyTier": "hard",
+      "tags": ["equal-sign","true-false"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_38129ca8268d7122",
+      "questionType": "matching",
+      "prompt": {"text":"Match each equation to whether it is true or false."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"4 + 4 = 8"},"rightId":"r0","rightContent":{"text":"True"}},
+        {"leftId":"l1","leftContent":{"text":"7 = 2 + 4"},"rightId":"r1","rightContent":{"text":"False"}},
+        {"leftId":"l2","leftContent":{"text":"10 = 10"},"rightId":"r2","rightContent":{"text":"True"}}
+      ],
+      "explanation": {"text":"4 + 4 = 8 is true. 2 + 4 = 6, not 7, so that equation is false. 10 = 10 is true — the same number on both sides."},
+      "difficultyTier": "medium",
+      "tags": ["equal-sign","true-false"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

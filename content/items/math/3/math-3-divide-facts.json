@@ -1,0 +1,71 @@
+{
+  "skillId": "math-3-divide-facts",
+  "subject": "math",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_529fe5acf060833b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"24 ÷ 6 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":true},
+        {"id":"c","content":{"text":"5"},"isCorrect":false},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"24 ÷ 6 = 4. Think: 6 × 4 = 24."},
+      "difficultyTier": "medium",
+      "tags": ["division","facts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f623e30334a766c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"36 ÷ 9 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":true},
+        {"id":"c","content":{"text":"5"},"isCorrect":false},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"36 ÷ 9 = 4. Think: 9 × 4 = 36."},
+      "difficultyTier": "medium",
+      "tags": ["division","facts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_dc1a77e1535ce5dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"30 cookies are shared equally among 5 friends. How many does each get?"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"6"},"isCorrect":true},
+        {"id":"c","content":{"text":"7"},"isCorrect":false},
+        {"id":"d","content":{"text":"8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"30 ÷ 5 = 6. Each friend gets 6 cookies."},
+      "difficultyTier": "medium",
+      "tags": ["division","word-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2282308b751af584",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"56 ÷ 8 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"6"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":true},
+        {"id":"c","content":{"text":"8"},"isCorrect":false},
+        {"id":"d","content":{"text":"9"},"isCorrect":false}
+      ],
+      "explanation": {"text":"56 ÷ 8 = 7. Think: 8 × 7 = 56."},
+      "difficultyTier": "hard",
+      "tags": ["division","facts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

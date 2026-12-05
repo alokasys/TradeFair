@@ -1,0 +1,71 @@
+{
+  "skillId": "ela-8-comparing-genres",
+  "subject": "ela",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_adadca0c0cebb347",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When a movie is based on a book, comparing the two can reveal:"},
+      "options": [
+        {"id":"a","content":{"text":"That movies and books tell stories the same way"},"isCorrect":false},
+        {"id":"b","content":{"text":"How film and print change the way a story is told"},"isCorrect":true},
+        {"id":"c","content":{"text":"Which of the two cost more money to make"},"isCorrect":false},
+        {"id":"d","content":{"text":"Which of the two takes longer to finish"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Film and print are different mediums with different tools (visuals, pacing, dialogue), so adaptations often make meaningful changes."},
+      "difficultyTier": "hard",
+      "tags": ["comparing-genres","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_28e94722eef8a35e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A poem and a news article covering the same event would likely differ in:"},
+      "options": [
+        {"id":"a","content":{"text":"The event that they describe"},"isCorrect":false},
+        {"id":"b","content":{"text":"Nothing at all; they would be the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"The paper they are printed on"},"isCorrect":false},
+        {"id":"d","content":{"text":"Tone, structure, and figurative language"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A poem often uses figurative language and emotional tone, while a news article typically favors factual, straightforward reporting."},
+      "difficultyTier": "medium",
+      "tags": ["comparing-genres","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e34cdd34264aa828",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When a filmed version of a story departs from the original text, this is often done to:"},
+      "options": [
+        {"id":"a","content":{"text":"Confuse the audience intentionally"},"isCorrect":false},
+        {"id":"b","content":{"text":"Make the story objectively worse on purpose"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fit the new medium, such as a film's running time"},"isCorrect":true},
+        {"id":"d","content":{"text":"Follow a rule that films must match the book exactly"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Adaptations often change details to fit a new medium’s needs, like pacing a film correctly or using visuals instead of narration."},
+      "difficultyTier": "hard",
+      "tags": ["comparing-genres","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ad596d91b1420a81",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A graphic novel telling the same story as a traditional novel would likely rely more heavily on:"},
+      "options": [
+        {"id":"a","content":{"text":"No visuals of any kind"},"isCorrect":false},
+        {"id":"b","content":{"text":"Long paragraphs of internal narration, exactly like the novel"},"isCorrect":false},
+        {"id":"c","content":{"text":"Visual art and panel layout to convey action, mood, and pacing"},"isCorrect":true},
+        {"id":"d","content":{"text":"Footnotes explaining every image"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Graphic novels use art, panel size, and layout as storytelling tools in ways traditional prose cannot."},
+      "difficultyTier": "medium",
+      "tags": ["comparing-genres","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

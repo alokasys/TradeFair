@@ -1,0 +1,103 @@
+{
+  "skillId": "ela-8-figurative-language-adv",
+  "subject": "ela",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_d3defc30d203232c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What figure of speech is used here: \"\"Oh, great,\" he said flatly, staring at the pouring rain on what was supposed to be his picnic day.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Onomatopoeia"},"isCorrect":false},
+        {"id":"b","content":{"text":"Simile"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hyperbole"},"isCorrect":false},
+        {"id":"d","content":{"text":"Verbal irony"},"isCorrect":true}
+      ],
+      "explanation": {"text":"This is an example of verbal irony — saying something that means the opposite of what is actually meant, often for effect."},
+      "difficultyTier": "hard",
+      "tags": ["figurative-language","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5a5cf60e3112244e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What figure of speech is used here: \"Her patience was a deep well that never ran dry.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Onomatopoeia (sound words)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Simile (uses like or as)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hyperbole (exaggeration)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Metaphor (one thing is another)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"It says her patience was a deep well, without like or as, so it is a metaphor. Adding that the well never ran dry extends the comparison."},
+      "difficultyTier": "hard",
+      "tags": ["figurative-language","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0334f1aff0323f3f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What figure of speech is used here: \"The robot’s \"decision\" to help was really just a line of pre-written code.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Simile"},"isCorrect":false},
+        {"id":"b","content":{"text":"Verbal irony"},"isCorrect":true},
+        {"id":"c","content":{"text":"Hyperbole"},"isCorrect":false},
+        {"id":"d","content":{"text":"Onomatopoeia"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is an example of verbal irony — saying something that means the opposite of what is actually meant, often for effect."},
+      "difficultyTier": "hard",
+      "tags": ["figurative-language","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c3807a1248bec402",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What figure of speech is used here: \"Time is a thief, quietly stealing moments we can never get back.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Onomatopoeia (sound words)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Simile (uses like or as)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hyperbole (exaggeration)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Metaphor (one thing is another)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"It says time is a thief, without like or as, so it is a metaphor. Describing how the thief steals moments extends the comparison."},
+      "difficultyTier": "hard",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7af03dedb980c25a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What figure of speech is used here: \"\"Perfect,\" she muttered, watching her presentation slides freeze right as the principal walked in.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Verbal irony"},"isCorrect":true},
+        {"id":"b","content":{"text":"Simile"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hyperbole"},"isCorrect":false},
+        {"id":"d","content":{"text":"Onomatopoeia"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is an example of verbal irony — saying something that means the opposite of what is actually meant, often for effect."},
+      "difficultyTier": "hard",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d76da1479b495160",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Verbal irony occurs when:"},
+      "options": [
+        {"id":"a","content":{"text":"Two unrelated things are directly compared using \"like\" or \"as\""},"isCorrect":false},
+        {"id":"b","content":{"text":"A character describes a sound using a word that mimics it"},"isCorrect":false},
+        {"id":"c","content":{"text":"A speaker says something that means the opposite of their literal words"},"isCorrect":true},
+        {"id":"d","content":{"text":"An exaggeration is used purely for emphasis"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Verbal irony is when what is said differs from (often opposite of) what is actually meant."},
+      "difficultyTier": "hard",
+      "tags": ["figurative-language","irony","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

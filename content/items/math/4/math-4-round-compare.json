@@ -1,0 +1,95 @@
+{
+  "skillId": "math-4-round-compare",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_1fad67d78aeef07f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Round 4,672 to the nearest hundred."},
+      "options": [
+        {"id":"a","content":{"text":"4,600"},"isCorrect":false},
+        {"id":"b","content":{"text":"4,700"},"isCorrect":true},
+        {"id":"c","content":{"text":"4,800"},"isCorrect":false},
+        {"id":"d","content":{"text":"5,000"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Look at the tens digit (7). Since 7 ≥ 5, round up: 4,672 rounds to 4,700."},
+      "difficultyTier": "medium",
+      "tags": ["rounding","place-value"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_063bf63f36e1559c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Round 38,450 to the nearest thousand."},
+      "options": [
+        {"id":"a","content":{"text":"37,000"},"isCorrect":false},
+        {"id":"b","content":{"text":"38,000"},"isCorrect":true},
+        {"id":"c","content":{"text":"39,000"},"isCorrect":false},
+        {"id":"d","content":{"text":"40,000"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Look at the hundreds digit (4). Since 4 < 5, round down: 38,450 rounds to 38,000."},
+      "difficultyTier": "medium",
+      "tags": ["rounding","place-value"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c254526526117c2d",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Round 2,951 to the nearest ten."},
+      "answer": {"acceptedValues":["2,950","2950"],"displayAnswer":"2,950"},
+      "explanation": {"text":"Look at the ones digit (1). Since 1 < 5, round down: 2,951 rounds to 2,950."},
+      "difficultyTier": "medium",
+      "tags": ["rounding","place-value"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c3bc856a3c7b3729",
+      "questionType": "true_false",
+      "prompt": {"text":"When rounding, if the digit to the right of the place you are rounding to is 5 or more, you round up."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — that is the standard rounding rule."},
+      "difficultyTier": "easy",
+      "tags": ["rounding","rule"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5a65be0eb19d0314",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which symbol makes this true? 58,204 ___ 58,240"},
+      "options": [
+        {"id":"a","content":{"text":"<"},"isCorrect":true},
+        {"id":"b","content":{"text":">"},"isCorrect":false},
+        {"id":"c","content":{"text":"="},"isCorrect":false},
+        {"id":"d","content":{"text":"≠"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Comparing digit by digit, the tens place differs: 0 < 4, so 58,204 < 58,240."},
+      "difficultyTier": "medium",
+      "tags": ["compare","place-value"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c5a2240300c32c45",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these five-digit numbers in order from least to greatest."},
+      "items": [
+        {"id":"a","content":{"text":"45,032"},"correctPosition":0},
+        {"id":"b","content":{"text":"45,302"},"correctPosition":1},
+        {"id":"c","content":{"text":"45,320"},"correctPosition":2}
+      ],
+      "explanation": {"text":"Comparing the hundreds digit first: 45,032 has a 0, while the other two have a 3, so it is smallest. Comparing the tens digit of the remaining two: 45,302 has a 0 and 45,320 has a 2, so 45,302 < 45,320."},
+      "difficultyTier": "hard",
+      "tags": ["compare","place-value","ordering"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

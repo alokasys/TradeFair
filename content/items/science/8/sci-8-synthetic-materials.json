@@ -1,0 +1,964 @@
+{
+  "skillId": "sci-8-synthetic-materials",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_e9eeec0db290c281",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which material is synthetic, made by people through a chemical process?"},
+      "options": [
+        {"id":"a","content":{"text":"cotton"},"isCorrect":false},
+        {"id":"b","content":{"text":"wool"},"isCorrect":false},
+        {"id":"c","content":{"text":"wood"},"isCorrect":false},
+        {"id":"d","content":{"text":"nylon"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Nylon is made by reacting chemicals from petroleum. Cotton, wool and wood come straight from plants and animals."},
+      "difficultyTier": "easy",
+      "tags": ["natural-or-synthetic"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Which one doesn't grow on a plant or an animal?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d9b84d49fe674f89",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a natural material?"},
+      "options": [
+        {"id":"a","content":{"text":"nylon"},"isCorrect":false},
+        {"id":"b","content":{"text":"silk"},"isCorrect":true},
+        {"id":"c","content":{"text":"polyester"},"isCorrect":false},
+        {"id":"d","content":{"text":"plastic wrap"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Silk is spun by silkworms. The others are made in factories through chemical reactions."},
+      "difficultyTier": "easy",
+      "tags": ["natural-or-synthetic"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Which one is made by an animal?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3d6c14122dd8a160",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Most plastics are made from which natural resources?"},
+      "options": [
+        {"id":"a","content":{"text":"sand and limestone"},"isCorrect":false},
+        {"id":"b","content":{"text":"trees and cotton"},"isCorrect":false},
+        {"id":"c","content":{"text":"seawater and salt"},"isCorrect":false},
+        {"id":"d","content":{"text":"petroleum and natural gas"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Chemicals separated from oil and natural gas are reacted to make most plastics."},
+      "difficultyTier": "easy",
+      "tags": ["resources"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Think of fossil fuels."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0ab875ee75f8f302",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Nylon is made by reacting chemicals that come from petroleum. Which statement is true?"},
+      "options": [
+        {"id":"a","content":{"text":"Nylon is just petroleum that has been spun into long threads."},"isCorrect":false},
+        {"id":"b","content":{"text":"Nylon is found growing naturally on some kinds of plants."},"isCorrect":false},
+        {"id":"c","content":{"text":"Nylon is made by mixing silk and oil together in a vat."},"isCorrect":false},
+        {"id":"d","content":{"text":"Nylon is a new substance with properties unlike the starting ones."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A chemical reaction rearranges atoms into a new substance, so nylon behaves very differently from the chemicals it came from."},
+      "difficultyTier": "medium",
+      "tags": ["process"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What does a chemical reaction make?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_14f6dbb44583bf5f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which process makes a synthetic material?"},
+      "options": [
+        {"id":"a","content":{"text":"cutting a log from a tree into boards"},"isCorrect":false},
+        {"id":"b","content":{"text":"spinning wool from a sheep into yarn"},"isCorrect":false},
+        {"id":"c","content":{"text":"reacting chemicals from oil to form a plastic"},"isCorrect":true},
+        {"id":"d","content":{"text":"grinding wheat from a farm into flour"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Only the reaction forms a new substance. Cutting, spinning and grinding change shape or size, not the substance."},
+      "difficultyTier": "medium",
+      "tags": ["process"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which one makes a new substance?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a4971b254bace714",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Soap is made by heating fats or oils with a strong base called lye. Why is soap considered synthetic?"},
+      "options": [
+        {"id":"a","content":{"text":"It is mixed with water and stays the same substance."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is found in its final form in nature."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is cut from blocks of natural rock."},"isCorrect":false},
+        {"id":"d","content":{"text":"A chemical reaction turns the fats into a new substance."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The fats react with the lye to form soap, a new substance with new properties, such as lifting grease."},
+      "difficultyTier": "hard",
+      "tags": ["process"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Does the fat stay fat?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6bea49fcc08553cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Since the early 1900s, factories have turned nitrogen from the air and hydrogen from natural gas into ammonia for fertilizer. What has been one major effect on society?"},
+      "options": [
+        {"id":"a","content":{"text":"Farms need much more land to grow the same food."},"isCorrect":false},
+        {"id":"b","content":{"text":"Farms grow far more food, feeding billions more people."},"isCorrect":true},
+        {"id":"c","content":{"text":"The air has run out of nitrogen in many places."},"isCorrect":false},
+        {"id":"d","content":{"text":"Natural gas is no longer used for anything else."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Synthetic fertilizer greatly raised crop yields. Roughly half the world's people today rely on food grown with it."},
+      "difficultyTier": "hard",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What does fertilizer do for crops?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7ee9df28ab43d7e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"People once chewed willow bark to ease pain. Today, aspirin is made in factories by chemical reactions, starting from chemicals that come from petroleum. What advantage does the synthetic version have?"},
+      "options": [
+        {"id":"a","content":{"text":"It works without entering the body at all."},"isCorrect":false},
+        {"id":"b","content":{"text":"Each pill holds a steady, measured amount of medicine."},"isCorrect":true},
+        {"id":"c","content":{"text":"It can be made from fresh willow trees alone."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is a natural substance, not a new one."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Factory-made aspirin is pure and measured, while the amount of medicine in bark varies from tree to tree."},
+      "difficultyTier": "medium",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"How much medicine is in a piece of bark?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7cabdd72709c671a",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are effects of plastics on society? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"more trees cut down to make plastic"},"isCorrect":false},
+        {"id":"b","content":{"text":"cheap, light packaging that keeps food fresh"},"isCorrect":true},
+        {"id":"c","content":{"text":"plastic litter in oceans that harms wildlife"},"isCorrect":true},
+        {"id":"d","content":{"text":"medical tools that can be used once and thrown away"},"isCorrect":true},
+        {"id":"e","content":{"text":"plastic bags that break down in a week"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Plastics bring cheap packaging and safer single-use medical tools, but also long-lasting litter. Plastic is made from oil and gas, not trees."},
+      "difficultyTier": "medium",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Think about both benefits and costs."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_337d3b65d4aafc30",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"During World War II, natural rubber from Southeast Asia became hard to get. How did the United States keep making tires?"},
+      "options": [
+        {"id":"a","content":{"text":"It stopped using tires on its trucks and jeeps."},"isCorrect":false},
+        {"id":"b","content":{"text":"It grew rubber trees in every state instead."},"isCorrect":false},
+        {"id":"c","content":{"text":"It made tires out of glass and steel instead."},"isCorrect":false},
+        {"id":"d","content":{"text":"It made synthetic rubber from petroleum chemicals."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A crash program built factories that made synthetic rubber, replacing most of the natural rubber supply."},
+      "difficultyTier": "medium",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What else could be turned into a rubbery material?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b7e753b8ff930ee0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Kevlar, a synthetic fiber made from petroleum chemicals, is about five times as strong as steel of the same weight. Which use fits this property?"},
+      "options": [
+        {"id":"a","content":{"text":"soft blankets for babies"},"isCorrect":false},
+        {"id":"b","content":{"text":"paper for printing books"},"isCorrect":false},
+        {"id":"c","content":{"text":"vests that protect police officers"},"isCorrect":true},
+        {"id":"d","content":{"text":"food wrap that clings to bowls"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Kevlar's great strength for its weight makes it useful in protective vests, helmets and ropes."},
+      "difficultyTier": "easy",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which use needs something very strong but light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9910f11150b5b67c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Nonstick coatings on frying pans are synthetic materials. Which property makes them useful?"},
+      "options": [
+        {"id":"a","content":{"text":"They melt at low temperatures."},"isCorrect":false},
+        {"id":"b","content":{"text":"Food doesn't stick to them."},"isCorrect":true},
+        {"id":"c","content":{"text":"They dissolve in cooking oil."},"isCorrect":false},
+        {"id":"d","content":{"text":"They make food cook unevenly."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The coating's slippery surface keeps food from sticking."},
+      "difficultyTier": "easy",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"The name gives a clue."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_36b802121756c1af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Biodiesel is made by reacting vegetable oil with an alcohol. What kind of material is biodiesel?"},
+      "options": [
+        {"id":"a","content":{"text":"a natural fuel pumped up from the ground"},"isCorrect":false},
+        {"id":"b","content":{"text":"a synthetic fuel made from a natural resource"},"isCorrect":true},
+        {"id":"c","content":{"text":"a metal mined from rock in the ground"},"isCorrect":false},
+        {"id":"d","content":{"text":"a fuel that forms in the ocean by itself"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A chemical reaction turns a natural resource, vegetable oil, into a new substance that can run diesel engines."},
+      "difficultyTier": "medium",
+      "tags": ["resources"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Was a chemical reaction involved?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1a1658eba5c61a0f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fuel ethanol is made by fermenting sugars from corn. Which natural resource does it come from?"},
+      "options": [
+        {"id":"a","content":{"text":"crude oil pumped from wells"},"isCorrect":false},
+        {"id":"b","content":{"text":"iron ore dug from mines"},"isCorrect":false},
+        {"id":"c","content":{"text":"seawater from the ocean"},"isCorrect":false},
+        {"id":"d","content":{"text":"a crop grown on farms"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Yeast ferments the sugars in corn, a farm crop, into ethanol."},
+      "difficultyTier": "easy",
+      "tags": ["resources"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Where does corn grow?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bd34cdf422ace8a6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Glass is made by heating sand with soda ash and limestone until they melt and react. Which natural resource is the main ingredient?"},
+      "options": [
+        {"id":"a","content":{"text":"sand"},"isCorrect":true},
+        {"id":"b","content":{"text":"salt"},"isCorrect":false},
+        {"id":"c","content":{"text":"clay"},"isCorrect":false},
+        {"id":"d","content":{"text":"coal"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sand, mostly silica, is the main raw material in ordinary glass."},
+      "difficultyTier": "easy",
+      "tags": ["resources"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Which ingredient is listed first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_088c3d07890f2ebe",
+      "questionType": "matching",
+      "prompt": {"text":"Match each synthetic material with the natural resource it mostly comes from."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"plastic bottle"},"rightId":"r0","rightContent":{"text":"petroleum"}},
+        {"leftId":"l1","leftContent":{"text":"glass jar"},"rightId":"r1","rightContent":{"text":"sand"}},
+        {"leftId":"l2","leftContent":{"text":"biodiesel"},"rightId":"r2","rightContent":{"text":"vegetable oil"}},
+        {"leftId":"l3","leftContent":{"text":"ammonia fertilizer"},"rightId":"r3","rightContent":{"text":"nitrogen in the air"}}
+      ],
+      "explanation": {"text":"Every synthetic material starts with a natural resource that a chemical process changes."},
+      "difficultyTier": "medium",
+      "tags": ["resources"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Think about what each one is made from."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1965d1e1d80983af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When nylon stockings went on sale in 1940, they quickly replaced many silk stockings. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"Silk was made from oil and ran out."},"isCorrect":false},
+        {"id":"b","content":{"text":"Nylon was found growing in the wild."},"isCorrect":false},
+        {"id":"c","content":{"text":"Silk stockings were banned by law."},"isCorrect":false},
+        {"id":"d","content":{"text":"Nylon was cheaper and more durable."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Nylon could be made in large amounts at low cost and resisted runs better than silk."},
+      "difficultyTier": "medium",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What would make shoppers switch?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_61645b76efefed90",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Making plastics uses petroleum, a nonrenewable resource. Which is one way society can reduce this use?"},
+      "options": [
+        {"id":"a","content":{"text":"throwing plastics into landfills"},"isCorrect":false},
+        {"id":"b","content":{"text":"burning more oil for heat"},"isCorrect":false},
+        {"id":"c","content":{"text":"recycling plastics into new products"},"isCorrect":true},
+        {"id":"d","content":{"text":"making plastic items thicker"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Recycled plastic replaces some new plastic, so less petroleum is needed."},
+      "difficultyTier": "easy",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Which choice reuses what has already been made?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_45cdaf5fb20d6808",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Plastic in the ocean breaks into tiny pieces over time but doesn't break down into natural substances quickly. What is one result?"},
+      "options": [
+        {"id":"a","content":{"text":"The plastic slowly turns back into crude oil."},"isCorrect":false},
+        {"id":"b","content":{"text":"The plastic becomes food that plants can use."},"isCorrect":false},
+        {"id":"c","content":{"text":"Tiny plastic bits end up inside fish and other animals."},"isCorrect":true},
+        {"id":"d","content":{"text":"The ocean water becomes cleaner over time."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Small plastic pieces are swallowed by sea animals and can move up food chains."},
+      "difficultyTier": "medium",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Where can tiny pieces go?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5e67f4b44b5f559e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Some plastics are now made from corn starch instead of petroleum. What is one possible benefit?"},
+      "options": [
+        {"id":"a","content":{"text":"They can't be used as packaging."},"isCorrect":false},
+        {"id":"b","content":{"text":"They require more oil to make."},"isCorrect":false},
+        {"id":"c","content":{"text":"They are found in nature as-is."},"isCorrect":false},
+        {"id":"d","content":{"text":"They come from a renewable resource."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Corn can be grown again each year, unlike petroleum."},
+      "difficultyTier": "medium",
+      "tags": ["resources"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which resource can be grown again?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d8eb13b5afd62482",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In 1856, a student trying to make a medicine from coal tar made a purple dye instead. Before then, purple dye came from thousands of sea snails. What did the synthetic dye change?"},
+      "options": [
+        {"id":"a","content":{"text":"Purple clothing became cheap enough for many people."},"isCorrect":true},
+        {"id":"b","content":{"text":"Purple clothing became rarer and cost much more."},"isCorrect":false},
+        {"id":"c","content":{"text":"Sea snails were needed even more than before."},"isCorrect":false},
+        {"id":"d","content":{"text":"Coal tar was used to raise more sea snails."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Making dye from coal tar was far cheaper than collecting snails, so purple stopped being a luxury."},
+      "difficultyTier": "medium",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which way is cheaper to make the dye?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_89dac59dd622692a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Many modern medicines are synthetic. Why do drug makers often make a medicine in a factory instead of collecting it from a plant?"},
+      "options": [
+        {"id":"a","content":{"text":"They can make large, pure batches without using up rare plants."},"isCorrect":true},
+        {"id":"b","content":{"text":"Plant medicines stop working once the plants are picked."},"isCorrect":false},
+        {"id":"c","content":{"text":"Factories make medicines out of nothing at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"Plants make medicines too strong for anyone to use."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Factory synthesis gives a steady, pure supply and protects plants that could be harvested to extinction."},
+      "difficultyTier": "hard",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Think about supply and purity."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d14c655cf4b47d40",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Cement is made by heating limestone and clay in a kiln, where they react. Which statement is true?"},
+      "options": [
+        {"id":"a","content":{"text":"Cement has properties that limestone and clay don't."},"isCorrect":true},
+        {"id":"b","content":{"text":"Cement is limestone that has been ground into powder."},"isCorrect":false},
+        {"id":"c","content":{"text":"Cement forms naturally in caves over a long time."},"isCorrect":false},
+        {"id":"d","content":{"text":"Cement is clay that has simply been dried in the sun."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The reaction in the kiln makes a new substance that hardens when mixed with water, which limestone and clay don't do."},
+      "difficultyTier": "hard",
+      "tags": ["process"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Did a reaction happen in the kiln?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bc98ecee911ef5cd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which observation shows that making a synthetic material involves a chemical change?"},
+      "options": [
+        {"id":"a","content":{"text":"The product is the same color as one starting material."},"isCorrect":false},
+        {"id":"b","content":{"text":"The product can be cut into smaller and smaller pieces."},"isCorrect":false},
+        {"id":"c","content":{"text":"The product has properties none of the starting materials had."},"isCorrect":true},
+        {"id":"d","content":{"text":"The product is stored in a warehouse after it is made."},"isCorrect":false}
+      ],
+      "explanation": {"text":"New properties mean a new substance formed, which is the sign of a chemical change."},
+      "difficultyTier": "hard",
+      "tags": ["process"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What is the sign of a new substance?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_662f89a771f619f3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fleece jackets are often made from recycled plastic bottles. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Plastic bottles are a natural resource."},"isCorrect":false},
+        {"id":"b","content":{"text":"Used plastic can become a new product."},"isCorrect":true},
+        {"id":"c","content":{"text":"Fleece comes just from sheep's wool."},"isCorrect":false},
+        {"id":"d","content":{"text":"Bottles and fleece share no materials."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Recycling turns waste plastic into new things, such as fleece fabric."},
+      "difficultyTier": "medium",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What were the bottles turned into?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1ce694eaa6f14596",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student is researching how a new plastic affects the environment. Which source is most trustworthy?"},
+      "options": [
+        {"id":"a","content":{"text":"a study by scientists, checked by other scientists"},"isCorrect":true},
+        {"id":"b","content":{"text":"an ad from the company that sells the new plastic"},"isCorrect":false},
+        {"id":"c","content":{"text":"a post by someone who strongly dislikes all plastics"},"isCorrect":false},
+        {"id":"d","content":{"text":"a video about plastic with no sources listed"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Research reviewed by other scientists is more reliable than ads, opinions or unsourced videos."},
+      "difficultyTier": "medium",
+      "tags": ["information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Who has a reason to be careful and fair?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cd5ca1b43b350c8c",
+      "questionType": "multi_select",
+      "prompt": {"text":"A town is deciding whether to ban plastic shopping bags. Which facts are relevant? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Plastic bags can last for many years as litter."},"isCorrect":true},
+        {"id":"b","content":{"text":"Reusable bags must be used many times to pay back their making."},"isCorrect":true},
+        {"id":"c","content":{"text":"Plastic bags come in many colors."},"isCorrect":false},
+        {"id":"d","content":{"text":"Paper bags take more energy to make than plastic bags."},"isCorrect":true},
+        {"id":"e","content":{"text":"Most bags are carried with one hand."},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Litter, energy use and the number of reuses all bear on the decision. Color and how bags are carried don't."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 3,
+      "hint": {"text":"Which facts are about effects on the environment?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e943569351dc02a6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is nylon used for parachutes and climbing ropes?"},
+      "options": [
+        {"id":"a","content":{"text":"It is strong, light and stretches a little without breaking."},"isCorrect":true},
+        {"id":"b","content":{"text":"It dissolves in rain, so it is easy to clean off."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is heavy, which keeps parachutes from blowing away."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is brittle and snaps easily under a heavy load."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Nylon's strength, low weight and slight stretch let it absorb sudden pulls."},
+      "difficultyTier": "easy",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"What does a climbing rope need to do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_af3ef0983cfc0e9b",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order to show how a plastic bottle is made."},
+      "items": [
+        {"id":"a","content":{"text":"Drill for crude oil."},"correctPosition":0},
+        {"id":"b","content":{"text":"Separate the oil into chemicals at a refinery."},"correctPosition":1},
+        {"id":"c","content":{"text":"React the chemicals to form plastic pellets."},"correctPosition":2},
+        {"id":"d","content":{"text":"Melt and shape the pellets into bottles."},"correctPosition":3}
+      ],
+      "explanation": {"text":"A natural resource is collected, separated, reacted into a new substance, then shaped."},
+      "difficultyTier": "medium",
+      "tags": ["resources"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Start with the natural resource."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_67c7f1692b662de0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When synthetic fibers became common, demand for some natural fibers fell. Which group was most directly affected?"},
+      "options": [
+        {"id":"a","content":{"text":"workers who drilled for oil"},"isCorrect":false},
+        {"id":"b","content":{"text":"workers who built chemical plants"},"isCorrect":false},
+        {"id":"c","content":{"text":"workers who raised silkworms for silk"},"isCorrect":true},
+        {"id":"d","content":{"text":"workers who made nylon"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Nylon replaced much of the silk used in stockings and other goods, cutting demand for silk."},
+      "difficultyTier": "medium",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which fiber did nylon replace?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b914ceead2861c34",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which materials are synthetic? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"plastic wrap"},"isCorrect":true},
+        {"id":"b","content":{"text":"wool"},"isCorrect":false},
+        {"id":"c","content":{"text":"polyester"},"isCorrect":true},
+        {"id":"d","content":{"text":"nylon"},"isCorrect":true},
+        {"id":"e","content":{"text":"cotton"},"isCorrect":false},
+        {"id":"f","content":{"text":"bamboo"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Polyester, nylon and plastic wrap are made by chemical reactions. Cotton, bamboo and wool come from living things."},
+      "difficultyTier": "easy",
+      "tags": ["natural-or-synthetic"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Which ones are made in factories by reactions?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d718180277ef48d3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does it mean that a material is synthetic?"},
+      "options": [
+        {"id":"a","content":{"text":"It is found in nature just as it is."},"isCorrect":false},
+        {"id":"b","content":{"text":"People made it by a chemical process from natural resources."},"isCorrect":true},
+        {"id":"c","content":{"text":"It is made by cutting or shaping a natural material."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is any material that comes from a plant."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Synthetic materials are new substances made through chemical reactions, starting from natural resources."},
+      "difficultyTier": "easy",
+      "tags": ["natural-or-synthetic"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Was a new substance made?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d6311a22371a3f37",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Plastics, many medicines and synthetic fabrics all start from petroleum. Why might this be a problem in the long run?"},
+      "options": [
+        {"id":"a","content":{"text":"Petroleum is renewable and grows back fast."},"isCorrect":false},
+        {"id":"b","content":{"text":"Petroleum can't be turned into useful things."},"isCorrect":false},
+        {"id":"c","content":{"text":"Petroleum is nonrenewable and will run low."},"isCorrect":true},
+        {"id":"d","content":{"text":"Synthetic things can last forever."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Petroleum forms over millions of years, so supplies used today won't be replaced."},
+      "difficultyTier": "medium",
+      "tags": ["resources"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Can petroleum be replaced quickly?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_17d90956edb8fdc0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Synthetic fertilizers help crops grow, but runoff can wash them into lakes. What can happen next?"},
+      "options": [
+        {"id":"a","content":{"text":"The lake water turns into fertilizer."},"isCorrect":false},
+        {"id":"b","content":{"text":"Fish grow faster from the nutrients."},"isCorrect":false},
+        {"id":"c","content":{"text":"Algae bloom, then decay and use up the oxygen."},"isCorrect":true},
+        {"id":"d","content":{"text":"The lake dries up from the extra nitrogen."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Extra nutrients feed huge algae blooms. When the algae die, decay uses up oxygen that fish need."},
+      "difficultyTier": "hard",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What else does fertilizer help grow?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6ca9621afb39bb01",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Synthetic chemicals called CFCs were once used in refrigerators and spray cans. Scientists found they were thinning the ozone layer. What did countries do?"},
+      "options": [
+        {"id":"a","content":{"text":"made more CFCs to help repair the ozone layer"},"isCorrect":false},
+        {"id":"b","content":{"text":"moved CFC factories closer to the ozone layer"},"isCorrect":false},
+        {"id":"c","content":{"text":"agreed to phase them out and use safer substitutes"},"isCorrect":true},
+        {"id":"d","content":{"text":"painted spray cans a different color to fix it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In 1987, countries agreed to stop making ozone-harming CFCs, and the ozone layer is slowly recovering."},
+      "difficultyTier": "medium",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What would stop the damage?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0d83e0ee1e22424b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are many food containers made of plastic instead of glass?"},
+      "options": [
+        {"id":"a","content":{"text":"Plastic is heavier and breaks more easily."},"isCorrect":false},
+        {"id":"b","content":{"text":"Glass is made from oil, which costs more."},"isCorrect":false},
+        {"id":"c","content":{"text":"Plastic keeps food hotter than glass."},"isCorrect":false},
+        {"id":"d","content":{"text":"Plastic is lighter and less likely to shatter."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Plastic's low weight and toughness make it cheaper to ship and safer to handle."},
+      "difficultyTier": "easy",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Think about weight and breaking."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e1787c234b0bdceb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A study found that a cotton tote bag must be used about 130 times before it has a lower climate impact than a single-use plastic bag. What does this suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"Reusable bags help most when they are used many times."},"isCorrect":true},
+        {"id":"b","content":{"text":"Cotton bags are harmful however often they are used."},"isCorrect":false},
+        {"id":"c","content":{"text":"Plastic bags have no effect at all on the climate."},"isCorrect":false},
+        {"id":"d","content":{"text":"Using a cotton tote just once beats a plastic bag."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Making a cotton bag uses a lot of resources, so it pays off only after many uses."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 3,
+      "hint": {"text":"What happens if the tote is used just once?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_eec9e4d8ef8c4af9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Washing polyester clothes releases tiny fibers that can pass through water treatment plants. Where can these fibers end up?"},
+      "options": [
+        {"id":"a","content":{"text":"back in oil wells"},"isCorrect":false},
+        {"id":"b","content":{"text":"inside cotton plants"},"isCorrect":false},
+        {"id":"c","content":{"text":"in the washer's motor"},"isCorrect":false},
+        {"id":"d","content":{"text":"in rivers and oceans"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Fibers that slip through treatment plants travel with the water into rivers and the sea."},
+      "difficultyTier": "medium",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Where does treated wastewater go?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_15caf46cddca66c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A company makes a new fabric from a chemical reaction between substances taken from corn. Is the fabric natural or synthetic?"},
+      "options": [
+        {"id":"a","content":{"text":"natural, because corn is a plant grown in fields"},"isCorrect":false},
+        {"id":"b","content":{"text":"natural, because no oil was used to make it at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"synthetic, because a chemical process made a new substance"},"isCorrect":true},
+        {"id":"d","content":{"text":"synthetic, because it is sold in clothing stores"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A material is synthetic when people make a new substance by a chemical process, whatever natural resource it starts from."},
+      "difficultyTier": "hard",
+      "tags": ["natural-or-synthetic"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 3,
+      "hint": {"text":"Does the source matter, or the process?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d8180aa154349a72",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Polyester clothing dries faster than cotton. Why might a hiker choose it?"},
+      "options": [
+        {"id":"a","content":{"text":"It soaks up and holds more water."},"isCorrect":false},
+        {"id":"b","content":{"text":"It dries quickly after rain or sweat."},"isCorrect":true},
+        {"id":"c","content":{"text":"It is made from cotton plants."},"isCorrect":false},
+        {"id":"d","content":{"text":"It weighs more when it is dry."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Clothes that dry fast stay lighter and more comfortable outdoors."},
+      "difficultyTier": "easy",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"What happens to wet clothes on a hike?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_da057d19f54eb5c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these was made by a chemical reaction?"},
+      "options": [
+        {"id":"a","content":{"text":"soap made by heating fat with lye"},"isCorrect":true},
+        {"id":"b","content":{"text":"salt made by drying seawater"},"isCorrect":false},
+        {"id":"c","content":{"text":"flour made by grinding wheat"},"isCorrect":false},
+        {"id":"d","content":{"text":"butter made by churning cream"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fat reacts with lye to form soap. Drying, grinding and churning don't make new substances."},
+      "difficultyTier": "medium",
+      "tags": ["process"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which one forms a new substance?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a3f46762a7a3f7e5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A new material lets factories make lighter car parts that use less fuel, but it is hard to recycle. What should engineers weigh when deciding whether to use it?"},
+      "options": [
+        {"id":"a","content":{"text":"the color of the parts against their shape"},"isCorrect":false},
+        {"id":"b","content":{"text":"fuel saved during use against the waste it leaves"},"isCorrect":true},
+        {"id":"c","content":{"text":"how shiny the parts are against how loud"},"isCorrect":false},
+        {"id":"d","content":{"text":"the age of the factory against its size"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Choosing a material means weighing its benefits against its costs over its whole life."},
+      "difficultyTier": "hard",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 3,
+      "hint": {"text":"Think about both benefits and costs."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c9c292df609aef31",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Before synthetic fibers, ropes for ships were made from plant fibers such as hemp. Why did nylon rope largely replace them?"},
+      "options": [
+        {"id":"a","content":{"text":"Hemp rope is stronger and lasts longer at sea."},"isCorrect":false},
+        {"id":"b","content":{"text":"Nylon rope is stronger and doesn't rot when wet."},"isCorrect":true},
+        {"id":"c","content":{"text":"Nylon rope is made by twisting hemp fibers."},"isCorrect":false},
+        {"id":"d","content":{"text":"Hemp plants stopped growing after 1940."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Nylon resists rot and is stronger for its weight, which matters at sea."},
+      "difficultyTier": "medium",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What happens to plant fibers left wet?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1608ec000ae87d25",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A natural resource is collected and then changed by a chemical process into something with new properties. What has been made?"},
+      "options": [
+        {"id":"a","content":{"text":"a natural material"},"isCorrect":false},
+        {"id":"b","content":{"text":"a mixture of resources"},"isCorrect":false},
+        {"id":"c","content":{"text":"a raw resource"},"isCorrect":false},
+        {"id":"d","content":{"text":"a synthetic material"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That is what makes a material synthetic: a chemical process forming a new substance from natural resources."},
+      "difficultyTier": "easy",
+      "tags": ["natural-or-synthetic"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"New properties mean a new substance."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6f411493e2de0e4c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question about a new synthetic material asks about its impact on society?"},
+      "options": [
+        {"id":"a","content":{"text":"What chemicals react to form the material?"},"isCorrect":false},
+        {"id":"b","content":{"text":"At what temperature does the material melt?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Will it create jobs or put some people out of work?"},"isCorrect":true},
+        {"id":"d","content":{"text":"How many atoms are in one unit of the material?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Jobs are an effect on people. The others are about the material's chemistry."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which question is about people?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3e448bce68e8eceb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A factory makes a plastic from natural gas. Before the reaction, the starting chemical is a gas. After the reaction, the product is a solid that can be molded. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"The gas just cooled down into a solid."},"isCorrect":false},
+        {"id":"b","content":{"text":"A new substance with new properties was made."},"isCorrect":true},
+        {"id":"c","content":{"text":"Nothing changed except the container."},"isCorrect":false},
+        {"id":"d","content":{"text":"The plastic was in the gas from the start."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The product has properties the gas didn't, so a chemical reaction made a new substance."},
+      "difficultyTier": "hard",
+      "tags": ["process"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Compare the properties before and after."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c20cf736f7db4813",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A company says its plastic is \"biodegradable,\" but tests show it breaks down only in hot industrial compost, not in the ocean. What should a careful reader conclude?"},
+      "options": [
+        {"id":"a","content":{"text":"It may still pollute the ocean if it ends up there."},"isCorrect":true},
+        {"id":"b","content":{"text":"It breaks down quickly anywhere it ends up."},"isCorrect":false},
+        {"id":"c","content":{"text":"It can't break down under any conditions."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is a natural material, not a synthetic one."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A claim has to be checked against the conditions in the tests. In the ocean, this plastic acts much like ordinary plastic."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 3,
+      "hint": {"text":"Where did the tests show it breaking down?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9e28ed599675d36d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Cotton needs a lot of water to grow. Polyester needs petroleum and energy to make. Which statement best weighs these facts?"},
+      "options": [
+        {"id":"a","content":{"text":"Each fabric has costs, so the choice depends on which matters more."},"isCorrect":true},
+        {"id":"b","content":{"text":"Cotton costs the environment nothing, so it is the better choice."},"isCorrect":false},
+        {"id":"c","content":{"text":"Polyester costs the environment nothing, so it is the better choice."},"isCorrect":false},
+        {"id":"d","content":{"text":"Neither fabric uses any natural resources, so they are equal."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Both fabrics use natural resources in different ways. Weighing them means comparing the costs, not ignoring one."},
+      "difficultyTier": "hard",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 3,
+      "hint": {"text":"Does either fabric come free of costs?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_913296e20082f6a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Synthetic dye, synthetic fertilizer and synthetic rubber were each developed when natural supplies were costly or scarce. What pattern does this suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"Shortages of natural materials can drive new synthetic ones."},"isCorrect":true},
+        {"id":"b","content":{"text":"Synthetic materials are made when nature has plenty."},"isCorrect":false},
+        {"id":"c","content":{"text":"Scarce materials keep people from inventing anything."},"isCorrect":false},
+        {"id":"d","content":{"text":"New synthetic materials appear by accident every time."},"isCorrect":false}
+      ],
+      "explanation": {"text":"When a natural material is hard to get, people have a reason to find another way to make it."},
+      "difficultyTier": "hard",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 3,
+      "hint": {"text":"What did all three situations have in common?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f27c6a871d1f8c4c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A city switches its buses from regular diesel to biodiesel made from used cooking oil. What is one likely benefit?"},
+      "options": [
+        {"id":"a","content":{"text":"It turns a waste product into fuel."},"isCorrect":true},
+        {"id":"b","content":{"text":"It uses more petroleum than before."},"isCorrect":false},
+        {"id":"c","content":{"text":"It stops the buses from needing fuel."},"isCorrect":false},
+        {"id":"d","content":{"text":"It turns the buses into electric ones."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Used cooking oil would otherwise be thrown away. A chemical process turns it into fuel and reduces the need for petroleum."},
+      "difficultyTier": "medium",
+      "tags": ["resources"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Where does the oil come from?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

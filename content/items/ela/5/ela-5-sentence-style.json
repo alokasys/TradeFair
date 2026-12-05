@@ -1,0 +1,1136 @@
+{
+  "skillId": "ela-5-sentence-style",
+  "subject": "ela",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_8e155c2116825f0a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence best combines these two sentences? The dog barked. The dog was brown."},
+      "options": [
+        {"id":"a","content":{"text":"The barked dog was brown."},"isCorrect":false},
+        {"id":"b","content":{"text":"The dog was brown barked."},"isCorrect":false},
+        {"id":"c","content":{"text":"The dog barked, the dog was brown."},"isCorrect":false},
+        {"id":"d","content":{"text":"The brown dog barked."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Moving the describing word \"brown\" in front of \"dog\" joins both ideas in one smooth sentence. A comma alone can't join two sentences."},
+      "hint": {"text":"Which choice keeps both ideas and reads smoothly?"},
+      "difficultyTier": "easy",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cfe8417c4d3fe97e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence best combines these sentences? Lena found a shell. It was on the beach. It was pink."},
+      "options": [
+        {"id":"a","content":{"text":"On the beach was pink, Lena found a shell."},"isCorrect":false},
+        {"id":"b","content":{"text":"Lena found a pink shell on the beach."},"isCorrect":true},
+        {"id":"c","content":{"text":"Lena found a shell, it was on the beach, it was pink."},"isCorrect":false},
+        {"id":"d","content":{"text":"Lena found a beach on the pink shell."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Pink\" describes the shell and \"on the beach\" tells where, so both fit into one sentence without changing the meaning."},
+      "hint": {"text":"Which choice keeps all three facts and their meaning?"},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e754af0c16827ae5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence best combines these sentences using a joining word? It started to rain. We kept playing."},
+      "options": [
+        {"id":"a","content":{"text":"It started to rain, so we kept playing."},"isCorrect":false},
+        {"id":"b","content":{"text":"It started to rain because we kept playing."},"isCorrect":false},
+        {"id":"c","content":{"text":"It started to rain, but we kept playing."},"isCorrect":true},
+        {"id":"d","content":{"text":"It started to rain, or we kept playing."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Playing in the rain is not what you would expect, so \"but\" shows the contrast. \"So\" and \"because\" would give a cause that isn't there, and \"or\" gives a choice."},
+      "hint": {"text":"How are the two ideas related? Does the second one go against what you would expect?"},
+      "difficultyTier": "hard",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8a1dceee606ec848",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence best combines these sentences? The museum was crowded. We waited in line for an hour."},
+      "options": [
+        {"id":"a","content":{"text":"The museum was crowded, we waited in line for an hour."},"isCorrect":false},
+        {"id":"b","content":{"text":"Unless the museum was crowded, we waited in line for an hour."},"isCorrect":false},
+        {"id":"c","content":{"text":"Although the museum was crowded, we waited in line for an hour."},"isCorrect":false},
+        {"id":"d","content":{"text":"Because the museum was crowded, we waited in line for an hour."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The crowd caused the wait, so \"because\" shows how the ideas connect. \"Although\" and \"unless\" don't fit, and a comma alone can't join two sentences."},
+      "hint": {"text":"Did the crowd cause the wait?"},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_15f5053db67f4d96",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence best combines these sentences? My aunt is a pilot. She flies to Japan."},
+      "options": [
+        {"id":"a","content":{"text":"My aunt, which is a pilot, flies to Japan."},"isCorrect":false},
+        {"id":"b","content":{"text":"My aunt who flies is a pilot to Japan."},"isCorrect":false},
+        {"id":"c","content":{"text":"My aunt is a pilot, she flies to Japan."},"isCorrect":false},
+        {"id":"d","content":{"text":"My aunt, who is a pilot, flies to Japan."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A \"who\" clause adds information about a person, so \"who is a pilot\" tucks the first sentence inside the second. \"Which\" is for things."},
+      "hint": {"text":"Use a clause that describes a person."},
+      "difficultyTier": "hard",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c8654a337180074a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which choice combines the sentences with a phrase? The cat sat on the windowsill. It watched the birds."},
+      "options": [
+        {"id":"a","content":{"text":"The cat sat on the windowsill, it watched the birds."},"isCorrect":false},
+        {"id":"b","content":{"text":"Sitting on the windowsill, the cat watched the birds."},"isCorrect":true},
+        {"id":"c","content":{"text":"Sitting on the windowsill, the birds watched the cat."},"isCorrect":false},
+        {"id":"d","content":{"text":"The cat sitting, watched the birds on the windowsill it."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The opening phrase \"Sitting on the windowsill\" describes the cat, so \"the cat\" must come right after it. Putting \"the birds\" there would mean the birds were sitting."},
+      "hint": {"text":"Whoever comes right after the opening phrase is the one doing it."},
+      "difficultyTier": "hard",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d220531479a0d95a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence best combines these sentences? Owls hunt at night. Owls have excellent hearing."},
+      "options": [
+        {"id":"a","content":{"text":"Owls hunt at night, owls have excellent hearing."},"isCorrect":false},
+        {"id":"b","content":{"text":"Owls hunt at night which hearing is excellent."},"isCorrect":false},
+        {"id":"c","content":{"text":"Owls, which have excellent hearing, hunt at night."},"isCorrect":true},
+        {"id":"d","content":{"text":"Owls have excellent night, and hearing hunts."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The clause \"which have excellent hearing\" adds the second fact without repeating \"owls.\""},
+      "hint": {"text":"Find a way to add one fact without repeating the word \"owls.\""},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7643f05a2b53341c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best revision of these sentences? Jen ran fast. Jen ran to the finish line. Jen won."},
+      "options": [
+        {"id":"a","content":{"text":"Jen ran fast, Jen ran to the finish line, Jen won."},"isCorrect":false},
+        {"id":"b","content":{"text":"Jen ran fast to the finish line and won."},"isCorrect":true},
+        {"id":"c","content":{"text":"Jen ran fast to the finish line. And won Jen."},"isCorrect":false},
+        {"id":"d","content":{"text":"Jen won fast to the finish line and ran."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Combining the details into one sentence with \"and\" removes the repeated \"Jen ran\" and keeps the order of events."},
+      "hint": {"text":"Which choice keeps the order of events and repeats nothing?"},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f9767d4989e90626",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence combines these with a pair of conjunctions? Tom can bring chips. Tom can bring fruit."},
+      "options": [
+        {"id":"a","content":{"text":"Tom can bring chips, Tom can bring fruit."},"isCorrect":false},
+        {"id":"b","content":{"text":"Tom can bring either chips or fruit."},"isCorrect":true},
+        {"id":"c","content":{"text":"Tom can bring both chips or fruit."},"isCorrect":false},
+        {"id":"d","content":{"text":"Tom can bring neither chips nor fruit."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Either ... or\" gives Tom a choice between the two. \"Neither ... nor\" would mean he can bring neither, which changes the meaning."},
+      "hint": {"text":"Tom has a choice. Which pair shows a choice?"},
+      "difficultyTier": "hard",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d30f755d672a04b8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence best combines these sentences? I like apples. I like pears."},
+      "options": [
+        {"id":"a","content":{"text":"I like apples and pears."},"isCorrect":true},
+        {"id":"b","content":{"text":"I like apples, I like pears."},"isCorrect":false},
+        {"id":"c","content":{"text":"I like and apples pears."},"isCorrect":false},
+        {"id":"d","content":{"text":"I like apples pears."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Both sentences say \"I like,\" so join the two things with \"and.\""},
+      "hint": {"text":"What is the same in both sentences?"},
+      "difficultyTier": "easy",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d3fa80220f40cc00",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence best combines these sentences? The sky was gray. The sky was cloudy."},
+      "options": [
+        {"id":"a","content":{"text":"The sky was gray, the sky was cloudy."},"isCorrect":false},
+        {"id":"b","content":{"text":"The sky was gray cloudy sky."},"isCorrect":false},
+        {"id":"c","content":{"text":"The sky was gray and cloudy."},"isCorrect":true},
+        {"id":"d","content":{"text":"The gray sky was the cloudy."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Both sentences describe the sky, so join the two describing words with \"and.\""},
+      "hint": {"text":"Both sentences start the same way. Join what is different."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_40c6f06f843f9648",
+      "questionType": "true_false",
+      "prompt": {"text":"Combining short, choppy sentences can make writing smoother to read."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Too many short sentences in a row sound choppy. Combining related ideas makes writing flow."},
+      "hint": {"text":"Read \"I woke up. I ate. I left.\" out loud. How does it sound?"},
+      "difficultyTier": "easy",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9b8bbdb5e678beba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision best fixes this choppy paragraph? We went to the lake. We swam. We ate lunch. We went home."},
+      "options": [
+        {"id":"a","content":{"text":"We went to the lake, swam, ate lunch, and then went home."},"isCorrect":true},
+        {"id":"b","content":{"text":"We went to the lake. We swam. We ate lunch. We went home then."},"isCorrect":false},
+        {"id":"c","content":{"text":"Went to the lake, swam, ate lunch, went home."},"isCorrect":false},
+        {"id":"d","content":{"text":"We went, we swam, we ate, we went home, we did it all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Listing the actions in one sentence keeps the order and removes the repeated \"We.\" The last choice has no subject, so it is a fragment."},
+      "hint": {"text":"Which choice reads smoothly and is still a complete sentence?"},
+      "difficultyTier": "hard",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_57c9889371886729",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision says the same thing in fewer words? In my opinion, I think that recess should be longer."},
+      "options": [
+        {"id":"a","content":{"text":"Recess, in my opinion, I think, should be longer."},"isCorrect":false},
+        {"id":"b","content":{"text":"I think recess should be longer."},"isCorrect":true},
+        {"id":"c","content":{"text":"In my opinion, I think that I think recess should be longer."},"isCorrect":false},
+        {"id":"d","content":{"text":"I think that in my opinion recess is long."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"In my opinion\" and \"I think\" say the same thing, so keep just one."},
+      "hint": {"text":"Look for two phrases that mean the same thing."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","reduce"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d873e2b495f8742a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision removes the repeated idea? The tiny little kitten slept."},
+      "options": [
+        {"id":"a","content":{"text":"The tiny little small kitten slept."},"isCorrect":false},
+        {"id":"b","content":{"text":"The tiny little kitten slept sleeping."},"isCorrect":false},
+        {"id":"c","content":{"text":"The kitten little slept."},"isCorrect":false},
+        {"id":"d","content":{"text":"The tiny kitten slept."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Tiny\" and \"little\" mean the same thing, so one of them can go."},
+      "hint": {"text":"Which two words mean the same thing?"},
+      "difficultyTier": "easy",
+      "tags": ["sentence-style","reduce"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_aa6cd3b5b0db4e56",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision is clearest and shortest without losing meaning? Due to the fact that it was raining, the game was postponed until a later time."},
+      "options": [
+        {"id":"a","content":{"text":"Because it was raining, the game was postponed."},"isCorrect":true},
+        {"id":"b","content":{"text":"It was raining, the game was postponed until a later time."},"isCorrect":false},
+        {"id":"c","content":{"text":"Because it rained, the game was."},"isCorrect":false},
+        {"id":"d","content":{"text":"Due to the fact that it rained, the game was postponed to later."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Due to the fact that\" means \"because,\" and \"postponed\" already means moved to a later time. The last choice cuts too much and loses the meaning."},
+      "hint": {"text":"Which wordy phrase can one word replace? What does \"postponed\" already mean?"},
+      "difficultyTier": "hard",
+      "tags": ["sentence-style","reduce"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7b9c0f6ad6b5b524",
+      "questionType": "true_false",
+      "prompt": {"text":"The sentence \"She whispered quietly\" repeats an idea, because whispering is already quiet."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Whispering means speaking quietly, so \"quietly\" adds nothing. \"She whispered\" says it all."},
+      "hint": {"text":"What does \"whisper\" already mean?"},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","reduce"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f3c86a3a93616c5e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word can be removed without changing the meaning? We returned back home after the game."},
+      "options": [
+        {"id":"a","content":{"text":"home"},"isCorrect":false},
+        {"id":"b","content":{"text":"after"},"isCorrect":false},
+        {"id":"c","content":{"text":"back"},"isCorrect":true},
+        {"id":"d","content":{"text":"game"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Returned\" already means went back, so \"back\" repeats the idea."},
+      "hint": {"text":"What does \"returned\" already mean?"},
+      "difficultyTier": "easy",
+      "tags": ["sentence-style","reduce"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5d2508002069760f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision removes the unneeded words? The reason why I was late is because I missed the bus."},
+      "options": [
+        {"id":"a","content":{"text":"The reason I was late is because of why I missed the bus."},"isCorrect":false},
+        {"id":"b","content":{"text":"Because I missed the bus is the reason why I was late."},"isCorrect":false},
+        {"id":"c","content":{"text":"I was late. The reason why is because I missed the bus."},"isCorrect":false},
+        {"id":"d","content":{"text":"I was late because I missed the bus."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"The reason why ... is because\" says the reason twice. \"I was late because I missed the bus\" says it once."},
+      "hint": {"text":"How many times does the sentence say \"the reason\"?"},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","reduce"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_051289de345da5a3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word can be cut from this sentence without changing its meaning? Please repeat that again."},
+      "options": [
+        {"id":"a","content":{"text":"again"},"isCorrect":true},
+        {"id":"b","content":{"text":"Please"},"isCorrect":false},
+        {"id":"c","content":{"text":"repeat"},"isCorrect":false},
+        {"id":"d","content":{"text":"that"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Repeat\" already means say again, so \"again\" is not needed."},
+      "hint": {"text":"What does \"repeat\" mean?"},
+      "difficultyTier": "easy",
+      "tags": ["sentence-style","reduce"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_381db22c4e8ff58c",
+      "questionType": "true_false",
+      "prompt": {"text":"The sentence \"I saw a big, large bear\" uses two words that mean the same thing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Big\" and \"large\" mean the same, so one can be cut: \"I saw a large bear.\""},
+      "hint": {"text":"Compare the two describing words."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-style","reduce"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_76af8bb5363cbe1e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision cuts a phrase that repeats an idea? At 8 a.m. in the morning, the bus arrived."},
+      "options": [
+        {"id":"a","content":{"text":"At 8 in the morning a.m., the bus arrived."},"isCorrect":false},
+        {"id":"b","content":{"text":"In the morning, at 8 a.m. in the morning, the bus arrived."},"isCorrect":false},
+        {"id":"c","content":{"text":"The bus arrived in the morning at 8 a.m. in the morning."},"isCorrect":false},
+        {"id":"d","content":{"text":"At 8 a.m., the bus arrived."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"A.m.\" already means in the morning, so \"in the morning\" repeats it."},
+      "hint": {"text":"What does \"a.m.\" mean?"},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","reduce"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4806218dc8f5c38d",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences have a word or phrase that repeats an idea? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"We returned to the start."},"isCorrect":false},
+        {"id":"b","content":{"text":"The result was a tie."},"isCorrect":false},
+        {"id":"c","content":{"text":"Let's return back to the start."},"isCorrect":true},
+        {"id":"d","content":{"text":"The end result was a tie."},"isCorrect":true},
+        {"id":"e","content":{"text":"She gave a happy smile."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"\"Return back\" repeats \"back,\" and \"end result\" repeats \"end,\" since a result comes at the end."},
+      "hint": {"text":"Look for two words where one already includes the meaning of the other."},
+      "difficultyTier": "hard",
+      "tags": ["sentence-style","reduce"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a3e11242de1ea996",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision is best for a reader? The movie that we watched last night at the theater downtown was a movie that was very long."},
+      "options": [
+        {"id":"a","content":{"text":"The movie we watched last night downtown was very long."},"isCorrect":true},
+        {"id":"b","content":{"text":"The movie was a movie that was very long last night."},"isCorrect":false},
+        {"id":"c","content":{"text":"We watched a movie. It was at the theater. It was downtown. It was long."},"isCorrect":false},
+        {"id":"d","content":{"text":"The movie that we watched at the theater was a movie, long."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The best revision keeps every fact but removes the repeated \"a movie that was.\" The choppy choice splits it into four short sentences."},
+      "hint": {"text":"Which choice keeps all the facts and repeats nothing?"},
+      "difficultyTier": "hard",
+      "tags": ["sentence-style","reduce"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0696bd2e8089831b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence adds details that tell when and where? The girl read."},
+      "options": [
+        {"id":"a","content":{"text":"After dinner, the girl read on the porch."},"isCorrect":true},
+        {"id":"b","content":{"text":"The girl read a book that was very good."},"isCorrect":false},
+        {"id":"c","content":{"text":"The girl read and read and read some more."},"isCorrect":false},
+        {"id":"d","content":{"text":"The girl, who likes to read, read a lot."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"After dinner\" tells when, and \"on the porch\" tells where."},
+      "hint": {"text":"Find the choice that answers both \"when?\" and \"where?\""},
+      "difficultyTier": "easy",
+      "tags": ["sentence-style","expand"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_072fe09e8ce07381",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision adds the most precise details to \"The bird sang\"?"},
+      "options": [
+        {"id":"a","content":{"text":"The bird that was there sang some songs for a while."},"isCorrect":false},
+        {"id":"b","content":{"text":"The bird sang and sang and sang all day long, I think."},"isCorrect":false},
+        {"id":"c","content":{"text":"The bird sang a song that was kind of nice to hear."},"isCorrect":false},
+        {"id":"d","content":{"text":"The red cardinal sang from the top of the maple tree."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Red cardinal\" names the bird exactly, and \"from the top of the maple tree\" says exactly where. The others add words but not precise details."},
+      "hint": {"text":"Which choice lets you picture exactly what happened?"},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","expand"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_63f94a864ef01a01",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which detail best expands the sentence to tell why? The team practiced extra hard ___."},
+      "options": [
+        {"id":"a","content":{"text":"with their coach and their families"},"isCorrect":false},
+        {"id":"b","content":{"text":"after school on Monday and Tuesday"},"isCorrect":false},
+        {"id":"c","content":{"text":"because the championship was on Saturday"},"isCorrect":true},
+        {"id":"d","content":{"text":"in the gym across the street from school"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A \"because\" clause gives a reason. The other choices tell where, when and with whom."},
+      "hint": {"text":"Which choice answers the question \"why?\""},
+      "difficultyTier": "hard",
+      "tags": ["sentence-style","expand"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7ae8dee5a1319e2c",
+      "questionType": "matching",
+      "prompt": {"text":"Match each added detail with the question it answers."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"at the library"},"rightId":"r0","rightContent":{"text":"where?"}},
+        {"leftId":"l1","leftContent":{"text":"on Tuesday afternoon"},"rightId":"r1","rightContent":{"text":"when?"}},
+        {"leftId":"l2","leftContent":{"text":"because she needed a book"},"rightId":"r2","rightContent":{"text":"why?"}},
+        {"leftId":"l3","leftContent":{"text":"very carefully"},"rightId":"r3","rightContent":{"text":"how?"}}
+      ],
+      "explanation": {"text":"Writers expand sentences with details that answer where, when, why and how."},
+      "hint": {"text":"Ask each question about the detail."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","expand"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3b6057ef3bd50479",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which revisions expand \"The car stopped\" with details? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Car stopped."},"isCorrect":false},
+        {"id":"b","content":{"text":"The car stopped suddenly when the light turned red."},"isCorrect":true},
+        {"id":"c","content":{"text":"Stopped the car."},"isCorrect":false},
+        {"id":"d","content":{"text":"The old blue car stopped at the corner."},"isCorrect":true},
+        {"id":"e","content":{"text":"The car."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"The first two keep the whole sentence and add details: what the car looked like, where, how and why it stopped. The others take words away."},
+      "hint": {"text":"Which choices keep the sentence complete and add something new?"},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","expand"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1e841ad5a4c6107c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A writer wants to make \"The storm was bad\" more interesting. Which revision works best?"},
+      "options": [
+        {"id":"a","content":{"text":"The storm was bad, and it was not good at all, either."},"isCorrect":false},
+        {"id":"b","content":{"text":"The storm knocked down trees and flooded the streets."},"isCorrect":true},
+        {"id":"c","content":{"text":"The storm was a really bad storm that was really bad."},"isCorrect":false},
+        {"id":"d","content":{"text":"The storm was very, very, very bad, and very scary."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Showing what the storm did (knocked down trees, flooded streets) is more interesting than repeating \"bad\" or \"very.\""},
+      "hint": {"text":"Which choice shows what happened instead of just saying \"bad\"?"},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","expand"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_07caccc85065ec35",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision expands the sentence with a clause that tells which one? The book is on the table."},
+      "options": [
+        {"id":"a","content":{"text":"The book is on the table in the hall by the stairs."},"isCorrect":false},
+        {"id":"b","content":{"text":"The book is on the table, I think, but I am not sure."},"isCorrect":false},
+        {"id":"c","content":{"text":"The book is on the table right now, as it was yesterday."},"isCorrect":false},
+        {"id":"d","content":{"text":"The book that I borrowed from Mia is on the table."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The clause \"that I borrowed from Mia\" tells which book. The others add where, when or how sure the writer is."},
+      "hint": {"text":"Which detail tells you which book it is?"},
+      "difficultyTier": "hard",
+      "tags": ["sentence-style","expand"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b2fa65a64b4476d5",
+      "questionType": "true_false",
+      "prompt": {"text":"Adding \"with a squeaky voice\" to \"The mouse spoke\" tells how the mouse spoke."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"With a squeaky voice\" describes the way the mouse spoke, so it answers \"how?\""},
+      "hint": {"text":"Which question does the new phrase answer?"},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","expand"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e16c3de504931d74",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision adds a detail that tells how? The chef sliced the onions."},
+      "options": [
+        {"id":"a","content":{"text":"The chef quickly sliced the onions."},"isCorrect":true},
+        {"id":"b","content":{"text":"The chef sliced the onions for the soup."},"isCorrect":false},
+        {"id":"c","content":{"text":"The chef sliced the onions at noon."},"isCorrect":false},
+        {"id":"d","content":{"text":"The chef sliced the onions in the kitchen."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Quickly\" tells how the chef sliced. \"In the kitchen\" tells where, \"at noon\" tells when and \"for the soup\" tells why."},
+      "hint": {"text":"Which detail answers the question \"how?\""},
+      "difficultyTier": "medium",
+      "tags": ["sentence-style","expand"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b5073732b8785df3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a story, a character from the American South says, \"Y'all come back now.\" What does \"y'all\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"yellow"},"isCorrect":false},
+        {"id":"b","content":{"text":"you all"},"isCorrect":true},
+        {"id":"c","content":{"text":"yesterday"},"isCorrect":false},
+        {"id":"d","content":{"text":"yourself"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Y'all\" is a short way of saying \"you all,\" used in the dialect of the American South."},
+      "hint": {"text":"Is the character talking to one person or to a group?"},
+      "difficultyTier": "easy",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_14f527dad71ae85d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why might an author write a character's words the way the character would really say them, like \"I reckon it's fixin' to rain\"?"},
+      "options": [
+        {"id":"a","content":{"text":"to show where the character is from and how they talk"},"isCorrect":true},
+        {"id":"b","content":{"text":"to show that the character is not very smart"},"isCorrect":false},
+        {"id":"c","content":{"text":"to make the story much harder to read"},"isCorrect":false},
+        {"id":"d","content":{"text":"because the author spelled the words wrong by mistake"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Authors use dialect to make characters sound real and to show where they come from. Speaking a dialect says nothing about how smart someone is."},
+      "hint": {"text":"What can the way a person talks tell you about them?"},
+      "difficultyTier": "medium",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_658e0bb1b48dfc24",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a story set in England, a character says, \"Let's take the lift to the fourth floor.\" What is a \"lift\"?"},
+      "options": [
+        {"id":"a","content":{"text":"a set of stairs"},"isCorrect":false},
+        {"id":"b","content":{"text":"a heavy box"},"isCorrect":false},
+        {"id":"c","content":{"text":"a ride in a car"},"isCorrect":false},
+        {"id":"d","content":{"text":"an elevator"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In British English, a lift is an elevator. The clue is \"to the fourth floor.\""},
+      "hint": {"text":"What do you take to get to the fourth floor?"},
+      "difficultyTier": "medium",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c445a61341c35171",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A British character says, \"Put the biscuits on a plate for our guests.\" What are \"biscuits\" in British English?"},
+      "options": [
+        {"id":"a","content":{"text":"sandwiches"},"isCorrect":false},
+        {"id":"b","content":{"text":"pancakes"},"isCorrect":false},
+        {"id":"c","content":{"text":"cookies"},"isCorrect":true},
+        {"id":"d","content":{"text":"soft bread rolls"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In British English, biscuits are what Americans call cookies. In American English, a biscuit is a soft bread roll."},
+      "hint": {"text":"The same word can mean different things in different kinds of English."},
+      "difficultyTier": "medium",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a04a0507e40dafcd",
+      "questionType": "matching",
+      "prompt": {"text":"Match each British English word with its American English meaning."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"flat"},"rightId":"r0","rightContent":{"text":"apartment"}},
+        {"leftId":"l1","leftContent":{"text":"lorry"},"rightId":"r1","rightContent":{"text":"truck"}},
+        {"leftId":"l2","leftContent":{"text":"queue"},"rightId":"r2","rightContent":{"text":"line of people"}},
+        {"leftId":"l3","leftContent":{"text":"trainers"},"rightId":"r3","rightContent":{"text":"sneakers"}}
+      ],
+      "explanation": {"text":"British and American English use different words for some everyday things. Knowing both helps you understand stories set in Britain."},
+      "hint": {"text":"Think about stories or shows set in England."},
+      "difficultyTier": "medium",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_413c35232223dcc4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A poem includes the line \"Thou art my friend.\" What kind of English is this?"},
+      "options": [
+        {"id":"a","content":{"text":"a mistake the poet made"},"isCorrect":false},
+        {"id":"b","content":{"text":"an old-fashioned form of English"},"isCorrect":true},
+        {"id":"c","content":{"text":"a modern texting style"},"isCorrect":false},
+        {"id":"d","content":{"text":"a kind of slang from today"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Thou art\" is how people said \"you are\" hundreds of years ago. Poems sometimes use old-fashioned English for effect."},
+      "hint": {"text":"Have you heard people say \"thou\" today?"},
+      "difficultyTier": "hard",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bd1ae61934814330",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the poem line \"Thou art my friend,\" what does \"thou art\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"they are"},"isCorrect":false},
+        {"id":"b","content":{"text":"we were"},"isCorrect":false},
+        {"id":"c","content":{"text":"you are"},"isCorrect":true},
+        {"id":"d","content":{"text":"I am"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Thou\" is an old word for \"you,\" and \"art\" is an old form of \"are.\""},
+      "hint": {"text":"The line is spoken to a friend. Who is \"thou\"?"},
+      "difficultyTier": "medium",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c380b78aa78b4f4e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a play, a queen says, \"We are most pleased with your gift.\" A friend at recess says, \"Cool, thanks!\" What is the main difference?"},
+      "options": [
+        {"id":"a","content":{"text":"The queen speaks formally, and the friend speaks informally."},"isCorrect":true},
+        {"id":"b","content":{"text":"The queen is not thanking anyone at all."},"isCorrect":false},
+        {"id":"c","content":{"text":"The queen speaks informally, and the friend speaks formally."},"isCorrect":false},
+        {"id":"d","content":{"text":"Both speakers use the same kind of English."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The queen's careful, old-fashioned words are formal. \"Cool, thanks!\" is relaxed and informal."},
+      "hint": {"text":"Which speaker sounds more relaxed?"},
+      "difficultyTier": "medium",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_53ba2a7de9526e75",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why might a playwright have one character speak formally and another speak informally?"},
+      "options": [
+        {"id":"a","content":{"text":"to confuse the audience about who is talking"},"isCorrect":false},
+        {"id":"b","content":{"text":"to show differences between the characters"},"isCorrect":true},
+        {"id":"c","content":{"text":"because every play has to be written this way"},"isCorrect":false},
+        {"id":"d","content":{"text":"to make the play shorter and quicker to perform"},"isCorrect":false}
+      ],
+      "explanation": {"text":"How characters speak shows who they are: their age, job, background or how they feel about each other."},
+      "hint": {"text":"What does the way people talk tell you about them?"},
+      "difficultyTier": "hard",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1a31eb97dba557e6",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which lines show a character speaking informally? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"\"Good evening, Your Honor.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Gonna grab a snack, be right back.\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"Hey, what's up?\""},"isCorrect":true},
+        {"id":"d","content":{"text":"\"Thank you for inviting me.\""},"isCorrect":false},
+        {"id":"e","content":{"text":"\"May I please be excused?\""},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"\"Hey, what's up?\" and \"Gonna grab a snack\" are relaxed and use slang. The other lines are polite and formal."},
+      "hint": {"text":"Look for slang and shortened words."},
+      "difficultyTier": "hard",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_31a73e746ab89a33",
+      "questionType": "true_false",
+      "prompt": {"text":"A dialect is a way of speaking a language that is shared by people from a certain place or group."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dialects have their own words, pronunciations and grammar, like the \"y'all\" of the American South."},
+      "hint": {"text":"Think of how people from different places say things differently."},
+      "difficultyTier": "medium",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d7c8f7fd50d1f61c",
+      "questionType": "true_false",
+      "prompt": {"text":"When a character in a story speaks in a dialect, it means the character is speaking incorrectly."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A dialect is a full way of speaking with its own rules. It shows where a character is from, not that they are wrong."},
+      "hint": {"text":"Is there one \"correct\" way that everyone in the world speaks English?"},
+      "difficultyTier": "hard",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5a8552c2a407c9b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a story, a grandmother from Scotland says, \"Come here, wee bairn.\" \"Bairn\" means child. What does \"wee\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"little"},"isCorrect":true},
+        {"id":"b","content":{"text":"loud"},"isCorrect":false},
+        {"id":"c","content":{"text":"sleepy"},"isCorrect":false},
+        {"id":"d","content":{"text":"hungry"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In Scottish English, \"wee\" means little, so a \"wee bairn\" is a little child."},
+      "hint": {"text":"What word would you use for a young child?"},
+      "difficultyTier": "medium",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3e7ca62882d07480",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Maria says to her teacher, \"Good morning, Mrs. Diaz. May I sharpen my pencil?\" Later she tells her brother, \"Move it, slowpoke!\" What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Maria is polite to her brother but rude to her teacher."},"isCorrect":false},
+        {"id":"b","content":{"text":"Maria changes how she talks depending on who she is talking to."},"isCorrect":true},
+        {"id":"c","content":{"text":"Maria does not like her teacher or her brother at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"Maria talks to everyone in exactly the same way all day long."},"isCorrect":false}
+      ],
+      "explanation": {"text":"People use formal language with teachers and informal language with family. Maria switches between them."},
+      "hint": {"text":"Compare how Maria talks to each person."},
+      "difficultyTier": "hard",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a6748e2be67868d4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An American says \"sidewalk.\" What would a British speaker most likely call it?"},
+      "options": [
+        {"id":"a","content":{"text":"flat"},"isCorrect":false},
+        {"id":"b","content":{"text":"queue"},"isCorrect":false},
+        {"id":"c","content":{"text":"pavement"},"isCorrect":true},
+        {"id":"d","content":{"text":"lorry"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In British English, the sidewalk is called the pavement."},
+      "hint": {"text":"It is the place where people walk next to the road."},
+      "difficultyTier": "medium",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3331f2da23d52e07",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a cowboy story, a character says, \"Howdy, partner!\" What is \"howdy\"?"},
+      "options": [
+        {"id":"a","content":{"text":"a word for a hat"},"isCorrect":false},
+        {"id":"b","content":{"text":"a way to say goodbye"},"isCorrect":false},
+        {"id":"c","content":{"text":"a name for a horse"},"isCorrect":false},
+        {"id":"d","content":{"text":"a greeting, like hello"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Howdy\" comes from \"How do you do?\" and is a friendly greeting in the American West and South."},
+      "hint": {"text":"When do people usually say \"howdy,\" at the start or end of a meeting?"},
+      "difficultyTier": "easy",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8b00ac58808e7bc9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why might an author include words from another language in a story, like a grandmother saying, \"Mija, come eat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"to show that the grandmother is angry"},"isCorrect":false},
+        {"id":"b","content":{"text":"to show the character's culture and family"},"isCorrect":true},
+        {"id":"c","content":{"text":"because the author forgot the English word"},"isCorrect":false},
+        {"id":"d","content":{"text":"to make the story harder for readers"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Words from a family's language show readers who the characters are and how they speak at home."},
+      "hint": {"text":"What does the word tell you about the grandmother?"},
+      "difficultyTier": "hard",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_17ad464c828f53c3",
+      "questionType": "matching",
+      "prompt": {"text":"Match each line from a story with what it shows about the speaker."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"\"Greetings, honored guests.\""},"rightId":"r0","rightContent":{"text":"speaking formally"}},
+        {"leftId":"l1","leftContent":{"text":"\"Yo, what's good?\""},"rightId":"r1","rightContent":{"text":"speaking informally"}},
+        {"leftId":"l2","leftContent":{"text":"\"Thou shalt not pass.\""},"rightId":"r2","rightContent":{"text":"old-fashioned English"}}
+      ],
+      "explanation": {"text":"Word choice shows how a character speaks: formal greetings, relaxed slang or words from long ago."},
+      "hint": {"text":"Look for formal words, slang and very old words."},
+      "difficultyTier": "hard",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e7f3fe062ac2525d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which line would a character most likely say to a judge in a courtroom scene?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Okay, so like, here's the whole deal, Judge.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Dude, let me tell you exactly what went down, okay?\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Your Honor, I would like to explain what happened.\""},"isCorrect":true},
+        {"id":"d","content":{"text":"\"Listen up, Judge, this is how it all went down.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a courtroom, people speak formally and call the judge \"Your Honor.\" The other lines are informal."},
+      "hint": {"text":"How do people talk to a judge?"},
+      "difficultyTier": "medium",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d19c072ebe1322ce",
+      "questionType": "true_false",
+      "prompt": {"text":"In a poem, \"o'er\" is a short form of the word \"over.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Poets sometimes shorten words, like \"o'er\" for \"over,\" to fit the rhythm of a line."},
+      "hint": {"text":"Say \"o'er\" out loud."},
+      "difficultyTier": "easy",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_944dc3cd7e0996da",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is a short, old-fashioned way to write \"never\" in a poem?"},
+      "options": [
+        {"id":"a","content":{"text":"nervy"},"isCorrect":false},
+        {"id":"b","content":{"text":"ne'er"},"isCorrect":true},
+        {"id":"c","content":{"text":"near"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Poets write \"ne'er\" for \"never,\" with an apostrophe in place of the missing v."},
+      "hint": {"text":"Look for an apostrophe where a letter is missing."},
+      "difficultyTier": "medium",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a3d43751890edc74",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a story set in Australia, a character says, \"G'day!\" What does the character mean?"},
+      "options": [
+        {"id":"a","content":{"text":"Good day, or hello"},"isCorrect":true},
+        {"id":"b","content":{"text":"Good night"},"isCorrect":false},
+        {"id":"c","content":{"text":"Go away"},"isCorrect":false},
+        {"id":"d","content":{"text":"Goodbye forever"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"G'day\" is a short form of \"good day,\" a friendly Australian greeting."},
+      "hint": {"text":"The apostrophe replaces missing letters. What word starts with g and ends with d?"},
+      "difficultyTier": "easy",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7e94d49068fa4293",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a story, a character says, \"We're fixin' to leave.\" What does \"fixin' to\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"making dinner"},"isCorrect":false},
+        {"id":"b","content":{"text":"repairing"},"isCorrect":false},
+        {"id":"c","content":{"text":"about to"},"isCorrect":true},
+        {"id":"d","content":{"text":"refusing to"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In the dialect of the American South, \"fixin' to\" means \"about to\" or \"getting ready to.\""},
+      "hint": {"text":"Think about what the people in the sentence will do next."},
+      "difficultyTier": "medium",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c5f1d87f2e7f6def",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A poet writes, \"'Tis the season.\" What does \"'Tis\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"This is"},"isCorrect":false},
+        {"id":"b","content":{"text":"There is"},"isCorrect":false},
+        {"id":"c","content":{"text":"It is"},"isCorrect":true},
+        {"id":"d","content":{"text":"It was"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"'Tis\" is an old short form of \"it is.\" The apostrophe replaces the missing i."},
+      "hint": {"text":"The apostrophe stands for a missing letter before the t."},
+      "difficultyTier": "hard",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2e701f39db83be8c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence best combines these sentences? Sam has a bike. The bike is red."},
+      "options": [
+        {"id":"a","content":{"text":"Sam has a red bike."},"isCorrect":true},
+        {"id":"b","content":{"text":"Sam red has a bike."},"isCorrect":false},
+        {"id":"c","content":{"text":"Sam has a bike red."},"isCorrect":false},
+        {"id":"d","content":{"text":"Sam has a bike, the bike is red."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Moving \"red\" in front of \"bike\" joins the two sentences without repeating \"the bike.\""},
+      "hint": {"text":"Where does a describing word usually go?"},
+      "difficultyTier": "easy",
+      "tags": ["sentence-style","combine"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0d626f37f17425fc",
+      "questionType": "true_false",
+      "prompt": {"text":"British English and American English sometimes use different words for the same thing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"For example, British speakers say \"lorry\" and \"flat\" where Americans say \"truck\" and \"apartment.\""},
+      "hint": {"text":"Think of words like \"lift\" and \"elevator.\""},
+      "difficultyTier": "easy",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7413adedbe90855d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a story set in England, a boy says, \"I need a rubber to fix my pencil marks.\" What is a \"rubber\" in British English?"},
+      "options": [
+        {"id":"a","content":{"text":"a pair of boots"},"isCorrect":false},
+        {"id":"b","content":{"text":"a bouncy ball"},"isCorrect":false},
+        {"id":"c","content":{"text":"a rubber band"},"isCorrect":false},
+        {"id":"d","content":{"text":"an eraser"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In British English, a rubber is what Americans call an eraser. The clue is fixing pencil marks."},
+      "hint": {"text":"What do you use to fix pencil marks?"},
+      "difficultyTier": "easy",
+      "tags": ["varieties-of-english"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.3.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

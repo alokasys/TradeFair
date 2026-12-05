@@ -1,0 +1,134 @@
+{
+  "id": "why-leaves-change-color",
+  "skillId": "ela-3-reading-informational",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "title": "Why Leaves Change Color",
+  "kind": "informational",
+  "source": {"type":"original","author":"mindmesh-ca","aiAssisted":true},
+  "paragraphs": [
+    "In the fall, the trees in many places put on a show. Green leaves turn yellow, orange, red and purple. Then they drift to the ground. Why does this happen?",
+    "All summer, a tree's leaves work like little food factories. They use sunlight, water and air to make food for the tree. A green material called chlorophyll helps them do this job. Chlorophyll is what makes leaves look green.",
+    "Leaves also hold yellow and orange colors. In summer, you can't see them, because there is so much green chlorophyll covering them up.",
+    "In the fall, days get shorter and nights get cooler. With less sunlight, the tree stops making new chlorophyll. As the green fades away, the yellow and orange colors that were there all along can finally show.",
+    "Red and purple are different. Some trees, such as many maples, make these colors in the fall. Sunny days and cool nights help them make bright red leaves.",
+    "Soon, the tree drops its leaves. Without leaves, it can rest through the winter and save water. In spring, new green leaves will grow, and the food factories will open again."
+  ],
+  "items": [
+    {
+      "id": "q_9e149b4e228b9fb3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What makes leaves look green?"},
+      "options": [
+        {"id":"a","content":{"text":"chlorophyll"},"isCorrect":true},
+        {"id":"b","content":{"text":"sunlight"},"isCorrect":false},
+        {"id":"c","content":{"text":"water"},"isCorrect":false},
+        {"id":"d","content":{"text":"air"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 2 says chlorophyll is what makes leaves look green."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.1"],
+      "dok": 1,
+      "hint": {"text":"Look at paragraph 2."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_16a77b65b7218960",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Paragraph 2 says leaves \"work like little food factories.\" What does this mean?"},
+      "options": [
+        {"id":"a","content":{"text":"Leaves are sold in stores as food."},"isCorrect":false},
+        {"id":"b","content":{"text":"Leaves are built by people in factories."},"isCorrect":false},
+        {"id":"c","content":{"text":"Leaves make food for the tree."},"isCorrect":true},
+        {"id":"d","content":{"text":"Leaves store food for animals."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 2 says leaves use sunlight, water and air to make food for the tree. That is the job a factory would do."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.4"],
+      "dok": 2,
+      "hint": {"text":"What do the leaves make?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e66bf39cf9337340",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do yellow and orange colors appear in the fall?"},
+      "options": [
+        {"id":"a","content":{"text":"The tree paints its leaves new colors."},"isCorrect":false},
+        {"id":"b","content":{"text":"The green fades and lets them show."},"isCorrect":true},
+        {"id":"c","content":{"text":"Cold air turns green leaves yellow."},"isCorrect":false},
+        {"id":"d","content":{"text":"Rain washes the green color away."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The yellow and orange were there all along, hidden by green (paragraph 3). When the tree stops making chlorophyll, the green fades and they show (paragraph 4)."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.8"],
+      "dok": 2,
+      "hint": {"text":"Were the yellow and orange there in summer?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7ab80e926f675bc0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How is paragraph 5 different from paragraph 4?"},
+      "options": [
+        {"id":"a","content":{"text":"It tells about colors hidden all summer."},"isCorrect":false},
+        {"id":"b","content":{"text":"It tells why trees lose their leaves."},"isCorrect":false},
+        {"id":"c","content":{"text":"It tells about colors the tree makes in fall."},"isCorrect":true},
+        {"id":"d","content":{"text":"It tells how leaves make food from sunlight."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 4 explains yellow and orange, which were hidden all along. Paragraph 5 says red and purple are different: some trees make them in the fall."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.8"],
+      "dok": 3,
+      "hint": {"text":"Which colors does each paragraph talk about?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ce9b76f3f65a7860",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main idea of the passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Maple trees have the brightest red leaves."},"isCorrect":false},
+        {"id":"b","content":{"text":"Trees need sunlight, water and air to live."},"isCorrect":false},
+        {"id":"c","content":{"text":"Changes inside leaves cause their fall colors."},"isCorrect":true},
+        {"id":"d","content":{"text":"New leaves grow on trees every spring."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage explains why leaves change color: chlorophyll fades to show yellow and orange, and some trees make red and purple."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.2"],
+      "dok": 2,
+      "hint": {"text":"What question does paragraph 1 ask?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_70a55537899bab99",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these events in the order they happen."},
+      "items": [
+        {"id":"a","content":{"text":"Leaves make food all summer."},"correctPosition":0},
+        {"id":"b","content":{"text":"Days get shorter and cooler."},"correctPosition":1},
+        {"id":"c","content":{"text":"The tree stops making chlorophyll."},"correctPosition":2},
+        {"id":"d","content":{"text":"Yellow and orange colors show."},"correctPosition":3},
+        {"id":"e","content":{"text":"The tree drops its leaves."},"correctPosition":4}
+      ],
+      "explanation": {"text":"Paragraphs 2, 4 and 6 tell the order: summer work, shorter fall days, no new chlorophyll, yellow and orange showing, and finally the leaves falling."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.3"],
+      "dok": 2,
+      "hint": {"text":"Start in summer and end in winter."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

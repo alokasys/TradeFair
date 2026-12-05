@@ -1,0 +1,142 @@
+{
+  "skillId": "ss-7-global-economics",
+  "subject": "social_studies",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_a89b5f67339f9681",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In global economics, what does \"import\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"A good sent out of a country to sell"},"isCorrect":false},
+        {"id":"b","content":{"text":"A tax on goods coming into a country"},"isCorrect":false},
+        {"id":"c","content":{"text":"A limit on how much can be traded"},"isCorrect":false},
+        {"id":"d","content":{"text":"A good brought into a country to sell"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"import\" means a good brought into a country from another country to sell."},
+      "difficultyTier": "easy",
+      "tags": ["global-economics","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d795f3214f6afe95",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In global economics, what does \"export\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"A good brought into a country to sell"},"isCorrect":false},
+        {"id":"b","content":{"text":"A good sent out of a country to sell"},"isCorrect":true},
+        {"id":"c","content":{"text":"A tax on goods coming into a country"},"isCorrect":false},
+        {"id":"d","content":{"text":"A limit on how much can be traded"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"export\" means a good sent from one country to be sold in another country."},
+      "difficultyTier": "easy",
+      "tags": ["global-economics","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_06d00bdb8850c53b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In global economics, what does \"trade\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"The exchange of goods and services"},"isCorrect":true},
+        {"id":"b","content":{"text":"A tax on goods coming into a country"},"isCorrect":false},
+        {"id":"c","content":{"text":"A limit on how much can be traded"},"isCorrect":false},
+        {"id":"d","content":{"text":"Money a country borrows from banks"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"trade\" means the exchange of goods and services between people, businesses, or countries."},
+      "difficultyTier": "easy",
+      "tags": ["global-economics","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1eb6b8823ac1fe38",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The economics term for \"when a region or country focuses on producing what it can make best or most efficiently\" is ____."},
+      "answer": {"acceptedValues":["specialization"],"displayAnswer":"specialization"},
+      "explanation": {"text":"\"specialization\" means when a region or country focuses on producing what it can make best or most efficiently."},
+      "difficultyTier": "medium",
+      "tags": ["global-economics","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bfbdded4839c31f3",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The economics term for \"when countries rely on each other for goods, resources, or services\" is ____."},
+      "answer": {"acceptedValues":["interdependence"],"displayAnswer":"interdependence"},
+      "explanation": {"text":"\"interdependence\" means when countries rely on each other for goods, resources, or services."},
+      "difficultyTier": "medium",
+      "tags": ["global-economics","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3a85af1153066b3a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The economics term for \"a tax a government places on imported goods\" is ____."},
+      "answer": {"acceptedValues":["tariff"],"displayAnswer":"tariff"},
+      "explanation": {"text":"\"tariff\" means a tax a government places on imported goods."},
+      "difficultyTier": "medium",
+      "tags": ["global-economics","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b12b466fdac74c72",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The economics term for \"a material from nature, like oil, water, or wood, that people use\" is ____."},
+      "answer": {"acceptedValues":["natural resource"],"displayAnswer":"natural resource"},
+      "explanation": {"text":"\"natural resource\" means a material from nature, like oil, water, or wood, that people use."},
+      "difficultyTier": "medium",
+      "tags": ["global-economics","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1c2feaadb17339cd",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The economics term for \"the growing connection between economies and cultures around the world\" is ____."},
+      "answer": {"acceptedValues":["globalization"],"displayAnswer":"globalization"},
+      "explanation": {"text":"\"globalization\" means the growing connection between economies and cultures around the world."},
+      "difficultyTier": "medium",
+      "tags": ["global-economics","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d06b95432514d4c4",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The economics term for \"a country that is still building its industry and infrastructure, often with a lower average income\" is ____."},
+      "answer": {"acceptedValues":["developing country"],"displayAnswer":"developing country"},
+      "explanation": {"text":"\"developing country\" means a country that is still building its industry and infrastructure, often with a lower average income."},
+      "difficultyTier": "medium",
+      "tags": ["global-economics","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_00e4374dd8d82ada",
+      "questionType": "matching",
+      "prompt": {"text":"Match each global economics term to its meaning."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"import"},"rightId":"r0","rightContent":{"text":"a good brought into a country from another country to sell"}},
+        {"leftId":"l1","leftContent":{"text":"export"},"rightId":"r1","rightContent":{"text":"a good sent from one country to be sold in another country"}},
+        {"leftId":"l2","leftContent":{"text":"trade"},"rightId":"r2","rightContent":{"text":"the exchange of goods and services between people, businesses, or countries"}},
+        {"leftId":"l3","leftContent":{"text":"specialization"},"rightId":"r3","rightContent":{"text":"when a region or country focuses on producing what it can make best or most efficiently"}},
+        {"leftId":"l4","leftContent":{"text":"interdependence"},"rightId":"r4","rightContent":{"text":"when countries rely on each other for goods, resources, or services"}},
+        {"leftId":"l5","leftContent":{"text":"tariff"},"rightId":"r5","rightContent":{"text":"a tax a government places on imported goods"}},
+        {"leftId":"l6","leftContent":{"text":"natural resource"},"rightId":"r6","rightContent":{"text":"a material from nature, like oil, water, or wood, that people use"}},
+        {"leftId":"l7","leftContent":{"text":"globalization"},"rightId":"r7","rightContent":{"text":"the growing connection between economies and cultures around the world"}},
+        {"leftId":"l8","leftContent":{"text":"developing country"},"rightId":"r8","rightContent":{"text":"a country that is still building its industry and infrastructure, often with a lower average income"}}
+      ],
+      "explanation": {"text":"These terms explain why countries trade with and depend on each other economically."},
+      "difficultyTier": "medium",
+      "tags": ["global-economics","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

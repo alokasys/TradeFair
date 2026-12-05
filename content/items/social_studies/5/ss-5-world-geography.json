@@ -1,0 +1,183 @@
+{
+  "skillId": "ss-5-world-geography",
+  "subject": "social_studies",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_2283c05df8a47dcc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the largest continent by land area?"},
+      "options": [
+        {"id":"a","content":{"text":"Africa"},"isCorrect":false},
+        {"id":"b","content":{"text":"North America"},"isCorrect":false},
+        {"id":"c","content":{"text":"Europe"},"isCorrect":false},
+        {"id":"d","content":{"text":"Asia"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Asia is the largest continent, covering about 30% of Earth's total land area."},
+      "difficultyTier": "easy",
+      "tags": ["world-geography","continents"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_cd1c62663c90c800",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The equator divides Earth into:"},
+      "options": [
+        {"id":"a","content":{"text":"East and West"},"isCorrect":false},
+        {"id":"b","content":{"text":"North and South"},"isCorrect":true},
+        {"id":"c","content":{"text":"Seven regions"},"isCorrect":false},
+        {"id":"d","content":{"text":"Land and water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The equator is an imaginary line that divides Earth into the Northern and Southern Hemispheres."},
+      "difficultyTier": "easy",
+      "tags": ["world-geography","equator"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7807ca4c1dd3142b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which ocean is the largest?"},
+      "options": [
+        {"id":"a","content":{"text":"Atlantic Ocean"},"isCorrect":false},
+        {"id":"b","content":{"text":"Indian Ocean"},"isCorrect":false},
+        {"id":"c","content":{"text":"Arctic Ocean"},"isCorrect":false},
+        {"id":"d","content":{"text":"Pacific Ocean"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Pacific Ocean is the largest ocean, covering more than 30% of Earth's surface."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","oceans"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e01c6ff7c732fdf1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Prime Meridian divides Earth into:"},
+      "options": [
+        {"id":"a","content":{"text":"The Eastern and Western Hemispheres"},"isCorrect":true},
+        {"id":"b","content":{"text":"The Northern and Southern Hemispheres"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hot and cold zones"},"isCorrect":false},
+        {"id":"d","content":{"text":"Land and water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Prime Meridian runs north to south through Greenwich, England. Places east of it are in the Eastern Hemisphere, and places west in the Western."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_382fa84409f35543",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Of the five oceans, which one covers more than 30% of Earth’s entire surface by itself?"},
+      "options": [
+        {"id":"a","content":{"text":"The Arctic Ocean"},"isCorrect":false},
+        {"id":"b","content":{"text":"The Atlantic Ocean"},"isCorrect":false},
+        {"id":"c","content":{"text":"The Indian Ocean"},"isCorrect":false},
+        {"id":"d","content":{"text":"The Pacific Ocean"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Pacific is the largest ocean by far, bigger than all of Earth's land put together."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b6f81c11a4fde301",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Latitude lines run:"},
+      "options": [
+        {"id":"a","content":{"text":"Diagonally across the globe"},"isCorrect":false},
+        {"id":"b","content":{"text":"North to south, from pole to pole"},"isCorrect":false},
+        {"id":"c","content":{"text":"East to west, measuring north or south"},"isCorrect":true},
+        {"id":"d","content":{"text":"They do not exist on real maps"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Latitude lines circle Earth east to west, parallel to the equator, and tell how far north or south a place is."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3113286622e63166",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Longitude lines run:"},
+      "options": [
+        {"id":"a","content":{"text":"They do not exist on real maps"},"isCorrect":false},
+        {"id":"b","content":{"text":"East to west, parallel to the equator"},"isCorrect":false},
+        {"id":"c","content":{"text":"Diagonally across the globe"},"isCorrect":false},
+        {"id":"d","content":{"text":"North to south, measuring east or west"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Longitude lines run from pole to pole and tell how far east or west a place is from the Prime Meridian."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c28b83327d6ac734",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A region near the equator typically has a climate that is:"},
+      "options": [
+        {"id":"a","content":{"text":"Dry with very little rain"},"isCorrect":false},
+        {"id":"b","content":{"text":"Cold and snowy year-round"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hot and often humid year-round"},"isCorrect":true},
+        {"id":"d","content":{"text":"Identical to the poles"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Near the equator the sun is high all year, so it stays hot, and many places get heavy rain."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_07b99703dd4e64ff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the longest river in the world?"},
+      "options": [
+        {"id":"a","content":{"text":"The Nile River"},"isCorrect":true},
+        {"id":"b","content":{"text":"The Mississippi River"},"isCorrect":false},
+        {"id":"c","content":{"text":"The Colorado River"},"isCorrect":false},
+        {"id":"d","content":{"text":"The Thames River"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Nile flows about 6,650 km (4,130 miles) through northeastern Africa. The Amazon is a close second."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6456642368a33667",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mount Everest, the tallest mountain on Earth, is located in which mountain range?"},
+      "options": [
+        {"id":"a","content":{"text":"The Himalayas"},"isCorrect":true},
+        {"id":"b","content":{"text":"The Rocky Mountains"},"isCorrect":false},
+        {"id":"c","content":{"text":"The Alps"},"isCorrect":false},
+        {"id":"d","content":{"text":"The Andes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Everest is in the Himalayas, on the border of Nepal and China (Tibet)."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f7c8f1984b7e03e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A peninsula is:"},
+      "options": [
+        {"id":"a","content":{"text":"Land with water on three sides"},"isCorrect":true},
+        {"id":"b","content":{"text":"Land with water all around it"},"isCorrect":false},
+        {"id":"c","content":{"text":"A body of water surrounded by land"},"isCorrect":false},
+        {"id":"d","content":{"text":"A long chain of mountains"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A peninsula is land with water on three sides that is still attached to the mainland, like Florida."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

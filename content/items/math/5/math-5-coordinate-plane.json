@@ -1,0 +1,55 @@
+{
+  "skillId": "math-5-coordinate-plane",
+  "subject": "math",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_d4b3c92f55f30d2b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What are the coordinates of the origin on a coordinate plane?"},
+      "options": [
+        {"id":"a","content":{"text":"(1,0)"},"isCorrect":false},
+        {"id":"b","content":{"text":"(0,1)"},"isCorrect":false},
+        {"id":"c","content":{"text":"(0,0)"},"isCorrect":true},
+        {"id":"d","content":{"text":"(1,1)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The origin is where the x-axis and y-axis meet, at point (0, 0)."},
+      "difficultyTier": "easy",
+      "tags": ["coordinate-plane","origin"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_40806ea3422f8627",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Point A is at (3, 5). How far right is it from the y-axis?"},
+      "options": [
+        {"id":"a","content":{"text":"3 units"},"isCorrect":true},
+        {"id":"b","content":{"text":"5 units"},"isCorrect":false},
+        {"id":"c","content":{"text":"8 units"},"isCorrect":false},
+        {"id":"d","content":{"text":"15 units"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The x-coordinate tells how far right (3 units) from the y-axis."},
+      "difficultyTier": "medium",
+      "tags": ["coordinate-plane"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b65be14fec67be23",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which point is at (2, 4)?"},
+      "options": [
+        {"id":"a","content":{"text":"2 right, 0 up"},"isCorrect":false},
+        {"id":"b","content":{"text":"4 right, 2 up"},"isCorrect":false},
+        {"id":"c","content":{"text":"2 right, 4 up"},"isCorrect":true},
+        {"id":"d","content":{"text":"0 right, 2 up"},"isCorrect":false}
+      ],
+      "explanation": {"text":"(2, 4) means 2 units right (x) and 4 units up (y)."},
+      "difficultyTier": "medium",
+      "tags": ["coordinate-plane"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

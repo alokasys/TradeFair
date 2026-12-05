@@ -1,0 +1,87 @@
+{
+  "skillId": "ela-6-citing-evidence",
+  "subject": "ela",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_d31d6378df8b3248",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Honeybees are essential pollinators. As they travel between flowers collecting nectar, pollen sticks to their legs and bodies, helping plants reproduce.\" What evidence from the text explains HOW bees help plants reproduce?"},
+      "options": [
+        {"id":"a","content":{"text":"Bees live together in large hives"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pollen sticks to their legs and bodies"},"isCorrect":true},
+        {"id":"c","content":{"text":"Bees collect nectar to make honey"},"isCorrect":false},
+        {"id":"d","content":{"text":"Honeybees are essential pollinators"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The text says that as bees travel between flowers, pollen sticks to their legs and bodies, helping plants reproduce. That is how they help."},
+      "difficultyTier": "medium",
+      "tags": ["citing-evidence","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1023f90b148d84e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The Great Barrier Reef, located off the coast of Australia, is the largest coral reef system in the world. It is home to thousands of species of marine life, including fish, sharks, and sea turtles.\" What evidence from the text supports the idea that the Great Barrier Reef has rich biodiversity?"},
+      "options": [
+        {"id":"a","content":{"text":"It is located off the coast of Australia"},"isCorrect":false},
+        {"id":"b","content":{"text":"It is home to thousands of species of marine life"},"isCorrect":true},
+        {"id":"c","content":{"text":"It is the largest coral reef system"},"isCorrect":false},
+        {"id":"d","content":{"text":"It is a coral reef system near Australia"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Biodiversity means many kinds of living things. Thousands of species of marine life is evidence of that; size and location are not."},
+      "difficultyTier": "medium",
+      "tags": ["citing-evidence","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_99be0d68c653736c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Volcanic eruptions can be devastating, but the ash they release eventually breaks down into nutrient-rich soil, which can make surrounding farmland remarkably fertile for generations.\" What evidence from the text supports the idea that volcanoes can benefit the land around them?"},
+      "options": [
+        {"id":"a","content":{"text":"Volcanic eruptions can be devastating to the land"},"isCorrect":false},
+        {"id":"b","content":{"text":"The ash breaks down into soil that makes farmland fertile"},"isCorrect":true},
+        {"id":"c","content":{"text":"Volcanoes release ash into the air around them"},"isCorrect":false},
+        {"id":"d","content":{"text":"The effect lasts for generations"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The benefit is the fertile farmland: the ash breaks down into nutrient-rich soil. The other choices don't show a benefit."},
+      "difficultyTier": "medium",
+      "tags": ["citing-evidence","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7f96f93e64c61c1c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Elephants have remarkable memories. Researchers have observed elephants recognizing other elephants they have not seen in over twenty years, and remembering the locations of water sources during droughts.\" What evidence from the text supports the claim that elephants have remarkable memories?"},
+      "options": [
+        {"id":"a","content":{"text":"They recognize elephants they haven't seen in twenty years"},"isCorrect":true},
+        {"id":"b","content":{"text":"Elephants are large animals that live in herds"},"isCorrect":false},
+        {"id":"c","content":{"text":"Researchers have watched elephants for many years"},"isCorrect":false},
+        {"id":"d","content":{"text":"Droughts make water hard for elephants to find"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Recognizing another elephant after twenty years shows a remarkable memory. The other choices are about elephants, but not about memory."},
+      "difficultyTier": "medium",
+      "tags": ["citing-evidence","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4697ee2dd7a09451",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Citing textual evidence means:"},
+      "options": [
+        {"id":"a","content":{"text":"Adding details of your own that are not in the text"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pointing to details in the text that support an answer"},"isCorrect":true},
+        {"id":"c","content":{"text":"Stating your opinion about the text"},"isCorrect":false},
+        {"id":"d","content":{"text":"Copying the whole text into your answer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Citing evidence means referring to specific parts of the text that support your answer, not inventing or opining."},
+      "difficultyTier": "medium",
+      "tags": ["citing-evidence","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

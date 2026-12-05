@@ -1,0 +1,103 @@
+{
+  "skillId": "math-6-percent-problems",
+  "subject": "math",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_27731e63f0334ce7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is 50% of 80?"},
+      "options": [
+        {"id":"a","content":{"text":"20"},"isCorrect":false},
+        {"id":"b","content":{"text":"30"},"isCorrect":false},
+        {"id":"c","content":{"text":"40"},"isCorrect":true},
+        {"id":"d","content":{"text":"50"},"isCorrect":false}
+      ],
+      "explanation": {"text":"50% means half, so half of 80 is 40."},
+      "difficultyTier": "easy",
+      "tags": ["percent"],
+      "irt": {"a":1,"b":-1.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_537a9b260d163732",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is 10% of 250?"},
+      "options": [
+        {"id":"a","content":{"text":"2.5"},"isCorrect":false},
+        {"id":"b","content":{"text":"25"},"isCorrect":true},
+        {"id":"c","content":{"text":"50"},"isCorrect":false},
+        {"id":"d","content":{"text":"100"},"isCorrect":false}
+      ],
+      "explanation": {"text":"10% of a number is that number divided by 10: 250 ÷ 10 = 25."},
+      "difficultyTier": "easy",
+      "tags": ["percent"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_1d0fb8b0e40069e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"25 is what percent of 200?"},
+      "options": [
+        {"id":"a","content":{"text":"8%"},"isCorrect":false},
+        {"id":"b","content":{"text":"12.5%"},"isCorrect":true},
+        {"id":"c","content":{"text":"25%"},"isCorrect":false},
+        {"id":"d","content":{"text":"80%"},"isCorrect":false}
+      ],
+      "explanation": {"text":"25 ÷ 200 = 0.125 = 12.5%."},
+      "difficultyTier": "medium",
+      "tags": ["percent","proportion"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7efbd0115db827b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A shirt costs $40 and is on sale for 25% off. What is the sale price?"},
+      "options": [
+        {"id":"a","content":{"text":"$10"},"isCorrect":false},
+        {"id":"b","content":{"text":"$15"},"isCorrect":false},
+        {"id":"c","content":{"text":"$30"},"isCorrect":true},
+        {"id":"d","content":{"text":"$35"},"isCorrect":false}
+      ],
+      "explanation": {"text":"25% of $40 is $10 off, so the sale price is $40 - $10 = $30."},
+      "difficultyTier": "medium",
+      "tags": ["percent","discount"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_29ec98856230508d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If 30% of a number is 45, what is the number?"},
+      "options": [
+        {"id":"a","content":{"text":"13.5"},"isCorrect":false},
+        {"id":"b","content":{"text":"90"},"isCorrect":false},
+        {"id":"c","content":{"text":"135"},"isCorrect":false},
+        {"id":"d","content":{"text":"150"},"isCorrect":true}
+      ],
+      "explanation": {"text":"45 ÷ 0.30 = 150."},
+      "difficultyTier": "medium",
+      "tags": ["percent","equations"],
+      "irt": {"a":1,"b":0.3,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_40f011d0980cd414",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A school has 600 students, and 45% of them walk to school. How many students walk to school?"},
+      "options": [
+        {"id":"a","content":{"text":"55"},"isCorrect":false},
+        {"id":"b","content":{"text":"270"},"isCorrect":true},
+        {"id":"c","content":{"text":"330"},"isCorrect":false},
+        {"id":"d","content":{"text":"545"},"isCorrect":false}
+      ],
+      "explanation": {"text":"45% of 600 = 0.45 × 600 = 270 students."},
+      "difficultyTier": "hard",
+      "tags": ["percent","word-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

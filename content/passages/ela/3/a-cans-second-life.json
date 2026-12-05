@@ -1,0 +1,134 @@
+{
+  "id": "a-cans-second-life",
+  "skillId": "ela-3-reading-informational",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "title": "A Can's Second Life",
+  "kind": "informational",
+  "source": {"type":"original","author":"mindmesh-ca","aiAssisted":true},
+  "paragraphs": [
+    "You finish a can of juice and drop it in the recycling bin. Where does it go next? Its trip is just beginning.",
+    "First, a truck carries the can to a recycling center. Bottles, paper and steel cans ride along with it. Machines sort everything into piles. A big magnet pulls out the steel cans, because steel sticks to magnets. Aluminum does not, so the aluminum cans keep moving down the line.",
+    "Next, the aluminum cans are crushed into large blocks and sent to a factory. There they are shredded into small chips and melted in a huge furnace. The hot liquid metal is poured into molds to make giant bars.",
+    "Then the bars are rolled out into thin, flat sheets. A can maker cuts and shapes the sheets into brand-new cans. The new cans are filled with drinks and sent to stores. Some of the metal in a new can may have been part of other cans many times before.",
+    "Recycling aluminum is a smart idea. Making a can from recycled aluminum uses about 95 percent less energy than making one from fresh metal dug out of the ground. Aluminum can also be recycled again and again without wearing out.",
+    "So the next time you finish a drink, don't toss the can in the trash. Every can you recycle saves energy and gives the metal another life."
+  ],
+  "items": [
+    {
+      "id": "q_ebb4e8a47dc2e5a7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What pulls the steel cans out of the pile?"},
+      "options": [
+        {"id":"a","content":{"text":"a huge furnace"},"isCorrect":false},
+        {"id":"b","content":{"text":"a can maker"},"isCorrect":false},
+        {"id":"c","content":{"text":"a giant mold"},"isCorrect":false},
+        {"id":"d","content":{"text":"a big magnet"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Paragraph 2 says a big magnet pulls out the steel cans, because steel sticks to magnets."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.1"],
+      "dok": 1,
+      "hint": {"text":"Look at paragraph 2."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_85a995dacb5e26de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do aluminum cans keep moving down the line when the magnet passes?"},
+      "options": [
+        {"id":"a","content":{"text":"Aluminum is heavier than steel."},"isCorrect":false},
+        {"id":"b","content":{"text":"Aluminum does not stick to magnets."},"isCorrect":true},
+        {"id":"c","content":{"text":"Aluminum cans are crushed first."},"isCorrect":false},
+        {"id":"d","content":{"text":"Aluminum melts near the magnet."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 2 says steel sticks to magnets, but aluminum does not, so the aluminum cans keep moving."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.8"],
+      "dok": 2,
+      "hint": {"text":"What sticks to the magnet, and what does not?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a5251df7a54e4714",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in the order they happen to a recycled can."},
+      "items": [
+        {"id":"a","content":{"text":"A truck takes the can to a recycling center."},"correctPosition":0},
+        {"id":"b","content":{"text":"A magnet pulls steel cans out of the pile."},"correctPosition":1},
+        {"id":"c","content":{"text":"Aluminum cans are shredded and melted."},"correctPosition":2},
+        {"id":"d","content":{"text":"The metal is rolled into thin sheets."},"correctPosition":3},
+        {"id":"e","content":{"text":"A can maker shapes the sheets into new cans."},"correctPosition":4}
+      ],
+      "explanation": {"text":"The words First (paragraph 2), Next (paragraph 3) and Then (paragraph 4) show the order of the steps."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.3"],
+      "dok": 2,
+      "hint": {"text":"Look for the words First, Next and Then."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_60cd938f109c52aa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In paragraph 5, what reason does the author give that recycling aluminum is a smart idea?"},
+      "options": [
+        {"id":"a","content":{"text":"It makes new cans that can hold more juice."},"isCorrect":false},
+        {"id":"b","content":{"text":"It keeps the sorting machines from breaking."},"isCorrect":false},
+        {"id":"c","content":{"text":"It uses much less energy than making new metal."},"isCorrect":true},
+        {"id":"d","content":{"text":"It lets stores sell drinks for less money."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 5 says a can made from recycled aluminum uses about 95 percent less energy than one made from fresh metal."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.8"],
+      "dok": 2,
+      "hint": {"text":"Find the number in paragraph 5."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f5d8f26fe8f7869b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the author want readers to do?"},
+      "options": [
+        {"id":"a","content":{"text":"build machines that sort cans and bottles"},"isCorrect":false},
+        {"id":"b","content":{"text":"buy fewer drinks in aluminum cans"},"isCorrect":false},
+        {"id":"c","content":{"text":"visit a factory that melts metal"},"isCorrect":false},
+        {"id":"d","content":{"text":"recycle their cans instead of throwing them away"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Paragraph 6 says, \"don't toss the can in the trash,\" and that every can you recycle saves energy."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.6"],
+      "dok": 3,
+      "hint": {"text":"Read the last paragraph."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f04a6118b9662365",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In paragraph 3, the cans are \"melted in a huge furnace.\" What is a furnace?"},
+      "options": [
+        {"id":"a","content":{"text":"a large truck for carrying cans"},"isCorrect":false},
+        {"id":"b","content":{"text":"a magnet that sorts metals"},"isCorrect":false},
+        {"id":"c","content":{"text":"a very hot oven for heating things"},"isCorrect":true},
+        {"id":"d","content":{"text":"a mold that shapes metal bars"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The cans are melted in the furnace, so it must be very hot. A furnace is a very hot oven used to heat or melt things."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.4"],
+      "dok": 2,
+      "hint": {"text":"What happens to the cans in the furnace?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

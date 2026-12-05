@@ -1,0 +1,956 @@
+{
+  "skillId": "sci-3-fossils",
+  "subject": "science",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_f158bbea66343944",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a fossil? 🦴"},
+      "options": [
+        {"id":"a","content":{"text":"a shiny rock made in a volcano last year"},"isCorrect":false},
+        {"id":"b","content":{"text":"a plant that is growing in a garden today"},"isCorrect":false},
+        {"id":"c","content":{"text":"remains or traces of life from long ago"},"isCorrect":true},
+        {"id":"d","content":{"text":"a toy shaped like a dinosaur"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fossils are bones, shells, prints or other traces of living things preserved in rock from long ago."},
+      "difficultyTier": "easy",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Fossils come from things that lived long ago."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_539fe048b379b6d7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a fossil?"},
+      "options": [
+        {"id":"a","content":{"text":"a pebble from a stream"},"isCorrect":false},
+        {"id":"b","content":{"text":"a shell washed up today"},"isCorrect":false},
+        {"id":"c","content":{"text":"a crystal from a cave"},"isCorrect":false},
+        {"id":"d","content":{"text":"a dinosaur footprint in rock"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A footprint preserved in rock is a trace fossil of an animal that lived long ago."},
+      "difficultyTier": "easy",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Which one is a trace of a living thing from long ago?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cb1d8aca0682eea0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils of fish and seashells are found on top of a dry mountain. What does this tell you?"},
+      "options": [
+        {"id":"a","content":{"text":"Fish used to climb up mountains."},"isCorrect":false},
+        {"id":"b","content":{"text":"Seashells grow on mountain tops."},"isCorrect":false},
+        {"id":"c","content":{"text":"The area was once covered by water."},"isCorrect":true},
+        {"id":"d","content":{"text":"The mountain has been dry land forever."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fish and seashells live in water, so the land must have been under water long ago."},
+      "difficultyTier": "medium",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Where do fish and seashells live?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2feb17427f5e39cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils of palm trees and ferns are found in a place that is very cold today. What does this tell you?"},
+      "options": [
+        {"id":"a","content":{"text":"Palm trees like snow and ice."},"isCorrect":false},
+        {"id":"b","content":{"text":"Ferns grow best on glaciers."},"isCorrect":false},
+        {"id":"c","content":{"text":"The place was once warm."},"isCorrect":true},
+        {"id":"d","content":{"text":"The place has been cold forever."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Palms and ferns grow in warm climates, so the place must have been warmer long ago."},
+      "difficultyTier": "medium",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What climate do palm trees need?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a787e1d75ae07c46",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do most fossils form?"},
+      "options": [
+        {"id":"a","content":{"text":"It is frozen in an ice cube for just one day."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is buried in mud that slowly turns to rock."},"isCorrect":true},
+        {"id":"c","content":{"text":"It is painted onto a rock by people later."},"isCorrect":false},
+        {"id":"d","content":{"text":"It turns to stone the moment that it dies."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mud or sand covers the remains. Over a very long time, the layers harden into rock and preserve them."},
+      "difficultyTier": "medium",
+      "tags": ["how-they-form"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"What covers the remains?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cdb98d5bf8714633",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are most fossils found in rocks made from layers of mud and sand?"},
+      "options": [
+        {"id":"a","content":{"text":"Mud and sand buried remains before they rotted."},"isCorrect":true},
+        {"id":"b","content":{"text":"Lava from volcanoes makes the very best fossils."},"isCorrect":false},
+        {"id":"c","content":{"text":"Living things like to live inside of solid rocks."},"isCorrect":false},
+        {"id":"d","content":{"text":"Mud and sand make the remains disappear fast."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Quick burial in mud or sand protects remains so they can become fossils."},
+      "difficultyTier": "hard",
+      "tags": ["how-they-form"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What protects remains from rotting?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_64f4fe68cf334ad4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fossil of a giant animal is found. No animal like it lives today. What does this tell scientists?"},
+      "options": [
+        {"id":"a","content":{"text":"The animal is still alive."},"isCorrect":false},
+        {"id":"b","content":{"text":"The animal is a plant."},"isCorrect":false},
+        {"id":"c","content":{"text":"The fossil is made up."},"isCorrect":false},
+        {"id":"d","content":{"text":"The animal is extinct."},"isCorrect":true}
+      ],
+      "explanation": {"text":"If no living animal is like it, that kind of animal has died out: it is extinct."},
+      "difficultyTier": "medium",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What does it mean when no animal like it is alive today?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6a55056a1be1759c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does extinct mean?"},
+      "options": [
+        {"id":"a","content":{"text":"living in zoos and nowhere else"},"isCorrect":false},
+        {"id":"b","content":{"text":"living in very cold places far away"},"isCorrect":false},
+        {"id":"c","content":{"text":"no longer living anywhere on Earth"},"isCorrect":true},
+        {"id":"d","content":{"text":"living deep down in the ocean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An extinct kind of plant or animal has died out completely."},
+      "difficultyTier": "easy",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Dinosaurs are an example."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0e74be5905ac9ed8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is extinct?"},
+      "options": [
+        {"id":"a","content":{"text":"the elephant"},"isCorrect":false},
+        {"id":"b","content":{"text":"the woolly mammoth"},"isCorrect":true},
+        {"id":"c","content":{"text":"the horse"},"isCorrect":false},
+        {"id":"d","content":{"text":"the brown bear"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Woolly mammoths died out thousands of years ago. We know them from fossils."},
+      "difficultyTier": "easy",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Which one is not alive anywhere today?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_df1450fa0176da36",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fossil shows a fish with fins and gills. What kind of place did it live in?"},
+      "options": [
+        {"id":"a","content":{"text":"a desert"},"isCorrect":false},
+        {"id":"b","content":{"text":"a forest floor"},"isCorrect":false},
+        {"id":"c","content":{"text":"a mountaintop"},"isCorrect":false},
+        {"id":"d","content":{"text":"water"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Fins and gills are for swimming and breathing in water."},
+      "difficultyTier": "easy",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"What are fins and gills for?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6ab629c8cb6c6c05",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scientists find fossils of animals with thick fur in one rock layer. What was the environment probably like?"},
+      "options": [
+        {"id":"a","content":{"text":"cold"},"isCorrect":true},
+        {"id":"b","content":{"text":"hot and dry"},"isCorrect":false},
+        {"id":"c","content":{"text":"tropical"},"isCorrect":false},
+        {"id":"d","content":{"text":"under the sea"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Thick fur keeps animals warm, so the environment was probably cold."},
+      "difficultyTier": "medium",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Why do animals have thick fur?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0431e8c94df28a75",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In rock layers that have not been disturbed, which layer is usually the oldest?"},
+      "options": [
+        {"id":"a","content":{"text":"the layer at the top"},"isCorrect":false},
+        {"id":"b","content":{"text":"the layer in the middle"},"isCorrect":false},
+        {"id":"c","content":{"text":"the layer at the bottom"},"isCorrect":true},
+        {"id":"d","content":{"text":"all layers are the same age"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Layers pile up over time, so the bottom one was laid down first."},
+      "difficultyTier": "medium",
+      "tags": ["relative-age"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which layer was put down first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_212531701601fc70",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A trilobite fossil is in a lower layer. A fish fossil is in a higher layer. Which lived first?"},
+      "options": [
+        {"id":"a","content":{"text":"the fish"},"isCorrect":false},
+        {"id":"b","content":{"text":"the trilobite"},"isCorrect":true},
+        {"id":"c","content":{"text":"both at the same time"},"isCorrect":false},
+        {"id":"d","content":{"text":"there is no way to tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lower layers are older, so the trilobite lived before the fish."},
+      "difficultyTier": "medium",
+      "tags": ["relative-age"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which layer is older?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0e33e4103d030ab3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cliff shows three layers. The bottom has seashell fossils, the middle has fern fossils, and the top has mammal bones. How did the environment change?"},
+      "options": [
+        {"id":"a","content":{"text":"from land to ocean and then to ice"},"isCorrect":false},
+        {"id":"b","content":{"text":"it stayed the same the whole time"},"isCorrect":false},
+        {"id":"c","content":{"text":"from desert to ocean to desert again"},"isCorrect":false},
+        {"id":"d","content":{"text":"from ocean to land with plants and animals"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Seashells mean ocean first. Ferns and mammals higher up mean the area became land."},
+      "difficultyTier": "hard",
+      "tags": ["relative-age"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"Start at the bottom, the oldest layer."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d685920d084f5a44",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which kind of fossil shows how an animal moved?"},
+      "options": [
+        {"id":"a","content":{"text":"a single tooth"},"isCorrect":false},
+        {"id":"b","content":{"text":"a piece of shell"},"isCorrect":false},
+        {"id":"c","content":{"text":"a trail of footprints"},"isCorrect":true},
+        {"id":"d","content":{"text":"a leaf print"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Footprints show where and how an animal walked or ran."},
+      "difficultyTier": "easy",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What is left behind when an animal walks?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e5e7718603ac74a9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Insects are sometimes found trapped in amber. What is amber?"},
+      "options": [
+        {"id":"a","content":{"text":"frozen water"},"isCorrect":false},
+        {"id":"b","content":{"text":"hardened tree sap"},"isCorrect":true},
+        {"id":"c","content":{"text":"melted rock"},"isCorrect":false},
+        {"id":"d","content":{"text":"dried mud"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Amber is tree sap that hardened over a very long time, trapping small things like insects."},
+      "difficultyTier": "hard",
+      "tags": ["how-they-form"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"It comes from trees and is sticky at first."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_78c868679d8cdf5b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Petrified wood is a fossil. What is it?"},
+      "options": [
+        {"id":"a","content":{"text":"wood that is very scared of the dark"},"isCorrect":false},
+        {"id":"b","content":{"text":"wood that slowly turned to stone"},"isCorrect":true},
+        {"id":"c","content":{"text":"wood that was burned in a big fire"},"isCorrect":false},
+        {"id":"d","content":{"text":"wood that was painted gray by people"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Minerals slowly replaced the wood, turning it to stone but keeping its shape."},
+      "difficultyTier": "medium",
+      "tags": ["how-they-form"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Petrified means turned to stone."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_330f4467e4f895e7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fossil tooth is long, sharp and pointed. What did the animal probably eat?"},
+      "options": [
+        {"id":"a","content":{"text":"other animals"},"isCorrect":true},
+        {"id":"b","content":{"text":"grass and roots"},"isCorrect":false},
+        {"id":"c","content":{"text":"leaves from trees"},"isCorrect":false},
+        {"id":"d","content":{"text":"soft ripe fruit"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Long, sharp teeth are good for catching and tearing meat."},
+      "difficultyTier": "medium",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What are sharp teeth good for?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f8c5c4f679cb5cf3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fossil tooth is wide and flat. What did the animal probably eat?"},
+      "options": [
+        {"id":"a","content":{"text":"plants"},"isCorrect":true},
+        {"id":"b","content":{"text":"other animals"},"isCorrect":false},
+        {"id":"c","content":{"text":"rocks"},"isCorrect":false},
+        {"id":"d","content":{"text":"fish"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wide, flat teeth are good for grinding plants."},
+      "difficultyTier": "easy",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What are flat teeth good for?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d68c0cb96309f0f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils of coral are found in the middle of a dry desert. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Coral grows best in hot, dry sand."},"isCorrect":false},
+        {"id":"b","content":{"text":"A warm sea once covered the desert."},"isCorrect":true},
+        {"id":"c","content":{"text":"People carried coral to the desert."},"isCorrect":false},
+        {"id":"d","content":{"text":"The desert has been dry forever."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Coral lives in warm, shallow seas, so the desert was once under such a sea."},
+      "difficultyTier": "hard",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"Where does coral live?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1ad760b117012553",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are fossils of soft animals like jellyfish rare?"},
+      "options": [
+        {"id":"a","content":{"text":"Jellyfish did not live on Earth before now."},"isCorrect":false},
+        {"id":"b","content":{"text":"Soft bodies turn into hard rock right away."},"isCorrect":false},
+        {"id":"c","content":{"text":"Soft bodies usually rot before they can be buried."},"isCorrect":true},
+        {"id":"d","content":{"text":"Jellyfish fossils are too big to find."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hard parts like bones and shells last longer, so they become fossils more often."},
+      "difficultyTier": "hard",
+      "tags": ["how-they-form"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which parts last longer after death?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5c0c3ce056bf44b1",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are kinds of fossils? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a piece of glass"},"isCorrect":false},
+        {"id":"b","content":{"text":"an insect in amber"},"isCorrect":true},
+        {"id":"c","content":{"text":"a dinosaur bone in rock"},"isCorrect":true},
+        {"id":"d","content":{"text":"a pebble from a river"},"isCorrect":false},
+        {"id":"e","content":{"text":"a leaf print in stone"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Bones, prints and insects in amber are remains or traces of living things."},
+      "difficultyTier": "easy",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Which ones came from living things long ago?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_24d2bb407dde72b9",
+      "questionType": "multi_select",
+      "prompt": {"text":"Fossils of seashells, fish and coral are found in one rock layer. Which conclusions are supported? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Dinosaurs walked there that day."},"isCorrect":false},
+        {"id":"b","content":{"text":"The area was once a hot desert."},"isCorrect":false},
+        {"id":"c","content":{"text":"The area was once under water."},"isCorrect":true},
+        {"id":"d","content":{"text":"The rocks are brand new."},"isCorrect":false},
+        {"id":"e","content":{"text":"Sea animals once lived there."},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Sea fossils show the area was once covered by the sea and sea animals lived there."},
+      "difficultyTier": "hard",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"Where do all three of these live?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4928c2bc2cea4fac",
+      "questionType": "matching",
+      "prompt": {"text":"Match each fossil with what it tells us."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"seashells on a mountain"},"rightId":"r0","rightContent":{"text":"the area was once under the sea"}},
+        {"leftId":"l1","leftContent":{"text":"palm fossils in a cold place"},"rightId":"r1","rightContent":{"text":"the area was once warm"}},
+        {"leftId":"l2","leftContent":{"text":"sharp fossil teeth"},"rightId":"r2","rightContent":{"text":"the animal ate meat"}},
+        {"leftId":"l3","leftContent":{"text":"a footprint trail"},"rightId":"r3","rightContent":{"text":"how an animal moved"}}
+      ],
+      "explanation": {"text":"Each fossil gives evidence about the living thing or its environment."},
+      "difficultyTier": "hard",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What does each fossil suggest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_41d87e5bfa5c55ca",
+      "questionType": "matching",
+      "prompt": {"text":"Match each kind of fossil with how it formed."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a bone in rock"},"rightId":"r0","rightContent":{"text":"buried in mud that turned to rock"}},
+        {"leftId":"l1","leftContent":{"text":"an insect in amber"},"rightId":"r1","rightContent":{"text":"trapped in sticky tree sap"}},
+        {"leftId":"l2","leftContent":{"text":"petrified wood"},"rightId":"r2","rightContent":{"text":"wood replaced by minerals"}},
+        {"leftId":"l3","leftContent":{"text":"a footprint in rock"},"rightId":"r3","rightContent":{"text":"a print left in mud that hardened"}}
+      ],
+      "explanation": {"text":"Fossils form in different ways, but all preserve remains or traces from long ago."},
+      "difficultyTier": "hard",
+      "tags": ["how-they-form"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"How did each one get preserved?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_12d79cd6b33a42ea",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of how a fish becomes a fossil in order."},
+      "items": [
+        {"id":"a","content":{"text":"A fish dies and sinks."},"correctPosition":0},
+        {"id":"b","content":{"text":"Mud and sand cover it."},"correctPosition":1},
+        {"id":"c","content":{"text":"More layers pile on top."},"correctPosition":2},
+        {"id":"d","content":{"text":"The layers harden into rock with the fossil inside."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Burial comes first, then many layers, then the slow change to rock."},
+      "difficultyTier": "medium",
+      "tags": ["how-they-form"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What has to happen right after the fish sinks?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4f9b2d0b05c587d1",
+      "questionType": "ordering",
+      "prompt": {"text":"A cliff has four undisturbed layers. Put them in order from oldest to youngest."},
+      "items": [
+        {"id":"a","content":{"text":"bottom layer"},"correctPosition":0},
+        {"id":"b","content":{"text":"second layer from bottom"},"correctPosition":1},
+        {"id":"c","content":{"text":"second layer from top"},"correctPosition":2},
+        {"id":"d","content":{"text":"top layer"},"correctPosition":3}
+      ],
+      "explanation": {"text":"In undisturbed layers, the bottom is oldest and the top is youngest."},
+      "difficultyTier": "medium",
+      "tags": ["relative-age"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which layer was laid down first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ace6404c8d97bc07",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ben finds a fossil leaf with the same shape as a maple leaf. What can he say?"},
+      "options": [
+        {"id":"a","content":{"text":"A maple tree is growing there right now."},"isCorrect":false},
+        {"id":"b","content":{"text":"The fossil is a real leaf from today."},"isCorrect":false},
+        {"id":"c","content":{"text":"Maples once lived under the sea."},"isCorrect":false},
+        {"id":"d","content":{"text":"A plant like a maple lived there long ago."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The leaf print is evidence that a similar plant grew there in the past."},
+      "difficultyTier": "medium",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Fossils come from the past."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3d330f8bc76e326d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scientists dig up a fossil and want to know how old it is compared with other fossils nearby. What clue helps most?"},
+      "options": [
+        {"id":"a","content":{"text":"what color the fossil is"},"isCorrect":false},
+        {"id":"b","content":{"text":"which rock layer it was in"},"isCorrect":true},
+        {"id":"c","content":{"text":"how heavy the fossil is"},"isCorrect":false},
+        {"id":"d","content":{"text":"who found the fossil"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The layer tells its relative age: lower layers are older."},
+      "difficultyTier": "hard",
+      "tags": ["relative-age"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"Think about rock layers."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d1f90b41317c8db8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils of the same kind of plant are found in South America and Africa. Today an ocean separates them. What might this suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"The plant could swim across the ocean."},"isCorrect":false},
+        {"id":"b","content":{"text":"The fossils were made in a factory."},"isCorrect":false},
+        {"id":"c","content":{"text":"The plants grew in the ocean water."},"isCorrect":false},
+        {"id":"d","content":{"text":"The land was once connected or closer together."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Matching fossils on far-apart lands suggest the lands were once joined or near each other."},
+      "difficultyTier": "hard",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"How could one kind of plant live in both places?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_565083eda0aa0fad",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do scientists study fossils?"},
+      "options": [
+        {"id":"a","content":{"text":"to make new kinds of animals today"},"isCorrect":false},
+        {"id":"b","content":{"text":"to find gold and silver in the ground"},"isCorrect":false},
+        {"id":"c","content":{"text":"to decide what the weather will be"},"isCorrect":false},
+        {"id":"d","content":{"text":"to learn about life and places long ago"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Fossils are evidence of what lived long ago and what Earth was like."},
+      "difficultyTier": "easy",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"What do fossils come from?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_68b618b497abdfaa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fossil of a bird-like dinosaur has feathers. What does this tell us?"},
+      "options": [
+        {"id":"a","content":{"text":"All dinosaurs had fur."},"isCorrect":false},
+        {"id":"b","content":{"text":"Some dinosaurs had feathers."},"isCorrect":true},
+        {"id":"c","content":{"text":"Birds lived before dinosaurs."},"isCorrect":false},
+        {"id":"d","content":{"text":"Dinosaurs lived in water."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The feather impressions are evidence that some dinosaurs had feathers."},
+      "difficultyTier": "easy",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What does the fossil show?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6e9a674937eb0366",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which environment is most likely to make fossils?"},
+      "options": [
+        {"id":"a","content":{"text":"the muddy bottom of a lake"},"isCorrect":true},
+        {"id":"b","content":{"text":"the top of a windy mountain"},"isCorrect":false},
+        {"id":"c","content":{"text":"a sunny, rocky cliff"},"isCorrect":false},
+        {"id":"d","content":{"text":"the open air"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mud at the bottom of lakes and seas buries remains quickly, which helps fossils form."},
+      "difficultyTier": "hard",
+      "tags": ["how-they-form"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Where would remains get buried quickly?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_eaa46d0e916d5728",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fossil shows a large animal with flippers. What can you infer about its habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"It lived in trees."},"isCorrect":false},
+        {"id":"b","content":{"text":"It lived in water."},"isCorrect":true},
+        {"id":"c","content":{"text":"It lived in deserts."},"isCorrect":false},
+        {"id":"d","content":{"text":"It lived underground."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Flippers are for swimming, so it most likely lived in water."},
+      "difficultyTier": "easy",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"What are flippers used for?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_93ef6c363bbb80e7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mia says, \"This area was always dry land.\" She finds clam fossils in the rocks. What should she conclude?"},
+      "options": [
+        {"id":"a","content":{"text":"Clams live on dry, sandy hills."},"isCorrect":false},
+        {"id":"b","content":{"text":"Her idea is supported by the clams."},"isCorrect":false},
+        {"id":"c","content":{"text":"The clams were put there last week."},"isCorrect":false},
+        {"id":"d","content":{"text":"The area was once under water."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Clams live in water, so their fossils show the area was once covered by water."},
+      "difficultyTier": "hard",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"Where do clams live?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cdd5915b7856f10a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils of tiny ocean animals are found in layer A. Fossils of land plants are in layer B, right above it. What happened over time?"},
+      "options": [
+        {"id":"a","content":{"text":"Land plants sank into the deep sea."},"isCorrect":false},
+        {"id":"b","content":{"text":"Ocean animals turned into land plants."},"isCorrect":false},
+        {"id":"c","content":{"text":"The sea dried up and land plants grew."},"isCorrect":true},
+        {"id":"d","content":{"text":"Nothing about the area changed."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The older, lower layer shows sea; the younger layer above shows land. The area changed from sea to land."},
+      "difficultyTier": "hard",
+      "tags": ["relative-age"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"Which layer is older?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0b9129a21a6397e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How are fossils like clues in a mystery?"},
+      "options": [
+        {"id":"a","content":{"text":"They give evidence about what happened long ago."},"isCorrect":true},
+        {"id":"b","content":{"text":"They tell us what will happen next week."},"isCorrect":false},
+        {"id":"c","content":{"text":"They show what is happening right now."},"isCorrect":false},
+        {"id":"d","content":{"text":"They are made up to trick scientists."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Scientists use fossils as evidence to figure out the past."},
+      "difficultyTier": "medium",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What do detectives use clues for?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bcea94b2d6083aef",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which part of an animal is most likely to become a fossil?"},
+      "options": [
+        {"id":"a","content":{"text":"its skin or fur"},"isCorrect":false},
+        {"id":"b","content":{"text":"its eyes or ears"},"isCorrect":false},
+        {"id":"c","content":{"text":"its blood or muscles"},"isCorrect":false},
+        {"id":"d","content":{"text":"its bones or teeth"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Hard parts like bones and teeth last long enough to be buried and preserved."},
+      "difficultyTier": "easy",
+      "tags": ["how-they-form"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Which parts are hardest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_82e705bb5d8cd7c2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fossil of a mammoth tooth is found near a fossil of a cold-climate plant. What was the environment probably like?"},
+      "options": [
+        {"id":"a","content":{"text":"cold, with plants for mammoths to eat"},"isCorrect":true},
+        {"id":"b","content":{"text":"hot and sandy, with no plants at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"warm, shallow seawater near a reef"},"isCorrect":false},
+        {"id":"d","content":{"text":"a hot, steamy tropical rain forest"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Both clues, the mammoth and the cold-climate plant, point to a cold environment with plants."},
+      "difficultyTier": "hard",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"Use both clues."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_49d97778f10f3ebf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can fossils tell us about environments, not just animals?"},
+      "options": [
+        {"id":"a","content":{"text":"Living things need certain places to live."},"isCorrect":true},
+        {"id":"b","content":{"text":"Fossils change the weather around them."},"isCorrect":false},
+        {"id":"c","content":{"text":"Fossils are made of weather."},"isCorrect":false},
+        {"id":"d","content":{"text":"Environments turn into fossils."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fish need water and palms need warmth, so where a fossil lived tells us about that place."},
+      "difficultyTier": "hard",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What did each living thing need?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e75c62bdf2eb9271",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fossil print shows a three-toed foot as big as a car tire. What can you infer?"},
+      "options": [
+        {"id":"a","content":{"text":"A small bird hopped there."},"isCorrect":false},
+        {"id":"b","content":{"text":"A very large animal walked there."},"isCorrect":true},
+        {"id":"c","content":{"text":"A car drove there."},"isCorrect":false},
+        {"id":"d","content":{"text":"Rain made the print."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A footprint that big must have come from a very large animal."},
+      "difficultyTier": "medium",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"How big was the foot?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_db9a47c25dd39aa3",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: A kind of living thing that has died out completely is ____."},
+      "answer": {"acceptedValues":["extinct"],"displayAnswer":"extinct"},
+      "explanation": {"text":"Extinct means no longer living anywhere. Dinosaurs and mammoths are extinct."},
+      "difficultyTier": "medium",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Dinosaurs are this."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_db7a9db4ce9e8f18",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils of ferns are found in a dry desert today. Ferns need moist places. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"The desert was once wetter."},"isCorrect":true},
+        {"id":"b","content":{"text":"Ferns grow best in deserts."},"isCorrect":false},
+        {"id":"c","content":{"text":"The desert has been dry forever."},"isCorrect":false},
+        {"id":"d","content":{"text":"Ferns do not need water."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ferns need moisture, so the area must have been wetter long ago."},
+      "difficultyTier": "medium",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What do ferns need?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4b413b7732b8bd37",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best evidence that a kind of animal lived long ago but is extinct now?"},
+      "options": [
+        {"id":"a","content":{"text":"It is shown in a movie about the distant past."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is a very large and very strong animal."},"isCorrect":false},
+        {"id":"c","content":{"text":"Its fossils are found, but none are alive today."},"isCorrect":true},
+        {"id":"d","content":{"text":"It ate plants that grew in wide, open fields."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fossils prove it lived. No living ones show it died out."},
+      "difficultyTier": "hard",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"Look for two clues: past and present."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9e6b203eb5082d21",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a trace fossil?"},
+      "options": [
+        {"id":"a","content":{"text":"a sign an animal left, like a footprint or burrow"},"isCorrect":true},
+        {"id":"b","content":{"text":"the actual bone of an animal from long ago"},"isCorrect":false},
+        {"id":"c","content":{"text":"a fossil that has been traced with a pencil"},"isCorrect":false},
+        {"id":"d","content":{"text":"a rock that looks like an animal by chance"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Trace fossils are marks left by living things, like tracks, burrows and nests."},
+      "difficultyTier": "hard",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"It shows what an animal did, not its body."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_780059d845f09378",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossil bones of a horse-like animal the size of a dog are found. What does this suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"Horses have stayed exactly the same size."},"isCorrect":false},
+        {"id":"b","content":{"text":"Dogs and horses are the same animal."},"isCorrect":false},
+        {"id":"c","content":{"text":"Animals have changed over a very long time."},"isCorrect":true},
+        {"id":"d","content":{"text":"The bones belong to a toy horse."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Small horse-like fossils show the kinds of animals living on Earth have changed over time."},
+      "difficultyTier": "hard",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"How is it different from horses today?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1403d54192a3b719",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils are usually found in which kind of rock?"},
+      "options": [
+        {"id":"a","content":{"text":"rock made from hot lava that cooled"},"isCorrect":false},
+        {"id":"b","content":{"text":"rock made of solid ice from a glacier"},"isCorrect":false},
+        {"id":"c","content":{"text":"rock made from layers of mud and sand"},"isCorrect":true},
+        {"id":"d","content":{"text":"rock made of shiny crystals in caves"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fossils form in layered rock, called sedimentary rock, where remains were buried."},
+      "difficultyTier": "medium",
+      "tags": ["how-they-form"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Remains get buried in mud and sand."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a9d3c4e46ced62cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A paleontologist is a scientist who studies what?"},
+      "options": [
+        {"id":"a","content":{"text":"stars"},"isCorrect":false},
+        {"id":"b","content":{"text":"fossils"},"isCorrect":true},
+        {"id":"c","content":{"text":"weather"},"isCorrect":false},
+        {"id":"d","content":{"text":"volcanoes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paleontologists dig up and study fossils to learn about ancient life."},
+      "difficultyTier": "easy",
+      "tags": ["what-fossils-are"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"They dig up dinosaur bones."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7c06b9f5bedcd9d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A scientist finds shark tooth fossils in a farm field in Kansas, far from any ocean. What should she conclude?"},
+      "options": [
+        {"id":"a","content":{"text":"A sea once covered Kansas."},"isCorrect":true},
+        {"id":"b","content":{"text":"Sharks once lived on farms."},"isCorrect":false},
+        {"id":"c","content":{"text":"Kansas is near an ocean now."},"isCorrect":false},
+        {"id":"d","content":{"text":"The teeth are from cows."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Shark teeth show an ocean once covered the area."},
+      "difficultyTier": "medium",
+      "tags": ["past-environments"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Where do sharks live?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_40382c0c34b023b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils from the bottom layer are simple sea creatures. Fossils near the top include land animals. What does this show about life on Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"Life has stayed exactly the same."},"isCorrect":false},
+        {"id":"b","content":{"text":"Land animals lived before sea creatures."},"isCorrect":false},
+        {"id":"c","content":{"text":"The layers are all the same age."},"isCorrect":false},
+        {"id":"d","content":{"text":"Life has changed over a long time."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Different fossils in older and younger layers show that living things changed over time."},
+      "difficultyTier": "hard",
+      "tags": ["relative-age"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"Compare the bottom and the top."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

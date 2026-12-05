@@ -1,0 +1,1111 @@
+{
+  "skillId": "ela-5-grammar-usage",
+  "subject": "ela",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_d9a26d2367a14106",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the sentence \"Wow, that was an amazing catch!\", what is the job of the word \"Wow\"?"},
+      "options": [
+        {"id":"a","content":{"text":"It joins two sentences."},"isCorrect":false},
+        {"id":"b","content":{"text":"It shows where something is."},"isCorrect":false},
+        {"id":"c","content":{"text":"It shows strong feeling."},"isCorrect":true},
+        {"id":"d","content":{"text":"It names a person or thing."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Wow\" is an interjection: a word that shows sudden or strong feeling. It is often followed by a comma or an exclamation point."},
+      "hint": {"text":"Does \"Wow\" connect, point to a place, name something, or show a feeling?"},
+      "difficultyTier": "easy",
+      "tags": ["grammar","interjections"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b9b8c1485753fb79",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is an interjection in the sentence \"Oops, I dropped my lunch tray\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dropped"},"isCorrect":false},
+        {"id":"b","content":{"text":"my"},"isCorrect":false},
+        {"id":"c","content":{"text":"Oops"},"isCorrect":true},
+        {"id":"d","content":{"text":"tray"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Oops\" shows a sudden feeling about a small mistake, so it is an interjection. Dropped is a verb, my is a pronoun and tray is a noun."},
+      "hint": {"text":"Which word could stand alone to show a feeling?"},
+      "difficultyTier": "easy",
+      "tags": ["grammar","interjections"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d4651e1b00cbec54",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the job of the conjunction \"but\" in this sentence? \"I wanted to play outside, but it was raining.\""},
+      "options": [
+        {"id":"a","content":{"text":"It adds an idea that is just like the first."},"isCorrect":false},
+        {"id":"b","content":{"text":"It gives the reason for the first idea."},"isCorrect":false},
+        {"id":"c","content":{"text":"It shows a contrast between two ideas."},"isCorrect":true},
+        {"id":"d","content":{"text":"It shows a choice between two ideas."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"But\" joins two ideas that go against each other: wanting to play outside, and the rain that stopped it."},
+      "hint": {"text":"Do the two ideas agree with each other, or does the second one go against the first?"},
+      "difficultyTier": "medium",
+      "tags": ["grammar","conjunctions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_41cade165a3483b9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the job of the word \"because\" in this sentence? \"We stayed inside because the storm was coming.\""},
+      "options": [
+        {"id":"a","content":{"text":"It joins a reason to the main idea."},"isCorrect":true},
+        {"id":"b","content":{"text":"It names the time of the storm."},"isCorrect":false},
+        {"id":"c","content":{"text":"It shows a strong feeling."},"isCorrect":false},
+        {"id":"d","content":{"text":"It shows where the storm was."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Because\" is a conjunction that joins the reason (the storm was coming) to what happened (we stayed inside)."},
+      "hint": {"text":"Ask \"why did we stay inside?\" Which part answers that, and what word joins it?"},
+      "difficultyTier": "medium",
+      "tags": ["grammar","conjunctions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c69a28869db0a7c5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the preposition \"beneath\" tell in the sentence \"The cat hid beneath the porch\"?"},
+      "options": [
+        {"id":"a","content":{"text":"how the cat felt"},"isCorrect":false},
+        {"id":"b","content":{"text":"where the cat hid"},"isCorrect":true},
+        {"id":"c","content":{"text":"when the cat hid"},"isCorrect":false},
+        {"id":"d","content":{"text":"why the cat hid"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The preposition \"beneath\" shows how the cat is placed compared with the porch, so it tells where the cat hid."},
+      "hint": {"text":"Beneath means under. Does that tell a place or a time?"},
+      "difficultyTier": "easy",
+      "tags": ["grammar","prepositions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ed4e84e52e6894c8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the job of the preposition \"during\" in the sentence \"Nobody talked during the movie\"?"},
+      "options": [
+        {"id":"a","content":{"text":"It joins two complete sentences."},"isCorrect":false},
+        {"id":"b","content":{"text":"It shows when nobody talked."},"isCorrect":true},
+        {"id":"c","content":{"text":"It shows where nobody talked."},"isCorrect":false},
+        {"id":"d","content":{"text":"It shows a strong feeling."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"During the movie\" is a prepositional phrase that tells when. Prepositions can show time as well as place."},
+      "hint": {"text":"Does \"during the movie\" answer \"where?\" or \"when?\""},
+      "difficultyTier": "hard",
+      "tags": ["grammar","prepositions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5308e25cc3c8be38",
+      "questionType": "matching",
+      "prompt": {"text":"Match each part of speech with its job in a sentence."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"conjunction"},"rightId":"r0","rightContent":{"text":"joins words or groups of words"}},
+        {"leftId":"l1","leftContent":{"text":"preposition"},"rightId":"r1","rightContent":{"text":"shows how a noun is related to another word"}},
+        {"leftId":"l2","leftContent":{"text":"interjection"},"rightId":"r2","rightContent":{"text":"shows a sudden feeling"}}
+      ],
+      "explanation": {"text":"Conjunctions like and, but and because join. Prepositions like under and during relate a noun to the rest of the sentence. Interjections like wow and oops show feeling."},
+      "hint": {"text":"Think of an example of each one: and, under, wow."},
+      "difficultyTier": "medium",
+      "tags": ["grammar","parts-of-speech"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c6d068f6c47be7cf",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which words are prepositions in this sentence: \"After lunch, we walked across the bridge to the park\"? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"to"},"isCorrect":true},
+        {"id":"b","content":{"text":"After"},"isCorrect":true},
+        {"id":"c","content":{"text":"across"},"isCorrect":true},
+        {"id":"d","content":{"text":"bridge"},"isCorrect":false},
+        {"id":"e","content":{"text":"walked"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"After, across and to each begin a prepositional phrase: after lunch, across the bridge, to the park. Walked is a verb and bridge is a noun."},
+      "hint": {"text":"Find each word that begins a phrase ending in a noun."},
+      "difficultyTier": "medium",
+      "tags": ["grammar","prepositions"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a914c6a5cab38c1b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which sentence is \"since\" a conjunction that gives a reason?"},
+      "options": [
+        {"id":"a","content":{"text":"Since it was late, we went home."},"isCorrect":true},
+        {"id":"b","content":{"text":"She has grown a lot since last year."},"isCorrect":false},
+        {"id":"c","content":{"text":"We have not seen him since the party."},"isCorrect":false},
+        {"id":"d","content":{"text":"I have lived here since May."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In \"Since it was late,\" since joins a reason (it was late) to the main idea. In the others, since comes before a time (May, last year, the party) and works as a preposition."},
+      "hint": {"text":"Which \"since\" could be replaced with \"because\"?"},
+      "difficultyTier": "hard",
+      "tags": ["grammar","conjunctions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9e2e535337e5d8d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which sentence is \"before\" a preposition?"},
+      "options": [
+        {"id":"a","content":{"text":"Wash your hands before dinner."},"isCorrect":true},
+        {"id":"b","content":{"text":"Call me before you leave home."},"isCorrect":false},
+        {"id":"c","content":{"text":"I had seen that movie before."},"isCorrect":false},
+        {"id":"d","content":{"text":"Before you eat, wash your hands."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In \"before dinner,\" before is followed by a noun, so it is a preposition. \"Before you eat\" and \"before you leave\" are followed by a subject and verb, so before is a conjunction there. In \"seen that movie before,\" it is an adverb."},
+      "hint": {"text":"A preposition is followed by a noun, not by a subject and verb."},
+      "difficultyTier": "hard",
+      "tags": ["grammar","prepositions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6e5718514c5cbcd0",
+      "questionType": "true_false",
+      "prompt": {"text":"In \"Hooray! We won the game,\" the word \"Hooray\" is an interjection."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Hooray\" shows a strong, sudden feeling of joy, so it is an interjection."},
+      "hint": {"text":"Does the word show a feeling?"},
+      "difficultyTier": "easy",
+      "tags": ["grammar","interjections"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2d41f257e64293bf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which conjunction best completes the sentence to show a result? \"The road was icy, ___ the bus drove slowly.\""},
+      "options": [
+        {"id":"a","content":{"text":"or"},"isCorrect":false},
+        {"id":"b","content":{"text":"so"},"isCorrect":true},
+        {"id":"c","content":{"text":"nor"},"isCorrect":false},
+        {"id":"d","content":{"text":"but"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"So\" shows a result: because the road was icy, the bus drove slowly. \"But\" would show a contrast, and \"or\" a choice."},
+      "hint": {"text":"The second idea happened because of the first. Which joining word shows that?"},
+      "difficultyTier": "medium",
+      "tags": ["grammar","conjunctions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a9dfa399b8bb2448",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is a conjunction in the sentence \"We can go to the beach or the pool\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pool"},"isCorrect":false},
+        {"id":"b","content":{"text":"or"},"isCorrect":true},
+        {"id":"c","content":{"text":"beach"},"isCorrect":false},
+        {"id":"d","content":{"text":"go"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Or\" joins two choices, the beach and the pool, so it is a conjunction."},
+      "hint": {"text":"Which word joins the two places?"},
+      "difficultyTier": "easy",
+      "tags": ["grammar","conjunctions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_84e64c360b458400",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about a stubbed toe uses an interjection?"},
+      "options": [
+        {"id":"a","content":{"text":"I stubbed my toe on the door."},"isCorrect":false},
+        {"id":"b","content":{"text":"My toe hurt after I stubbed it."},"isCorrect":false},
+        {"id":"c","content":{"text":"Ouch! I stubbed my toe on the door."},"isCorrect":true},
+        {"id":"d","content":{"text":"The door was in the way of my toe."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Ouch!\" is an interjection: it shows sudden pain. The other sentences tell what happened without one."},
+      "hint": {"text":"Which sentence has a word that is just a cry of feeling?"},
+      "difficultyTier": "medium",
+      "tags": ["grammar","interjections"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_216393f6a52a4ed9",
+      "questionType": "true_false",
+      "prompt": {"text":"In \"The keys are under the mat,\" the word \"under\" is a conjunction."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Under\" begins the phrase \"under the mat\" and shows where the keys are, so it is a preposition, not a conjunction."},
+      "hint": {"text":"Does \"under\" join two ideas, or show where something is?"},
+      "difficultyTier": "medium",
+      "tags": ["grammar","prepositions"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1a10c618381e9e2e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does the writer use the conjunction \"although\" in this sentence? \"Although the hike was long, everyone enjoyed it.\""},
+      "options": [
+        {"id":"a","content":{"text":"to show a contrast between two ideas"},"isCorrect":true},
+        {"id":"b","content":{"text":"to add a second, similar idea"},"isCorrect":false},
+        {"id":"c","content":{"text":"to show which event happened first"},"isCorrect":false},
+        {"id":"d","content":{"text":"to give a reason for the second idea"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Although\" shows that the second idea is true even though the first might suggest otherwise: a long hike, yet everyone enjoyed it."},
+      "hint": {"text":"Would you expect people to enjoy a long hike? What does \"although\" signal?"},
+      "difficultyTier": "hard",
+      "tags": ["grammar","conjunctions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b18a0bc96cf59fd0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which verb correctly completes the sentence? By the time we arrived, the movie ___."},
+      "options": [
+        {"id":"a","content":{"text":"had started"},"isCorrect":true},
+        {"id":"b","content":{"text":"has started"},"isCorrect":false},
+        {"id":"c","content":{"text":"starts"},"isCorrect":false},
+        {"id":"d","content":{"text":"will have started"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The movie started before we arrived, and both happened in the past. The past perfect (had + started) shows the earlier of two past events."},
+      "hint": {"text":"Which happened first, the movie starting or our arriving?"},
+      "difficultyTier": "easy",
+      "tags": ["grammar","perfect-tense"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d1da3a9df33af622",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which verb correctly completes the sentence? I ___ in this town since I was five."},
+      "options": [
+        {"id":"a","content":{"text":"lives"},"isCorrect":false},
+        {"id":"b","content":{"text":"will have lived"},"isCorrect":false},
+        {"id":"c","content":{"text":"had lived"},"isCorrect":false},
+        {"id":"d","content":{"text":"have lived"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The living began in the past and is still going on now, so use the present perfect: have + lived."},
+      "hint": {"text":"Do I still live in this town? Which tense connects the past to now?"},
+      "difficultyTier": "easy",
+      "tags": ["grammar","perfect-tense"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d5b7d17a1163db4c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which verb correctly completes the sentence? By next June, I ___ fifth grade."},
+      "options": [
+        {"id":"a","content":{"text":"will have finished"},"isCorrect":true},
+        {"id":"b","content":{"text":"finished"},"isCorrect":false},
+        {"id":"c","content":{"text":"had finished"},"isCorrect":false},
+        {"id":"d","content":{"text":"have finished"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"By next June\" is a point in the future, and finishing will be done before it. The future perfect is will have + finished."},
+      "hint": {"text":"\"By next June\" is in the future. Which choice talks about the future?"},
+      "difficultyTier": "medium",
+      "tags": ["grammar","perfect-tense"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9f13aaa6328364b6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about breakfast uses the past perfect tense?"},
+      "options": [
+        {"id":"a","content":{"text":"Maya had eaten breakfast before the bus came."},"isCorrect":true},
+        {"id":"b","content":{"text":"Maya will have eaten breakfast by eight."},"isCorrect":false},
+        {"id":"c","content":{"text":"Maya eats breakfast every morning."},"isCorrect":false},
+        {"id":"d","content":{"text":"Maya has eaten breakfast already."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The past perfect uses had with a past participle: had eaten. It shows something finished before another past event."},
+      "hint": {"text":"Look for \"had\" followed by a verb like eaten."},
+      "difficultyTier": "medium",
+      "tags": ["grammar","perfect-tense"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_888b3ffe4def02e5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the science project uses the present perfect tense?"},
+      "options": [
+        {"id":"a","content":{"text":"We had finished it before lunch."},"isCorrect":false},
+        {"id":"b","content":{"text":"We will have finished it by Friday."},"isCorrect":false},
+        {"id":"c","content":{"text":"We have finished our science project."},"isCorrect":true},
+        {"id":"d","content":{"text":"We finished our project yesterday."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The present perfect uses have or has with a past participle: have finished. It connects a past action to now."},
+      "hint": {"text":"Look for \"have\" or \"has\" followed by a verb like finished."},
+      "difficultyTier": "medium",
+      "tags": ["grammar","perfect-tense"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fa8315ac2c496ffc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the marathon uses the future perfect tense?"},
+      "options": [
+        {"id":"a","content":{"text":"The runners have crossed the finish line already."},"isCorrect":false},
+        {"id":"b","content":{"text":"By noon, the runners will have crossed the finish line."},"isCorrect":true},
+        {"id":"c","content":{"text":"The runners crossed the finish line right at noon."},"isCorrect":false},
+        {"id":"d","content":{"text":"The runners had crossed the finish line before noon."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The future perfect uses will have with a past participle: will have crossed. It shows an action that will be finished before a future time."},
+      "hint": {"text":"Look for \"will have\" followed by a verb."},
+      "difficultyTier": "hard",
+      "tags": ["grammar","perfect-tense"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_34f080b4b5464739",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Write the present perfect form of 'see' to complete the sentence: I ___ that movie three times. (Write two words.)"},
+      "answer": {"acceptedValues":["have seen"],"displayAnswer":"have seen"},
+      "explanation": {"text":"The present perfect is have or has with the past participle. The past participle of see is seen, so the answer is have seen."},
+      "hint": {"text":"Use have with the form of see that goes after it, as in \"I have ___ it.\""},
+      "difficultyTier": "medium",
+      "tags": ["grammar","perfect-tense"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_470818140334f93e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Write the past perfect form of 'leave' to complete the sentence: When we got to the station, the train ___. (Write two words.)"},
+      "answer": {"acceptedValues":["had left"],"displayAnswer":"had left"},
+      "explanation": {"text":"The train left before we got there, so use the past perfect: had with the past participle of leave, which is left."},
+      "hint": {"text":"The train went before we arrived. Use had with the right form of leave."},
+      "difficultyTier": "hard",
+      "tags": ["grammar","perfect-tense"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_650554c1b4d34957",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Write the future perfect form of 'read' to complete the sentence: By summer, Ana ___ twenty books. (Write three words.)"},
+      "answer": {"acceptedValues":["will have read"],"displayAnswer":"will have read"},
+      "explanation": {"text":"The future perfect is will have with the past participle. The past participle of read is spelled read, so the answer is will have read."},
+      "hint": {"text":"\"By summer\" is a future time. Use will have with a form of read."},
+      "difficultyTier": "hard",
+      "tags": ["grammar","perfect-tense"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_74a5801c82bd898e",
+      "questionType": "matching",
+      "prompt": {"text":"Match each sentence about walking with its verb tense."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"I have walked two miles."},"rightId":"r0","rightContent":{"text":"present perfect"}},
+        {"leftId":"l1","leftContent":{"text":"I had walked two miles."},"rightId":"r1","rightContent":{"text":"past perfect"}},
+        {"leftId":"l2","leftContent":{"text":"I will have walked two miles."},"rightId":"r2","rightContent":{"text":"future perfect"}}
+      ],
+      "explanation": {"text":"Perfect tenses use a form of have with a past participle. Have is present, had is past and will have is future."},
+      "hint": {"text":"Look at the helping verbs before \"walked.\""},
+      "difficultyTier": "medium",
+      "tags": ["grammar","perfect-tense"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c12701d28f43a140",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the sentence: \"When the guests arrived, Mom had already baked the cake.\" What happened first?"},
+      "options": [
+        {"id":"a","content":{"text":"Mom baked the cake."},"isCorrect":true},
+        {"id":"b","content":{"text":"Both happened at the same time."},"isCorrect":false},
+        {"id":"c","content":{"text":"The sentence does not say."},"isCorrect":false},
+        {"id":"d","content":{"text":"The guests arrived."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Had baked\" is the past perfect, which shows the earlier of two past events. The cake was baked before the guests arrived."},
+      "hint": {"text":"The past perfect, with had, marks the action that came first."},
+      "difficultyTier": "hard",
+      "tags": ["grammar","perfect-tense"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1f4653ba0853ff95",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Have walked,\" \"had walked\" and \"will have walked\" are all perfect tenses."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each uses a form of have with the past participle walked: present perfect, past perfect and future perfect."},
+      "hint": {"text":"Look for a form of have in each one."},
+      "difficultyTier": "medium",
+      "tags": ["grammar","perfect-tense"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8af8ae92e7eed2b8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which verb correctly completes the sentence? If it rains tomorrow, we ___ the picnic."},
+      "options": [
+        {"id":"a","content":{"text":"have canceled"},"isCorrect":false},
+        {"id":"b","content":{"text":"canceled"},"isCorrect":false},
+        {"id":"c","content":{"text":"had canceled"},"isCorrect":false},
+        {"id":"d","content":{"text":"will cancel"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Tomorrow\" is in the future, and canceling depends on the rain. \"If ... will\" shows what happens if a condition comes true."},
+      "hint": {"text":"When would the canceling happen?"},
+      "difficultyTier": "easy",
+      "tags": ["grammar","verb-tense"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.C"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_dfb0ea321da8a360",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which verb correctly completes the sentence? These days, my grandfather ___ the newspaper every morning."},
+      "options": [
+        {"id":"a","content":{"text":"had read"},"isCorrect":false},
+        {"id":"b","content":{"text":"read"},"isCorrect":false},
+        {"id":"c","content":{"text":"will have read"},"isCorrect":false},
+        {"id":"d","content":{"text":"reads"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"These days\" and \"every morning\" describe a habit that is true now, so use the present tense: reads."},
+      "hint": {"text":"Is this a habit now, or something from the past?"},
+      "difficultyTier": "medium",
+      "tags": ["grammar","verb-tense"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1e37fd44d1726436",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about snow and flowers shows that one past action happened before another?"},
+      "options": [
+        {"id":"a","content":{"text":"The snow is melting, so the flowers bloom."},"isCorrect":false},
+        {"id":"b","content":{"text":"The snow melts, and the flowers bloom."},"isCorrect":false},
+        {"id":"c","content":{"text":"The snow will melt, and the flowers will bloom."},"isCorrect":false},
+        {"id":"d","content":{"text":"After the snow had melted, the flowers bloomed."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Had melted\" (past perfect) shows the snow melted first, and \"bloomed\" (past) shows what came after. The others are in the present or future."},
+      "hint": {"text":"Look for \"had\" with a verb, followed by a past-tense verb."},
+      "difficultyTier": "hard",
+      "tags": ["grammar","verb-tense"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7ca46bdaa3268852",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which verb correctly completes the sentence? If I had wings, I ___ over the mountains."},
+      "options": [
+        {"id":"a","content":{"text":"have flown"},"isCorrect":false},
+        {"id":"b","content":{"text":"will fly"},"isCorrect":false},
+        {"id":"c","content":{"text":"flew"},"isCorrect":false},
+        {"id":"d","content":{"text":"would fly"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"If I had wings\" is imagined, not real. An imagined condition takes would: \"I would fly.\""},
+      "hint": {"text":"Is having wings real or imagined? Which verb goes with something imagined?"},
+      "difficultyTier": "hard",
+      "tags": ["grammar","verb-tense"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5991d0ba9b1ec098",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which verb correctly completes the sentence? Last summer, we ___ to the Grand Canyon."},
+      "options": [
+        {"id":"a","content":{"text":"have traveled"},"isCorrect":false},
+        {"id":"b","content":{"text":"will travel"},"isCorrect":false},
+        {"id":"c","content":{"text":"travel"},"isCorrect":false},
+        {"id":"d","content":{"text":"traveled"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Last summer\" is a finished time in the past, so use the simple past: traveled. \"Have traveled\" can't be used with a finished time like last summer."},
+      "hint": {"text":"When did the trip happen?"},
+      "difficultyTier": "easy",
+      "tags": ["grammar","verb-tense"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.C"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d763c75803b06ae8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which verb correctly completes the sentence? Tomorrow at this time, I ___ on a plane to Chicago."},
+      "options": [
+        {"id":"a","content":{"text":"had sat"},"isCorrect":false},
+        {"id":"b","content":{"text":"will be sitting"},"isCorrect":true},
+        {"id":"c","content":{"text":"have sat"},"isCorrect":false},
+        {"id":"d","content":{"text":"sat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Tomorrow at this time\" is in the future, and the sitting will be going on then, so use will be sitting."},
+      "hint": {"text":"Is \"tomorrow at this time\" past, present or future?"},
+      "difficultyTier": "medium",
+      "tags": ["grammar","verb-tense"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_75fa634afe7d9815",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences use verb tense correctly to show time? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Next week we will visit the zoo."},"isCorrect":true},
+        {"id":"b","content":{"text":"Yesterday we visited the museum."},"isCorrect":true},
+        {"id":"c","content":{"text":"Last week we will visit the park."},"isCorrect":false},
+        {"id":"d","content":{"text":"Tomorrow we visited the aquarium."},"isCorrect":false},
+        {"id":"e","content":{"text":"We have visited the library twice this month."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"The verb has to match the time word. \"Tomorrow\" needs a future verb, and \"last week\" needs a past verb."},
+      "hint": {"text":"Check whether each time word and verb point to the same time."},
+      "difficultyTier": "hard",
+      "tags": ["grammar","verb-tense"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_704d0dc780c88279",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which verb correctly completes the sentence? Water ___ at 32 degrees Fahrenheit."},
+      "options": [
+        {"id":"a","content":{"text":"froze"},"isCorrect":false},
+        {"id":"b","content":{"text":"had frozen"},"isCorrect":false},
+        {"id":"c","content":{"text":"freezes"},"isCorrect":true},
+        {"id":"d","content":{"text":"will have frozen"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A fact that is always true is written in the present tense: water freezes at 32 degrees Fahrenheit."},
+      "hint": {"text":"Is this something that happened once, or something that is always true?"},
+      "difficultyTier": "medium",
+      "tags": ["grammar","verb-tense"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_64e6ff6364bd3bc0",
+      "questionType": "true_false",
+      "prompt": {"text":"In \"If it snows, school will close,\" the verb \"will close\" tells what happens if the condition comes true."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"If it snows\" is the condition, and \"will close\" tells the result in the future if the snow comes."},
+      "hint": {"text":"Which part starts with \"if\"? What does the other part tell?"},
+      "difficultyTier": "medium",
+      "tags": ["grammar","verb-tense"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1c0af2f95e3410eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about cleaning the kitchen uses verb tenses to show the correct order of events?"},
+      "options": [
+        {"id":"a","content":{"text":"By the time Dad got home, we clean the kitchen."},"isCorrect":false},
+        {"id":"b","content":{"text":"By the time Dad got home, we will clean the kitchen."},"isCorrect":false},
+        {"id":"c","content":{"text":"By the time Dad got home, we had cleaned the kitchen."},"isCorrect":true},
+        {"id":"d","content":{"text":"By the time Dad gets home, we had cleaned the kitchen."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dad got home in the past, and the cleaning was finished before that, so use the past perfect: had cleaned."},
+      "hint": {"text":"Both events are in the past. Which one was finished first?"},
+      "difficultyTier": "hard",
+      "tags": ["grammar","verb-tense"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.C"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a30e344baa82a7b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about a walk in the park has an incorrect shift in verb tense?"},
+      "options": [
+        {"id":"a","content":{"text":"Yesterday I walked to the park and saw a dog."},"isCorrect":false},
+        {"id":"b","content":{"text":"Tomorrow I will walk to the park and see a dog."},"isCorrect":false},
+        {"id":"c","content":{"text":"Yesterday I walk to the park and saw a dog."},"isCorrect":true},
+        {"id":"d","content":{"text":"Today I walk to the park and see a dog."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Yesterday\" is in the past, and \"saw\" is past, but \"walk\" is present. Both verbs should be past: walked and saw."},
+      "hint": {"text":"Check that both verbs match the time word."},
+      "difficultyTier": "easy",
+      "tags": ["grammar","tense-shifts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.D"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_26a969cac1df4128",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision fixes the shift in verb tense? \"Lena opened the box and finds a puppy inside.\""},
+      "options": [
+        {"id":"a","content":{"text":"Lena opened the box and will find a puppy inside."},"isCorrect":false},
+        {"id":"b","content":{"text":"Lena opened the box and is finding a puppy inside."},"isCorrect":false},
+        {"id":"c","content":{"text":"Lena opens the box and found a puppy inside."},"isCorrect":false},
+        {"id":"d","content":{"text":"Lena opened the box and found a puppy inside."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Both actions happened in the past, one right after the other, so both verbs should be past: opened and found."},
+      "hint": {"text":"Opened is past. Make the second verb match it."},
+      "difficultyTier": "medium",
+      "tags": ["grammar","tense-shifts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.D"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_93c74152b23d7fc7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word should be changed to fix the shift in verb tense? \"The team practiced every day, and they win the championship.\""},
+      "options": [
+        {"id":"a","content":{"text":"win"},"isCorrect":true},
+        {"id":"b","content":{"text":"practiced"},"isCorrect":false},
+        {"id":"c","content":{"text":"every"},"isCorrect":false},
+        {"id":"d","content":{"text":"team"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sentence is about the past (\"practiced\"), so \"win\" should be \"won.\""},
+      "hint": {"text":"Find the verb that does not match the other verb's time."},
+      "difficultyTier": "medium",
+      "tags": ["grammar","tense-shifts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.D"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d74a2c83779ae58a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which passage about a storm keeps its verbs in the same tense?"},
+      "options": [
+        {"id":"a","content":{"text":"The storm hit at night. Trees fall, and the power went out."},"isCorrect":false},
+        {"id":"b","content":{"text":"The storm hit at night. Trees fell, and the power went out."},"isCorrect":true},
+        {"id":"c","content":{"text":"The storm hits at night. Trees fell, and the power goes out."},"isCorrect":false},
+        {"id":"d","content":{"text":"The storm hit at night. Trees fell, and the power goes out."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In the first choice every verb is past: hit, fell, went. The others switch between past and present."},
+      "hint": {"text":"Check every verb, not just the first one."},
+      "difficultyTier": "hard",
+      "tags": ["grammar","tense-shifts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.D"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ea23670446e33aa4",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences have an incorrect shift in verb tense? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"They swim in the lake and play on the beach."},"isCorrect":false},
+        {"id":"b","content":{"text":"She sings a song and danced on stage."},"isCorrect":true},
+        {"id":"c","content":{"text":"We ate dinner and watch a movie."},"isCorrect":true},
+        {"id":"d","content":{"text":"I will finish my work and then I will rest."},"isCorrect":false},
+        {"id":"e","content":{"text":"He kicked the ball and scored a goal."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"\"Sings ... danced\" and \"ate ... watch\" mix present and past. The others keep both verbs in the same tense."},
+      "hint": {"text":"In each sentence, compare the two verbs."},
+      "difficultyTier": "hard",
+      "tags": ["grammar","tense-shifts"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.D"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1242b4db2fa7e193",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fix the verb so the tenses match: \"Last night, the dog barked and ___ (chase) the cat.\" Write the verb."},
+      "answer": {"acceptedValues":["chased"],"displayAnswer":"chased"},
+      "explanation": {"text":"\"Last night\" and \"barked\" are past, so chase must be past too: chased."},
+      "hint": {"text":"Barked is past. Use the same tense for chase."},
+      "difficultyTier": "easy",
+      "tags": ["grammar","tense-shifts"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.D"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_57b53d4541468340",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fix the verb so the tenses match: \"Every day after school, Kim feeds the fish and ___ (water) the plants.\" Write the verb."},
+      "answer": {"acceptedValues":["waters"],"displayAnswer":"waters"},
+      "explanation": {"text":"\"Every day\" and \"feeds\" are present, and Kim is one person, so the verb is waters."},
+      "hint": {"text":"Feeds is present. Use the same tense and form for water."},
+      "difficultyTier": "medium",
+      "tags": ["grammar","tense-shifts"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.D"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b5bfd75f942a7f5b",
+      "questionType": "true_false",
+      "prompt": {"text":"The sentence \"Sam opens the door and walked inside\" keeps the same verb tense."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Opens\" is present and \"walked\" is past. It should be \"Sam opened the door and walked inside\" or \"Sam opens the door and walks inside.\""},
+      "hint": {"text":"Compare the two verbs."},
+      "difficultyTier": "medium",
+      "tags": ["grammar","tense-shifts"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.D"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c7595430a33464eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wrote: \"When the bell rang, everyone grabs their backpacks.\" Which is the best revision?"},
+      "options": [
+        {"id":"a","content":{"text":"When the bell rings, everyone grabbed their backpacks."},"isCorrect":false},
+        {"id":"b","content":{"text":"When the bell rang, everyone will grab their backpacks."},"isCorrect":false},
+        {"id":"c","content":{"text":"When the bell had rung, everyone grabs their backpacks."},"isCorrect":false},
+        {"id":"d","content":{"text":"When the bell rang, everyone grabbed their backpacks."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Rang\" is past, so the second verb should be past too: grabbed. The other choices still mix tenses."},
+      "hint": {"text":"Keep the first verb, rang, and make the second one match it."},
+      "difficultyTier": "hard",
+      "tags": ["grammar","tense-shifts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.D"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_32f8bad1626d9a79",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the school play keeps the same tense?"},
+      "options": [
+        {"id":"a","content":{"text":"The actors bow, and the audience clapped."},"isCorrect":false},
+        {"id":"b","content":{"text":"The actors will bow, and the audience clapped."},"isCorrect":false},
+        {"id":"c","content":{"text":"The actors bowed, and the audience clapped."},"isCorrect":true},
+        {"id":"d","content":{"text":"The actors bowed, and the audience claps."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bowed and clapped are both past. The other choices mix present, past or future."},
+      "hint": {"text":"Check that both verbs end the same way or point to the same time."},
+      "difficultyTier": "easy",
+      "tags": ["grammar","tense-shifts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.D"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_425b90af90e97f76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word completes the pair? Neither the cat ___ the dog wanted to go outside."},
+      "options": [
+        {"id":"a","content":{"text":"but"},"isCorrect":false},
+        {"id":"b","content":{"text":"nor"},"isCorrect":true},
+        {"id":"c","content":{"text":"or"},"isCorrect":false},
+        {"id":"d","content":{"text":"and"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Neither\" goes with \"nor.\" Together they mean not the cat and not the dog."},
+      "hint": {"text":"Which word is the partner of \"neither\"?"},
+      "difficultyTier": "easy",
+      "tags": ["grammar","correlative-conjunctions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.E"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_de4dc4b65e0618a3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word completes the pair? You can have ___ pizza or pasta for dinner."},
+      "options": [
+        {"id":"a","content":{"text":"either"},"isCorrect":true},
+        {"id":"b","content":{"text":"whether"},"isCorrect":false},
+        {"id":"c","content":{"text":"both"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Either\" goes with \"or\" to give a choice between two things: pizza or pasta."},
+      "hint": {"text":"Which word is the partner of \"or\" when you offer a choice?"},
+      "difficultyTier": "easy",
+      "tags": ["grammar","correlative-conjunctions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.E"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_091002577e132b27",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word completes the pair? ___ my brother and my sister play the violin."},
+      "options": [
+        {"id":"a","content":{"text":"Whether"},"isCorrect":false},
+        {"id":"b","content":{"text":"Either"},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Both\" goes with \"and\" to say that two things are true: my brother plays and my sister plays."},
+      "hint": {"text":"Which word is the partner of \"and\"?"},
+      "difficultyTier": "easy",
+      "tags": ["grammar","correlative-conjunctions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.E"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_dab5c54099aaf916",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which words complete the sentence? Elena is not only a fast runner ___ a strong swimmer."},
+      "options": [
+        {"id":"a","content":{"text":"but also"},"isCorrect":true},
+        {"id":"b","content":{"text":"and so"},"isCorrect":false},
+        {"id":"c","content":{"text":"or else"},"isCorrect":false},
+        {"id":"d","content":{"text":"nor yet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Not only\" goes with \"but also.\" The pair adds a second, surprising fact about Elena."},
+      "hint": {"text":"What words usually follow \"not only\"?"},
+      "difficultyTier": "medium",
+      "tags": ["grammar","correlative-conjunctions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_07ffa699d48e9964",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word completes the pair? I can't decide ___ to read a mystery or a comic book."},
+      "options": [
+        {"id":"a","content":{"text":"both"},"isCorrect":false},
+        {"id":"b","content":{"text":"nor"},"isCorrect":false},
+        {"id":"c","content":{"text":"whether"},"isCorrect":true},
+        {"id":"d","content":{"text":"neither"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Whether\" goes with \"or\" to show two possibilities someone is choosing between."},
+      "hint": {"text":"Which word goes with \"or\" after \"decide\"?"},
+      "difficultyTier": "medium",
+      "tags": ["grammar","correlative-conjunctions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_110b2d3f0d979194",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the coach and players uses a pair of conjunctions correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"Neither the coach or the players were ready."},"isCorrect":false},
+        {"id":"b","content":{"text":"Neither the coach nor the players were ready."},"isCorrect":true},
+        {"id":"c","content":{"text":"Both the coach or the players were ready."},"isCorrect":false},
+        {"id":"d","content":{"text":"Either the coach nor the players were ready."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The pairs are neither/nor, either/or and both/and. Only the first choice keeps each pair together."},
+      "hint": {"text":"Check that each first word has its own partner."},
+      "difficultyTier": "hard",
+      "tags": ["grammar","correlative-conjunctions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_edc97cb9015965ad",
+      "questionType": "matching",
+      "prompt": {"text":"Match the first word of each pair with its partner."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"either"},"rightId":"r0","rightContent":{"text":"or"}},
+        {"leftId":"l1","leftContent":{"text":"neither"},"rightId":"r1","rightContent":{"text":"nor"}},
+        {"leftId":"l2","leftContent":{"text":"both"},"rightId":"r2","rightContent":{"text":"and"}},
+        {"leftId":"l3","leftContent":{"text":"not only"},"rightId":"r3","rightContent":{"text":"but also"}}
+      ],
+      "explanation": {"text":"Correlative conjunctions work in pairs: either/or, neither/nor, both/and and not only/but also."},
+      "hint": {"text":"Say each pair in a sentence, like \"either red or blue.\""},
+      "difficultyTier": "medium",
+      "tags": ["grammar","correlative-conjunctions"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_23611accbad2b961",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences use correlative conjunctions correctly? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Not only was it cold, and it was windy."},"isCorrect":false},
+        {"id":"b","content":{"text":"You may either walk or ride your bike."},"isCorrect":true},
+        {"id":"c","content":{"text":"Both Mia and Leo finished the race."},"isCorrect":true},
+        {"id":"d","content":{"text":"Either Sam nor Ana will lead the group."},"isCorrect":false},
+        {"id":"e","content":{"text":"Neither the bus or the train was on time."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Both goes with and, and either goes with or. \"Neither ... or,\" \"not only ... and\" and \"either ... nor\" mix up the pairs."},
+      "hint": {"text":"Check each pair: either/or, neither/nor, both/and, not only/but also."},
+      "difficultyTier": "hard",
+      "tags": ["grammar","correlative-conjunctions"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fa1b2959c7ebb61a",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Either ... or\" and \"neither ... nor\" are pairs of conjunctions that work together."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"They are correlative conjunctions: pairs used together to join two choices or two things that are not true."},
+      "hint": {"text":"Think of the sentence \"Either we go or we stay.\""},
+      "difficultyTier": "easy",
+      "tags": ["grammar","correlative-conjunctions"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.E"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0423e2cdcfc41313",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which choice correctly combines the sentences using a pair of conjunctions? \"Jada likes soccer. Jada likes basketball.\""},
+      "options": [
+        {"id":"a","content":{"text":"Jada likes both soccer or basketball."},"isCorrect":false},
+        {"id":"b","content":{"text":"Jada likes neither soccer or basketball."},"isCorrect":false},
+        {"id":"c","content":{"text":"Jada likes either soccer and basketball."},"isCorrect":false},
+        {"id":"d","content":{"text":"Jada likes both soccer and basketball."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Jada likes both sports, so use \"both ... and.\" The other choices mix up the pairs or change the meaning."},
+      "hint": {"text":"Jada likes the two sports. Which pair says that two things are both true?"},
+      "difficultyTier": "hard",
+      "tags": ["grammar","correlative-conjunctions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0717febe75f72b50",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Write the word that completes the pair: Neither the map ___ the compass helped us find the trail."},
+      "answer": {"acceptedValues":["nor"],"displayAnswer":"nor"},
+      "explanation": {"text":"\"Neither\" goes with \"nor\": neither the map nor the compass helped."},
+      "hint": {"text":"What is the partner of \"neither\"?"},
+      "difficultyTier": "medium",
+      "tags": ["grammar","correlative-conjunctions"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b6576c02b3dc3b5c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the sentence mean? \"Neither Sam nor Tara went to the game.\""},
+      "options": [
+        {"id":"a","content":{"text":"Sam went to the game, but Tara did not."},"isCorrect":false},
+        {"id":"b","content":{"text":"Sam and Tara both stayed away from the game."},"isCorrect":true},
+        {"id":"c","content":{"text":"Sam and Tara both went to the game."},"isCorrect":false},
+        {"id":"d","content":{"text":"Tara went to the game, but Sam did not."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Neither ... nor\" means not one and not the other, so neither of them went."},
+      "hint": {"text":"Neither means \"not either one.\""},
+      "difficultyTier": "medium",
+      "tags": ["grammar","correlative-conjunctions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.5.1.E"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

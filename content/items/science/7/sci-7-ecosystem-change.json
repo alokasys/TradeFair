@@ -1,0 +1,953 @@
+{
+  "skillId": "sci-7-ecosystem-change",
+  "subject": "science",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_6fa23a24b1d6c188",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A long drought dries up most of a pond. What is most likely to happen to the pond's frog population?"},
+      "options": [
+        {"id":"a","content":{"text":"It doubles, because there is less competition."},"isCorrect":false},
+        {"id":"b","content":{"text":"It increases, because frogs like dry weather."},"isCorrect":false},
+        {"id":"c","content":{"text":"It decreases, because the frogs lose water and habitat."},"isCorrect":true},
+        {"id":"d","content":{"text":"It stays the same, since frogs live on land."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Water is a physical part of the ecosystem that frogs need to live and lay eggs. Losing it shrinks the population."},
+      "hint": {"text":"What do frogs need from a pond?"},
+      "difficultyTier": "easy",
+      "tags": ["physical-changes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8d1ce7d558ee39c5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Before a dam was built, about 2,000 salmon returned up a river each year. In the years after, counts were 1,500, then 900, then 400. What argument does this data best support?"},
+      "options": [
+        {"id":"a","content":{"text":"The dam, a physical change, is reducing the salmon population."},"isCorrect":true},
+        {"id":"b","content":{"text":"The salmon population is growing quickly after the dam."},"isCorrect":false},
+        {"id":"c","content":{"text":"Salmon numbers change at random from year to year."},"isCorrect":false},
+        {"id":"d","content":{"text":"The dam has no effect, since some salmon still return."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A steady drop that begins right after the dam is strong evidence that the dam is blocking salmon from spawning upstream."},
+      "hint": {"text":"What is the trend after the dam?"},
+      "difficultyTier": "hard",
+      "tags": ["physical-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b372934c4d3d5886",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fertilizer runoff causes a \"dead zone\" in part of a bay, where the water has very little oxygen. What happens to fish populations there?"},
+      "options": [
+        {"id":"a","content":{"text":"They drop, because fish can't get enough oxygen."},"isCorrect":true},
+        {"id":"b","content":{"text":"They grow larger, because the water is calmer."},"isCorrect":false},
+        {"id":"c","content":{"text":"They rise, because fertilizer feeds the fish."},"isCorrect":false},
+        {"id":"d","content":{"text":"They stay the same, since fish don't need oxygen."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dissolved oxygen is a physical factor. Without enough, fish die or leave, so populations in that area fall."},
+      "hint": {"text":"What do fish need from the water?"},
+      "difficultyTier": "easy",
+      "tags": ["physical-changes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e15ac5f05e9d7b48",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Lodgepole pines have cones that open and release seeds after the heat of a forest fire. What is most likely to happen to the lodgepole pine population after a fire?"},
+      "options": [
+        {"id":"a","content":{"text":"The fire has no effect on the number of pines."},"isCorrect":false},
+        {"id":"b","content":{"text":"The pines stop making cones altogether."},"isCorrect":false},
+        {"id":"c","content":{"text":"Many new pine seedlings sprout in the burned area."},"isCorrect":true},
+        {"id":"d","content":{"text":"The pines disappear for good from the forest."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fire is a physical change that some species depend on. It clears space and opens the cones, so new pines grow."},
+      "hint": {"text":"What does the heat do to the cones?"},
+      "difficultyTier": "hard",
+      "tags": ["physical-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_982718882a054e72",
+      "questionType": "true_false",
+      "prompt": {"text":"A change in temperature can change which species can live in an ecosystem."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Many species survive only within certain temperatures. Warming or cooling can push some out and let others in."},
+      "hint": {"text":"Can a polar bear live in a desert?"},
+      "difficultyTier": "medium",
+      "tags": ["physical-changes"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f13a6fc931fbfb5c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scientists find that as ocean water has warmed, some fish species are now caught farther north than they were 50 years ago. What argument does this evidence support?"},
+      "options": [
+        {"id":"a","content":{"text":"The fish are moving north to escape fishing boats in the south."},"isCorrect":false},
+        {"id":"b","content":{"text":"The fish have learned to swim faster in cold water."},"isCorrect":false},
+        {"id":"c","content":{"text":"Warming water, a physical change, is shifting where fish populations live."},"isCorrect":true},
+        {"id":"d","content":{"text":"Water temperature has no effect on where fish live."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fish that need cooler water move toward the poles as the ocean warms, which changes populations in both places."},
+      "hint": {"text":"What changed in the ocean?"},
+      "difficultyTier": "hard",
+      "tags": ["physical-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c572ca07183c3b8a",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are physical (nonliving) parts of an ecosystem that can affect populations? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"water"},"isCorrect":true},
+        {"id":"b","content":{"text":"soil"},"isCorrect":true},
+        {"id":"c","content":{"text":"predators"},"isCorrect":false},
+        {"id":"d","content":{"text":"disease"},"isCorrect":false},
+        {"id":"e","content":{"text":"sunlight"},"isCorrect":true},
+        {"id":"f","content":{"text":"temperature"},"isCorrect":true}
+      ],
+      "minCorrect": 4,
+      "explanation": {"text":"Water, sunlight, temperature and soil are nonliving parts. Predators and disease are biological parts."},
+      "hint": {"text":"Which ones aren't alive?"},
+      "difficultyTier": "easy",
+      "tags": ["physical-changes"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_720b22d11c664121",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A volcanic eruption covers a meadow with ash. What is most likely to happen to the meadow's grasshopper population right afterward?"},
+      "options": [
+        {"id":"a","content":{"text":"It stays the same, since grasshoppers can fly."},"isCorrect":false},
+        {"id":"b","content":{"text":"It rises, because ash is food for grasshoppers."},"isCorrect":false},
+        {"id":"c","content":{"text":"It moves underground until the ash melts."},"isCorrect":false},
+        {"id":"d","content":{"text":"It drops, because the plants they eat are buried."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Burying the plants removes the grasshoppers' food and shelter, so their numbers fall."},
+      "hint": {"text":"What happened to their food?"},
+      "difficultyTier": "medium",
+      "tags": ["physical-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_72dd587a8dfa5b25",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"After wolves were returned to Yellowstone National Park in 1995, elk numbers dropped, and willow trees along streams began growing back. Which argument does this evidence best support?"},
+      "options": [
+        {"id":"a","content":{"text":"Wolves eat willow trees, so willows grow back when wolves are hungry."},"isCorrect":false},
+        {"id":"b","content":{"text":"Adding a predator can change the populations of both its prey and plants."},"isCorrect":true},
+        {"id":"c","content":{"text":"Willows grew back because the weather changed in 1995."},"isCorrect":false},
+        {"id":"d","content":{"text":"Elk and willows are not affected by predators in any way."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wolves reduced and moved the elk, which had been eating young willows, so the willows recovered."},
+      "hint": {"text":"What were the elk eating before?"},
+      "difficultyTier": "hard",
+      "tags": ["biological-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3639f5fe1ac1bedf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Brown tree snakes arrived on the island of Guam by accident and have no predators there. Most of Guam's native forest birds disappeared. What best explains this?"},
+      "options": [
+        {"id":"a","content":{"text":"The birds flew away from Guam to find better weather elsewhere."},"isCorrect":false},
+        {"id":"b","content":{"text":"The birds disappeared because of a long drought on the island."},"isCorrect":false},
+        {"id":"c","content":{"text":"The snakes and the birds competed for the same seeds and fruit."},"isCorrect":false},
+        {"id":"d","content":{"text":"A new predator ate the birds, which had no defenses against it."},"isCorrect":true}
+      ],
+      "explanation": {"text":"An introduced predator with no natural enemies can wipe out prey that never evolved defenses against it."},
+      "hint": {"text":"What did the snakes do to the birds?"},
+      "difficultyTier": "hard",
+      "tags": ["biological-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fbc548bf2804f973",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Zebra mussels arrived in the Great Lakes and spread quickly, filtering huge amounts of plankton from the water. What happened to many native mussel populations?"},
+      "options": [
+        {"id":"a","content":{"text":"They stayed the same, since mussels don't compete."},"isCorrect":false},
+        {"id":"b","content":{"text":"They declined, because zebra mussels took their food and space."},"isCorrect":true},
+        {"id":"c","content":{"text":"They grew, because zebra mussels cleaned the water for them."},"isCorrect":false},
+        {"id":"d","content":{"text":"They became zebra mussels over a few years."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Invasive species can outcompete native ones for food and space, shrinking native populations."},
+      "hint": {"text":"What were they competing for?"},
+      "difficultyTier": "medium",
+      "tags": ["biological-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c39c8e149d2d2a24",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A disease kills most of the rabbits in a field. What is most likely to happen to the foxes that hunt them?"},
+      "options": [
+        {"id":"a","content":{"text":"The fox population will decrease from lack of food."},"isCorrect":true},
+        {"id":"b","content":{"text":"The foxes will start eating the grass."},"isCorrect":false},
+        {"id":"c","content":{"text":"The foxes will catch the rabbits' disease."},"isCorrect":false},
+        {"id":"d","content":{"text":"The fox population will increase quickly."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fewer prey means less food for predators, so the predator population falls."},
+      "hint": {"text":"What do the foxes eat?"},
+      "difficultyTier": "easy",
+      "tags": ["biological-changes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_79317bb699044296",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Cane toads were brought to Australia and spread widely. They are poisonous, and many native predators that eat them die. What is most likely happening to those native predator populations?"},
+      "options": [
+        {"id":"a","content":{"text":"They are increasing, because toads are easy to catch."},"isCorrect":false},
+        {"id":"b","content":{"text":"They are decreasing where the toads have spread."},"isCorrect":true},
+        {"id":"c","content":{"text":"They are unchanged, because they avoid all toads."},"isCorrect":false},
+        {"id":"d","content":{"text":"They are turning poisonous like the cane toads."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Eating a poisonous invader kills predators, so their populations shrink where the toads arrive."},
+      "hint": {"text":"What happens to animals that eat the toads?"},
+      "difficultyTier": "hard",
+      "tags": ["biological-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6ad12f70629e1678",
+      "questionType": "true_false",
+      "prompt": {"text":"Adding a new species to an ecosystem can affect the populations of species already living there."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A new species may compete, prey on others or be eaten, changing populations throughout the food web."},
+      "hint": {"text":"Think of invasive species."},
+      "difficultyTier": "easy",
+      "tags": ["biological-changes"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a80771df0ef20585",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sea stars that eat mussels were removed from a rocky shore. Soon mussels covered most of the rocks, and many other species disappeared. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"One predator can keep a whole community diverse by controlling its prey."},"isCorrect":true},
+        {"id":"b","content":{"text":"Removing a predator makes any ecosystem healthier."},"isCorrect":false},
+        {"id":"c","content":{"text":"Mussels are predators that ate the other species on the rocks."},"isCorrect":false},
+        {"id":"d","content":{"text":"Sea stars were competing with the other species for sunlight."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Without sea stars, mussels outcompeted other species for space. The sea stars had been keeping room for many species."},
+      "hint": {"text":"What did the sea stars do to the mussels?"},
+      "difficultyTier": "hard",
+      "tags": ["biological-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_abd2c13b4068c145",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fungal disease called white-nose syndrome has killed millions of bats in North America. Bats eat many insects. What change might farmers notice?"},
+      "options": [
+        {"id":"a","content":{"text":"more insects eating their crops"},"isCorrect":true},
+        {"id":"b","content":{"text":"no change to insects at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"fewer insects eating their crops"},"isCorrect":false},
+        {"id":"d","content":{"text":"more bats in their barns"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Losing a predator lets its prey increase. With fewer bats, more insects survive."},
+      "hint": {"text":"What do bats eat?"},
+      "difficultyTier": "medium",
+      "tags": ["biological-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d2628d9d9ea3b11e",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are biological (living) changes that can affect populations in an ecosystem? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"an invasive plant crowding out native plants"},"isCorrect":true},
+        {"id":"b","content":{"text":"a disease spreading"},"isCorrect":true},
+        {"id":"c","content":{"text":"a flood"},"isCorrect":false},
+        {"id":"d","content":{"text":"a new predator moving in"},"isCorrect":true},
+        {"id":"e","content":{"text":"a drought"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Predators, disease and invasive species are living factors. Droughts and floods are physical changes."},
+      "hint": {"text":"Which ones involve living things?"},
+      "difficultyTier": "medium",
+      "tags": ["biological-changes"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_88231b620b1cff9a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scientists counted birds in a forest for ten years. After a nearby highway was built, the number of songbirds fell from 120 to 45. Which additional evidence would best strengthen the argument that the highway caused the drop?"},
+      "options": [
+        {"id":"a","content":{"text":"The highway was built with a large amount of concrete."},"isCorrect":false},
+        {"id":"b","content":{"text":"Some songbirds in the forest have colorful feathers."},"isCorrect":false},
+        {"id":"c","content":{"text":"Songbirds are known to sing loudly in the early morning."},"isCorrect":false},
+        {"id":"d","content":{"text":"Songbirds in a similar forest without a highway stayed steady."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A comparison area without the change helps rule out other causes, like weather that affected both forests."},
+      "hint": {"text":"How could you rule out other causes?"},
+      "difficultyTier": "hard",
+      "tags": ["population-evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_23058a5a32cc4d4d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the 1960s, bald eagle numbers fell as the pesticide DDT made their eggshells too thin to hatch. After DDT was banned in 1972, eagle numbers rose steadily. What does this evidence support?"},
+      "options": [
+        {"id":"a","content":{"text":"Eagles stopped laying eggs after the ban, so they increased."},"isCorrect":false},
+        {"id":"b","content":{"text":"Eagles became more common because they learned to avoid DDT."},"isCorrect":false},
+        {"id":"c","content":{"text":"A change in the ecosystem (a pesticide) affected the eagle population."},"isCorrect":true},
+        {"id":"d","content":{"text":"Eagle numbers change at random and have no clear cause."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The decline with DDT and the recovery after the ban both point to the pesticide as the cause."},
+      "hint": {"text":"What happened before and after the ban?"},
+      "difficultyTier": "hard",
+      "tags": ["population-evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0ca9666e7911b8e9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student claims, \"Building the shopping mall caused the frogs in the nearby marsh to disappear.\" What evidence would best support the claim?"},
+      "options": [
+        {"id":"a","content":{"text":"Frogs are green, and the paint on the outside of the mall is also green."},"isCorrect":false},
+        {"id":"b","content":{"text":"Frog counts were steady for years, then fell after the mall paved part of the marsh."},"isCorrect":true},
+        {"id":"c","content":{"text":"Shopping malls are bigger than most of the other buildings found in the area."},"isCorrect":false},
+        {"id":"d","content":{"text":"The student once saw a frog hopping across the parking lot of the new mall."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Data showing the change began when the marsh was paved links the population drop to the habitat change."},
+      "hint": {"text":"Look for data before and after."},
+      "difficultyTier": "medium",
+      "tags": ["population-evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4a43fa5976323a41",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A population graph described in a report shows deer numbers rising for five years after hunting was banned, then crashing in a harsh winter. What is the best explanation for the crash?"},
+      "options": [
+        {"id":"a","content":{"text":"Deer populations crash every five years for no reason."},"isCorrect":false},
+        {"id":"b","content":{"text":"The deer population crashed because hunting was banned."},"isCorrect":false},
+        {"id":"c","content":{"text":"Too many deer ran out of food when winter limited what they could eat."},"isCorrect":true},
+        {"id":"d","content":{"text":"The deer left the area to look for hunters in another state."},"isCorrect":false}
+      ],
+      "explanation": {"text":"With no hunting, the population grew beyond what the food supply could support in a hard winter."},
+      "hint": {"text":"What limits a large population?"},
+      "difficultyTier": "hard",
+      "tags": ["population-evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c2cd1397e170211d",
+      "questionType": "true_false",
+      "prompt": {"text":"If two things change at the same time, that alone proves that one caused the other."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Things can change together by coincidence or because of a third factor. Strong arguments use comparisons and controls."},
+      "hint": {"text":"Could something else explain both changes?"},
+      "difficultyTier": "hard",
+      "tags": ["population-evidence"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2b937274ffc85ff6",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these events in order to show how clearing a forest can affect an owl population."},
+      "items": [
+        {"id":"a","content":{"text":"A forest is cut down for farmland."},"correctPosition":0},
+        {"id":"b","content":{"text":"Mice lose the shelter and seeds the forest gave them."},"correctPosition":1},
+        {"id":"c","content":{"text":"The mouse population falls."},"correctPosition":2},
+        {"id":"d","content":{"text":"Owls have less to eat, and their population falls."},"correctPosition":3}
+      ],
+      "explanation": {"text":"A physical change to habitat affects prey first, and then the predators that depend on that prey."},
+      "hint": {"text":"Start with the forest."},
+      "difficultyTier": "hard",
+      "tags": ["population-evidence"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3b7e9f938d8945e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Orangutans live in rain forests. As those forests are cleared for farms, what has happened to orangutan populations?"},
+      "options": [
+        {"id":"a","content":{"text":"They have moved into cities and grown larger."},"isCorrect":false},
+        {"id":"b","content":{"text":"They have stayed the same, since apes adapt fast."},"isCorrect":false},
+        {"id":"c","content":{"text":"They have declined as their habitat has shrunk."},"isCorrect":true},
+        {"id":"d","content":{"text":"They have grown as farms provide more food."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Losing habitat removes food and shelter, so populations that depend on the forest decline."},
+      "hint": {"text":"What do orangutans need from the forest?"},
+      "difficultyTier": "easy",
+      "tags": ["population-evidence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8d59213ade1fe352",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which conclusions are supported if fish numbers in a lake fell sharply the year a factory began releasing warm water into it? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"The factory is definitely the only cause."},"isCorrect":false},
+        {"id":"b","content":{"text":"Scientists should check whether other lakes changed too."},"isCorrect":true},
+        {"id":"c","content":{"text":"Fish numbers can't be affected by water temperature."},"isCorrect":false},
+        {"id":"d","content":{"text":"The warm water is a possible cause worth testing."},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"The timing suggests a cause, but scientists need comparisons and measurements before concluding it is the only one."},
+      "hint": {"text":"What does the timing show, and what doesn't it show?"},
+      "difficultyTier": "hard",
+      "tags": ["population-evidence"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2b3a00afa371690e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What are ecosystem services?"},
+      "options": [
+        {"id":"a","content":{"text":"benefits that people get from healthy ecosystems"},"isCorrect":true},
+        {"id":"b","content":{"text":"parks that charge money to visit"},"isCorrect":false},
+        {"id":"c","content":{"text":"businesses that clean up polluted rivers"},"isCorrect":false},
+        {"id":"d","content":{"text":"workers who plant trees in cities"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ecosystem services include clean water, pollination, fertile soil and protection from floods and erosion."},
+      "hint": {"text":"What does nature do for people?"},
+      "difficultyTier": "easy",
+      "tags": ["ecosystem-services"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9d63f96386368d90",
+      "questionType": "matching",
+      "prompt": {"text":"Match each part of an ecosystem with a service it provides."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"wetlands"},"rightId":"r0","rightContent":{"text":"filtering water"}},
+        {"leftId":"l1","leftContent":{"text":"bees"},"rightId":"r1","rightContent":{"text":"pollinating crops"}},
+        {"leftId":"l2","leftContent":{"text":"tree roots on hillsides"},"rightId":"r2","rightContent":{"text":"preventing soil erosion"}},
+        {"leftId":"l3","leftContent":{"text":"decomposers"},"rightId":"r3","rightContent":{"text":"recycling nutrients into soil"}}
+      ],
+      "explanation": {"text":"Healthy ecosystems provide these services for free, which is one reason to protect them."},
+      "hint": {"text":"What does each one do?"},
+      "difficultyTier": "medium",
+      "tags": ["ecosystem-services"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b013f62299226b4a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mangrove forests grow along tropical coasts. Which ecosystem service do they provide to coastal towns?"},
+      "options": [
+        {"id":"a","content":{"text":"They stop rain from falling near the coast."},"isCorrect":false},
+        {"id":"b","content":{"text":"They make the ocean water fresh enough to drink."},"isCorrect":false},
+        {"id":"c","content":{"text":"They raise the temperature of nearby towns."},"isCorrect":false},
+        {"id":"d","content":{"text":"They soften storm waves and reduce flooding."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Mangrove roots slow waves and storm surges and trap sediment, protecting the shore and the people behind it."},
+      "hint": {"text":"What do their tangled roots do to waves?"},
+      "difficultyTier": "medium",
+      "tags": ["ecosystem-services"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_44c62469fee9e3e0",
+      "questionType": "true_false",
+      "prompt": {"text":"Biodiversity means the variety of different species living in an area."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"High biodiversity means many kinds of plants, animals and other organisms."},
+      "hint": {"text":"\"Bio\" means life, and \"diversity\" means variety."},
+      "difficultyTier": "easy",
+      "tags": ["ecosystem-services"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1d1ced89194d3499",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are ecosystems with high biodiversity often better able to recover from a disaster?"},
+      "options": [
+        {"id":"a","content":{"text":"Diverse ecosystems have fewer predators."},"isCorrect":false},
+        {"id":"b","content":{"text":"Disasters can't happen where many species live."},"isCorrect":false},
+        {"id":"c","content":{"text":"Many species make the soil too hard to wash away."},"isCorrect":false},
+        {"id":"d","content":{"text":"If one species is lost, others can fill its role."},"isCorrect":true}
+      ],
+      "explanation": {"text":"With many species, there is backup: several might pollinate, decompose or feed others, so the ecosystem keeps working."},
+      "hint": {"text":"What if a key species disappears?"},
+      "difficultyTier": "hard",
+      "tags": ["ecosystem-services"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b1b8638dbc8e3d7e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an example of an ecosystem service?"},
+      "options": [
+        {"id":"a","content":{"text":"a truck delivering food to a grocery store"},"isCorrect":false},
+        {"id":"b","content":{"text":"a factory making plastic bottles for drinks"},"isCorrect":false},
+        {"id":"c","content":{"text":"bees pollinating the trees in an apple orchard"},"isCorrect":true},
+        {"id":"d","content":{"text":"a store selling packets of flower seeds"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pollination by wild bees is a benefit nature provides. The others are services people provide."},
+      "hint": {"text":"Which one does nature do?"},
+      "difficultyTier": "easy",
+      "tags": ["ecosystem-services"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_34dfb21561a5de35",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A city needs clean drinking water. It can build a filtration plant for billions of dollars, or spend much less protecting the forests and wetlands that naturally filter its water. What is a strong reason to protect the forests and wetlands?"},
+      "options": [
+        {"id":"a","content":{"text":"It means the city won't need to test its water again."},"isCorrect":false},
+        {"id":"b","content":{"text":"Wetlands produce more water than the city needs."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is cheaper and keeps the ecosystem's other services too."},"isCorrect":true},
+        {"id":"d","content":{"text":"Forests make water flow uphill to the city."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Protecting the watershed costs less and also preserves habitat, flood control and recreation. New York City chose this approach."},
+      "hint": {"text":"Compare cost and the extra benefits."},
+      "difficultyTier": "hard",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_39b4e79da0bda64c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A town is choosing between a concrete sea wall and replanting mangroves to protect its coast. Which statement fairly compares them?"},
+      "options": [
+        {"id":"a","content":{"text":"Both cost nothing and have no effects on wildlife at all."},"isCorrect":false},
+        {"id":"b","content":{"text":"Mangroves work instantly, while the wall takes decades to grow."},"isCorrect":false},
+        {"id":"c","content":{"text":"The wall is better in every way, so mangroves aren't worth considering."},"isCorrect":false},
+        {"id":"d","content":{"text":"The wall works sooner, while mangroves cost less and also create fish habitat."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Evaluating solutions means weighing each one's strengths and weaknesses, including time, cost and effects on biodiversity."},
+      "hint": {"text":"What are the trade-offs of each?"},
+      "difficultyTier": "hard",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9dfc4567d3ef265e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A highway separates two parts of a forest, and animals are hit trying to cross. Which solution best maintains biodiversity?"},
+      "options": [
+        {"id":"a","content":{"text":"cutting down the trees growing close to both sides of the highway"},"isCorrect":false},
+        {"id":"b","content":{"text":"building wildlife bridges and tunnels so animals can cross safely"},"isCorrect":true},
+        {"id":"c","content":{"text":"putting up road signs asking the animals to stay away from the road"},"isCorrect":false},
+        {"id":"d","content":{"text":"widening the highway so that cars have room to swerve around animals"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Crossings reconnect habitat so populations aren't split and fewer animals die."},
+      "hint": {"text":"How can animals reach both sides safely?"},
+      "difficultyTier": "easy",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d1a9c6d24a461b5e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two plans aim to restore a damaged riverbank. Plan A plants native willows and grasses. Plan B plants a fast-growing non-native shrub. Which is better for biodiversity, and why?"},
+      "options": [
+        {"id":"a","content":{"text":"Both are equal, since any plant does the same job for wildlife."},"isCorrect":false},
+        {"id":"b","content":{"text":"Plan A, because native plants support native insects and animals."},"isCorrect":true},
+        {"id":"c","content":{"text":"Plan B, because non-native plants can't spread to new areas."},"isCorrect":false},
+        {"id":"d","content":{"text":"Plan B, because faster-growing plants help wildlife more."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Native plants feed and shelter local wildlife. Non-native plants can become invasive and crowd out native species."},
+      "hint": {"text":"Which plants do local animals depend on?"},
+      "difficultyTier": "hard",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a867af12ca9516f4",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which solutions help maintain biodiversity? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"protecting habitat in parks and preserves"},"isCorrect":true},
+        {"id":"b","content":{"text":"draining wetlands to build houses"},"isCorrect":false},
+        {"id":"c","content":{"text":"setting limits on fishing"},"isCorrect":true},
+        {"id":"d","content":{"text":"clearing forests for new roads"},"isCorrect":false},
+        {"id":"e","content":{"text":"removing invasive species"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Protecting habitat, controlling invaders and limiting harvests keep species from declining. Draining wetlands and clearing forests destroy habitat."},
+      "hint": {"text":"Which ones protect living things?"},
+      "difficultyTier": "medium",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_aad07bda08684cac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A plan to protect a forest would save many species but close a sawmill where 200 people work. What kind of constraint does the job loss represent?"},
+      "options": [
+        {"id":"a","content":{"text":"a physical constraint about rain"},"isCorrect":false},
+        {"id":"b","content":{"text":"no constraint at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"a scientific constraint about soil"},"isCorrect":false},
+        {"id":"d","content":{"text":"an economic and social constraint"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Good solutions consider economic and social effects as well as scientific ones, and may look for ways to reduce harm to workers."},
+      "hint": {"text":"Who is affected by the jobs?"},
+      "difficultyTier": "hard",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ebeaed4ee22d8b48",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question is most useful when evaluating a solution to protect a wetland?"},
+      "options": [
+        {"id":"a","content":{"text":"Which solution was suggested first at the meeting?"},"isCorrect":false},
+        {"id":"b","content":{"text":"How well does it keep the wetland's services, and at what cost?"},"isCorrect":true},
+        {"id":"c","content":{"text":"Which solution has the longest and most impressive name?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Which solution changes the most land into parking?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Evaluating designs means checking how well each meets the goals (biodiversity, services) within constraints like cost."},
+      "hint": {"text":"What should a good solution achieve?"},
+      "difficultyTier": "hard",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2f7a0d85e45bb3b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A dam blocks salmon from swimming upstream. Which solution helps the salmon while keeping the dam?"},
+      "options": [
+        {"id":"a","content":{"text":"making the dam taller and wider"},"isCorrect":false},
+        {"id":"b","content":{"text":"adding a fish ladder beside the dam"},"isCorrect":true},
+        {"id":"c","content":{"text":"painting the dam a darker color"},"isCorrect":false},
+        {"id":"d","content":{"text":"adding more turbines inside the dam"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A fish ladder lets salmon get past the dam to spawn, balancing the dam's benefits with the salmon's needs."},
+      "hint": {"text":"How could salmon get around the dam?"},
+      "difficultyTier": "easy",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_25f2b58c927ca641",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Farmers can spray insecticide or plant strips of wildflowers that attract insects that eat pests. Which statement best compares the two?"},
+      "options": [
+        {"id":"a","content":{"text":"Neither choice has any effect on the insects in or near the field."},"isCorrect":false},
+        {"id":"b","content":{"text":"Wildflowers support pollinators and pest-eaters, while sprays can also kill helpful insects."},"isCorrect":true},
+        {"id":"c","content":{"text":"Wildflowers and sprays have exactly the same effects on biodiversity."},"isCorrect":false},
+        {"id":"d","content":{"text":"Sprays support pollinators, while wildflowers kill all the insects in the field."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The wildflower strips keep services like pollination and natural pest control, while sprays may harm them."},
+      "hint": {"text":"Which choice protects the helpful insects?"},
+      "difficultyTier": "hard",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_dc799e98daf555b6",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order for choosing a solution to protect a stream."},
+      "items": [
+        {"id":"a","content":{"text":"Identify the problem, such as soil washing into the stream."},"correctPosition":0},
+        {"id":"b","content":{"text":"List possible solutions, such as planting buffer strips."},"correctPosition":1},
+        {"id":"c","content":{"text":"Compare each solution's benefits, costs and effects."},"correctPosition":2},
+        {"id":"d","content":{"text":"Choose a solution and monitor the stream to see if it works."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Evaluating competing solutions is a step-by-step process that ends with checking results."},
+      "hint": {"text":"Start with the problem."},
+      "difficultyTier": "medium",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a7b6a5d359330f0b",
+      "questionType": "true_false",
+      "prompt": {"text":"Seed banks store seeds of many plant species so they can be replanted if wild populations are lost."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Seed banks are one way to protect plant biodiversity for the future."},
+      "hint": {"text":"Why store seeds?"},
+      "difficultyTier": "medium",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_67143ae7d2ba52c1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two plans aim to save an endangered frog. Plan A breeds frogs in a zoo and releases them. Plan B protects and restores the frog's wetland habitat. Why might scientists prefer to do both?"},
+      "options": [
+        {"id":"a","content":{"text":"Breeding adds frogs quickly, and habitat gives them a place to survive."},"isCorrect":true},
+        {"id":"b","content":{"text":"Neither plan helps, so doing both cancels them out."},"isCorrect":false},
+        {"id":"c","content":{"text":"Breeding frogs in zoos makes wetlands grow by themselves."},"isCorrect":false},
+        {"id":"d","content":{"text":"Habitat restoration works just when no frogs are released."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Released frogs need healthy habitat to survive, so combining solutions can work better than either alone."},
+      "hint": {"text":"Where would the zoo frogs live after release?"},
+      "difficultyTier": "hard",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_05fdfb381b6e76bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Decomposers like fungi and bacteria break down dead plants and animals. Which ecosystem service do they provide?"},
+      "options": [
+        {"id":"a","content":{"text":"recycling nutrients back into the soil"},"isCorrect":true},
+        {"id":"b","content":{"text":"pollinating flowers so that they make fruit"},"isCorrect":false},
+        {"id":"c","content":{"text":"filtering salt out of the ocean water"},"isCorrect":false},
+        {"id":"d","content":{"text":"making oxygen for animals to breathe at night"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Decomposers return nutrients to the soil so plants can use them again."},
+      "hint": {"text":"What happens to dead leaves on a forest floor?"},
+      "difficultyTier": "medium",
+      "tags": ["ecosystem-services"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_32a14264398a9074",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A town wants to reduce flooding. Option 1 builds a concrete channel to speed water away. Option 2 restores a floodplain wetland that soaks up water. Which statement about biodiversity is correct?"},
+      "options": [
+        {"id":"a","content":{"text":"Option 1 creates more habitat than Option 2 does."},"isCorrect":false},
+        {"id":"b","content":{"text":"Option 2 harms wildlife, but Option 1 helps it."},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither option affects any plants or animals."},"isCorrect":false},
+        {"id":"d","content":{"text":"Option 2 also creates habitat, while Option 1 removes it."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Restoring wetlands controls floods and supports many species. A concrete channel provides little habitat."},
+      "hint": {"text":"Which option includes living things?"},
+      "difficultyTier": "hard",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b638f714d71ca205",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do many countries set aside land as national parks and wildlife reserves?"},
+      "options": [
+        {"id":"a","content":{"text":"to keep all animals out of the protected land"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make room for new factories and highways"},"isCorrect":false},
+        {"id":"c","content":{"text":"to store garbage far away from the cities"},"isCorrect":false},
+        {"id":"d","content":{"text":"to protect habitats and the species that live in them"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Protected areas keep habitat intact, which maintains biodiversity and ecosystem services."},
+      "hint": {"text":"What do the animals need?"},
+      "difficultyTier": "easy",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0fc7f96557aae01d",
+      "questionType": "true_false",
+      "prompt": {"text":"The best solution for protecting biodiversity is always the one that costs the least."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Cost matters, but a good solution also has to work and consider effects on people and nature. The cheapest may not succeed."},
+      "hint": {"text":"Does cheap always mean effective?"},
+      "difficultyTier": "hard",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6cbf0adfc804eec8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scientists compare two ways to stop erosion on a hillside: planting native grasses or laying plastic sheeting. Which data would best help them choose?"},
+      "options": [
+        {"id":"a","content":{"text":"how much soil washes off each test plot after storms, and the cost of each"},"isCorrect":true},
+        {"id":"b","content":{"text":"how many people walk past each of the test plots on the weekends"},"isCorrect":false},
+        {"id":"c","content":{"text":"the color of the grass compared with the color of the plastic sheets"},"isCorrect":false},
+        {"id":"d","content":{"text":"which of the two methods the neighbors think looks better from the road"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Measuring how well each method works, along with cost, lets scientists compare solutions with evidence."},
+      "hint": {"text":"What is the goal of the solution?"},
+      "difficultyTier": "hard",
+      "tags": ["biodiversity-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_29a7a3ffb3fb2f87",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A new shopping center replaces a meadow where many butterflies fed. What is most likely to happen to the butterfly population in that area?"},
+      "options": [
+        {"id":"a","content":{"text":"It decreases, because their food plants are gone."},"isCorrect":true},
+        {"id":"b","content":{"text":"It increases, because the parking lot is warm."},"isCorrect":false},
+        {"id":"c","content":{"text":"It turns into a moth population instead."},"isCorrect":false},
+        {"id":"d","content":{"text":"It stays the same, because butterflies can fly."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Removing habitat removes food and places to lay eggs, so the local population declines."},
+      "hint": {"text":"What did the butterflies need in the meadow?"},
+      "difficultyTier": "easy",
+      "tags": ["population-evidence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d0c41994d6b4d9aa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which change to an ecosystem is most likely to make a deer population grow?"},
+      "options": [
+        {"id":"a","content":{"text":"a drought that kills most of the plants"},"isCorrect":false},
+        {"id":"b","content":{"text":"a disease that spreads among the deer"},"isCorrect":false},
+        {"id":"c","content":{"text":"a mild winter with plenty of food"},"isCorrect":true},
+        {"id":"d","content":{"text":"a new pack of wolves moving in"},"isCorrect":false}
+      ],
+      "explanation": {"text":"More food and easier conditions let more deer survive and reproduce."},
+      "hint": {"text":"What helps deer survive?"},
+      "difficultyTier": "easy",
+      "tags": ["biological-changes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

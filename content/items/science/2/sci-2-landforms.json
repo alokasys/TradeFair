@@ -1,0 +1,683 @@
+{
+  "skillId": "sci-2-landforms",
+  "subject": "science",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_483661f4e318aa48",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a mountain?"},
+      "options": [
+        {"id":"a","content":{"text":"A wide, flat area of low land"},"isCorrect":false},
+        {"id":"b","content":{"text":"A very high landform with steep sides"},"isCorrect":true},
+        {"id":"c","content":{"text":"A large lake or other body of water"},"isCorrect":false},
+        {"id":"d","content":{"text":"A low area between hills"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mountain is a large landform that rises steeply above the surrounding land."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","geography"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f2602ad0882d8204",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A valley is:"},
+      "options": [
+        {"id":"a","content":{"text":"A tall landform with a pointed top"},"isCorrect":false},
+        {"id":"b","content":{"text":"A large flat area"},"isCorrect":false},
+        {"id":"c","content":{"text":"A low area between mountains or hills"},"isCorrect":true},
+        {"id":"d","content":{"text":"An area covered by water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A valley is a low area of land between mountains or hills, often with a river running through it."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","geography"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e9f0b46fc181ae7e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is an island?"},
+      "options": [
+        {"id":"a","content":{"text":"A mountain underwater"},"isCorrect":false},
+        {"id":"b","content":{"text":"Land surrounded by water on all sides"},"isCorrect":true},
+        {"id":"c","content":{"text":"A very long river"},"isCorrect":false},
+        {"id":"d","content":{"text":"A flat piece of land near water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An island is a piece of land completely surrounded by water."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","geography"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_24e0353bc2eb5a55",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is a very tall landform that rises high above the surrounding land?"},
+      "options": [
+        {"id":"a","content":{"text":"Mountain"},"isCorrect":true},
+        {"id":"b","content":{"text":"Island"},"isCorrect":false},
+        {"id":"c","content":{"text":"Peninsula"},"isCorrect":false},
+        {"id":"d","content":{"text":"Plateau"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mountain is a very tall landform that rises high above the surrounding land."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8bc9fb20ac245ebf",
+      "questionType": "true_false",
+      "prompt": {"text":"A mountain is a very tall landform that rises high above the surrounding land."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a mountain is a very tall landform that rises high above the surrounding land."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0c6f5d40cc647032",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a valley?"},
+      "options": [
+        {"id":"a","content":{"text":"land surrounded by water on three sides but still connected to a larger landmass"},"isCorrect":false},
+        {"id":"b","content":{"text":"land with water all around it"},"isCorrect":false},
+        {"id":"c","content":{"text":"low land between hills or mountains, often with a river running through it"},"isCorrect":true},
+        {"id":"d","content":{"text":"a large, flat area of land that is raised higher than the land around it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A valley is low land between hills or mountains, often with a river running through it."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9acb5890a5c74c76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is low land between hills or mountains, often with a river running through it?"},
+      "options": [
+        {"id":"a","content":{"text":"Peninsula"},"isCorrect":false},
+        {"id":"b","content":{"text":"Valley"},"isCorrect":true},
+        {"id":"c","content":{"text":"Plateau"},"isCorrect":false},
+        {"id":"d","content":{"text":"Canyon"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A valley is low land between hills or mountains, often with a river running through it."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_38a2e3f43bf99a75",
+      "questionType": "true_false",
+      "prompt": {"text":"A valley is low land between hills or mountains, often with a river running through it."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a valley is low land between hills or mountains, often with a river running through it."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_994016b6fd2f25ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a island?"},
+      "options": [
+        {"id":"a","content":{"text":"land surrounded by water on three sides but still connected to a larger landmass"},"isCorrect":false},
+        {"id":"b","content":{"text":"land that is completely surrounded by water"},"isCorrect":true},
+        {"id":"c","content":{"text":"a large, flat area of land that is raised higher than the land around it"},"isCorrect":false},
+        {"id":"d","content":{"text":"a deep, narrow valley with steep sides, often carved by a river"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A island is land that is completely surrounded by water."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fe30705eb9fe53c2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is land that is completely surrounded by water?"},
+      "options": [
+        {"id":"a","content":{"text":"Canyon"},"isCorrect":false},
+        {"id":"b","content":{"text":"Plateau"},"isCorrect":false},
+        {"id":"c","content":{"text":"Island"},"isCorrect":true},
+        {"id":"d","content":{"text":"Hill"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A island is land that is completely surrounded by water."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1ae6cd32431ba874",
+      "questionType": "true_false",
+      "prompt": {"text":"A island is land that is completely surrounded by water."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a island is land that is completely surrounded by water."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9563aea18e2cd9dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a peninsula?"},
+      "options": [
+        {"id":"a","content":{"text":"a deep, narrow valley with steep sides, often carved by a river"},"isCorrect":false},
+        {"id":"b","content":{"text":"a large, flat area of land that is raised higher than the land around it"},"isCorrect":false},
+        {"id":"c","content":{"text":"land surrounded by water on three sides but still connected to a larger landmass"},"isCorrect":true},
+        {"id":"d","content":{"text":"a raised area of land, smaller and less steep than a mountain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A peninsula is land surrounded by water on three sides but still connected to a larger landmass."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8367ff1b5fc4ae73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is land surrounded by water on three sides but still connected to a larger landmass?"},
+      "options": [
+        {"id":"a","content":{"text":"Canyon"},"isCorrect":false},
+        {"id":"b","content":{"text":"Peninsula"},"isCorrect":true},
+        {"id":"c","content":{"text":"Hill"},"isCorrect":false},
+        {"id":"d","content":{"text":"Volcano"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A peninsula is land surrounded by water on three sides but still connected to a larger landmass."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_97891a59c91fc89a",
+      "questionType": "true_false",
+      "prompt": {"text":"A peninsula is land surrounded by water on three sides but still connected to a larger landmass."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a peninsula is land surrounded by water on three sides but still connected to a larger landmass."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f1ab741929f83494",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a plateau?"},
+      "options": [
+        {"id":"a","content":{"text":"a large, flat area of land that is raised higher than the land around it"},"isCorrect":true},
+        {"id":"b","content":{"text":"a deep, narrow valley with steep sides, often carved by a river"},"isCorrect":false},
+        {"id":"c","content":{"text":"a raised area of land, smaller and less steep than a mountain"},"isCorrect":false},
+        {"id":"d","content":{"text":"a mountain that can erupt, releasing hot melted rock called lava"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A plateau is a large, flat area of land that is raised higher than the land around it."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_85379bdbfb09e580",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is a large, flat area of land that is raised higher than the land around it?"},
+      "options": [
+        {"id":"a","content":{"text":"Plain"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hill"},"isCorrect":false},
+        {"id":"c","content":{"text":"Volcano"},"isCorrect":false},
+        {"id":"d","content":{"text":"Plateau"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A plateau is a large, flat area of land that is raised higher than the land around it."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2dde7cbe42a91329",
+      "questionType": "true_false",
+      "prompt": {"text":"A plateau is a large, flat area of land that is raised higher than the land around it."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a plateau is a large, flat area of land that is raised higher than the land around it."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0085ec20547f072f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a canyon?"},
+      "options": [
+        {"id":"a","content":{"text":"a deep, narrow valley with steep sides, often carved by a river"},"isCorrect":true},
+        {"id":"b","content":{"text":"a raised area of land, smaller and less steep than a mountain"},"isCorrect":false},
+        {"id":"c","content":{"text":"a mountain that can erupt, releasing hot melted rock called lava"},"isCorrect":false},
+        {"id":"d","content":{"text":"a large, flat area of land, usually covered in grass and good for farming"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A canyon is a deep, narrow valley with steep sides, often carved by a river."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dc0e05ff1e2ff415",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is a deep, narrow valley with steep sides, often carved by a river?"},
+      "options": [
+        {"id":"a","content":{"text":"Volcano"},"isCorrect":false},
+        {"id":"b","content":{"text":"Canyon"},"isCorrect":true},
+        {"id":"c","content":{"text":"Plain"},"isCorrect":false},
+        {"id":"d","content":{"text":"Delta"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A canyon is a deep, narrow valley with steep sides, often carved by a river."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dd65858067f275f3",
+      "questionType": "true_false",
+      "prompt": {"text":"A canyon is a deep, narrow valley with steep sides, often carved by a river."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a canyon is a deep, narrow valley with steep sides, often carved by a river."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_35933a68710f8955",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a hill?"},
+      "options": [
+        {"id":"a","content":{"text":"the flat, fan-shaped land that forms where a river deposits soil as it meets the sea"},"isCorrect":false},
+        {"id":"b","content":{"text":"a mountain that can erupt, releasing hot melted rock called lava"},"isCorrect":false},
+        {"id":"c","content":{"text":"a large, flat area of land, usually covered in grass and good for farming"},"isCorrect":false},
+        {"id":"d","content":{"text":"a raised area of land, smaller and less steep than a mountain"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A hill is a raised area of land, smaller and less steep than a mountain."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7eae2233186c3e25",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is a raised area of land, smaller and less steep than a mountain?"},
+      "options": [
+        {"id":"a","content":{"text":"Plain"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hill"},"isCorrect":true},
+        {"id":"c","content":{"text":"Delta"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cliff"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A hill is a raised area of land, smaller and less steep than a mountain."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d631246e0680bef2",
+      "questionType": "true_false",
+      "prompt": {"text":"A hill is a raised area of land, smaller and less steep than a mountain."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a hill is a raised area of land, smaller and less steep than a mountain."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7f5ce2163df0cdbf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a volcano?"},
+      "options": [
+        {"id":"a","content":{"text":"a large, flat area of land, usually covered in grass and good for farming"},"isCorrect":false},
+        {"id":"b","content":{"text":"a mountain that can erupt, releasing hot melted rock called lava"},"isCorrect":true},
+        {"id":"c","content":{"text":"the flat, fan-shaped land that forms where a river deposits soil as it meets the sea"},"isCorrect":false},
+        {"id":"d","content":{"text":"a steep, high wall of rock, often found along a coastline"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A volcano is a mountain that can erupt, releasing hot melted rock called lava."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7754fa18c41d0f2c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is a mountain that can erupt, releasing hot melted rock called lava?"},
+      "options": [
+        {"id":"a","content":{"text":"Cliff"},"isCorrect":false},
+        {"id":"b","content":{"text":"Delta"},"isCorrect":false},
+        {"id":"c","content":{"text":"Volcano"},"isCorrect":true},
+        {"id":"d","content":{"text":"Bay"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A volcano is a mountain that can erupt, releasing hot melted rock called lava."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bbf40a3bea8ae647",
+      "questionType": "true_false",
+      "prompt": {"text":"A volcano is a mountain that can erupt, releasing hot melted rock called lava."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a volcano is a mountain that can erupt, releasing hot melted rock called lava."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_68ebfd1d3e5752a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a plain?"},
+      "options": [
+        {"id":"a","content":{"text":"a part of the ocean that curves into the land, partly surrounded by shore"},"isCorrect":false},
+        {"id":"b","content":{"text":"the flat, fan-shaped land that forms where a river deposits soil as it meets the sea"},"isCorrect":false},
+        {"id":"c","content":{"text":"a steep, high wall of rock, often found along a coastline"},"isCorrect":false},
+        {"id":"d","content":{"text":"a large, flat area of land, usually covered in grass and good for farming"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A plain is a large, flat area of land, usually covered in grass and good for farming."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aed662a74baa79b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is a large, flat area of land, usually covered in grass and good for farming?"},
+      "options": [
+        {"id":"a","content":{"text":"Cliff"},"isCorrect":false},
+        {"id":"b","content":{"text":"Plain"},"isCorrect":true},
+        {"id":"c","content":{"text":"Bay"},"isCorrect":false},
+        {"id":"d","content":{"text":"Glacier"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A plain is a large, flat area of land, usually covered in grass and good for farming."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d9f5bab6d9bc35e8",
+      "questionType": "true_false",
+      "prompt": {"text":"A plain is a large, flat area of land, usually covered in grass and good for farming."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a plain is a large, flat area of land, usually covered in grass and good for farming."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9aec22d551263be0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a delta?"},
+      "options": [
+        {"id":"a","content":{"text":"a huge, slow-moving mass of ice that forms over many years of packed snow"},"isCorrect":false},
+        {"id":"b","content":{"text":"a steep, high wall of rock, often found along a coastline"},"isCorrect":false},
+        {"id":"c","content":{"text":"a part of the ocean that curves into the land, partly surrounded by shore"},"isCorrect":false},
+        {"id":"d","content":{"text":"the flat, fan-shaped land that forms where a river deposits soil as it meets the sea"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A delta is the flat, fan-shaped land that forms where a river deposits soil as it meets the sea."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_61a0f98ddf714d55",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is the flat, fan-shaped land that forms where a river deposits soil as it meets the sea?"},
+      "options": [
+        {"id":"a","content":{"text":"Strait"},"isCorrect":false},
+        {"id":"b","content":{"text":"Bay"},"isCorrect":false},
+        {"id":"c","content":{"text":"Glacier"},"isCorrect":false},
+        {"id":"d","content":{"text":"Delta"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A delta is the flat, fan-shaped land that forms where a river deposits soil as it meets the sea."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_191560d5fc638c25",
+      "questionType": "true_false",
+      "prompt": {"text":"A delta is the flat, fan-shaped land that forms where a river deposits soil as it meets the sea."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a delta is the flat, fan-shaped land that forms where a river deposits soil as it meets the sea."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f88b3611e7db4a6e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a cliff?"},
+      "options": [
+        {"id":"a","content":{"text":"a part of the ocean that curves into the land, partly surrounded by shore"},"isCorrect":false},
+        {"id":"b","content":{"text":"a steep, high wall of rock, often found along a coastline"},"isCorrect":true},
+        {"id":"c","content":{"text":"a huge, slow-moving mass of ice that forms over many years of packed snow"},"isCorrect":false},
+        {"id":"d","content":{"text":"a narrow strip of water connecting two larger bodies of water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cliff is a steep, high wall of rock, often found along a coastline."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_387bd10e27748706",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is a steep, high wall of rock, often found along a coastline?"},
+      "options": [
+        {"id":"a","content":{"text":"Mountain"},"isCorrect":false},
+        {"id":"b","content":{"text":"Glacier"},"isCorrect":false},
+        {"id":"c","content":{"text":"Strait"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cliff"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A cliff is a steep, high wall of rock, often found along a coastline."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f908c3978519b239",
+      "questionType": "true_false",
+      "prompt": {"text":"A cliff is a steep, high wall of rock, often found along a coastline."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a cliff is a steep, high wall of rock, often found along a coastline."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8467a6a2911e3333",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a bay?"},
+      "options": [
+        {"id":"a","content":{"text":"a huge, slow-moving mass of ice that forms over many years of packed snow"},"isCorrect":false},
+        {"id":"b","content":{"text":"a part of the ocean that curves into the land, partly surrounded by shore"},"isCorrect":true},
+        {"id":"c","content":{"text":"a narrow strip of water connecting two larger bodies of water"},"isCorrect":false},
+        {"id":"d","content":{"text":"a very tall landform that rises high above the surrounding land"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A bay is a part of the ocean that curves into the land, partly surrounded by shore."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4cc9ee94ae78cc1c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is a part of the ocean that curves into the land, partly surrounded by shore?"},
+      "options": [
+        {"id":"a","content":{"text":"Strait"},"isCorrect":false},
+        {"id":"b","content":{"text":"Bay"},"isCorrect":true},
+        {"id":"c","content":{"text":"Mountain"},"isCorrect":false},
+        {"id":"d","content":{"text":"Valley"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A bay is a part of the ocean that curves into the land, partly surrounded by shore."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c331d181b16a6284",
+      "questionType": "true_false",
+      "prompt": {"text":"A bay is a part of the ocean that curves into the land, partly surrounded by shore."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a bay is a part of the ocean that curves into the land, partly surrounded by shore."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d14eeb2b7359ac99",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a glacier?"},
+      "options": [
+        {"id":"a","content":{"text":"low land between hills or mountains, often with a river running through it"},"isCorrect":false},
+        {"id":"b","content":{"text":"a narrow strip of water connecting two larger bodies of water"},"isCorrect":false},
+        {"id":"c","content":{"text":"a very tall landform that rises high above the surrounding land"},"isCorrect":false},
+        {"id":"d","content":{"text":"a huge, slow-moving mass of ice that forms over many years of packed snow"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A glacier is a huge, slow-moving mass of ice that forms over many years of packed snow."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b6633f6ff00760d7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is a huge, slow-moving mass of ice that forms over many years of packed snow?"},
+      "options": [
+        {"id":"a","content":{"text":"Glacier"},"isCorrect":true},
+        {"id":"b","content":{"text":"Mountain"},"isCorrect":false},
+        {"id":"c","content":{"text":"Valley"},"isCorrect":false},
+        {"id":"d","content":{"text":"Island"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A glacier is a huge, slow-moving mass of ice that forms over many years of packed snow."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2d49bb6832891b20",
+      "questionType": "true_false",
+      "prompt": {"text":"A glacier is a huge, slow-moving mass of ice that forms over many years of packed snow."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a glacier is a huge, slow-moving mass of ice that forms over many years of packed snow."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_06f2d096a9cb1c10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a strait?"},
+      "options": [
+        {"id":"a","content":{"text":"a very tall landform that rises high above the surrounding land"},"isCorrect":false},
+        {"id":"b","content":{"text":"a narrow strip of water connecting two larger bodies of water"},"isCorrect":true},
+        {"id":"c","content":{"text":"low land between hills or mountains, often with a river running through it"},"isCorrect":false},
+        {"id":"d","content":{"text":"land with water all around it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A strait is a narrow strip of water connecting two larger bodies of water."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_264a69a4cb9d9e04",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which landform is a narrow strip of water connecting two larger bodies of water?"},
+      "options": [
+        {"id":"a","content":{"text":"Peninsula"},"isCorrect":false},
+        {"id":"b","content":{"text":"Valley"},"isCorrect":false},
+        {"id":"c","content":{"text":"Island"},"isCorrect":false},
+        {"id":"d","content":{"text":"Strait"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A strait is a narrow strip of water connecting two larger bodies of water."},
+      "difficultyTier": "medium",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_20d505c7b607c078",
+      "questionType": "true_false",
+      "prompt": {"text":"A strait is a narrow strip of water connecting two larger bodies of water."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a strait is a narrow strip of water connecting two larger bodies of water."},
+      "difficultyTier": "easy",
+      "tags": ["landforms","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

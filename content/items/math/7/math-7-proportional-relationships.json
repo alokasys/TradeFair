@@ -1,0 +1,103 @@
+{
+  "skillId": "math-7-proportional-relationships",
+  "subject": "math",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_bc86f7f86f6eeb78",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the equation y = 4x, what is the constant of proportionality?"},
+      "options": [
+        {"id":"a","content":{"text":"x"},"isCorrect":false},
+        {"id":"b","content":{"text":"y"},"isCorrect":false},
+        {"id":"c","content":{"text":"4"},"isCorrect":true},
+        {"id":"d","content":{"text":"1"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The constant of proportionality is the number multiplying x, which is 4."},
+      "difficultyTier": "easy",
+      "tags": ["proportional-relationships"],
+      "irt": {"a":1,"b":-1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_28caa4a72c4bd111",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If y = 3x and x = 5, what is y?"},
+      "options": [
+        {"id":"a","content":{"text":"8"},"isCorrect":false},
+        {"id":"b","content":{"text":"15"},"isCorrect":true},
+        {"id":"c","content":{"text":"35"},"isCorrect":false},
+        {"id":"d","content":{"text":"53"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Substitute x = 5: y = 3 × 5 = 15."},
+      "difficultyTier": "easy",
+      "tags": ["proportional-relationships"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_026b28309df87bb7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A table shows: x=2,y=6; x=4,y=12; x=6,y=18. What is the constant of proportionality?"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":true},
+        {"id":"c","content":{"text":"4"},"isCorrect":false},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Y ÷ x is constant: 6÷2=3, 12÷4=3, 18÷6=3."},
+      "difficultyTier": "medium",
+      "tags": ["proportional-relationships","tables"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c568b88c31a04f08",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which equation represents a proportional relationship?"},
+      "options": [
+        {"id":"a","content":{"text":"y = x + 2"},"isCorrect":false},
+        {"id":"b","content":{"text":"y = 5x"},"isCorrect":true},
+        {"id":"c","content":{"text":"y = x²"},"isCorrect":false},
+        {"id":"d","content":{"text":"y = 3/x"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A proportional relationship has the form y = kx, passing through the origin. y=5x fits."},
+      "difficultyTier": "medium",
+      "tags": ["proportional-relationships"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_635bd56c1bb96cb1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If 3 notebooks cost $9 and the relationship is proportional, how much do 7 notebooks cost?"},
+      "options": [
+        {"id":"a","content":{"text":"$14"},"isCorrect":false},
+        {"id":"b","content":{"text":"$18"},"isCorrect":false},
+        {"id":"c","content":{"text":"$21"},"isCorrect":true},
+        {"id":"d","content":{"text":"$27"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Unit price is $9÷3=$3 per notebook. 7 × $3 = $21."},
+      "difficultyTier": "medium",
+      "tags": ["proportional-relationships","unit-rate"],
+      "irt": {"a":1,"b":0.3,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_710b3914be36197d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A graph passes through (0,0) and (4,12). What is the constant of proportionality?"},
+      "options": [
+        {"id":"a","content":{"text":"1/3"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":true},
+        {"id":"c","content":{"text":"4"},"isCorrect":false},
+        {"id":"d","content":{"text":"12"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Constant of proportionality = y/x = 12/4 = 3."},
+      "difficultyTier": "hard",
+      "tags": ["proportional-relationships","graphs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

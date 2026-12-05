@@ -1,0 +1,183 @@
+{
+  "skillId": "ss-5-civil-war-basics",
+  "subject": "social_studies",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_818e0794539eb83f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The U.S. Civil War (1861–1865) was fought primarily over:"},
+      "options": [
+        {"id":"a","content":{"text":"Trade with Europe"},"isCorrect":false},
+        {"id":"b","content":{"text":"Control of the Mississippi River"},"isCorrect":false},
+        {"id":"c","content":{"text":"Slavery and states' rights"},"isCorrect":true},
+        {"id":"d","content":{"text":"Who would be president"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Civil War's primary causes were slavery (especially its expansion into new territories) and states' rights."},
+      "difficultyTier": "medium",
+      "tags": ["civil-war","US-history"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_16d0b85d385e649f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What was the Emancipation Proclamation?"},
+      "options": [
+        {"id":"a","content":{"text":"A declaration of war against the Confederate states"},"isCorrect":false},
+        {"id":"b","content":{"text":"Lincoln's order freeing enslaved people in rebel states"},"isCorrect":true},
+        {"id":"c","content":{"text":"A peace treaty that ended the Civil War in 1865"},"isCorrect":false},
+        {"id":"d","content":{"text":"An amendment that ended slavery everywhere"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Issued by President Lincoln in 1863, the Emancipation Proclamation declared enslaved people in Confederate states to be free."},
+      "difficultyTier": "hard",
+      "tags": ["civil-war","emancipation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e610cf62b2636fa9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which amendment officially abolished slavery throughout the United States?"},
+      "options": [
+        {"id":"a","content":{"text":"13th"},"isCorrect":true},
+        {"id":"b","content":{"text":"14th"},"isCorrect":false},
+        {"id":"c","content":{"text":"15th"},"isCorrect":false},
+        {"id":"d","content":{"text":"1st"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The 13th Amendment (1865) officially abolished slavery throughout the United States."},
+      "difficultyTier": "medium",
+      "tags": ["civil-war","amendments","emancipation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4d1d9022535f80b6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Battle of Gettysburg is considered:"},
+      "options": [
+        {"id":"a","content":{"text":"A battle fought at sea between ships"},"isCorrect":false},
+        {"id":"b","content":{"text":"The first battle of the war"},"isCorrect":false},
+        {"id":"c","content":{"text":"A Confederate victory that ended the war"},"isCorrect":false},
+        {"id":"d","content":{"text":"A turning point of the war, won by the Union"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In July 1863 the Union defeated Lee's army at Gettysburg, ending his invasion of the North and turning the war in the Union's favor."},
+      "difficultyTier": "medium",
+      "tags": ["civil-war","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b08ef7fa1a347d06",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Abraham Lincoln’s Gettysburg Address is famous for:"},
+      "options": [
+        {"id":"a","content":{"text":"Declaring war on the Confederate states"},"isCorrect":false},
+        {"id":"b","content":{"text":"Honoring fallen soldiers and the nation's ideals"},"isCorrect":true},
+        {"id":"c","content":{"text":"Ending slavery immediately everywhere"},"isCorrect":false},
+        {"id":"d","content":{"text":"Announcing a peace treaty with the South"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In 1863 Lincoln's short speech honored soldiers who died at Gettysburg and called for a new birth of freedom."},
+      "difficultyTier": "medium",
+      "tags": ["civil-war","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_581846a224ebbdd7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Union refers to:"},
+      "options": [
+        {"id":"a","content":{"text":"An army of foreign soldiers"},"isCorrect":false},
+        {"id":"b","content":{"text":"The Southern states that seceded"},"isCorrect":false},
+        {"id":"c","content":{"text":"A foreign country that helped the South"},"isCorrect":false},
+        {"id":"d","content":{"text":"The Northern states that stayed in the U.S."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Union was the United States government and the Northern states that stayed loyal to it."},
+      "difficultyTier": "medium",
+      "tags": ["civil-war","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cf10a7ac11fef41d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Confederacy refers to:"},
+      "options": [
+        {"id":"a","content":{"text":"The Southern states that seceded"},"isCorrect":true},
+        {"id":"b","content":{"text":"The Northern states that stayed"},"isCorrect":false},
+        {"id":"c","content":{"text":"A foreign ally"},"isCorrect":false},
+        {"id":"d","content":{"text":"The U.S. Congress"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Confederacy was the group of eleven Southern states that seceded and formed their own government."},
+      "difficultyTier": "medium",
+      "tags": ["civil-war","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2db01088b46b6743",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"After the Civil War, the period of rebuilding the South and integrating formerly enslaved people is called:"},
+      "options": [
+        {"id":"a","content":{"text":"The Depression"},"isCorrect":false},
+        {"id":"b","content":{"text":"The Renaissance"},"isCorrect":false},
+        {"id":"c","content":{"text":"The Revolution"},"isCorrect":false},
+        {"id":"d","content":{"text":"Reconstruction"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Reconstruction (1865–1877) was the period of rebuilding the South and bringing formerly enslaved people into American life as citizens."},
+      "difficultyTier": "medium",
+      "tags": ["civil-war","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_92fa47eeb162a6fa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Emancipation Proclamation, issued by Lincoln in 1863, declared:"},
+      "options": [
+        {"id":"a","content":{"text":"That enslaved people in rebel states were free"},"isCorrect":true},
+        {"id":"b","content":{"text":"That the war between the states was over"},"isCorrect":false},
+        {"id":"c","content":{"text":"That slavery would continue forever"},"isCorrect":false},
+        {"id":"d","content":{"text":"That the South had won the war"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In 1863 Lincoln declared enslaved people in the Confederate states free; the 13th Amendment later ended slavery everywhere."},
+      "difficultyTier": "medium",
+      "tags": ["civil-war","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b2605bb2aa9f302a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A major cause of the Civil War was disagreement over:"},
+      "options": [
+        {"id":"a","content":{"text":"A disagreement about a new flag design"},"isCorrect":false},
+        {"id":"b","content":{"text":"Which country should own Florida"},"isCorrect":false},
+        {"id":"c","content":{"text":"Whether slavery could spread to new territories"},"isCorrect":true},
+        {"id":"d","content":{"text":"Where to build the nation’s capital"},"isCorrect":false}
+      ],
+      "explanation": {"text":"North and South fought bitterly over whether new territories in the West would allow slavery."},
+      "difficultyTier": "medium",
+      "tags": ["civil-war","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a20ae3e96f021c21",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The 13th Amendment to the Constitution, passed after the Civil War:"},
+      "options": [
+        {"id":"a","content":{"text":"Gave women the right to vote in elections"},"isCorrect":false},
+        {"id":"b","content":{"text":"Abolished slavery in the United States"},"isCorrect":true},
+        {"id":"c","content":{"text":"Created the first income tax"},"isCorrect":false},
+        {"id":"d","content":{"text":"Ended the Revolutionary War"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The 13th Amendment, ratified in 1865, ended slavery everywhere in the United States."},
+      "difficultyTier": "medium",
+      "tags": ["civil-war","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

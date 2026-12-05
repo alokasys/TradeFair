@@ -1,0 +1,582 @@
+@import 'tailwindcss';
+@config '../../tailwind.config.ts';
+
+/* ── Custom CSS properties ── */
+:root {
+  /* Dark mode (teacher / default) */
+  --card-bg:     rgba(255, 255, 255, 0.04);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --card-hover:  rgba(255, 255, 255, 0.07);
+
+  /* Student light mode */
+  --s-bg:          #F0F4FF;
+  --s-surface:     #FFFFFF;
+  --s-surface-alt: #F8FAFF;
+  --s-border:      #E0E7FF;
+  --s-text:        #1E1B4B;
+  --s-primary:     #6D28D9;
+  --s-primary-2:   #2563EB;
+  --s-primary-bg:  color-mix(in srgb, var(--s-primary) 15%, white);
+}
+
+/* ── Smooth scrolling & anti-aliasing ── */
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Material Symbols icon font (see layout.tsx for the stylesheet link) ── */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  /* A glyph is 1em square; clipping keeps the ligature's fallback word
+     (shown until the font loads) from widening the layout. */
+  max-width: 1.5em;
+  overflow: hidden;
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Hex grid background (decorative, dark mode) ── */
+.hex-grid {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(99, 102, 241, 0.15) 1px, transparent 0);
+  background-size: 32px 32px;
+}
+
+/* .hex-grid's background-image would otherwise clobber bg-mesh-gradient's —
+   same CSS property, .hex-grid wins on source order — so layer them here
+   instead of letting one replace the other. */
+.bg-mesh-gradient.hex-grid {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(99, 102, 241, 0.15) 1px, transparent 0),
+    radial-gradient(ellipse at top left, #312e81 0%, #1e1b4b 40%, #0f0e1a 100%);
+  background-size: 32px 32px, auto;
+}
+
+/* ── Dot grid background (student light mode) ── */
+.dot-grid {
+  background-image:
+    radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--s-primary) 8%, transparent) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+/* ─────────────────────────────────────
+   DARK MODE COMPONENTS
+───────────────────────────────────── */
+
+/* Glassmorphism card */
+.glass-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+.glass-card:hover {
+  background: var(--card-hover);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #818cf8 0%, #c084fc 50%, #e879f9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Animated shimmer border */
+.shimmer-border {
+  position: relative;
+}
+.shimmer-border::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(99, 102, 241, 0.3),
+    rgba(192, 132, 252, 0.6),
+    rgba(99, 102, 241, 0.3)
+  );
+  background-size: 200% auto;
+  animation: shimmer 3s linear infinite;
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+/* Input focus glow */
+.input-glow:focus {
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2), 0 0 20px rgba(99, 102, 241, 0.1);
+}
+
+/* Orb blobs */
+.orb {
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+/* Button press effect */
+.btn-press:active {
+  transform: scale(0.98);
+}
+
+/* ─────────────────────────────────────
+   STUDENT LIGHT MODE COMPONENTS
+───────────────────────────────────── */
+
+/* Student page wrapper */
+.student-page {
+  background-color: var(--s-bg);
+  color: var(--s-text);
+  font-family: var(--font-nunito), 'Nunito', ui-rounded, sans-serif;
+  min-height: 100vh;
+}
+
+/* White surface card with soft shadow */
+.s-card {
+  background: var(--s-surface);
+  border: 1px solid var(--s-border);
+  border-radius: 1.25rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06), 0 1px 3px rgba(0,0,0,0.04);
+}
+.s-card:hover {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.09), 0 2px 6px rgba(0,0,0,0.05);
+}
+.s-card-alt {
+  background: var(--s-surface-alt);
+  border: 1px solid var(--s-border);
+  border-radius: 1.25rem;
+}
+
+/* Answer option tile */
+.answer-tile {
+  background: var(--s-surface);
+  border: 2px solid var(--s-border);
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: all 0.15s ease;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.answer-tile:hover:not(:disabled) {
+  border-color: var(--s-primary);
+  box-shadow: 0 4px 16px color-mix(in srgb, var(--s-primary) 18%, transparent);
+  transform: translateY(-1px);
+}
+.answer-tile:active:not(:disabled) {
+  transform: scale(0.98);
+}
+.answer-tile.selected {
+  border-color: var(--s-primary);
+  background: color-mix(in srgb, var(--s-primary) 12%, white);
+  box-shadow: 0 0 0 2px var(--s-primary), 0 4px 16px color-mix(in srgb, var(--s-primary) 20%, transparent);
+  animation: pop 0.25s cubic-bezier(0.34,1.56,0.64,1);
+}
+.answer-tile.correct {
+  border-color: #059669;
+  background: #ECFDF5;
+  box-shadow: 0 0 0 2px #059669, 0 4px 16px rgba(5,150,105,0.25);
+}
+.answer-tile.wrong {
+  border-color: #DC2626;
+  background: #FEF2F2;
+  box-shadow: 0 0 0 2px #DC2626, 0 4px 16px rgba(220,38,38,0.20);
+  animation: shake 0.45s ease-in-out;
+}
+.answer-tile:disabled {
+  cursor: default;
+}
+
+/* Student stat badge */
+.stat-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--s-surface);
+  border: 1px solid var(--s-border);
+  border-radius: 1.25rem;
+  padding: 1.25rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+/* Stat icon circle */
+.stat-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.375rem;
+  flex-shrink: 0;
+}
+
+/* Thick colorful progress bar */
+.progress-bar-track {
+  height: 10px;
+  background: #E0E7FF;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Session progress bar (thicker, at top) */
+.session-progress-track {
+  height: 12px;
+  background: #E0E7FF;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.session-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--s-primary), var(--s-primary-2));
+  transition: width 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Skill status pill */
+.skill-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.skill-pill.mastered  { background: #ECFDF5; color: #065F46; border: 1px solid #6EE7B7; }
+.skill-pill.progress  { background: #EDE9FE; color: #4C1D95; border: 1px solid #C4B5FD; }
+.skill-pill.locked    { background: #F3F4F6; color: #4B5563; border: 1px solid #E5E7EB; }
+
+/* Badge tile */
+.badge-tile {
+  background: var(--s-surface);
+  border: 2px solid var(--s-border);
+  border-radius: 1.25rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: all 0.2s ease;
+}
+.badge-tile.earned {
+  border-color: color-mix(in srgb, var(--s-primary) 35%, white);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--s-primary) 6%, white) 0%, color-mix(in srgb, var(--s-primary) 12%, white) 100%);
+  box-shadow: 0 4px 16px color-mix(in srgb, var(--s-primary) 15%, transparent);
+}
+.badge-tile.earned:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--s-primary) 22%, transparent);
+}
+.badge-tile.locked {
+  filter: saturate(0) opacity(0.5);
+}
+
+/* Student primary button */
+.s-btn-primary {
+  background: linear-gradient(135deg, var(--s-primary) 0%, var(--s-primary-2) 100%);
+  color: #fff;
+  border: none;
+  border-radius: 0.875rem;
+  padding: 0.875rem 2rem;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  box-shadow: 0 4px 16px color-mix(in srgb, var(--s-primary) 30%, transparent);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.s-btn-primary:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 24px color-mix(in srgb, var(--s-primary) 38%, transparent);
+}
+.s-btn-primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+.s-btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Student secondary button */
+.s-btn-secondary {
+  background: var(--s-primary-bg);
+  color: var(--s-primary);
+  border: 2px solid color-mix(in srgb, var(--s-primary) 35%, white);
+  border-radius: 0.875rem;
+  padding: 0.875rem 2rem;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.s-btn-secondary:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--s-primary) 22%, white);
+  border-color: color-mix(in srgb, var(--s-primary) 50%, white);
+}
+
+/* XP earned pill */
+.xp-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: #FEF3C7;
+  border: 1px solid #FDE68A;
+  color: #92400E;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  animation: bounceIn 0.4s cubic-bezier(0.34,1.56,0.64,1) forwards;
+}
+
+/* Score delta pill */
+.score-delta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.score-delta.positive { background: #ECFDF5; border: 1px solid #6EE7B7; color: #065F46; }
+.score-delta.negative { background: #FEF2F2; border: 1px solid #FCA5A5; color: #991B1B; }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar        { width: 6px; }
+::-webkit-scrollbar-track  { background: transparent; }
+::-webkit-scrollbar-thumb  { background: color-mix(in srgb, var(--s-primary) 25%, transparent); border-radius: 3px; }
+
+/* Below lg the top and bottom bars are fixed over the page. Scrolling to an
+   element (focus, a link, scrollIntoView) has to stop clear of both, or the
+   bottom bar covers what was just scrolled to (WCAG 2.4.11). Pages without
+   the bars (focus mode, sign-in) don't need it. */
+@media (max-width: 1023.98px) {
+  html:has([data-fixed-bar]) {
+    scroll-padding-top: 5rem;
+    scroll-padding-bottom: 6rem;
+  }
+}
+
+/* Session-complete celebration (components/Confetti.tsx) */
+.confetti-piece {
+  position: absolute;
+  top: -12px;
+  border-radius: 2px;
+  opacity: 0;
+  animation-name: confetti-fall;
+  animation-timing-function: cubic-bezier(0.25, 0.6, 0.5, 1);
+  animation-fill-mode: forwards;
+}
+@keyframes confetti-fall {
+  0% { opacity: 1; transform: translateY(0) rotate(0deg); }
+  85% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(105vh) rotate(720deg); }
+}
+
+/* ── Library book reader (components/library/BookReader.tsx) ──
+   Each page frame shows one CSS column of the chapter. The lit page is raised
+   on bright paper; the facing page recedes onto darker paper, its text still
+   above 4.5:1 (#4B5563 on #EAE4D8 is 6:1). Never fade it with opacity. */
+.book {
+  --page-h: clamp(18rem, calc(100dvh - 16rem), 44rem);
+  position: relative;
+  display: flex;
+  justify-content: center;
+  max-width: 74rem;
+  margin: 0 auto;
+  padding: 0.75rem;
+  overflow: hidden; /* keeps the turning leaf inside the book */
+  perspective: 2400px;
+  touch-action: pan-y;
+}
+.book-page {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 36rem;
+  padding: 2rem 1.75rem 0.5rem;
+  border-radius: 0.75rem;
+  transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+@media (max-width: 639px) {
+  .book-page { padding: 1.25rem 1rem 0.5rem; }
+}
+.book-page[data-lit='true'] {
+  background: #FFFDF8;
+  color: #1F2937;
+  box-shadow: 0 14px 34px rgba(17, 24, 39, 0.22), 0 2px 6px rgba(17, 24, 39, 0.12);
+  z-index: 1;
+}
+.book-page[data-lit='false'] {
+  background: #EAE4D8;
+  color: #4B5563;
+  box-shadow: inset 0 0 28px rgba(17, 24, 39, 0.08);
+}
+.book[data-mode='spread'] .book-page[data-side='left'] { border-radius: 0.75rem 0.2rem 0.2rem 0.75rem; }
+.book[data-mode='spread'] .book-page[data-side='right'] { border-radius: 0.2rem 0.75rem 0.75rem 0.2rem; }
+.book-frame {
+  height: var(--page-h);
+  overflow: hidden;
+}
+.book-flow {
+  height: 100%;
+  column-fill: auto;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-size: var(--book-text);
+  line-height: 1.65;
+}
+.book-flow[data-layout='picture'] {
+  font-family: var(--font-nunito), 'Nunito', ui-rounded, sans-serif;
+  text-align: center;
+  line-height: 1.55;
+}
+.book-flow p { margin: 0 0 0.75em; orphans: 2; widows: 2; }
+.book-flow em { font-style: italic; }
+.book-flow .book-verse { margin: 0.25em 0 0.9em 1.25em; break-inside: avoid; }
+.book-flow[data-layout='picture'] .book-verse { margin-left: 0; }
+.book-chapter-title {
+  font-family: var(--font-nunito), 'Nunito', ui-rounded, sans-serif;
+  font-weight: 800;
+  font-size: 1.3em;
+  line-height: 1.25;
+  margin: 0 0 1em;
+  break-after: avoid;
+}
+.book-flow h3 { font-weight: 700; font-size: 1.1em; margin: 1em 0 0.5em; break-after: avoid; }
+.book-flow figure { margin: 0 0 0.75em; text-align: center; break-inside: avoid; }
+.book-flow img {
+  display: inline-block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(var(--page-h) - 1.5rem);
+}
+/* A picture book turns to a new page for every picture, with its words under it. */
+.book-flow[data-layout='picture'] img { max-height: calc(var(--page-h) * 0.6); }
+.book-flow[data-layout='picture'] [data-kind='img']:not(:first-child) { break-before: column; }
+.book-folio {
+  height: 1.75rem;
+  margin-top: 0.25rem;
+  text-align: center;
+  font-family: var(--font-nunito), 'Nunito', ui-rounded, sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  line-height: 1.75rem;
+}
+.book-leaf {
+  position: absolute;
+  top: 0.75rem;
+  bottom: 0.75rem;
+  width: calc(50% - 0.75rem);
+  z-index: 3;
+  pointer-events: none;
+  border-radius: 0.5rem;
+  background: linear-gradient(90deg, #E9E2D3 0%, #FFFDF8 35%, #F3EDE1 100%);
+  box-shadow: 0 10px 30px rgba(17, 24, 39, 0.25);
+  animation-duration: 0.5s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+.book[data-mode='spread'] .book-leaf[data-dir='next'] { left: 50%; transform-origin: left center; animation-name: book-leaf-next; }
+.book[data-mode='spread'] .book-leaf[data-dir='prev'] { right: 50%; transform-origin: right center; animation-name: book-leaf-prev; }
+.book[data-mode='single'] .book-leaf { left: 0.75rem; width: calc(100% - 1.5rem); transform-origin: left center; }
+.book[data-mode='single'] .book-leaf[data-dir='next'] { animation-name: book-leaf-next; }
+.book[data-mode='single'] .book-leaf[data-dir='prev'] { animation-name: book-leaf-back; }
+@keyframes book-leaf-next { from { transform: rotateY(0deg); } to { transform: rotateY(-180deg); } }
+@keyframes book-leaf-prev { from { transform: rotateY(0deg); } to { transform: rotateY(180deg); } }
+@keyframes book-leaf-back { from { transform: rotateY(-180deg); } to { transform: rotateY(0deg); } }
+.book-tool {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 0.75rem;
+  border-radius: 0.75rem;
+  border: 2px solid var(--s-border);
+  background: #fff;
+  color: var(--s-text);
+  font-family: var(--font-nunito), 'Nunito', ui-rounded, sans-serif;
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+.book-tool:hover:not(:disabled) { border-color: var(--s-primary); }
+.book-tool[aria-pressed='true'] { background: var(--s-primary-bg); border-color: var(--s-primary); }
+.book-tool:disabled { cursor: not-allowed; color: #4B5563; background: #F3F4F6; }
+.book-turn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 52px;
+  padding: 0.5rem 1.25rem;
+  border-radius: 1rem;
+  background: var(--s-primary);
+  color: #fff;
+  font-family: var(--font-nunito), 'Nunito', ui-rounded, sans-serif;
+  font-weight: 800;
+  font-size: 1rem;
+  box-shadow: 0 4px 0 0 color-mix(in srgb, var(--s-primary) 65%, black);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.book-turn:active:not(:disabled) { transform: translateY(4px); box-shadow: none; }
+.book-turn:disabled { cursor: not-allowed; background: #E5E7EB; color: #374151; box-shadow: none; }
+
+/* ── Reduced motion ──
+   Honor the OS "reduce motion" setting: bounce and slide animations
+   become near-instant, and smooth scrolling is turned off. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Teacher login cards (PictureLoginPanel portals #print-cards into <body>):
+   print only the cards. */
+@media print {
+  body:has(> #print-cards) > :not(#print-cards) { display: none !important; }
+}

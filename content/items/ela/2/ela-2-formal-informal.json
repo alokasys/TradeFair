@@ -1,0 +1,1147 @@
+{
+  "skillId": "ela-2-formal-informal",
+  "subject": "ela",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_05b16f229380168b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which greeting is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Hey there, Doc, what's up?\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Yo, how ya doin', doc?\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Hiya, Doc Lee!\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Good morning, Dr. Lee.\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Good morning\" with the person's name and title is formal. The others are slang, for friends."},
+      "difficultyTier": "easy",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_df90b4e397295d4e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which way of saying goodbye is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"See ya later, Mrs. R!\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Catch you later!\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Bye, gotta go!\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Goodbye, Mrs. Ruiz.\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Goodbye\" with the person's name is formal. \"See ya\", \"catch you later\" and \"gotta go\" are informal."},
+      "difficultyTier": "easy",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_954fb144d7245d01",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which way of asking for help is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Can ya help me out real quick?\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"May I have some help?\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"Gimme a hand with this, okay?\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Hey, help me out here!\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"May I have some help?\" uses full words and asks politely. \"Ya\", \"gimme\" and \"hey\" are informal."},
+      "difficultyTier": "medium",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_044f9d2af4be0c95",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which way of saying thank you is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Thanks a bunch!\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Thx!\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Thank you very much.\""},"isCorrect":true},
+        {"id":"d","content":{"text":"\"You rock, thanks!\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Thank you very much\" is formal. \"Thanks a bunch\", \"Thx\" and \"You rock\" are informal."},
+      "difficultyTier": "easy",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_03978350ca3e6407",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which way of saying yes is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Yes, I would like some.\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"Yeah, sure.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Yup!\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Uh-huh, gimme some.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Yes, I would like some\" uses full words. \"Yeah\", \"yup\" and \"uh-huh\" are informal ways to say yes."},
+      "difficultyTier": "easy",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8502139c167cc075",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which way of saying \"I don't know\" is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Dunno.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Beats me!\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"No clue, man.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"I am not sure.\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"I am not sure\" is a formal way to say you don't know. The others are slang."},
+      "difficultyTier": "easy",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4c8c1c8be2d1490b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about going to the store is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"We're gonna hit the store.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"We are going to the store.\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"Gonna go to the store, k?\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Store time, let's roll!\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"We are going to the store\" uses full words. \"Gonna\", \"hit the store\" and \"let's roll\" are informal."},
+      "difficultyTier": "medium",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9daf2989e7c707a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about wanting a snack is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"I would like a snack, please.\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"I wanna snack, like, now.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Gimme a snack!\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Snack me up!\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"I would like a snack, please\" is polite and uses full words. \"Wanna\" and \"gimme\" are informal."},
+      "difficultyTier": "easy",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a8f2739b4d471447",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which way of introducing yourself is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Hey, I'm Ava, what's up?\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Yo, it's Ava!\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Sup, call me Av.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Hello, my name is Ava.\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Hello, my name is Ava\" is formal. \"Hey\", \"yo\" and \"sup\" are informal greetings."},
+      "difficultyTier": "easy",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b52ea490917a32f9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the children is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"The children played outside.\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"The kiddos played outside.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"The kids were playin' outside.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Them kids played outside.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Children\" is the formal word. \"Kiddos\" and \"kids\" are informal, and \"playin'\" drops a letter."},
+      "difficultyTier": "hard",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f179ec168e25fa59",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the movie is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"The movie was awesome, dude!\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"That movie was sooo cool.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"The movie was excellent.\""},"isCorrect":true},
+        {"id":"d","content":{"text":"\"Movie was the best, no joke.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Excellent\" is a formal word for very good. \"Awesome, dude\", \"sooo cool\" and \"no joke\" are informal."},
+      "difficultyTier": "medium",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_288a32d201c1a06d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the dog is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"My doggo is super chill.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"My dog is very friendly.\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"My pup is, like, the best.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Dog's real nice, ya know.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"My dog is very friendly\" is formal. \"Doggo\", \"super chill\", \"like\" and \"ya know\" are informal."},
+      "difficultyTier": "medium",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_99b37573a474bd7f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about being tired is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"I am very tired.\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"I'm beat, man.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Ugh, so sleepy, lol.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Totally wiped out!\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"I am very tired\" uses full words. \"Beat\", \"lol\" and \"wiped out\" are informal."},
+      "difficultyTier": "easy",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4db6acbff286be15",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the test is formal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"The test was difficult.\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"That test was super hard, ugh!\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Test was a killer.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Man, that test, wow.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The test was difficult\" is formal. \"Super hard, ugh\", \"a killer\" and \"man... wow\" are informal."},
+      "difficultyTier": "medium",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a96743e022d4f04a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which greeting is informal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Hey, what's up?\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"Good afternoon.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"How do you do?\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Good evening, sir.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Hey, what's up?\" is how you might greet a friend. The others are formal greetings."},
+      "difficultyTier": "easy",
+      "tags": ["informal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Which one would you say to your best friend?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e4b85fb17ec47ea3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which way of saying yes is informal?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Yes, please.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Certainly.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Yup!\""},"isCorrect":true},
+        {"id":"d","content":{"text":"\"Yes, thank you.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Yup\" is an informal way to say yes. \"Certainly\" and \"Yes, please\" are formal."},
+      "difficultyTier": "easy",
+      "tags": ["informal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Which one would you say to your best friend?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_225b45e853425404",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which message would you most likely send to a friend?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Dear Mr. Lopez, I will be at the park.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Meet me at the park, k?\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"Good afternoon, I will arrive at the park.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"To whom it may concern: the park.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"A quick message with \"k?\" is informal, which is fine for a friend. The others are formal, like a letter."},
+      "difficultyTier": "medium",
+      "tags": ["informal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Which one sounds like you talking to a friend?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e907fbc33d6bcc1f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is the informal way to say \"children\"?"},
+      "options": [
+        {"id":"a","content":{"text":"students"},"isCorrect":false},
+        {"id":"b","content":{"text":"kids"},"isCorrect":true},
+        {"id":"c","content":{"text":"adults"},"isCorrect":false},
+        {"id":"d","content":{"text":"people"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Kids\" is the informal word for children."},
+      "difficultyTier": "easy",
+      "tags": ["informal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Which word do you use with friends?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3c7baed8ef15ab9a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is the informal way to say \"hello\"?"},
+      "options": [
+        {"id":"a","content":{"text":"greetings"},"isCorrect":false},
+        {"id":"b","content":{"text":"good day"},"isCorrect":false},
+        {"id":"c","content":{"text":"hey"},"isCorrect":true},
+        {"id":"d","content":{"text":"welcome"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Hey\" is an informal hello. \"Greetings\" and \"good day\" are formal."},
+      "difficultyTier": "easy",
+      "tags": ["informal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Which word do you use with friends?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_98c532269409a698",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is the informal way to say \"father\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sir"},"isCorrect":false},
+        {"id":"b","content":{"text":"dad"},"isCorrect":true},
+        {"id":"c","content":{"text":"parent"},"isCorrect":false},
+        {"id":"d","content":{"text":"gentleman"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Dad\" is the informal word for father."},
+      "difficultyTier": "easy",
+      "tags": ["informal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"What do you call your father at home?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_32f3cc4adc9fed63",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who would you most likely say \"Hey, what's good?\" to?"},
+      "options": [
+        {"id":"a","content":{"text":"the principal"},"isCorrect":false},
+        {"id":"b","content":{"text":"your best friend"},"isCorrect":true},
+        {"id":"c","content":{"text":"a police officer you just met"},"isCorrect":false},
+        {"id":"d","content":{"text":"the mayor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Hey, what's good?\" is informal, so it fits a friend. You would greet the others formally."},
+      "difficultyTier": "easy",
+      "tags": ["audience"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Is this formal or informal?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3a8e41e434829ef6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who would you most likely say \"Good morning, Dr. Patel. How are you today?\" to?"},
+      "options": [
+        {"id":"a","content":{"text":"your dog"},"isCorrect":false},
+        {"id":"b","content":{"text":"your baby sister"},"isCorrect":false},
+        {"id":"c","content":{"text":"your doctor"},"isCorrect":true},
+        {"id":"d","content":{"text":"your best friend"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Formal words and the title \"Dr.\" fit talking to your doctor."},
+      "difficultyTier": "easy",
+      "tags": ["audience"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Who is called \"Dr.\"?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c3fd76b3dbe044e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You meet your grandma's friend for the first time. Which is best to say?"},
+      "options": [
+        {"id":"a","content":{"text":"\"It is nice to meet you.\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"Yo, what's good?\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Hey, sup?\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Nice, whatever.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"A grown-up you are meeting for the first time gets polite, formal words."},
+      "difficultyTier": "medium",
+      "tags": ["audience"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"How do you show respect to a grown-up you just met?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_259cc48487490583",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You are giving a speech to the whole school. Which sentence fits best?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Hey guys, what's up?\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Yo, everybody, listen up!\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Thank you all for coming today.\""},"isCorrect":true},
+        {"id":"d","content":{"text":"\"Sup, school peeps?\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"A speech to the whole school should be formal and polite."},
+      "difficultyTier": "medium",
+      "tags": ["audience"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Is a speech to the school formal or informal?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_428c798987a403b8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Your little brother asks you to play. Which answer is fine to use with him?"},
+      "options": [
+        {"id":"a","content":{"text":"\"I would be delighted to accept.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Sure, let's play!\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"Please send your request in writing.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Kindly wait until I am free.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"Informal English is right with family. Talking to your brother like a business letter would sound strange."},
+      "difficultyTier": "hard",
+      "tags": ["audience"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"How do you usually talk to your family?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_22e23960c9accf67",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You are talking to a friend at recess. Which sentence fits best?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Wanna play tag?\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"Would you kindly join me in a game of tag?\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"I formally invite you to play tag.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Dear friend, please play tag.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"With a friend at recess, informal English is the right choice. The others sound like a letter."},
+      "difficultyTier": "hard",
+      "tags": ["audience"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"How do you talk to friends on the playground?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8b29f35351af65f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is it fine to use informal words like \"gonna\" and \"yeah\"?"},
+      "options": [
+        {"id":"a","content":{"text":"when writing a report for school"},"isCorrect":false},
+        {"id":"b","content":{"text":"when talking to the principal"},"isCorrect":false},
+        {"id":"c","content":{"text":"when writing to the mayor"},"isCorrect":false},
+        {"id":"d","content":{"text":"when talking with friends and family"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Informal words are fine with friends and family. Reports and letters to leaders should be formal."},
+      "difficultyTier": "medium",
+      "tags": ["audience"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Who do you talk to in a relaxed way?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6ec1a27f5e615caf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When should you use formal English?"},
+      "options": [
+        {"id":"a","content":{"text":"when playing with your cousin"},"isCorrect":false},
+        {"id":"b","content":{"text":"when texting your best friend"},"isCorrect":false},
+        {"id":"c","content":{"text":"when writing a letter to the mayor"},"isCorrect":true},
+        {"id":"d","content":{"text":"when joking with your sister"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A letter to the mayor should be formal. Family and friends are fine with informal talk."},
+      "difficultyTier": "easy",
+      "tags": ["audience"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Which one is a grown-up leader you don't know?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7c33f5c31a34a44b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Your class is writing to a zoo to ask for a visit. How should the letter sound?"},
+      "options": [
+        {"id":"a","content":{"text":"silly and loud"},"isCorrect":false},
+        {"id":"b","content":{"text":"full of slang"},"isCorrect":false},
+        {"id":"c","content":{"text":"like a text to a friend"},"isCorrect":false},
+        {"id":"d","content":{"text":"formal and polite"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A letter asking a zoo for something should be formal and polite."},
+      "difficultyTier": "medium",
+      "tags": ["audience"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Is the zoo a friend, or a place you are asking for help?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1a448a2fc64c5ea2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do people speak more formally to a teacher or a doctor?"},
+      "options": [
+        {"id":"a","content":{"text":"because they are angry"},"isCorrect":false},
+        {"id":"b","content":{"text":"to be funny"},"isCorrect":false},
+        {"id":"c","content":{"text":"to show respect"},"isCorrect":true},
+        {"id":"d","content":{"text":"because they are tired"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Formal English is a way to show respect to grown-ups in charge."},
+      "difficultyTier": "medium",
+      "tags": ["audience"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"How do you want a teacher to feel when you talk to them?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_69e56b038c398d23",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formal way to say \"Gimme that.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Give it here.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Hand it over now.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"That's mine, gimme.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"May I have that, please?\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"May I have that, please?\" asks politely with full words. \"Gimme\" is short for \"give me\"."},
+      "difficultyTier": "easy",
+      "tags": ["make-it-formal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Use full words, no slang, and a polite way of asking or telling."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_13518bfed90f76ff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formal way to say \"Yeah, I'm gonna go.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Yes, I am going to go.\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"Yup, gonna go.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Yeah, I'm outta here.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"K, bye.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Yes, I am going to go\" spells out \"yeah\" and \"gonna\" as formal words."},
+      "difficultyTier": "medium",
+      "tags": ["make-it-formal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Use full words, no slang, and a polite way of asking or telling."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bfc29e55f170150d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formal way to say \"Wanna come over?\"?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Wanna come over, huh?\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Would you like to come over?\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"Come over, 'kay?\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"You comin' or what?\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Would you like to\" is the formal way to say \"wanna\"."},
+      "difficultyTier": "medium",
+      "tags": ["make-it-formal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Use full words, no slang, and a polite way of asking or telling."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cce1aa87dc389641",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formal way to say \"Sup?\"?"},
+      "options": [
+        {"id":"a","content":{"text":"\"How are you?\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"What's up, dude?\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Yo, sup?\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Hey hey!\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"How are you?\" is a formal way to ask what \"sup?\" asks."},
+      "difficultyTier": "easy",
+      "tags": ["make-it-formal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Use full words, no slang, and a polite way of asking or telling."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_edf364a59462eb11",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formal way to say \"Thanks a bunch!\"?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Thx!\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Thank you very much.\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"Thanks a ton!\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"You're the best, thanks!\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Thank you very much\" is the formal way to say thanks a lot."},
+      "difficultyTier": "easy",
+      "tags": ["make-it-formal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Use full words, no slang, and a polite way of asking or telling."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2aee716b1ab4eebd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formal way to say \"Nope.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"\"No, thank you.\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"Nah.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"No way!\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Nuh-uh.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"No, thank you\" is a polite, formal no."},
+      "difficultyTier": "easy",
+      "tags": ["make-it-formal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Use full words, no slang, and a polite way of asking or telling."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fef690f433349298",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formal way to say \"My mom's gonna pick me up.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"\"My mom's gonna come and grab me after.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Mom's comin' to get me pretty soon.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"My mother is going to pick me up.\""},"isCorrect":true},
+        {"id":"d","content":{"text":"\"My ma is gonna pick me up, I guess.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Mother\" and \"is going to\" are the formal words for \"mom\" and \"gonna\"."},
+      "difficultyTier": "hard",
+      "tags": ["make-it-formal"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Use full words, no slang, and a polite way of asking or telling."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c79c649740b65e4d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formal way to say \"That's so cool!\"?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Whoa, that is so super cool!\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"That's totally awesome, dude!\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"That is very interesting.\""},"isCorrect":true},
+        {"id":"d","content":{"text":"\"Sweet, that's really neat!\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"That is very interesting\" is formal. \"Cool\", \"awesome, dude\" and \"sweet\" are informal."},
+      "difficultyTier": "hard",
+      "tags": ["make-it-formal"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Use full words, no slang, and a polite way of asking or telling."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b3a9a495f17ad499",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formal way to say \"Lemme see.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Lemme take a peek.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Show me, show me!\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Gimme a look.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"May I see it, please?\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"May I see it, please?\" asks politely. \"Lemme\" is short for \"let me\"."},
+      "difficultyTier": "medium",
+      "tags": ["make-it-formal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Use full words, no slang, and a polite way of asking or telling."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_90733200175ea8dc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formal way to say \"Hey, Mr. Smith, what's up?\"?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Hello, Mr. Smith. How are you?\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"Yo, Mr. Smith, how's it going?\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Sup, Mr. S?\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Hiya, Smithy!\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Hello\" and \"How are you?\" are the formal words for \"hey\" and \"what's up\"."},
+      "difficultyTier": "hard",
+      "tags": ["make-it-formal"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Use full words, no slang, and a polite way of asking or telling."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_25154338f3910391",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formal way to say \"I dunno.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"\"I do not know.\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"Beats me.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"No idea, man.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Dunno, sorry.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"I do not know\" spells out \"dunno\" in full words."},
+      "difficultyTier": "easy",
+      "tags": ["make-it-formal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Use full words, no slang, and a polite way of asking or telling."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4a32a7f30f41c45d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formal way to say \"Gotta go!\"?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Gotta run!\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"I have to leave now.\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"Later, gator!\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"I'm out!\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"I have to leave now\" is the formal way to say \"gotta go\"."},
+      "difficultyTier": "medium",
+      "tags": ["make-it-formal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Use full words, no slang, and a polite way of asking or telling."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f149755b65628c8e",
+      "questionType": "matching",
+      "prompt": {"text":"Match each informal word to its formal word: kids, yeah, gonna, hi."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"kids"},"rightId":"r0","rightContent":{"text":"children"}},
+        {"leftId":"l1","leftContent":{"text":"yeah"},"rightId":"r1","rightContent":{"text":"yes"}},
+        {"leftId":"l2","leftContent":{"text":"gonna"},"rightId":"r2","rightContent":{"text":"going to"}},
+        {"leftId":"l3","leftContent":{"text":"hi"},"rightId":"r3","rightContent":{"text":"hello"}}
+      ],
+      "explanation": {"text":"Children, yes, going to and hello are the formal words for kids, yeah, gonna and hi."},
+      "difficultyTier": "medium",
+      "tags": ["word-pairs"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Say each informal word the way you would say it to a principal."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_59e223f941a78cdc",
+      "questionType": "matching",
+      "prompt": {"text":"Match each family word to its formal word: dad, mom, grandpa, grandma."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"dad"},"rightId":"r0","rightContent":{"text":"father"}},
+        {"leftId":"l1","leftContent":{"text":"mom"},"rightId":"r1","rightContent":{"text":"mother"}},
+        {"leftId":"l2","leftContent":{"text":"grandpa"},"rightId":"r2","rightContent":{"text":"grandfather"}},
+        {"leftId":"l3","leftContent":{"text":"grandma"},"rightId":"r3","rightContent":{"text":"grandmother"}}
+      ],
+      "explanation": {"text":"Father, mother, grandfather and grandmother are the formal words for dad, mom, grandpa and grandma."},
+      "difficultyTier": "easy",
+      "tags": ["word-pairs"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 1,
+      "hint": {"text":"Which formal word sounds like each one?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b8d9f0e74519d6c0",
+      "questionType": "matching",
+      "prompt": {"text":"Match each short way of talking to its full words: wanna, gotta, gimme, lemme."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"wanna"},"rightId":"r0","rightContent":{"text":"want to"}},
+        {"leftId":"l1","leftContent":{"text":"gotta"},"rightId":"r1","rightContent":{"text":"have to"}},
+        {"leftId":"l2","leftContent":{"text":"gimme"},"rightId":"r2","rightContent":{"text":"give me"}},
+        {"leftId":"l3","leftContent":{"text":"lemme"},"rightId":"r3","rightContent":{"text":"let me"}}
+      ],
+      "explanation": {"text":"Wanna, gotta, gimme and lemme squeeze two words together. In formal English you say both words."},
+      "difficultyTier": "hard",
+      "tags": ["word-pairs"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Say each one slowly. Which two words are squeezed together?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_79b82ea694307989",
+      "questionType": "matching",
+      "prompt": {"text":"Match each informal word to a formal one: thanks, bye, sure, stuff."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"thanks"},"rightId":"r0","rightContent":{"text":"thank you"}},
+        {"leftId":"l1","leftContent":{"text":"bye"},"rightId":"r1","rightContent":{"text":"goodbye"}},
+        {"leftId":"l2","leftContent":{"text":"sure"},"rightId":"r2","rightContent":{"text":"certainly"}},
+        {"leftId":"l3","leftContent":{"text":"stuff"},"rightId":"r3","rightContent":{"text":"things"}}
+      ],
+      "explanation": {"text":"Thank you, goodbye, certainly and things are the formal words for thanks, bye, sure and stuff."},
+      "difficultyTier": "hard",
+      "tags": ["word-pairs"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Which formal word means the same as each one?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_120928df6e3c78f6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You are writing a thank-you letter to the principal. Which sentence fits best?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Thanks a bunch for coming, buddy!\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Hey, that visit was cool.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Thank you for visiting our class.\""},"isCorrect":true},
+        {"id":"d","content":{"text":"\"Yo, thanks!\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"A letter to a principal should be formal: full words, polite and no slang."},
+      "difficultyTier": "easy",
+      "tags": ["writing"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Would you talk to the principal the way you talk to your best friend?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_feb3642c5721ea91",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You are writing a report about frogs for school. Which sentence fits best?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Frogs are, like, super good jumpers!\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Dude, frogs jump so far!\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Frogs?? Total jumpers lol.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Frogs have strong legs for jumping.\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"A school report should be formal. \"Like\", \"dude\" and \"lol\" are informal."},
+      "difficultyTier": "medium",
+      "tags": ["writing"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Would a science book say \"dude\"?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3d4f094e68f4f964",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You are sending a text to your cousin. Which sentence fits best?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Dear Cousin, I am writing to tell you of my visit.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"To whom it may concern: I will visit.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Please accept this notice of my arrival.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Can't wait to see you!\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"A text to your cousin can be informal and friendly. The others sound like business letters."},
+      "difficultyTier": "hard",
+      "tags": ["writing"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"How do you usually talk to your cousin?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b6e43e7239438d0b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You are writing to the mayor to ask for a new playground. Which sentence fits best?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Yo, mayor, build us a playground!\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Hey, we want swings, k?\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Playground plz!!!\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Our town needs a new playground.\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"A letter to the mayor should be formal and polite."},
+      "difficultyTier": "easy",
+      "tags": ["writing"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Is the mayor a friend, or a leader?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0d68e6a980ec2350",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You are leaving a note for your best friend in class. Which is fine to write?"},
+      "options": [
+        {"id":"a","content":{"text":"\"I formally request your company at lunch.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Please be advised that lunch is at noon.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Wanna sit together at lunch?\""},"isCorrect":true},
+        {"id":"d","content":{"text":"\"To whom it may concern: lunch.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"A note to your best friend can be informal. The others sound like a letter from an office."},
+      "difficultyTier": "hard",
+      "tags": ["writing"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"How do you talk to your best friend?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9c9281cf81181904",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence belongs in a report about the moon?"},
+      "options": [
+        {"id":"a","content":{"text":"\"The moon is, like, so cool.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Moon facts r awesome!\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"The moon moves around the Earth.\""},"isCorrect":true},
+        {"id":"d","content":{"text":"\"OMG the moon is huge!\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"A report gives facts in formal English. \"Like\", \"r\" and \"OMG\" are informal."},
+      "difficultyTier": "medium",
+      "tags": ["writing"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Which one sounds like a science book?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_29bcedcbd5043693",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence would be best in an email to your teacher?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Can I hand in my stuff tomorrow, k?\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Homework tmrw, cool?\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Yo, homework's late, sorry!\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"May I turn in my homework tomorrow?\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"An email to a teacher should be formal and polite."},
+      "difficultyTier": "medium",
+      "tags": ["writing"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"How do you talk to your teacher?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8a9ce3b1982205a6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence would be best on a sign for the school library?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Bring back the books, peeps!\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Please return books by Friday.\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"Books back by Fri, k?\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Yo, return your books!\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"A school sign should be formal and polite, with full words."},
+      "difficultyTier": "medium",
+      "tags": ["writing"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Who reads a school sign? Everyone!"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1c1e41306fababa5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You are telling your friend a funny story. Which sentence fits best?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Then the canine took possession of my hat.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"So then the dog grabbed my hat and ran!\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"The dog, as mentioned, departed with my hat.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Please note that the dog took my hat.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"Telling a story to a friend is relaxed, so informal words fit. The others sound stiff and odd for a friend."},
+      "difficultyTier": "hard",
+      "tags": ["writing"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"How would you really tell it to a friend?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1ae5752675f89745",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a polite, formal way to ask a question in class?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Hey, teacher, I got a question for ya!\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Excuse me, may I ask a question?\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"Yo, I gotta ask something real quick.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Um, so, like, I wanna know why?\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Excuse me, may I ask a question?\" is polite and formal."},
+      "difficultyTier": "easy",
+      "tags": ["writing"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Would you say it to a principal or a doctor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_50faac157b69adce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is informal English wrong?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Yes, it is a mistake to use it.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Yes, grown-ups don't use it.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Yes, it is bad English.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"No, it is fine with friends.\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"Informal English is not wrong. It is the right choice with friends and family, and formal English is right for school and grown-ups in charge."},
+      "difficultyTier": "hard",
+      "tags": ["informal"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Do you talk to your friends in a relaxed way?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_70a0e582db3961e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence is formal AND polite?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Close the door!\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Shut the door, dude.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Door, now!\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Please close the door.\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Please close the door\" uses full words and asks politely. \"Close the door!\" has no slang, but it is bossy."},
+      "difficultyTier": "hard",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Which one says please?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9512e936afeed7b4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Does formal English have to use long, fancy words?"},
+      "options": [
+        {"id":"a","content":{"text":"\"No, it uses clear, polite words.\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"Yes, every word must be long.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Yes, the longer the better.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Yes, short words are informal.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"Formal English is about full words and polite ways, not long words. \"Thank you\" is short and formal."},
+      "difficultyTier": "hard",
+      "tags": ["formal"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Is \"Thank you\" formal? Is it long?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a3af42703a9a22d3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence is informal but still kind?"},
+      "options": [
+        {"id":"a","content":{"text":"\"Go away, you're annoying.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"Whatever, I don't care.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Thanks, you're awesome!\""},"isCorrect":true},
+        {"id":"d","content":{"text":"\"Ugh, leave me alone.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"Informal does not mean rude. \"Thanks, you're awesome!\" is relaxed and kind. The others are unkind."},
+      "difficultyTier": "hard",
+      "tags": ["informal"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.2.3.A"],
+      "dok": 2,
+      "hint": {"text":"Which one would make a friend smile?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

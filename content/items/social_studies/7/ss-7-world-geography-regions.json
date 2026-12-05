@@ -1,0 +1,189 @@
+{
+  "skillId": "ss-7-world-geography-regions",
+  "subject": "social_studies",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_d38550ff6a94a05c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where is \"Sub-Saharan Africa\" located?"},
+      "options": [
+        {"id":"a","content":{"text":"The part of Africa south of the Sahara Desert"},"isCorrect":true},
+        {"id":"b","content":{"text":"Southwest Asia and North Africa"},"isCorrect":false},
+        {"id":"c","content":{"text":"India, Pakistan, and Bangladesh"},"isCorrect":false},
+        {"id":"d","content":{"text":"The part of Africa north of the Sahara"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sub-Saharan Africa is located in the part of Africa south of the Sahara Desert."},
+      "difficultyTier": "easy",
+      "tags": ["world-geography","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b3b29533295a9312",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where is \"the Middle East\" located?"},
+      "options": [
+        {"id":"a","content":{"text":"The part of Africa south of the Sahara"},"isCorrect":false},
+        {"id":"b","content":{"text":"Southwest Asia and parts of North Africa"},"isCorrect":true},
+        {"id":"c","content":{"text":"India, Pakistan, and Bangladesh"},"isCorrect":false},
+        {"id":"d","content":{"text":"Eastern Europe and Russia"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Middle East is located in southwestern Asia and parts of northern Africa, between the Mediterranean and the Arabian Sea."},
+      "difficultyTier": "easy",
+      "tags": ["world-geography","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bd9eca02a4edc539",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where is \"South Asia\" located?"},
+      "options": [
+        {"id":"a","content":{"text":"Southwest Asia and North Africa"},"isCorrect":false},
+        {"id":"b","content":{"text":"The part of Africa south of the Sahara"},"isCorrect":false},
+        {"id":"c","content":{"text":"India, Pakistan, and Bangladesh"},"isCorrect":true},
+        {"id":"d","content":{"text":"China, Japan, and Korea"},"isCorrect":false}
+      ],
+      "explanation": {"text":"South Asia is located in the region including India, Pakistan, and Bangladesh, south of the Himalayas."},
+      "difficultyTier": "easy",
+      "tags": ["world-geography","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c32d2834b9acc9b9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which world region is located in the region including China, Japan, and Korea?"},
+      "options": [
+        {"id":"a","content":{"text":"Sub-Saharan Africa"},"isCorrect":false},
+        {"id":"b","content":{"text":"East Asia"},"isCorrect":true},
+        {"id":"c","content":{"text":"the Middle East"},"isCorrect":false},
+        {"id":"d","content":{"text":"South Asia"},"isCorrect":false}
+      ],
+      "explanation": {"text":"East Asia is located in the region including China, Japan, and Korea."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ccf9cb2305d3772a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which world region is located in the region including Thailand, Vietnam, and Indonesia?"},
+      "options": [
+        {"id":"a","content":{"text":"Southeast Asia"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sub-Saharan Africa"},"isCorrect":false},
+        {"id":"c","content":{"text":"the Middle East"},"isCorrect":false},
+        {"id":"d","content":{"text":"South Asia"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Southeast Asia is located in the region including Thailand, Vietnam, and Indonesia."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ad50a9516ebc37f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which world region is located in Mexico, Central America, and South America?"},
+      "options": [
+        {"id":"a","content":{"text":"the Middle East"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sub-Saharan Africa"},"isCorrect":false},
+        {"id":"c","content":{"text":"Latin America"},"isCorrect":true},
+        {"id":"d","content":{"text":"South Asia"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Latin America is located in Mexico, Central America, and South America."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2ac98d5fd84fd4ff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which world region is located in countries like France, Germany, and Spain?"},
+      "options": [
+        {"id":"a","content":{"text":"the Middle East"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sub-Saharan Africa"},"isCorrect":false},
+        {"id":"c","content":{"text":"Western Europe"},"isCorrect":true},
+        {"id":"d","content":{"text":"South Asia"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Western Europe is located in countries like France, Germany, and Spain."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_332bc3533cb8f3b8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which world region is located in Australia, New Zealand, and the Pacific Islands?"},
+      "options": [
+        {"id":"a","content":{"text":"Sub-Saharan Africa"},"isCorrect":false},
+        {"id":"b","content":{"text":"Oceania"},"isCorrect":true},
+        {"id":"c","content":{"text":"the Middle East"},"isCorrect":false},
+        {"id":"d","content":{"text":"South Asia"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Oceania is located in Australia, New Zealand, and the Pacific Islands."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fed863d7bb876a7f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which world region is located in the United States, Canada, and Mexico?"},
+      "options": [
+        {"id":"a","content":{"text":"the Middle East"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sub-Saharan Africa"},"isCorrect":false},
+        {"id":"c","content":{"text":"North America"},"isCorrect":true},
+        {"id":"d","content":{"text":"South Asia"},"isCorrect":false}
+      ],
+      "explanation": {"text":"North America is located in the United States, Canada, and Mexico."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2821dd727116e872",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which world region is located in the region including Kazakhstan, Uzbekistan, and neighboring countries between Europe and East Asia?"},
+      "options": [
+        {"id":"a","content":{"text":"South Asia"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sub-Saharan Africa"},"isCorrect":false},
+        {"id":"c","content":{"text":"the Middle East"},"isCorrect":false},
+        {"id":"d","content":{"text":"Central Asia"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Central Asia is located in the region including Kazakhstan, Uzbekistan, and neighboring countries between Europe and East Asia."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1d5fa1cd2c5a70ed",
+      "questionType": "matching",
+      "prompt": {"text":"Match each world region to its location."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Sub-Saharan Africa"},"rightId":"r0","rightContent":{"text":"the part of Africa south of the Sahara Desert"}},
+        {"leftId":"l1","leftContent":{"text":"the Middle East"},"rightId":"r1","rightContent":{"text":"southwestern Asia and parts of northern Africa, between the Mediterranean and the Arabian Sea"}},
+        {"leftId":"l2","leftContent":{"text":"South Asia"},"rightId":"r2","rightContent":{"text":"the region including India, Pakistan, and Bangladesh, south of the Himalayas"}},
+        {"leftId":"l3","leftContent":{"text":"East Asia"},"rightId":"r3","rightContent":{"text":"the region including China, Japan, and Korea"}},
+        {"leftId":"l4","leftContent":{"text":"Southeast Asia"},"rightId":"r4","rightContent":{"text":"the region including Thailand, Vietnam, and Indonesia"}},
+        {"leftId":"l5","leftContent":{"text":"Latin America"},"rightId":"r5","rightContent":{"text":"Mexico, Central America, and South America"}},
+        {"leftId":"l6","leftContent":{"text":"Western Europe"},"rightId":"r6","rightContent":{"text":"countries like France, Germany, and Spain"}},
+        {"leftId":"l7","leftContent":{"text":"Oceania"},"rightId":"r7","rightContent":{"text":"Australia, New Zealand, and the Pacific Islands"}},
+        {"leftId":"l8","leftContent":{"text":"North America"},"rightId":"r8","rightContent":{"text":"the United States, Canada, and Mexico"}},
+        {"leftId":"l9","leftContent":{"text":"Central Asia"},"rightId":"r9","rightContent":{"text":"the region including Kazakhstan, Uzbekistan, and neighboring countries between Europe and East Asia"}}
+      ],
+      "explanation": {"text":"Understanding world regions helps you see how geography shapes culture, economy, and history."},
+      "difficultyTier": "medium",
+      "tags": ["world-geography","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

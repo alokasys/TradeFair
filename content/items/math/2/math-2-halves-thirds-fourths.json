@@ -1,0 +1,69 @@
+{
+  "skillId": "math-2-halves-thirds-fourths",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_7a1a0f7120f4b8f5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pizza is cut into 2 equal pieces. Each piece is called one ___."},
+      "options": [
+        {"id":"a","content":{"text":"half"},"isCorrect":true},
+        {"id":"b","content":{"text":"third"},"isCorrect":false},
+        {"id":"c","content":{"text":"fourth"},"isCorrect":false},
+        {"id":"d","content":{"text":"whole"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When something is split into 2 equal parts, each part is called one half."},
+      "difficultyTier": "easy",
+      "tags": ["fractions","equal-shares"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7eae468f219f69e6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rectangle is split into 4 equal parts. Each part is called one ___."},
+      "options": [
+        {"id":"a","content":{"text":"half"},"isCorrect":false},
+        {"id":"b","content":{"text":"third"},"isCorrect":false},
+        {"id":"c","content":{"text":"fourth"},"isCorrect":true},
+        {"id":"d","content":{"text":"fifth"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When something is split into 4 equal parts, each part is called one fourth (or one quarter)."},
+      "difficultyTier": "easy",
+      "tags": ["fractions","equal-shares"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_02c9fa983125ff32",
+      "questionType": "true_false",
+      "prompt": {"text":"Two equal shares of the same whole must always look exactly the same shape."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Equal shares must be the same SIZE (area), but they do not have to be the same shape — for example, a square can be cut into two triangles that are each half, even though they are a different shape from the whole."},
+      "difficultyTier": "hard",
+      "tags": ["fractions","reasoning"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9e9abaac8cdecbf9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A circle is divided into 3 equal parts. Each part is called one ___."},
+      "options": [
+        {"id":"a","content":{"text":"half"},"isCorrect":false},
+        {"id":"b","content":{"text":"third"},"isCorrect":true},
+        {"id":"c","content":{"text":"fourth"},"isCorrect":false},
+        {"id":"d","content":{"text":"whole"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When something is split into 3 equal parts, each part is called one third."},
+      "difficultyTier": "easy",
+      "tags": ["fractions","equal-shares"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "skillId": "math-K-positional-words",
+  "subject": "math",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_8888c7822e8394b9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The cat is sitting ON TOP of the box. Which word describes the cat's position?"},
+      "options": [
+        {"id":"a","content":{"text":"below"},"isCorrect":false},
+        {"id":"b","content":{"text":"above"},"isCorrect":true},
+        {"id":"c","content":{"text":"beside"},"isCorrect":false},
+        {"id":"d","content":{"text":"behind"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Above means higher up. The cat sitting on top is above the box."},
+      "difficultyTier": "easy",
+      "tags": ["position","vocabulary"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a7907fc36904d4cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The ball is __ the table (it is underneath it)."},
+      "options": [
+        {"id":"a","content":{"text":"above"},"isCorrect":false},
+        {"id":"b","content":{"text":"beside"},"isCorrect":false},
+        {"id":"c","content":{"text":"below"},"isCorrect":true},
+        {"id":"d","content":{"text":"in front of"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Below means under or lower than. The ball is below the table."},
+      "difficultyTier": "easy",
+      "tags": ["position","vocabulary"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e3a30e0abb088271",
+      "questionType": "true_false",
+      "prompt": {"text":"If the bird is BEHIND the tree, you cannot see the bird from the front."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Behind means the bird is on the other side, so you would not see it from the front."},
+      "difficultyTier": "medium",
+      "tags": ["position","reasoning"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

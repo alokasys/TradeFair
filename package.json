@@ -1,0 +1,48 @@
+{
+  "name": "cognimesh",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "start:local": "bash start-local.sh",
+    "stop:local": "bash start-local.sh --stop",
+    "reset:local": "bash start-local.sh --reset",
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "test:unit": "turbo run test:unit",
+    "test:int": "turbo run test:int",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md}\" --ignore-path .gitignore",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,json,md}\" --ignore-path .gitignore",
+    "db:migrate": "turbo run db:migrate",
+    "db:seed": "turbo run db:seed",
+    "postinstall": "patch-package || true",
+    "prepare": "git config core.hooksPath .githooks 2>/dev/null || true",
+    "preflight": "bash scripts/dev-preflight.sh",
+    "ci:local": "bash scripts/ci-local.sh"
+  },
+  "devDependencies": {
+    "@vitest/coverage-istanbul": "^5.1.2",
+    "@vitest/coverage-v8": "^5.1.0",
+    "patch-package": "^8.0.1",
+    "prettier": "^3.10.1",
+    "turbo": "^2.11.13",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "packageManager": "npm@10.9.2",
+  "overrides": {
+    "@stryker-mutator/core": {
+      "minimatch": "^11.0.1"
+    }
+  }
+}

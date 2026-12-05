@@ -1,0 +1,351 @@
+{
+  "displayName": "MindMesh production",
+  "mosaicLayout": {
+    "columns": 48,
+    "tiles": [
+      {
+        "xPos": 0, "yPos": 0, "width": 48, "height": 5,
+        "widget": {
+          "title": "About this dashboard",
+          "text": {
+            "format": "MARKDOWN",
+            "content": "API on Cloud Run (`api`), adaptive engine on Cloud Run (`adaptive-engine`), databases on the `mindmesh-backend` VM. The uptime check calls `/health` every 5 minutes from 3 regions; the alert emails the owner when 2 or more regions fail. Session counts come from log-based metrics created 2026-11-10 and don't go back further. VM memory isn't shown: the VM has no Ops Agent. Source: `infra/monitoring/dashboard.json`."
+          }
+        }
+      },
+      {
+        "xPos": 0, "yPos": 5, "width": 12, "height": 8,
+        "widget": {
+          "title": "/health passing (last 24h)",
+          "scorecard": {
+            "timeSeriesQuery": {
+              "timeSeriesFilter": {
+                "filter": "metric.type=\"monitoring.googleapis.com/uptime_check/check_passed\" AND resource.type=\"uptime_url\" AND metric.label.check_id=\"mindmesh-api-health-YpDBDquV1Mc\"",
+                "aggregation": { "alignmentPeriod": "86400s", "perSeriesAligner": "ALIGN_FRACTION_TRUE", "crossSeriesReducer": "REDUCE_MEAN" }
+              }
+            },
+            "thresholds": [
+              { "value": 0.99, "color": "YELLOW", "direction": "BELOW" },
+              { "value": 0.95, "color": "RED", "direction": "BELOW" }
+            ]
+          }
+        }
+      },
+      {
+        "xPos": 12, "yPos": 5, "width": 12, "height": 8,
+        "widget": {
+          "title": "Sessions started (last 24h)",
+          "scorecard": {
+            "timeSeriesQuery": {
+              "timeSeriesFilter": {
+                "filter": "metric.type=\"logging.googleapis.com/user/mindmesh_sessions_started\" AND resource.type=\"cloud_run_revision\"",
+                "aggregation": { "alignmentPeriod": "86400s", "perSeriesAligner": "ALIGN_SUM", "crossSeriesReducer": "REDUCE_SUM" }
+              }
+            }
+          }
+        }
+      },
+      {
+        "xPos": 24, "yPos": 5, "width": 12, "height": 8,
+        "widget": {
+          "title": "Sessions completed (last 24h)",
+          "scorecard": {
+            "timeSeriesQuery": {
+              "timeSeriesFilter": {
+                "filter": "metric.type=\"logging.googleapis.com/user/mindmesh_sessions_completed\" AND resource.type=\"cloud_run_revision\"",
+                "aggregation": { "alignmentPeriod": "86400s", "perSeriesAligner": "ALIGN_SUM", "crossSeriesReducer": "REDUCE_SUM" }
+              }
+            }
+          }
+        }
+      },
+      {
+        "xPos": 36, "yPos": 5, "width": 12, "height": 8,
+        "widget": {
+          "title": "API 5xx responses (last 24h)",
+          "scorecard": {
+            "timeSeriesQuery": {
+              "timeSeriesFilter": {
+                "filter": "metric.type=\"run.googleapis.com/request_count\" AND resource.type=\"cloud_run_revision\" AND resource.label.service_name=\"api\" AND metric.label.response_code_class=\"5xx\"",
+                "aggregation": { "alignmentPeriod": "86400s", "perSeriesAligner": "ALIGN_SUM", "crossSeriesReducer": "REDUCE_SUM" }
+              }
+            },
+            "thresholds": [
+              { "value": 1, "color": "YELLOW", "direction": "ABOVE" },
+              { "value": 20, "color": "RED", "direction": "ABOVE" }
+            ]
+          }
+        }
+      },
+      {
+        "xPos": 0, "yPos": 13, "width": 24, "height": 16,
+        "widget": {
+          "title": "API requests by response class (per 5 min)",
+          "xyChart": {
+            "dataSets": [{
+              "plotType": "STACKED_BAR",
+              "timeSeriesQuery": {
+                "timeSeriesFilter": {
+                  "filter": "metric.type=\"run.googleapis.com/request_count\" AND resource.type=\"cloud_run_revision\" AND resource.label.service_name=\"api\"",
+                  "aggregation": { "alignmentPeriod": "300s", "perSeriesAligner": "ALIGN_SUM", "crossSeriesReducer": "REDUCE_SUM", "groupByFields": ["metric.label.response_code_class"] }
+                }
+              }
+            }],
+            "yAxis": { "label": "requests", "scale": "LINEAR" }
+          }
+        }
+      },
+      {
+        "xPos": 24, "yPos": 13, "width": 24, "height": 16,
+        "widget": {
+          "title": "API latency (p50, p95, p99)",
+          "xyChart": {
+            "dataSets": [
+              {
+                "plotType": "LINE",
+                "legendTemplate": "p50",
+                "timeSeriesQuery": {
+                  "timeSeriesFilter": {
+                    "filter": "metric.type=\"run.googleapis.com/request_latencies\" AND resource.type=\"cloud_run_revision\" AND resource.label.service_name=\"api\"",
+                    "aggregation": { "alignmentPeriod": "300s", "perSeriesAligner": "ALIGN_DELTA", "crossSeriesReducer": "REDUCE_PERCENTILE_50" }
+                  }
+                }
+              },
+              {
+                "plotType": "LINE",
+                "legendTemplate": "p95",
+                "timeSeriesQuery": {
+                  "timeSeriesFilter": {
+                    "filter": "metric.type=\"run.googleapis.com/request_latencies\" AND resource.type=\"cloud_run_revision\" AND resource.label.service_name=\"api\"",
+                    "aggregation": { "alignmentPeriod": "300s", "perSeriesAligner": "ALIGN_DELTA", "crossSeriesReducer": "REDUCE_PERCENTILE_95" }
+                  }
+                }
+              },
+              {
+                "plotType": "LINE",
+                "legendTemplate": "p99",
+                "timeSeriesQuery": {
+                  "timeSeriesFilter": {
+                    "filter": "metric.type=\"run.googleapis.com/request_latencies\" AND resource.type=\"cloud_run_revision\" AND resource.label.service_name=\"api\"",
+                    "aggregation": { "alignmentPeriod": "300s", "perSeriesAligner": "ALIGN_DELTA", "crossSeriesReducer": "REDUCE_PERCENTILE_99" }
+                  }
+                }
+              }
+            ],
+            "yAxis": { "label": "ms", "scale": "LINEAR" }
+          }
+        }
+      },
+      {
+        "xPos": 0, "yPos": 29, "width": 24, "height": 16,
+        "widget": {
+          "title": "Adaptive engine requests by response class (per 5 min)",
+          "xyChart": {
+            "dataSets": [{
+              "plotType": "STACKED_BAR",
+              "timeSeriesQuery": {
+                "timeSeriesFilter": {
+                  "filter": "metric.type=\"run.googleapis.com/request_count\" AND resource.type=\"cloud_run_revision\" AND resource.label.service_name=\"adaptive-engine\"",
+                  "aggregation": { "alignmentPeriod": "300s", "perSeriesAligner": "ALIGN_SUM", "crossSeriesReducer": "REDUCE_SUM", "groupByFields": ["metric.label.response_code_class"] }
+                }
+              }
+            }],
+            "yAxis": { "label": "requests", "scale": "LINEAR" }
+          }
+        }
+      },
+      {
+        "xPos": 24, "yPos": 29, "width": 24, "height": 16,
+        "widget": {
+          "title": "Error log entries by service (per 5 min)",
+          "xyChart": {
+            "dataSets": [{
+              "plotType": "STACKED_BAR",
+              "timeSeriesQuery": {
+                "timeSeriesFilter": {
+                  "filter": "metric.type=\"logging.googleapis.com/log_entry_count\" AND resource.type=\"cloud_run_revision\" AND metric.label.severity=\"ERROR\"",
+                  "aggregation": { "alignmentPeriod": "300s", "perSeriesAligner": "ALIGN_SUM", "crossSeriesReducer": "REDUCE_SUM", "groupByFields": ["resource.label.service_name"] }
+                }
+              }
+            }],
+            "yAxis": { "label": "entries", "scale": "LINEAR" }
+          }
+        }
+      },
+      {
+        "xPos": 0, "yPos": 45, "width": 16, "height": 16,
+        "widget": {
+          "title": "Cloud Run instances",
+          "xyChart": {
+            "dataSets": [{
+              "plotType": "LINE",
+              "timeSeriesQuery": {
+                "timeSeriesFilter": {
+                  "filter": "metric.type=\"run.googleapis.com/container/instance_count\" AND resource.type=\"cloud_run_revision\"",
+                  "aggregation": { "alignmentPeriod": "60s", "perSeriesAligner": "ALIGN_MAX", "crossSeriesReducer": "REDUCE_SUM", "groupByFields": ["resource.label.service_name"] }
+                }
+              }
+            }],
+            "yAxis": { "label": "instances", "scale": "LINEAR" }
+          }
+        }
+      },
+      {
+        "xPos": 16, "yPos": 45, "width": 16, "height": 16,
+        "widget": {
+          "title": "Container memory used (p99 of limit)",
+          "xyChart": {
+            "dataSets": [{
+              "plotType": "LINE",
+              "timeSeriesQuery": {
+                "timeSeriesFilter": {
+                  "filter": "metric.type=\"run.googleapis.com/container/memory/utilizations\" AND resource.type=\"cloud_run_revision\"",
+                  "aggregation": { "alignmentPeriod": "300s", "perSeriesAligner": "ALIGN_DELTA", "crossSeriesReducer": "REDUCE_PERCENTILE_99", "groupByFields": ["resource.label.service_name"] }
+                }
+              }
+            }],
+            "yAxis": { "label": "fraction of limit", "scale": "LINEAR" }
+          }
+        }
+      },
+      {
+        "xPos": 32, "yPos": 45, "width": 16, "height": 16,
+        "widget": {
+          "title": "Container CPU used (p99 of limit)",
+          "xyChart": {
+            "dataSets": [{
+              "plotType": "LINE",
+              "timeSeriesQuery": {
+                "timeSeriesFilter": {
+                  "filter": "metric.type=\"run.googleapis.com/container/cpu/utilizations\" AND resource.type=\"cloud_run_revision\"",
+                  "aggregation": { "alignmentPeriod": "300s", "perSeriesAligner": "ALIGN_DELTA", "crossSeriesReducer": "REDUCE_PERCENTILE_99", "groupByFields": ["resource.label.service_name"] }
+                }
+              }
+            }],
+            "yAxis": { "label": "fraction of limit", "scale": "LINEAR" }
+          }
+        }
+      },
+      {
+        "xPos": 0, "yPos": 61, "width": 16, "height": 16,
+        "widget": {
+          "title": "Database VM CPU",
+          "xyChart": {
+            "dataSets": [{
+              "plotType": "LINE",
+              "timeSeriesQuery": {
+                "timeSeriesFilter": {
+                  "filter": "metric.type=\"compute.googleapis.com/instance/cpu/utilization\" AND resource.type=\"gce_instance\" AND metric.label.instance_name=\"mindmesh-backend\"",
+                  "aggregation": { "alignmentPeriod": "60s", "perSeriesAligner": "ALIGN_MEAN" }
+                }
+              }
+            }],
+            "yAxis": { "label": "fraction", "scale": "LINEAR" }
+          }
+        }
+      },
+      {
+        "xPos": 16, "yPos": 61, "width": 16, "height": 16,
+        "widget": {
+          "title": "Database VM time since boot (a drop is a reboot)",
+          "xyChart": {
+            "dataSets": [{
+              "plotType": "LINE",
+              "timeSeriesQuery": {
+                "timeSeriesFilter": {
+                  "filter": "metric.type=\"compute.googleapis.com/instance/uptime_total\" AND resource.type=\"gce_instance\" AND metric.label.instance_name=\"mindmesh-backend\"",
+                  "aggregation": { "alignmentPeriod": "300s", "perSeriesAligner": "ALIGN_MAX" }
+                }
+              }
+            }],
+            "yAxis": { "label": "seconds", "scale": "LINEAR" }
+          }
+        }
+      },
+      {
+        "xPos": 32, "yPos": 61, "width": 16, "height": 16,
+        "widget": {
+          "title": "Cold start time (p95)",
+          "xyChart": {
+            "dataSets": [{
+              "plotType": "LINE",
+              "timeSeriesQuery": {
+                "timeSeriesFilter": {
+                  "filter": "metric.type=\"run.googleapis.com/container/startup_latencies\" AND resource.type=\"cloud_run_revision\"",
+                  "aggregation": { "alignmentPeriod": "3600s", "perSeriesAligner": "ALIGN_DELTA", "crossSeriesReducer": "REDUCE_PERCENTILE_95", "groupByFields": ["resource.label.service_name"] }
+                }
+              }
+            }],
+            "yAxis": { "label": "ms", "scale": "LINEAR" }
+          }
+        }
+      },
+      {
+        "xPos": 0, "yPos": 77, "width": 16, "height": 16,
+        "widget": {
+          "title": "/health passing by checker region",
+          "xyChart": {
+            "dataSets": [{
+              "plotType": "LINE",
+              "timeSeriesQuery": {
+                "timeSeriesFilter": {
+                  "filter": "metric.type=\"monitoring.googleapis.com/uptime_check/check_passed\" AND resource.type=\"uptime_url\" AND metric.label.check_id=\"mindmesh-api-health-YpDBDquV1Mc\"",
+                  "aggregation": { "alignmentPeriod": "300s", "perSeriesAligner": "ALIGN_FRACTION_TRUE", "crossSeriesReducer": "REDUCE_MEAN", "groupByFields": ["metric.label.checker_location"] }
+                }
+              }
+            }],
+            "yAxis": { "label": "fraction passing", "scale": "LINEAR" }
+          }
+        }
+      },
+      {
+        "xPos": 16, "yPos": 77, "width": 16, "height": 16,
+        "widget": {
+          "title": "Sessions per hour",
+          "xyChart": {
+            "dataSets": [
+              {
+                "plotType": "LINE",
+                "legendTemplate": "started",
+                "timeSeriesQuery": {
+                  "timeSeriesFilter": {
+                    "filter": "metric.type=\"logging.googleapis.com/user/mindmesh_sessions_started\" AND resource.type=\"cloud_run_revision\"",
+                    "aggregation": { "alignmentPeriod": "3600s", "perSeriesAligner": "ALIGN_SUM", "crossSeriesReducer": "REDUCE_SUM" }
+                  }
+                }
+              },
+              {
+                "plotType": "LINE",
+                "legendTemplate": "completed",
+                "timeSeriesQuery": {
+                  "timeSeriesFilter": {
+                    "filter": "metric.type=\"logging.googleapis.com/user/mindmesh_sessions_completed\" AND resource.type=\"cloud_run_revision\"",
+                    "aggregation": { "alignmentPeriod": "3600s", "perSeriesAligner": "ALIGN_SUM", "crossSeriesReducer": "REDUCE_SUM" }
+                  }
+                }
+              }
+            ],
+            "yAxis": { "label": "sessions", "scale": "LINEAR" }
+          }
+        }
+      },
+      {
+        "xPos": 32, "yPos": 77, "width": 16, "height": 16,
+        "widget": {
+          "title": "Down alerts",
+          "alertChart": { "name": "projects/mindmesh-edu/alertPolicies/12007183434587621171" }
+        }
+      },
+      {
+        "xPos": 0, "yPos": 93, "width": 48, "height": 20,
+        "widget": {
+          "title": "Errors from the API and adaptive engine",
+          "logsPanel": {
+            "filter": "resource.type=\"cloud_run_revision\" AND resource.labels.service_name=(\"api\" OR \"adaptive-engine\") AND severity>=ERROR",
+            "resourceNames": ["projects/mindmesh-edu"]
+          }
+        }
+      }
+    ]
+  }
+}

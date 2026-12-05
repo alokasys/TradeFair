@@ -1,0 +1,1271 @@
+{
+  "skillId": "ela-1-phonics-short-vowels",
+  "subject": "ela",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_4cc273592001b665",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the short vowel sound in \"hop\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Short A"},"isCorrect":false},
+        {"id":"b","content":{"text":"Short E"},"isCorrect":false},
+        {"id":"c","content":{"text":"Short I"},"isCorrect":false},
+        {"id":"d","content":{"text":"Short O"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Hop\" has the short O sound: /ɒ/ as in \"top\", \"mop\", \"got\"."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b8f373569d04fcf4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the short A sound?"},
+      "options": [
+        {"id":"a","content":{"text":"cake"},"isCorrect":false},
+        {"id":"b","content":{"text":"rain"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"late"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Cat\" has the short A sound /æ/. The others have the long A sound."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_539cf0b521dc32c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Decode this word: \"s-i-t\". What word is it?"},
+      "options": [
+        {"id":"a","content":{"text":"sat"},"isCorrect":false},
+        {"id":"b","content":{"text":"set"},"isCorrect":false},
+        {"id":"c","content":{"text":"sit"},"isCorrect":true},
+        {"id":"d","content":{"text":"sot"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The vowel is I with the short sound /ɪ/. The word is \"sit\"."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","decoding"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ff20e44ef3944d93",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"bed\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bad"},"isCorrect":false},
+        {"id":"b","content":{"text":"bid"},"isCorrect":false},
+        {"id":"c","content":{"text":"red"},"isCorrect":true},
+        {"id":"d","content":{"text":"rid"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Red\" and \"bed\" both have the short E sound and rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","rhyming"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5650d30b2dfde9bf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"cat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short o"},"isCorrect":false},
+        {"id":"b","content":{"text":"short e"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short a"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The word \"cat\" has the short a sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_61bd8bd41f473a95",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"hat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short o"},"isCorrect":false},
+        {"id":"b","content":{"text":"short e"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short a"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The word \"hat\" has the short a sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f5d091a191efcdee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"bat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short o"},"isCorrect":false},
+        {"id":"b","content":{"text":"short e"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short a"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The word \"bat\" has the short a sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6ec6977a06978274",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"mat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bat"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":false},
+        {"id":"c","content":{"text":"hat"},"isCorrect":false},
+        {"id":"d","content":{"text":"bed"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"bed\" has a different vowel sound — all the other words have the short a sound, like \"mat\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ee03c96d13645e2d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"sat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bat"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":false},
+        {"id":"c","content":{"text":"hat"},"isCorrect":false},
+        {"id":"d","content":{"text":"bed"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"bed\" has a different vowel sound — all the other words have the short a sound, like \"sat\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_34b3ecf1e8cf854f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"rat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hat"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":false},
+        {"id":"c","content":{"text":"bed"},"isCorrect":true},
+        {"id":"d","content":{"text":"bat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bed\" has a different vowel sound — all the other words have the short a sound, like \"rat\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_202a737d3d3ebf10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"fan\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hat"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":false},
+        {"id":"c","content":{"text":"bed"},"isCorrect":true},
+        {"id":"d","content":{"text":"bat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bed\" has a different vowel sound — all the other words have the short a sound, like \"fan\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5890b6afb8ae2ce3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"man\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hat"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":false},
+        {"id":"c","content":{"text":"bed"},"isCorrect":true},
+        {"id":"d","content":{"text":"bat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bed\" has a different vowel sound — all the other words have the short a sound, like \"man\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c133493838030a95",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"can\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bat"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":false},
+        {"id":"c","content":{"text":"hat"},"isCorrect":false},
+        {"id":"d","content":{"text":"bed"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"bed\" has a different vowel sound — all the other words have the short a sound, like \"can\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_969d8b8f977035c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"pan\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hat"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":false},
+        {"id":"c","content":{"text":"bed"},"isCorrect":true},
+        {"id":"d","content":{"text":"bat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bed\" has a different vowel sound — all the other words have the short a sound, like \"pan\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a5feae202fb01e98",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"bag\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":true},
+        {"id":"b","content":{"text":"short e"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"bag\" has the short a sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8d017eb9d62d014a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"tag\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short i"},"isCorrect":false},
+        {"id":"b","content":{"text":"short e"},"isCorrect":false},
+        {"id":"c","content":{"text":"short a"},"isCorrect":true},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"tag\" has the short a sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ec519972acdf710a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"cap\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short i"},"isCorrect":false},
+        {"id":"b","content":{"text":"short e"},"isCorrect":false},
+        {"id":"c","content":{"text":"short a"},"isCorrect":true},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"cap\" has the short a sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_df8aa279b6818b4e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"map\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bed"},"isCorrect":true},
+        {"id":"b","content":{"text":"cat"},"isCorrect":false},
+        {"id":"c","content":{"text":"hat"},"isCorrect":false},
+        {"id":"d","content":{"text":"bat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bed\" has a different vowel sound — all the other words have the short a sound, like \"map\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9bf8cdc3f0cd4d1a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"nap\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":false},
+        {"id":"b","content":{"text":"bed"},"isCorrect":true},
+        {"id":"c","content":{"text":"hat"},"isCorrect":false},
+        {"id":"d","content":{"text":"bat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bed\" has a different vowel sound — all the other words have the short a sound, like \"nap\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9f354285f68c6b77",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"bed\"?"},
+      "options": [
+        {"id":"a","content":{"text":"net"},"isCorrect":false},
+        {"id":"b","content":{"text":"red"},"isCorrect":false},
+        {"id":"c","content":{"text":"pet"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short e sound, like \"bed\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_041d13b8639f9098",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"red\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bed"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":true},
+        {"id":"c","content":{"text":"pet"},"isCorrect":false},
+        {"id":"d","content":{"text":"net"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short e sound, like \"red\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7146bdce560fa7e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"pet\"?"},
+      "options": [
+        {"id":"a","content":{"text":"red"},"isCorrect":false},
+        {"id":"b","content":{"text":"bed"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"net"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short e sound, like \"pet\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aa08c925cd6fec17",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"net\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":true},
+        {"id":"b","content":{"text":"bed"},"isCorrect":false},
+        {"id":"c","content":{"text":"red"},"isCorrect":false},
+        {"id":"d","content":{"text":"pet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short e sound, like \"net\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1e86f20518f2d3e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"wet\"?"},
+      "options": [
+        {"id":"a","content":{"text":"red"},"isCorrect":false},
+        {"id":"b","content":{"text":"bed"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"pet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short e sound, like \"wet\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d4773bb1deb775d7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"hen\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short o"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short e"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The word \"hen\" has the short e sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_255debf936048a1c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"ten\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short i"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short e"},"isCorrect":true},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"ten\" has the short e sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7b0dfe59b68f3e0a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"pen\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"short e"},"isCorrect":true},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"pen\" has the short e sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5de6bc4e1626cac6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"leg\"?"},
+      "options": [
+        {"id":"a","content":{"text":"red"},"isCorrect":false},
+        {"id":"b","content":{"text":"bed"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"pet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short e sound, like \"leg\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8cc0ad715be1d665",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"beg\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bed"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":true},
+        {"id":"c","content":{"text":"red"},"isCorrect":false},
+        {"id":"d","content":{"text":"pet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short e sound, like \"beg\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a14c4eb7db137e81",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"web\"?"},
+      "options": [
+        {"id":"a","content":{"text":"red"},"isCorrect":false},
+        {"id":"b","content":{"text":"bed"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"pet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short e sound, like \"web\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f6b90fc9e10057e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"jet\"?"},
+      "options": [
+        {"id":"a","content":{"text":"red"},"isCorrect":false},
+        {"id":"b","content":{"text":"bed"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"pet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short e sound, like \"jet\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_28372008b25aeeb9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"vet\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bed"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":true},
+        {"id":"c","content":{"text":"red"},"isCorrect":false},
+        {"id":"d","content":{"text":"pet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short e sound, like \"vet\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5b629c1f27cfa200",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"men\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pet"},"isCorrect":false},
+        {"id":"b","content":{"text":"bed"},"isCorrect":false},
+        {"id":"c","content":{"text":"red"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short e sound, like \"men\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d198e9650fad5963",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"den\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pet"},"isCorrect":false},
+        {"id":"b","content":{"text":"bed"},"isCorrect":false},
+        {"id":"c","content":{"text":"red"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short e sound, like \"den\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e6a411197d6efa92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"pig\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short e"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":true},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"pig\" has the short i sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_760e75906098617f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"big\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short e"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":true},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"big\" has the short i sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_05c9d69c142ca85e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"dig\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short i"},"isCorrect":true},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short e"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"dig\" has the short i sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_97183d7b5e11dc67",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"wig\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dig"},"isCorrect":false},
+        {"id":"b","content":{"text":"pig"},"isCorrect":false},
+        {"id":"c","content":{"text":"big"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short i sound, like \"wig\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0b5f67e5d8574fb3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"fin\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dig"},"isCorrect":false},
+        {"id":"b","content":{"text":"pig"},"isCorrect":false},
+        {"id":"c","content":{"text":"big"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short i sound, like \"fin\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3bfd47eabc3872eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"pin\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":true},
+        {"id":"b","content":{"text":"pig"},"isCorrect":false},
+        {"id":"c","content":{"text":"big"},"isCorrect":false},
+        {"id":"d","content":{"text":"dig"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short i sound, like \"pin\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5490403f0d38f99c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"win\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pig"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":true},
+        {"id":"c","content":{"text":"big"},"isCorrect":false},
+        {"id":"d","content":{"text":"dig"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short i sound, like \"win\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_63e146f20e4e94e7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"bit\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":true},
+        {"id":"b","content":{"text":"pig"},"isCorrect":false},
+        {"id":"c","content":{"text":"big"},"isCorrect":false},
+        {"id":"d","content":{"text":"dig"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short i sound, like \"bit\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_31451c05f43bfcc5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"sit\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":true},
+        {"id":"b","content":{"text":"pig"},"isCorrect":false},
+        {"id":"c","content":{"text":"big"},"isCorrect":false},
+        {"id":"d","content":{"text":"dig"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short i sound, like \"sit\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ccf196f3e146ab2c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"hit\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dig"},"isCorrect":false},
+        {"id":"b","content":{"text":"pig"},"isCorrect":false},
+        {"id":"c","content":{"text":"big"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short i sound, like \"hit\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_75367f0e746f90b8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"lip\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"short i"},"isCorrect":true},
+        {"id":"c","content":{"text":"short e"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"lip\" has the short i sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bc49eac30a25d7f6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"tip\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short o"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short e"},"isCorrect":false},
+        {"id":"d","content":{"text":"short i"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The word \"tip\" has the short i sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fd1d9a89596cc598",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"zip\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short e"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":true},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"zip\" has the short i sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d0296c6de3adc1cf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"hid\"?"},
+      "options": [
+        {"id":"a","content":{"text":"big"},"isCorrect":false},
+        {"id":"b","content":{"text":"pig"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"dig"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short i sound, like \"hid\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5b6d3bc9fd5100f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"lid\"?"},
+      "options": [
+        {"id":"a","content":{"text":"big"},"isCorrect":false},
+        {"id":"b","content":{"text":"pig"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"dig"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short i sound, like \"lid\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_21909b5ac5ca6ed1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"dog\"?"},
+      "options": [
+        {"id":"a","content":{"text":"log"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":true},
+        {"id":"c","content":{"text":"fog"},"isCorrect":false},
+        {"id":"d","content":{"text":"hop"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short o sound, like \"dog\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0e87ad8ac1564cc2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"log\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hop"},"isCorrect":false},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"fog"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short o sound, like \"log\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e0f74aafabe5b0fd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"fog\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dog"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":true},
+        {"id":"c","content":{"text":"log"},"isCorrect":false},
+        {"id":"d","content":{"text":"hop"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short o sound, like \"fog\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_75aea896bc74d2d1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"hop\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dog"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":true},
+        {"id":"c","content":{"text":"log"},"isCorrect":false},
+        {"id":"d","content":{"text":"fog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short o sound, like \"hop\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7737a41d2a01957d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"top\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dog"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":true},
+        {"id":"c","content":{"text":"log"},"isCorrect":false},
+        {"id":"d","content":{"text":"fog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short o sound, like \"top\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_39e5ef563554ae24",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"mop\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"short o"},"isCorrect":true},
+        {"id":"c","content":{"text":"short e"},"isCorrect":false},
+        {"id":"d","content":{"text":"short i"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"mop\" has the short o sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_58f0b9a9b499d874",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"pot\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"short o"},"isCorrect":true},
+        {"id":"c","content":{"text":"short e"},"isCorrect":false},
+        {"id":"d","content":{"text":"short i"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"pot\" has the short o sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ac99c81e16d23fa3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"hot\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"short o"},"isCorrect":true},
+        {"id":"c","content":{"text":"short e"},"isCorrect":false},
+        {"id":"d","content":{"text":"short i"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"hot\" has the short o sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0e5ea2799dcdcbac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"dot\"?"},
+      "options": [
+        {"id":"a","content":{"text":"fog"},"isCorrect":false},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"log"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short o sound, like \"dot\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0caa230a2cf6a1f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"box\"?"},
+      "options": [
+        {"id":"a","content":{"text":"fog"},"isCorrect":false},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"log"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short o sound, like \"box\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dcb8739dc06eb459",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"fox\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":true},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"log"},"isCorrect":false},
+        {"id":"d","content":{"text":"fog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short o sound, like \"fox\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ca0ddaf486a23aa1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"cob\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":true},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"log"},"isCorrect":false},
+        {"id":"d","content":{"text":"fog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short o sound, like \"cob\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7343ab9b925da4a7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"job\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":true},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"log"},"isCorrect":false},
+        {"id":"d","content":{"text":"fog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short o sound, like \"job\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_300b46da51b7b9d9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"mom\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dog"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":true},
+        {"id":"c","content":{"text":"log"},"isCorrect":false},
+        {"id":"d","content":{"text":"fog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short o sound, like \"mom\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d34ea9f8a1699958",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"cot\"?"},
+      "options": [
+        {"id":"a","content":{"text":"log"},"isCorrect":false},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"fog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short o sound, like \"cot\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d26e581daaf51f3f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short u"},"isCorrect":true},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short e"},"isCorrect":false},
+        {"id":"d","content":{"text":"short i"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"sun\" has the short u sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_219aaa5ee449f5e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"run\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short i"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short e"},"isCorrect":false},
+        {"id":"d","content":{"text":"short u"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The word \"run\" has the short u sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a60e9db5f5aa5ec8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"fun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short e"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short u"},"isCorrect":true},
+        {"id":"d","content":{"text":"short i"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"fun\" has the short u sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_44cf85ae6968302b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"bug\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":true},
+        {"id":"b","content":{"text":"sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"run"},"isCorrect":false},
+        {"id":"d","content":{"text":"fun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short u sound, like \"bug\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4b8bb3d964c10a00",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"rug\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":true},
+        {"id":"c","content":{"text":"run"},"isCorrect":false},
+        {"id":"d","content":{"text":"fun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short u sound, like \"rug\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ce09a349932e43c1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"hug\"?"},
+      "options": [
+        {"id":"a","content":{"text":"run"},"isCorrect":false},
+        {"id":"b","content":{"text":"sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"fun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short u sound, like \"hug\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e179c5858cdc55ba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"cup\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":true},
+        {"id":"b","content":{"text":"sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"run"},"isCorrect":false},
+        {"id":"d","content":{"text":"fun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short u sound, like \"cup\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a218daf9b454eb97",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"pup\"?"},
+      "options": [
+        {"id":"a","content":{"text":"run"},"isCorrect":false},
+        {"id":"b","content":{"text":"sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"fun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short u sound, like \"pup\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_07289d77b355614a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"cut\"?"},
+      "options": [
+        {"id":"a","content":{"text":"fun"},"isCorrect":false},
+        {"id":"b","content":{"text":"sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"run"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short u sound, like \"cut\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cdc6fd1eb08f6a61",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"nut\"?"},
+      "options": [
+        {"id":"a","content":{"text":"run"},"isCorrect":false},
+        {"id":"b","content":{"text":"sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"fun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short u sound, like \"nut\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b8fe47645a825b81",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"hut\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short u"},"isCorrect":true},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short e"},"isCorrect":false},
+        {"id":"d","content":{"text":"short i"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"hut\" has the short u sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1af13650dd46cb92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"bus\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"short u"},"isCorrect":true},
+        {"id":"c","content":{"text":"short e"},"isCorrect":false},
+        {"id":"d","content":{"text":"short i"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"bus\" has the short u sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c4cb45f33aaae7df",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"mud\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short e"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short u"},"isCorrect":true},
+        {"id":"d","content":{"text":"short i"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"mud\" has the short u sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","short-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_41016c53c92a2fa7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"tub\"?"},
+      "options": [
+        {"id":"a","content":{"text":"run"},"isCorrect":false},
+        {"id":"b","content":{"text":"sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"fun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short u sound, like \"tub\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_794328d3840188a2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT have the same vowel sound as \"bud\"?"},
+      "options": [
+        {"id":"a","content":{"text":"run"},"isCorrect":false},
+        {"id":"b","content":{"text":"sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"cat"},"isCorrect":true},
+        {"id":"d","content":{"text":"fun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" has a different vowel sound — all the other words have the short u sound, like \"bud\"."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","short-vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

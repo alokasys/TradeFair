@@ -1,0 +1,149 @@
+{
+  "skillId": "sci-6-human-impact-environment",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_32db242d5739227e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A renewable resource is one that:"},
+      "options": [
+        {"id":"a","content":{"text":"Can be used one time and then is gone"},"isCorrect":false},
+        {"id":"b","content":{"text":"Is replaced naturally in a short time, like wind"},"isCorrect":true},
+        {"id":"c","content":{"text":"Takes millions of years to form, like coal or oil"},"isCorrect":false},
+        {"id":"d","content":{"text":"Is made by people in factories"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Renewable resources like sunlight, wind, and trees are replaced by nature fast enough that we won't run out if we use them wisely."},
+      "difficultyTier": "medium",
+      "tags": ["human-impact","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_de8169de6859d691",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A nonrenewable resource is one that:"},
+      "options": [
+        {"id":"a","content":{"text":"Forms far more slowly than we use it, like oil"},"isCorrect":true},
+        {"id":"b","content":{"text":"Can be replenished quickly, like sunlight"},"isCorrect":false},
+        {"id":"c","content":{"text":"Lasts forever no matter how much we use"},"isCorrect":false},
+        {"id":"d","content":{"text":"Is made by people in factories"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Coal and oil took millions of years to form, so once we burn them, they're gone on any human timescale."},
+      "difficultyTier": "medium",
+      "tags": ["human-impact","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fc4bb5b3dd013270",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Deforestation (clearing large areas of forest) can lead to:"},
+      "options": [
+        {"id":"a","content":{"text":"Little effect on the environment around it"},"isCorrect":false},
+        {"id":"b","content":{"text":"More oxygen being produced overall"},"isCorrect":false},
+        {"id":"c","content":{"text":"Habitat loss, erosion, and more carbon dioxide"},"isCorrect":true},
+        {"id":"d","content":{"text":"Cooler temperatures across the globe"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Without trees, animals lose homes, roots no longer hold the soil, and less carbon dioxide is taken out of the air."},
+      "difficultyTier": "medium",
+      "tags": ["human-impact","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_170f28a5bca1d9e7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Conservation means:"},
+      "options": [
+        {"id":"a","content":{"text":"Using resources wisely so they last"},"isCorrect":true},
+        {"id":"b","content":{"text":"Using as many resources as possible"},"isCorrect":false},
+        {"id":"c","content":{"text":"Leaving nature alone without using it"},"isCorrect":false},
+        {"id":"d","content":{"text":"Protecting animals but not resources"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Conservation means using resources like water and forests carefully, so there's enough now and later."},
+      "difficultyTier": "medium",
+      "tags": ["human-impact","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0b5fd0ed2b943000",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Recycling helps the environment mainly by:"},
+      "options": [
+        {"id":"a","content":{"text":"Reducing waste and saving resources"},"isCorrect":true},
+        {"id":"b","content":{"text":"Creating more pollution than it saves"},"isCorrect":false},
+        {"id":"c","content":{"text":"Using up more raw materials"},"isCorrect":false},
+        {"id":"d","content":{"text":"Making landfills fill up faster"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Recycled materials become new products, so less trash goes to landfills and fewer new raw materials are needed."},
+      "difficultyTier": "medium",
+      "tags": ["human-impact","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1415a4a45847a071",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Air pollution from burning fossil fuels can contribute to:"},
+      "options": [
+        {"id":"a","content":{"text":"Cooler average temperatures"},"isCorrect":false},
+        {"id":"b","content":{"text":"Cleaner air in cities and towns"},"isCorrect":false},
+        {"id":"c","content":{"text":"Poor air quality and climate change"},"isCorrect":true},
+        {"id":"d","content":{"text":"Having no effect on climate"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Burning fossil fuels releases smoke and gases that dirty the air, and carbon dioxide that traps heat and warms the climate."},
+      "difficultyTier": "medium",
+      "tags": ["human-impact","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d660f4db22c29498",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Water pollution can harm ecosystems by:"},
+      "options": [
+        {"id":"a","content":{"text":"Affecting the ocean but not rivers or lakes"},"isCorrect":false},
+        {"id":"b","content":{"text":"Making water safer to drink"},"isCorrect":false},
+        {"id":"c","content":{"text":"Having no effect on fish or plants"},"isCorrect":false},
+        {"id":"d","content":{"text":"Poisoning water life and harming food chains"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Polluted water can poison fish and other water life, and that harm spreads to everything that eats them."},
+      "difficultyTier": "medium",
+      "tags": ["human-impact","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3e34c9e46d87decc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A sustainable practice is one that:"},
+      "options": [
+        {"id":"a","content":{"text":"Meets our needs without harming future ones"},"isCorrect":true},
+        {"id":"b","content":{"text":"Uses as many resources as possible right now"},"isCorrect":false},
+        {"id":"c","content":{"text":"Saves resources by using none of them"},"isCorrect":false},
+        {"id":"d","content":{"text":"Applies to large businesses but not people"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sustainable practices, like replanting trees that are cut, meet today's needs while leaving enough for people in the future."},
+      "difficultyTier": "medium",
+      "tags": ["human-impact","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_28ed492b765b72d6",
+      "questionType": "true_false",
+      "prompt": {"text":"As the human population grows, the demand for natural resources generally increases."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — more people generally means more resource use, which is why conservation and sustainability matter."},
+      "difficultyTier": "easy",
+      "tags": ["human-impact","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

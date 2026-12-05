@@ -1,0 +1,203 @@
+{
+  "skillId": "sci-7-ecosystems-energy",
+  "subject": "science",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_39cb59740958eeba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"producer\" in an ecosystem?"},
+      "options": [
+        {"id":"a","content":{"text":"An organism that eats plants"},"isCorrect":false},
+        {"id":"b","content":{"text":"An organism that eats other animals"},"isCorrect":false},
+        {"id":"c","content":{"text":"An organism that breaks down dead things"},"isCorrect":false},
+        {"id":"d","content":{"text":"An organism that makes its own food"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A producer is an organism that makes its own food, usually through photosynthesis. Example: a grass plant."},
+      "difficultyTier": "easy",
+      "tags": ["ecosystems-energy","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7710d6164864caa5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"primary consumer\" in an ecosystem?"},
+      "options": [
+        {"id":"a","content":{"text":"An organism that eats producers"},"isCorrect":true},
+        {"id":"b","content":{"text":"An organism that makes its own food"},"isCorrect":false},
+        {"id":"c","content":{"text":"An organism that eats other consumers"},"isCorrect":false},
+        {"id":"d","content":{"text":"An organism that breaks down dead things"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A primary consumer is an organism that eats producers. Example: a rabbit eating grass."},
+      "difficultyTier": "easy",
+      "tags": ["ecosystems-energy","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e6828ea1a22606f3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"secondary consumer\" in an ecosystem?"},
+      "options": [
+        {"id":"a","content":{"text":"An organism that makes its own food"},"isCorrect":false},
+        {"id":"b","content":{"text":"An organism that eats producers"},"isCorrect":false},
+        {"id":"c","content":{"text":"An organism that eats primary consumers"},"isCorrect":true},
+        {"id":"d","content":{"text":"An organism that breaks down dead things"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A secondary consumer is an organism that eats primary consumers. Example: a fox eating a rabbit."},
+      "difficultyTier": "easy",
+      "tags": ["ecosystems-energy","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f24648935c5c9176",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A mushroom breaking down a fallen log is an example of which ecological role?"},
+      "options": [
+        {"id":"a","content":{"text":"producer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Decomposer"},"isCorrect":true},
+        {"id":"c","content":{"text":"primary consumer"},"isCorrect":false},
+        {"id":"d","content":{"text":"secondary consumer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mushroom breaking down a fallen log is a decomposer: an organism that breaks down dead organisms and returns nutrients to the ecosystem."},
+      "difficultyTier": "medium",
+      "tags": ["ecosystems-energy","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5c372a6440dfc437",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A deer is an example of which ecological role?"},
+      "options": [
+        {"id":"a","content":{"text":"Herbivore"},"isCorrect":true},
+        {"id":"b","content":{"text":"producer"},"isCorrect":false},
+        {"id":"c","content":{"text":"primary consumer"},"isCorrect":false},
+        {"id":"d","content":{"text":"secondary consumer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A deer is a herbivore: an animal that only eats plants."},
+      "difficultyTier": "medium",
+      "tags": ["ecosystems-energy","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_73097f6b56170db6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A wolf is an example of which ecological role?"},
+      "options": [
+        {"id":"a","content":{"text":"producer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Carnivore"},"isCorrect":true},
+        {"id":"c","content":{"text":"primary consumer"},"isCorrect":false},
+        {"id":"d","content":{"text":"secondary consumer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A wolf is a carnivore: an animal that only eats other animals."},
+      "difficultyTier": "medium",
+      "tags": ["ecosystems-energy","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7016ad4489fb6341",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bear is an example of which ecological role?"},
+      "options": [
+        {"id":"a","content":{"text":"primary consumer"},"isCorrect":false},
+        {"id":"b","content":{"text":"producer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Omnivore"},"isCorrect":true},
+        {"id":"d","content":{"text":"secondary consumer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A bear is a omnivore: an animal that eats both plants and animals."},
+      "difficultyTier": "medium",
+      "tags": ["ecosystems-energy","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3c9a69432763c984",
+      "questionType": "true_false",
+      "prompt": {"text":"Energy in an ecosystem flows from the sun, to producers, to consumers, and eventually to decomposers."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Energy in an ecosystem flows from the sun, to producers, to consumers, and eventually to decomposers."},
+      "difficultyTier": "medium",
+      "tags": ["ecosystems-energy","energy-flow","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c374d31a64d1fd24",
+      "questionType": "true_false",
+      "prompt": {"text":"Only about 10% of energy is passed from one trophic (feeding) level to the next; the rest is lost as heat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Only about 10% of energy is passed from one trophic (feeding) level to the next; the rest is lost as heat."},
+      "difficultyTier": "medium",
+      "tags": ["ecosystems-energy","energy-flow","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_35b568f78913e506",
+      "questionType": "true_false",
+      "prompt": {"text":"A food web shows how multiple food chains connect and overlap in an ecosystem."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A food web shows how multiple food chains connect and overlap in an ecosystem."},
+      "difficultyTier": "medium",
+      "tags": ["ecosystems-energy","energy-flow","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ee55529189aa2f84",
+      "questionType": "true_false",
+      "prompt": {"text":"If a producer population crashes, every level above it in the food chain is affected too."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"If a producer population crashes, every level above it in the food chain is affected too."},
+      "difficultyTier": "medium",
+      "tags": ["ecosystems-energy","energy-flow","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f1b3aae087b53140",
+      "questionType": "true_false",
+      "prompt": {"text":"A pyramid of energy shows that the amount of usable energy decreases at each higher trophic level."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A pyramid of energy shows that the amount of usable energy decreases at each higher trophic level."},
+      "difficultyTier": "medium",
+      "tags": ["ecosystems-energy","energy-flow","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e56e900b4cc9b532",
+      "questionType": "true_false",
+      "prompt": {"text":"Apex predators, at the top of a food chain, typically have the smallest population because so little energy reaches that level."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Apex predators, at the top of a food chain, typically have the smallest population because so little energy reaches that level."},
+      "difficultyTier": "medium",
+      "tags": ["ecosystems-energy","energy-flow","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

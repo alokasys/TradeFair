@@ -1,0 +1,117 @@
+{
+  "skillId": "sci-6-classification-living-things",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_6a5896da9d39ff58",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which group of examples belongs to the Animalia (Animals) kingdom?"},
+      "options": [
+        {"id":"a","content":{"text":"mushrooms, yeast, and mold"},"isCorrect":false},
+        {"id":"b","content":{"text":"trees, grass, and flowers"},"isCorrect":false},
+        {"id":"c","content":{"text":"dogs, birds, fish, and insects"},"isCorrect":true},
+        {"id":"d","content":{"text":"amoebas and algae"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Animalia (Animals) kingdom includes organisms like dogs, birds, fish, and insects."},
+      "difficultyTier": "medium",
+      "tags": ["classification","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_36af017f53208da0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which group of examples belongs to the Plantae (Plants) kingdom?"},
+      "options": [
+        {"id":"a","content":{"text":"mushrooms, yeast, and mold"},"isCorrect":false},
+        {"id":"b","content":{"text":"trees, grass, and flowers"},"isCorrect":true},
+        {"id":"c","content":{"text":"amoebas and algae"},"isCorrect":false},
+        {"id":"d","content":{"text":"single-celled organisms without a nucleus"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Plantae (Plants) kingdom includes organisms like trees, grass, and flowers."},
+      "difficultyTier": "medium",
+      "tags": ["classification","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cfa5075a978ac300",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which group of examples belongs to the Fungi kingdom?"},
+      "options": [
+        {"id":"a","content":{"text":"dogs, birds, fish, and insects"},"isCorrect":false},
+        {"id":"b","content":{"text":"amoebas and algae"},"isCorrect":false},
+        {"id":"c","content":{"text":"single-celled organisms without a nucleus"},"isCorrect":false},
+        {"id":"d","content":{"text":"mushrooms, yeast, and mold"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Fungi kingdom includes organisms like mushrooms, yeast, and mold."},
+      "difficultyTier": "medium",
+      "tags": ["classification","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a2861591de8f7a06",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which group of examples belongs to the Protista kingdom?"},
+      "options": [
+        {"id":"a","content":{"text":"amoebas and algae"},"isCorrect":true},
+        {"id":"b","content":{"text":"single-celled organisms without a nucleus"},"isCorrect":false},
+        {"id":"c","content":{"text":"dogs, birds, fish, and insects"},"isCorrect":false},
+        {"id":"d","content":{"text":"trees, grass, and flowers"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Protista kingdom includes organisms like amoebas and algae."},
+      "difficultyTier": "medium",
+      "tags": ["classification","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_754a0721dff765f7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which group of examples belongs to the Bacteria (Monera) kingdom?"},
+      "options": [
+        {"id":"a","content":{"text":"trees, grass, ferns, and flowers"},"isCorrect":false},
+        {"id":"b","content":{"text":"dogs, birds, fish, frogs, and insects"},"isCorrect":false},
+        {"id":"c","content":{"text":"single-celled organisms without a nucleus"},"isCorrect":true},
+        {"id":"d","content":{"text":"mushrooms, yeast, mold, and other fungi"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bacteria are single-celled organisms without a nucleus, like the bacteria in soil and in yogurt."},
+      "difficultyTier": "medium",
+      "tags": ["classification","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_10fa909ff4198baf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scientists classify living things into groups mainly to:"},
+      "options": [
+        {"id":"a","content":{"text":"Give every organism a nickname"},"isCorrect":false},
+        {"id":"b","content":{"text":"Group organisms by shared traits to study them"},"isCorrect":true},
+        {"id":"c","content":{"text":"Decide which animals make good pets"},"isCorrect":false},
+        {"id":"d","content":{"text":"Count how many species exist each year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Classification organizes the vast diversity of life based on shared traits, which helps scientists study and communicate about organisms."},
+      "difficultyTier": "medium",
+      "tags": ["classification","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1900a349995f4619",
+      "questionType": "true_false",
+      "prompt": {"text":"A classification key uses a series of choices (like yes/no questions) to help identify an unknown organism."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a dichotomous key guides you through paired choices until you identify the organism."},
+      "difficultyTier": "medium",
+      "tags": ["classification","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "skillId": "math-7-linear-expressions",
+  "subject": "math",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_6bc89f8f59efbe5e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Simplify: 3x + 2x"},
+      "options": [
+        {"id":"a","content":{"text":"5x"},"isCorrect":true},
+        {"id":"b","content":{"text":"6x"},"isCorrect":false},
+        {"id":"c","content":{"text":"x"},"isCorrect":false},
+        {"id":"d","content":{"text":"5x²"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Combine like terms: 3x + 2x = 5x."},
+      "difficultyTier": "easy",
+      "tags": ["expressions","like-terms"],
+      "irt": {"a":1,"b":-1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_135b68025180b349",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Simplify: 4x + 3 - x"},
+      "options": [
+        {"id":"a","content":{"text":"3x+3"},"isCorrect":true},
+        {"id":"b","content":{"text":"4x+3-x"},"isCorrect":false},
+        {"id":"c","content":{"text":"3x-3"},"isCorrect":false},
+        {"id":"d","content":{"text":"5x+3"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Combine like terms: 4x - x = 3x, so the result is 3x + 3."},
+      "difficultyTier": "easy",
+      "tags": ["expressions","like-terms"],
+      "irt": {"a":1,"b":-0.9,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_09f0fb3b9787a4f0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Expand: 2(x + 5)"},
+      "options": [
+        {"id":"a","content":{"text":"2x+5"},"isCorrect":false},
+        {"id":"b","content":{"text":"2x+7"},"isCorrect":false},
+        {"id":"c","content":{"text":"2x+10"},"isCorrect":true},
+        {"id":"d","content":{"text":"x+10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Distribute: 2 × x + 2 × 5 = 2x + 10."},
+      "difficultyTier": "medium",
+      "tags": ["expressions","distributive-property"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_287bf0932a7ebb40",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Factor: 6x + 9"},
+      "options": [
+        {"id":"a","content":{"text":"3(2x+3)"},"isCorrect":true},
+        {"id":"b","content":{"text":"3(2x+9)"},"isCorrect":false},
+        {"id":"c","content":{"text":"6(x+9)"},"isCorrect":false},
+        {"id":"d","content":{"text":"3x(2+3)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The GCF of 6x and 9 is 3: 3(2x + 3)."},
+      "difficultyTier": "medium",
+      "tags": ["expressions","factoring"],
+      "irt": {"a":1,"b":0.3,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ebbda6da1b892bb4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Simplify: 5x - 3 + 2x + 7"},
+      "options": [
+        {"id":"a","content":{"text":"7x+4"},"isCorrect":true},
+        {"id":"b","content":{"text":"7x-4"},"isCorrect":false},
+        {"id":"c","content":{"text":"3x+4"},"isCorrect":false},
+        {"id":"d","content":{"text":"7x+10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Combine like terms: 5x+2x=7x, and -3+7=4. Result: 7x+4."},
+      "difficultyTier": "medium",
+      "tags": ["expressions","like-terms"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3752d9f52452d553",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Simplify: 3(x - 2) + 4(x + 1)"},
+      "options": [
+        {"id":"a","content":{"text":"7x - 2"},"isCorrect":true},
+        {"id":"b","content":{"text":"7x + 2"},"isCorrect":false},
+        {"id":"c","content":{"text":"x + 2"},"isCorrect":false},
+        {"id":"d","content":{"text":"7x - 10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Distribute: 3x-6+4x+4 = 7x-2."},
+      "difficultyTier": "hard",
+      "tags": ["expressions","distributive-property"],
+      "irt": {"a":1,"b":1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

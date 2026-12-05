@@ -1,0 +1,323 @@
+{
+  "skillId": "sci-3-earth-changes",
+  "subject": "science",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_9c9f367dcd78171c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Erosion is when:"},
+      "options": [
+        {"id":"a","content":{"text":"Rock is pushed up to form mountains"},"isCorrect":false},
+        {"id":"b","content":{"text":"Wind and water carry away rock and soil"},"isCorrect":true},
+        {"id":"c","content":{"text":"Melted rock erupts from a volcano"},"isCorrect":false},
+        {"id":"d","content":{"text":"The ground shakes in an earthquake"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Erosion is the process where wind, water, or ice wears away and transports rock and soil."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","erosion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6d5fa4cf5a11961e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What can slow down erosion on a hillside?"},
+      "options": [
+        {"id":"a","content":{"text":"Adding more rain"},"isCorrect":false},
+        {"id":"b","content":{"text":"Removing all plants"},"isCorrect":false},
+        {"id":"c","content":{"text":"Planting grass and trees"},"isCorrect":true},
+        {"id":"d","content":{"text":"Removing all rocks"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Plant roots hold soil in place and greatly reduce erosion."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","erosion","solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_864c8d8adb1986fe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is weathering?"},
+      "options": [
+        {"id":"a","content":{"text":"a sudden release of hot melted rock (lava), ash, and gas from inside the Earth"},"isCorrect":false},
+        {"id":"b","content":{"text":"the slow movement of weathered rock and soil from one place to another, usually by water, wind, or ice"},"isCorrect":false},
+        {"id":"c","content":{"text":"a sudden shaking of the ground caused by movement along a crack (fault) in Earth’s crust"},"isCorrect":false},
+        {"id":"d","content":{"text":"the slow breaking down of rocks into smaller pieces by wind, water, ice, or plant roots"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Weathering is the slow breaking down of rocks into smaller pieces by wind, water, ice, or plant roots."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0a0a2933877196a6",
+      "questionType": "true_false",
+      "prompt": {"text":"Weathering is a SLOW change to Earth’s surface."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — weathering is a slow change to Earth’s surface."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","fast-slow","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_32cd5da0573fd85b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is erosion?"},
+      "options": [
+        {"id":"a","content":{"text":"a sudden release of hot melted rock (lava), ash, and gas from inside the Earth"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sudden shaking of the ground caused by movement along a crack (fault) in Earth’s crust"},"isCorrect":false},
+        {"id":"c","content":{"text":"the slow movement of weathered rock and soil from one place to another, usually by water, wind, or ice"},"isCorrect":true},
+        {"id":"d","content":{"text":"a sudden, fast movement of rock and soil down a slope"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Erosion is the slow movement of weathered rock and soil from one place to another, usually by water, wind, or ice."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e0f234cfc4173875",
+      "questionType": "true_false",
+      "prompt": {"text":"Erosion is a SLOW change to Earth’s surface."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — erosion is a slow change to Earth’s surface."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","fast-slow","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a57862a85d7b7682",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is earthquake?"},
+      "options": [
+        {"id":"a","content":{"text":"a sudden release of hot melted rock (lava), ash, and gas from inside the Earth"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sudden shaking of the ground caused by movement along a crack (fault) in Earth’s crust"},"isCorrect":true},
+        {"id":"c","content":{"text":"a sudden, fast movement of rock and soil down a slope"},"isCorrect":false},
+        {"id":"d","content":{"text":"a sudden rise of water that covers land that is normally dry"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earthquake is a sudden shaking of the ground caused by movement along a crack (fault) in Earth’s crust."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c4ea1ea4b6923cf9",
+      "questionType": "true_false",
+      "prompt": {"text":"Earthquake is a FAST change to Earth’s surface."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — earthquake is a fast change to Earth’s surface."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","fast-slow","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_357637ddd746e969",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is volcanic eruption?"},
+      "options": [
+        {"id":"a","content":{"text":"a sudden collapse of the ground into a hole, often where water has dissolved rock underground"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sudden, fast movement of rock and soil down a slope"},"isCorrect":false},
+        {"id":"c","content":{"text":"a sudden rise of water that covers land that is normally dry"},"isCorrect":false},
+        {"id":"d","content":{"text":"a sudden release of hot melted rock (lava), ash, and gas from inside the Earth"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Volcanic eruption is a sudden release of hot melted rock (lava), ash, and gas from inside the Earth."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cd066362fece49c7",
+      "questionType": "true_false",
+      "prompt": {"text":"Volcanic eruption is a FAST change to Earth’s surface."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — volcanic eruption is a fast change to Earth’s surface."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","fast-slow","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5cdba45c8b438966",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is landslide?"},
+      "options": [
+        {"id":"a","content":{"text":"a sudden rise of water that covers land that is normally dry"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sudden, fast movement of rock and soil down a slope"},"isCorrect":true},
+        {"id":"c","content":{"text":"a sudden collapse of the ground into a hole, often where water has dissolved rock underground"},"isCorrect":false},
+        {"id":"d","content":{"text":"the gradual carving and reshaping of land as a huge mass of ice slowly slides downhill over many years"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Landslide is a sudden, fast movement of rock and soil down a slope."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a715944cfbb8ef91",
+      "questionType": "true_false",
+      "prompt": {"text":"Landslide is a FAST change to Earth’s surface."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — landslide is a fast change to Earth’s surface."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","fast-slow","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0ecc1907045df60f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is flood?"},
+      "options": [
+        {"id":"a","content":{"text":"the slow breaking down of rocks into smaller pieces by wind, water, ice, or plant roots"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sudden collapse of the ground into a hole, often where water has dissolved rock underground"},"isCorrect":false},
+        {"id":"c","content":{"text":"the gradual carving and reshaping of land as a huge mass of ice slowly slides downhill over many years"},"isCorrect":false},
+        {"id":"d","content":{"text":"a sudden rise of water that covers land that is normally dry"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Flood is a sudden rise of water that covers land that is normally dry."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_320a27f14e5d8869",
+      "questionType": "true_false",
+      "prompt": {"text":"Flood is a FAST change to Earth’s surface."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — flood is a fast change to Earth’s surface."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","fast-slow","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_93b594531d9dfa4d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is sinkhole?"},
+      "options": [
+        {"id":"a","content":{"text":"the gradual carving and reshaping of land as a huge mass of ice slowly slides downhill over many years"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sudden collapse of the ground into a hole, often where water has dissolved rock underground"},"isCorrect":true},
+        {"id":"c","content":{"text":"the slow breaking down of rocks into smaller pieces by wind, water, ice, or plant roots"},"isCorrect":false},
+        {"id":"d","content":{"text":"the slow movement of weathered rock and soil from one place to another, usually by water, wind, or ice"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sinkhole is a sudden collapse of the ground into a hole, often where water has dissolved rock underground."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8c89a13bceffd5fa",
+      "questionType": "true_false",
+      "prompt": {"text":"Sinkhole is a FAST change to Earth’s surface."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — sinkhole is a fast change to Earth’s surface."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","fast-slow","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cede006c145799e3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is glacier movement?"},
+      "options": [
+        {"id":"a","content":{"text":"the slow breaking down of rocks into smaller pieces by wind, water, ice, or plant roots"},"isCorrect":false},
+        {"id":"b","content":{"text":"the gradual carving and reshaping of land as a huge mass of ice slowly slides downhill over many years"},"isCorrect":true},
+        {"id":"c","content":{"text":"the slow movement of weathered rock and soil from one place to another, usually by water, wind, or ice"},"isCorrect":false},
+        {"id":"d","content":{"text":"a sudden shaking of the ground caused by movement along a crack (fault) in Earth’s crust"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Glacier movement is the gradual carving and reshaping of land as a huge mass of ice slowly slides downhill over many years."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_859f4184523f7398",
+      "questionType": "true_false",
+      "prompt": {"text":"Glacier movement is a SLOW change to Earth’s surface."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — glacier movement is a slow change to Earth’s surface."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","fast-slow","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7d15e5dddd693933",
+      "questionType": "true_false",
+      "prompt": {"text":"Weathering and erosion happen very slowly, often over many years."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — weathering and erosion are gradual processes that can take years, decades, or even longer."},
+      "difficultyTier": "easy",
+      "tags": ["earth-changes","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_03203bba486c5393",
+      "questionType": "true_false",
+      "prompt": {"text":"Earthquakes and volcanic eruptions are examples of slow changes to Earth’s surface."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — earthquakes and volcanic eruptions are FAST changes that can happen in seconds or minutes."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_417c2ceca1780f41",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A river carrying sand and soil downstream and depositing it elsewhere is an example of:"},
+      "options": [
+        {"id":"a","content":{"text":"A volcanic eruption"},"isCorrect":false},
+        {"id":"b","content":{"text":"An earthquake"},"isCorrect":false},
+        {"id":"c","content":{"text":"Erosion"},"isCorrect":true},
+        {"id":"d","content":{"text":"Weathering"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Erosion is the movement of weathered material (like sand and soil) from one place to another, often by water."},
+      "difficultyTier": "medium",
+      "tags": ["earth-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

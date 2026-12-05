@@ -1,0 +1,103 @@
+{
+  "skillId": "math-6-negative-numbers",
+  "subject": "math",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_20504b971f97bb62",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which number is farthest to the left on a number line?"},
+      "options": [
+        {"id":"a","content":{"text":"-5"},"isCorrect":true},
+        {"id":"b","content":{"text":"-1"},"isCorrect":false},
+        {"id":"c","content":{"text":"0"},"isCorrect":false},
+        {"id":"d","content":{"text":"3"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a number line, more negative numbers are farther left. -5 is the smallest value here."},
+      "difficultyTier": "easy",
+      "tags": ["negative-numbers","number-line"],
+      "irt": {"a":1,"b":-1.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d4711478620425b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If a submarine is at -120 feet, this means it is:"},
+      "options": [
+        {"id":"a","content":{"text":"120 feet above sea level"},"isCorrect":false},
+        {"id":"b","content":{"text":"120 feet below sea level"},"isCorrect":true},
+        {"id":"c","content":{"text":"120 miles from shore"},"isCorrect":false},
+        {"id":"d","content":{"text":"moving at 120 mph"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Negative values relative to sea level mean below sea level."},
+      "difficultyTier": "easy",
+      "tags": ["negative-numbers","real-world"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_35fe72c641ff9119",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which statement about negative numbers is true?"},
+      "options": [
+        {"id":"a","content":{"text":"-3 > 2"},"isCorrect":false},
+        {"id":"b","content":{"text":"-5 < -2"},"isCorrect":true},
+        {"id":"c","content":{"text":"-2 < -5"},"isCorrect":false},
+        {"id":"d","content":{"text":"0 < -1"},"isCorrect":false}
+      ],
+      "explanation": {"text":"-5 is farther left (smaller) than -2, so -5 < -2."},
+      "difficultyTier": "medium",
+      "tags": ["negative-numbers","comparing"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_071d5f069dbbd3f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A temperature drops from 5°F to -3°F. How many degrees did it drop?"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":false},
+        {"id":"c","content":{"text":"5"},"isCorrect":false},
+        {"id":"d","content":{"text":"8"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The change is 5 - (-3) = 8 degrees."},
+      "difficultyTier": "medium",
+      "tags": ["negative-numbers","word-problem"],
+      "irt": {"a":1,"b":0.3,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9e9ec7e7447b3c36",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which number represents a debt of $50?"},
+      "options": [
+        {"id":"a","content":{"text":"50"},"isCorrect":false},
+        {"id":"b","content":{"text":"-50"},"isCorrect":true},
+        {"id":"c","content":{"text":"0"},"isCorrect":false},
+        {"id":"d","content":{"text":"1/50"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A debt is an amount owed, represented as a negative value: -50."},
+      "difficultyTier": "medium",
+      "tags": ["negative-numbers","real-world"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b64418a50d2d0530",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Order from least to greatest: -4, 2, -1, 0"},
+      "options": [
+        {"id":"a","content":{"text":"-4, -1, 0, 2"},"isCorrect":true},
+        {"id":"b","content":{"text":"2, 0, -1, -4"},"isCorrect":false},
+        {"id":"c","content":{"text":"-1, -4, 0, 2"},"isCorrect":false},
+        {"id":"d","content":{"text":"0, -1, -4, 2"},"isCorrect":false}
+      ],
+      "explanation": {"text":"From smallest to largest: -4 is smallest, then -1, then 0, then 2."},
+      "difficultyTier": "hard",
+      "tags": ["negative-numbers","ordering"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

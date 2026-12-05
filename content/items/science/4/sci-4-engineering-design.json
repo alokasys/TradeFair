@@ -1,0 +1,960 @@
+{
+  "skillId": "sci-4-engineering-design",
+  "subject": "science",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_ef9d92eff1d27385",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In engineering, what are criteria?"},
+      "options": [
+        {"id":"a","content":{"text":"what a design must do to be successful"},"isCorrect":true},
+        {"id":"b","content":{"text":"the limits on time, money and materials"},"isCorrect":false},
+        {"id":"c","content":{"text":"the people who will test the design"},"isCorrect":false},
+        {"id":"d","content":{"text":"the drawings made after it is built"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Criteria describe success: what the design has to do."},
+      "difficultyTier": "easy",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 1,
+      "hint": {"text":"Think of a checklist for \"it works.\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_15377d80f6a5fbd4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In engineering, what are constraints?"},
+      "options": [
+        {"id":"a","content":{"text":"what the design must do to be successful"},"isCorrect":false},
+        {"id":"b","content":{"text":"the reasons people like the design"},"isCorrect":false},
+        {"id":"c","content":{"text":"the colors used to paint the design"},"isCorrect":false},
+        {"id":"d","content":{"text":"limits on things like time, money and materials"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Constraints are the limits engineers must work within."},
+      "difficultyTier": "easy",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 1,
+      "hint": {"text":"Think of rules that limit your choices."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0dd324573e9a81d1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class must build a bridge that holds 20 pennies. Is \"holds 20 pennies\" a criterion or a constraint?"},
+      "options": [
+        {"id":"a","content":{"text":"a constraint"},"isCorrect":false},
+        {"id":"b","content":{"text":"a criterion"},"isCorrect":true},
+        {"id":"c","content":{"text":"a material"},"isCorrect":false},
+        {"id":"d","content":{"text":"a failure point"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Holding 20 pennies is what the bridge must do to succeed, so it is a criterion."},
+      "difficultyTier": "easy",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"Is it about success or a limit?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4c62ecb95f94606c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The bridge can use only 10 craft sticks and must be built in 30 minutes. What are these?"},
+      "options": [
+        {"id":"a","content":{"text":"constraints"},"isCorrect":true},
+        {"id":"b","content":{"text":"criteria"},"isCorrect":false},
+        {"id":"c","content":{"text":"results"},"isCorrect":false},
+        {"id":"d","content":{"text":"questions"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A limit on materials and time is a constraint."},
+      "difficultyTier": "easy",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"Are these limits or goals?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_99840d8d49345982",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best statement of a design problem?"},
+      "options": [
+        {"id":"a","content":{"text":"Make something cool for lunch that people at school will really like a lot."},"isCorrect":false},
+        {"id":"b","content":{"text":"Build anything at all that you want with the materials on the big table."},"isCorrect":false},
+        {"id":"c","content":{"text":"Draw a picture of your favorite food to eat for lunch at school today."},"isCorrect":false},
+        {"id":"d","content":{"text":"Design a lunch box that keeps food cold for 4 hours using under $5 of materials."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A good problem states the need, how success is measured, and the limits."},
+      "difficultyTier": "hard",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 3,
+      "hint": {"text":"Which one says what success is and what the limits are?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ff2b37c369ee93d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A town wants a playground slide that kids can't get burned on in summer. What need does this reflect?"},
+      "options": [
+        {"id":"a","content":{"text":"a faster slide for racing"},"isCorrect":false},
+        {"id":"b","content":{"text":"a slide in more colors"},"isCorrect":false},
+        {"id":"c","content":{"text":"safety from hot surfaces"},"isCorrect":true},
+        {"id":"d","content":{"text":"a slide just for adults"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The need is to keep kids from being burned on a hot slide."},
+      "difficultyTier": "medium",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"What problem are they trying to fix?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8ea2fedcb077d2c8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"For a birdhouse design, which is a constraint?"},
+      "options": [
+        {"id":"a","content":{"text":"It must keep the rain off the birds."},"isCorrect":false},
+        {"id":"b","content":{"text":"It must be made from one board of wood."},"isCorrect":true},
+        {"id":"c","content":{"text":"It must let birds get in and out."},"isCorrect":false},
+        {"id":"d","content":{"text":"It must hold a nest for eggs."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Using just one board limits the materials, so it is a constraint. The others are criteria."},
+      "difficultyTier": "easy",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"Which one limits materials?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0704c61bc0fc4dc7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"For a birdhouse design, which is a criterion?"},
+      "options": [
+        {"id":"a","content":{"text":"It must cost less than $10 to make."},"isCorrect":false},
+        {"id":"b","content":{"text":"It must keep the rain off the nest."},"isCorrect":true},
+        {"id":"c","content":{"text":"It must be built in one afternoon."},"isCorrect":false},
+        {"id":"d","content":{"text":"It must use just the wood we have."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Keeping rain off the nest is what a working birdhouse must do."},
+      "difficultyTier": "easy",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"Which describes what success looks like?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0c958b0d962620d4",
+      "questionType": "multi_select",
+      "prompt": {"text":"A team must design a water filter for a camp. Which are constraints? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"It must make the water clear."},"isCorrect":false},
+        {"id":"b","content":{"text":"It must remove the sand."},"isCorrect":false},
+        {"id":"c","content":{"text":"It must cost less than $10."},"isCorrect":true},
+        {"id":"d","content":{"text":"It must be finished by Friday."},"isCorrect":true},
+        {"id":"e","content":{"text":"It must use materials found at camp."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Cost, available materials and time are limits. Clear water and removing sand are criteria."},
+      "difficultyTier": "hard",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"Which ones are limits?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f22f531fd776c0ae",
+      "questionType": "multi_select",
+      "prompt": {"text":"A team must design a water filter for a camp. Which are criteria? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"The water comes out clear."},"isCorrect":true},
+        {"id":"b","content":{"text":"It is built by Friday."},"isCorrect":false},
+        {"id":"c","content":{"text":"The sand is removed."},"isCorrect":true},
+        {"id":"d","content":{"text":"It uses camp materials."},"isCorrect":false},
+        {"id":"e","content":{"text":"It costs less than $10."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Criteria say what a successful filter does: clear water with no sand."},
+      "difficultyTier": "hard",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"Which ones describe success?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_162c267a1bb45bb8",
+      "questionType": "matching",
+      "prompt": {"text":"Match each requirement with its type."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"holds 5 books"},"rightId":"r0","rightContent":{"text":"criterion"}},
+        {"leftId":"l1","leftContent":{"text":"costs under $3"},"rightId":"r1","rightContent":{"text":"constraint"}},
+        {"leftId":"l2","leftContent":{"text":"finished in one class period"},"rightId":"r2","rightContent":{"text":"constraint"}},
+        {"leftId":"l3","leftContent":{"text":"stays standing in wind"},"rightId":"r3","rightContent":{"text":"criterion"}}
+      ],
+      "explanation": {"text":"Criteria describe success; constraints describe limits."},
+      "difficultyTier": "medium",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"Success or limit?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_aec71214c9d8376b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should engineers know the constraints before they start building?"},
+      "options": [
+        {"id":"a","content":{"text":"so they can ignore the limits once they start building"},"isCorrect":false},
+        {"id":"b","content":{"text":"so the design has as many parts as possible"},"isCorrect":false},
+        {"id":"c","content":{"text":"so they don't design something they can't afford or finish"},"isCorrect":true},
+        {"id":"d","content":{"text":"so they can skip testing the design later"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Knowing the limits early keeps the design possible with the time, money and materials available."},
+      "difficultyTier": "hard",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"What happens if you plan something too expensive?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e3f633d8ac4990e6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Kids keep losing pencils. Before designing a holder, what should the class find out?"},
+      "options": [
+        {"id":"a","content":{"text":"which pencil color is the most popular"},"isCorrect":false},
+        {"id":"b","content":{"text":"how and where the pencils get lost"},"isCorrect":true},
+        {"id":"c","content":{"text":"who sharpens pencils the most often"},"isCorrect":false},
+        {"id":"d","content":{"text":"how long pencils were made in the past"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Understanding the problem helps define what the holder must do."},
+      "difficultyTier": "medium",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"What is the problem, exactly?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e032c0f199140068",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is NOT a constraint?"},
+      "options": [
+        {"id":"a","content":{"text":"The tower can use 20 straws at most."},"isCorrect":false},
+        {"id":"b","content":{"text":"The tower must be built in 15 minutes."},"isCorrect":false},
+        {"id":"c","content":{"text":"The tower must hold a tennis ball on top."},"isCorrect":true},
+        {"id":"d","content":{"text":"The tower can use one meter of tape."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Holding a tennis ball is a criterion (success). The others are limits."},
+      "difficultyTier": "hard",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 3,
+      "hint": {"text":"Which one is about success?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ffedb940cfc0e4b4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do engineers think of several solutions before choosing one?"},
+      "options": [
+        {"id":"a","content":{"text":"to use up as much time as they possibly can"},"isCorrect":false},
+        {"id":"b","content":{"text":"to find the one that best fits the problem"},"isCorrect":true},
+        {"id":"c","content":{"text":"to make sure the first idea gets picked"},"isCorrect":false},
+        {"id":"d","content":{"text":"to avoid having to test any of the ideas"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Comparing many ideas helps find the best fit for the problem."},
+      "difficultyTier": "medium",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"Is the first idea always the best?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c3e247dd7169f5a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two lunch box designs: A keeps food cold 5 hours and costs $8. B keeps food cold 3 hours and costs $3. The criteria: cold for 4 hours; under $5. Which meets both?"},
+      "options": [
+        {"id":"a","content":{"text":"neither"},"isCorrect":true},
+        {"id":"b","content":{"text":"A"},"isCorrect":false},
+        {"id":"c","content":{"text":"B"},"isCorrect":false},
+        {"id":"d","content":{"text":"both"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A is cold long enough but costs too much. B is cheap enough but not cold long enough."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-2"],
+      "dok": 3,
+      "hint": {"text":"Check each design against both rules."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5e39e9cec5a1658f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Three bridge designs: A holds 30 pennies, uses 12 sticks. B holds 25 pennies, uses 8 sticks. C holds 10 pennies, uses 5 sticks. The bridge must hold 20 pennies and use no more than 10 sticks. Which design works?"},
+      "options": [
+        {"id":"a","content":{"text":"B"},"isCorrect":true},
+        {"id":"b","content":{"text":"A"},"isCorrect":false},
+        {"id":"c","content":{"text":"C"},"isCorrect":false},
+        {"id":"d","content":{"text":"none of them"},"isCorrect":false}
+      ],
+      "explanation": {"text":"B holds more than 20 pennies and uses fewer than 10 sticks. A uses too many sticks; C holds too few."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-2"],
+      "dok": 3,
+      "hint": {"text":"Check both the pennies and the sticks."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b6cb523d4c05acae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team compares three umbrella designs. Which is the most useful thing to compare?"},
+      "options": [
+        {"id":"a","content":{"text":"which one has the brightest color"},"isCorrect":false},
+        {"id":"b","content":{"text":"which one has the longest name"},"isCorrect":false},
+        {"id":"c","content":{"text":"how well each keeps a person dry"},"isCorrect":true},
+        {"id":"d","content":{"text":"which one their friend likes best"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The criteria say what matters: staying dry."},
+      "difficultyTier": "easy",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-2"],
+      "dok": 1,
+      "hint": {"text":"What is an umbrella for?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dbe4d4edbf42fa5e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A design meets all the criteria but costs twice the budget. What should the team do?"},
+      "options": [
+        {"id":"a","content":{"text":"look for cheaper materials or a different design"},"isCorrect":true},
+        {"id":"b","content":{"text":"build it anyway and just ignore the budget"},"isCorrect":false},
+        {"id":"c","content":{"text":"stop working on the whole problem at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"add more parts to make it cost even more"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A design must fit the constraints too, so they need to change it."},
+      "difficultyTier": "medium",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"Does it fit the limits?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3fd6846d913ec8ef",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two shoe soles were compared for a rainy playground. Sole A grips well but wears out fast. Sole B lasts long but slips. What is a tradeoff?"},
+      "options": [
+        {"id":"a","content":{"text":"Both soles are the best at everything."},"isCorrect":false},
+        {"id":"b","content":{"text":"Grip and wear do not matter at all."},"isCorrect":false},
+        {"id":"c","content":{"text":"Better grip comes with less lasting time."},"isCorrect":true},
+        {"id":"d","content":{"text":"Sole B grips better than Sole A."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A tradeoff means getting more of one good thing means less of another."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-2"],
+      "dok": 3,
+      "hint": {"text":"What does each sole do well and badly?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_12b541f264b7f0fb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class brainstorms ways to keep birds out of a garden. Which is the best way to choose among the ideas?"},
+      "options": [
+        {"id":"a","content":{"text":"pick whichever idea was shared first in class"},"isCorrect":false},
+        {"id":"b","content":{"text":"pick the idea that has the funniest name of all"},"isCorrect":false},
+        {"id":"c","content":{"text":"pick the one idea that nobody else liked"},"isCorrect":false},
+        {"id":"d","content":{"text":"compare how well each meets the criteria and limits"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Ideas should be judged against the criteria and constraints."},
+      "difficultyTier": "medium",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"What makes a solution good?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_23779afdd94e7c68",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A table compares two egg-drop designs. Design X: egg safe 3 of 3 drops, cost $4. Design Y: egg safe 2 of 3 drops, cost $1. The budget is $5. Which is the better choice?"},
+      "options": [
+        {"id":"a","content":{"text":"Design Y"},"isCorrect":false},
+        {"id":"b","content":{"text":"Design X"},"isCorrect":true},
+        {"id":"c","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither one"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Both fit the budget, but X protected the egg every time."},
+      "difficultyTier": "medium",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"Which kept the egg safe more often, within budget?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_792d438ec3618a7b",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are good ways to come up with more possible solutions? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"look at how others solved similar problems"},"isCorrect":true},
+        {"id":"b","content":{"text":"stop at the very first idea"},"isCorrect":false},
+        {"id":"c","content":{"text":"refuse to hear other ideas"},"isCorrect":false},
+        {"id":"d","content":{"text":"sketch several ideas"},"isCorrect":true},
+        {"id":"e","content":{"text":"brainstorm with a team"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Working together, researching and sketching lead to more ideas."},
+      "difficultyTier": "medium",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-5-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"Which ones help you think of more ideas?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6c65f4e467a5dc3d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team picked a plastic design because it was cheapest. Later they learned it melts in the sun, and the toy must stay outside. What went wrong?"},
+      "options": [
+        {"id":"a","content":{"text":"They didn't check all the criteria before choosing."},"isCorrect":true},
+        {"id":"b","content":{"text":"They checked every criterion very carefully."},"isCorrect":false},
+        {"id":"c","content":{"text":"Plastic does not melt in the sun at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"The toy was not meant to stay outside."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Choosing on cost alone missed a criterion: surviving outdoor heat."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-2"],
+      "dok": 3,
+      "hint": {"text":"What did they forget to compare?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0473476d0b7c16c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which solution best meets this problem: \"Keep a pet's water bowl from tipping, using only items at home\"?"},
+      "options": [
+        {"id":"a","content":{"text":"buy an expensive new bowl from a store"},"isCorrect":false},
+        {"id":"b","content":{"text":"build a machine with a motor and wires"},"isCorrect":false},
+        {"id":"c","content":{"text":"set the bowl inside a wider, heavy pan"},"isCorrect":true},
+        {"id":"d","content":{"text":"paint the bowl a brighter color"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A heavy, wide base resists tipping and uses things at home."},
+      "difficultyTier": "medium",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"Which one fits the limit \"items at home\"?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c6fc0cefb65e276c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What makes a test fair?"},
+      "options": [
+        {"id":"a","content":{"text":"changing every single part of the test each time"},"isCorrect":false},
+        {"id":"b","content":{"text":"testing each of the designs in a different way"},"isCorrect":false},
+        {"id":"c","content":{"text":"testing just the design that you like the most"},"isCorrect":false},
+        {"id":"d","content":{"text":"changing one thing and keeping everything else the same"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In a fair test only one variable changes, so you know what caused the result."},
+      "difficultyTier": "easy",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 1,
+      "hint": {"text":"How many things should change?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b7bba30fdffa5b38",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class tests paper airplanes. They throw one design gently and another hard. What is wrong with the test?"},
+      "options": [
+        {"id":"a","content":{"text":"They should throw both very hard."},"isCorrect":false},
+        {"id":"b","content":{"text":"Paper airplanes can't be tested."},"isCorrect":false},
+        {"id":"c","content":{"text":"The throw is different, so it isn't fair."},"isCorrect":true},
+        {"id":"d","content":{"text":"Nothing; it is a fair test."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The throw strength should be the same so only the design is compared."},
+      "difficultyTier": "medium",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"What else changed besides the design?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_afb5ba7a3462591f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team tests three tower designs with a fan. What should they keep the same for each tower?"},
+      "options": [
+        {"id":"a","content":{"text":"the fan speed and how far away it is"},"isCorrect":true},
+        {"id":"b","content":{"text":"the tower design they are testing"},"isCorrect":false},
+        {"id":"c","content":{"text":"nothing; they should change everything"},"isCorrect":false},
+        {"id":"d","content":{"text":"the color of the paper they use"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The fan setup must be the same so the towers are compared fairly."},
+      "difficultyTier": "medium",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"What is being tested, and what must stay the same?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_766631d07eb04601",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a failure point?"},
+      "options": [
+        {"id":"a","content":{"text":"the part of a design that works the best of all"},"isCorrect":false},
+        {"id":"b","content":{"text":"the cost of the design added up at the end"},"isCorrect":false},
+        {"id":"c","content":{"text":"the time when the team starts the project"},"isCorrect":false},
+        {"id":"d","content":{"text":"the part of a design that breaks or doesn't work first"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Finding where a design fails shows what to improve."},
+      "difficultyTier": "easy",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 1,
+      "hint": {"text":"Where does a design break?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_948da25c34bf5705",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bridge model collapsed. The middle bent first. What should the team improve?"},
+      "options": [
+        {"id":"a","content":{"text":"paint the ends of the bridge"},"isCorrect":false},
+        {"id":"b","content":{"text":"make the bridge longer at the ends"},"isCorrect":false},
+        {"id":"c","content":{"text":"use fewer sticks in the middle"},"isCorrect":false},
+        {"id":"d","content":{"text":"make the middle of the bridge stronger"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The middle was the failure point, so strengthening it should help most."},
+      "difficultyTier": "easy",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"Where did it fail?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a4a03b49d68b06eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A paper tower falls over when a book is set on top. The base wobbled first. Which change would help most?"},
+      "options": [
+        {"id":"a","content":{"text":"make the top of the tower taller"},"isCorrect":false},
+        {"id":"b","content":{"text":"make the base wider and stronger"},"isCorrect":true},
+        {"id":"c","content":{"text":"use thinner paper at the bottom"},"isCorrect":false},
+        {"id":"d","content":{"text":"put the book on faster next time"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The base was the failure point, so a stronger, wider base should help."},
+      "difficultyTier": "medium",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"What wobbled first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_33c60a4b8cccbb2d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In engineering, what is a prototype?"},
+      "options": [
+        {"id":"a","content":{"text":"the final product sold in stores"},"isCorrect":false},
+        {"id":"b","content":{"text":"a list of the materials used"},"isCorrect":false},
+        {"id":"c","content":{"text":"an early model built to test a design"},"isCorrect":true},
+        {"id":"d","content":{"text":"a drawing of the finished design"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A prototype is a test version used to find problems before the final build."},
+      "difficultyTier": "easy",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 1,
+      "hint": {"text":"It comes before the final version."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7fef085c9edd6edd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do engineers test a prototype many times?"},
+      "options": [
+        {"id":"a","content":{"text":"to break as many prototypes as possible"},"isCorrect":false},
+        {"id":"b","content":{"text":"to change the criteria each time"},"isCorrect":false},
+        {"id":"c","content":{"text":"to make the test unfair"},"isCorrect":false},
+        {"id":"d","content":{"text":"to make sure the results are reliable"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Repeated tests show whether the design works consistently."},
+      "difficultyTier": "medium",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"What if one test was unusual?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e5e7ae05719e2017",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An egg-drop test: Design A protected the egg from 1 m, but it cracked from 2 m. What should the team do next?"},
+      "options": [
+        {"id":"a","content":{"text":"give up and stop testing the design"},"isCorrect":false},
+        {"id":"b","content":{"text":"test from 1 m from now on"},"isCorrect":false},
+        {"id":"c","content":{"text":"change the egg to a ball instead"},"isCorrect":false},
+        {"id":"d","content":{"text":"improve the padding and test again from 2 m"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Use the failure to improve the design, then test again under the same conditions."},
+      "difficultyTier": "hard",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 3,
+      "hint": {"text":"What did the test show?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e83b7e28bd3e9973",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team tests how much weight a shelf holds. They add one book at a time until it bends. Why add books one at a time?"},
+      "options": [
+        {"id":"a","content":{"text":"to make the test faster to finish"},"isCorrect":false},
+        {"id":"b","content":{"text":"to use as few books as possible"},"isCorrect":false},
+        {"id":"c","content":{"text":"to find exactly when it starts to fail"},"isCorrect":true},
+        {"id":"d","content":{"text":"to make the shelf stronger"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Adding weight slowly shows the exact point where the shelf fails."},
+      "difficultyTier": "hard",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"What are they trying to find?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_71f254949282123d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question is a fair-test question about boat designs?"},
+      "options": [
+        {"id":"a","content":{"text":"Which boat is painted the prettiest color of all?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Which boat did my best friend make for the class?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Which hull shape holds the most pennies before sinking?"},"isCorrect":true},
+        {"id":"d","content":{"text":"Which boat has the coolest name written on it?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"It changes one variable (shape) and measures a result (pennies held)."},
+      "difficultyTier": "medium",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which can be measured?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9c8a933b7f0976d4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two cars roll down a ramp. Car A rolls from the top; car B starts halfway down. Car A goes farther. Can you say A is a better design?"},
+      "options": [
+        {"id":"a","content":{"text":"Yes, A went farther, so it is better."},"isCorrect":false},
+        {"id":"b","content":{"text":"No, the starting points were different."},"isCorrect":true},
+        {"id":"c","content":{"text":"Yes, ramps favor car A every time."},"isCorrect":false},
+        {"id":"d","content":{"text":"No, cars can't be tested."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The test wasn't fair because the starting height changed, not just the car."},
+      "difficultyTier": "hard",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 3,
+      "hint": {"text":"Did only the car change?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c7cf188ed4d19455",
+      "questionType": "multi_select",
+      "prompt": {"text":"In a fair test of three paper-towel brands, which should stay the same? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"the brand of towel"},"isCorrect":false},
+        {"id":"b","content":{"text":"how long each towel soaks"},"isCorrect":true},
+        {"id":"c","content":{"text":"the result you hope for"},"isCorrect":false},
+        {"id":"d","content":{"text":"the amount of water spilled"},"isCorrect":true},
+        {"id":"e","content":{"text":"the size of each towel"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Only the brand should change. Everything else stays the same."},
+      "difficultyTier": "hard",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"What is being tested?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bc6a18d6b5b6a6f8",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of the engineering design process in order."},
+      "items": [
+        {"id":"a","content":{"text":"Define the problem, criteria and constraints."},"correctPosition":0},
+        {"id":"b","content":{"text":"Brainstorm and compare solutions."},"correctPosition":1},
+        {"id":"c","content":{"text":"Build and test a prototype."},"correctPosition":2},
+        {"id":"d","content":{"text":"Improve the design based on results."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Define, plan, build and test, then improve."},
+      "difficultyTier": "medium",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-5-ETS1-1","NGSS.3-5-ETS1-2","NGSS.3-5-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"What comes first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7ec7b49b67342d36",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of a fair test in order."},
+      "items": [
+        {"id":"a","content":{"text":"Choose one thing to change."},"correctPosition":0},
+        {"id":"b","content":{"text":"Keep everything else the same."},"correctPosition":1},
+        {"id":"c","content":{"text":"Run the test several times."},"correctPosition":2},
+        {"id":"d","content":{"text":"Compare the results."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Pick the variable, control the rest, repeat and compare."},
+      "difficultyTier": "hard",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 3,
+      "hint": {"text":"You must choose what to change first."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_41947cecb6a129fc",
+      "questionType": "matching",
+      "prompt": {"text":"Match each step with an example from a bridge project."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"define the problem"},"rightId":"r0","rightContent":{"text":"a bridge must hold 20 pennies"}},
+        {"leftId":"l1","leftContent":{"text":"compare solutions"},"rightId":"r1","rightContent":{"text":"pick between arch and flat designs"}},
+        {"leftId":"l2","leftContent":{"text":"test"},"rightId":"r2","rightContent":{"text":"add pennies until it bends"}},
+        {"leftId":"l3","leftContent":{"text":"improve"},"rightId":"r3","rightContent":{"text":"add sticks where it bent"}}
+      ],
+      "explanation": {"text":"Each step of design shows up in the bridge project."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.3-5-ETS1-1","NGSS.3-5-ETS1-2","NGSS.3-5-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"Think about the order of the work."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_822d4f52c42af889",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team's windmill model spins too slowly. Which test would help find out why?"},
+      "options": [
+        {"id":"a","content":{"text":"change the blade shape and the fan at once"},"isCorrect":false},
+        {"id":"b","content":{"text":"change the blade shape and keep the fan the same"},"isCorrect":true},
+        {"id":"c","content":{"text":"paint the blades and keep everything else"},"isCorrect":false},
+        {"id":"d","content":{"text":"stop testing and pick a new project"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Changing one variable (blade shape) with a steady fan shows whether shape is the cause."},
+      "difficultyTier": "hard",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 3,
+      "hint": {"text":"Change just one thing."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_35673f96bd63b755",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is it helpful when a prototype fails during testing?"},
+      "options": [
+        {"id":"a","content":{"text":"It shows what needs to be fixed."},"isCorrect":true},
+        {"id":"b","content":{"text":"It proves the design is perfect."},"isCorrect":false},
+        {"id":"c","content":{"text":"It means the project is over."},"isCorrect":false},
+        {"id":"d","content":{"text":"It makes the criteria easier."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Failures point to the parts that need improving."},
+      "difficultyTier": "medium",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"What can you learn from a failure?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fe3a0c1cbcc42f4f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: The limits on a design, like time, money and materials, are called ____."},
+      "answer": {"acceptedValues":["constraints","constraint"],"displayAnswer":"constraints"},
+      "explanation": {"text":"Constraints are the limits a design must stay within."},
+      "difficultyTier": "medium",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 1,
+      "hint": {"text":"It starts with \"con.\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a2af1996042379f7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a criterion for a good school backpack?"},
+      "options": [
+        {"id":"a","content":{"text":"It holds five books without tearing."},"isCorrect":true},
+        {"id":"b","content":{"text":"It must cost less than $20."},"isCorrect":false},
+        {"id":"c","content":{"text":"It must be finished by Monday."},"isCorrect":false},
+        {"id":"d","content":{"text":"It must use one yard of cloth."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Holding books without tearing is what success looks like. The others are limits."},
+      "difficultyTier": "easy",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 1,
+      "hint": {"text":"Which one says what it must do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d9ae73ef0913c129",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team has $10 and one week to build a rain gauge. Which is the best first step?"},
+      "options": [
+        {"id":"a","content":{"text":"decide what the rain gauge must measure and how well"},"isCorrect":true},
+        {"id":"b","content":{"text":"buy every material in the store right away"},"isCorrect":false},
+        {"id":"c","content":{"text":"build the first idea without any plan"},"isCorrect":false},
+        {"id":"d","content":{"text":"test a rain gauge that is not yet built"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Defining the criteria guides the rest of the design."},
+      "difficultyTier": "medium",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"What should they decide before building?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ca93daab93b39a5f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two flashlight holders were tested 5 times each. Holder A dropped the flashlight 4 times. Holder B dropped it 1 time. Which holder is more reliable?"},
+      "options": [
+        {"id":"a","content":{"text":"Holder A"},"isCorrect":false},
+        {"id":"b","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"neither one"},"isCorrect":false},
+        {"id":"d","content":{"text":"Holder B"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Holder B failed fewer times, so it is more reliable."},
+      "difficultyTier": "easy",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 1,
+      "hint": {"text":"Which failed less often?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3fd574a3a93154be",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A designer says, \"My test shows my design is best.\" She tested it once, on a calm day, against designs tested on windy days. What is the problem?"},
+      "options": [
+        {"id":"a","content":{"text":"The tests were not done under the same conditions."},"isCorrect":true},
+        {"id":"b","content":{"text":"She tested her own design far too many times."},"isCorrect":false},
+        {"id":"c","content":{"text":"Calm days make every single test more fair."},"isCorrect":false},
+        {"id":"d","content":{"text":"Wind does not affect any kind of design."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Different weather means the tests weren't fair comparisons."},
+      "difficultyTier": "hard",
+      "tags": ["fair-test"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-3"],
+      "dok": 3,
+      "hint": {"text":"Were the conditions the same?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ceb2a582ee668c9c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A design meets all criteria and constraints but looks plain. A second design looks great but fails one criterion. Which should the team choose?"},
+      "options": [
+        {"id":"a","content":{"text":"the great-looking design that fails one"},"isCorrect":false},
+        {"id":"b","content":{"text":"neither, and stop working on it"},"isCorrect":false},
+        {"id":"c","content":{"text":"both, built together as one"},"isCorrect":false},
+        {"id":"d","content":{"text":"the plain design that meets everything"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Meeting the criteria and constraints matters more than looks."},
+      "difficultyTier": "medium",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"Which one solves the problem?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f96b6927d54b74ba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best reason to sketch several designs before building?"},
+      "options": [
+        {"id":"a","content":{"text":"Sketches cost more than building the real thing."},"isCorrect":false},
+        {"id":"b","content":{"text":"Sketches are a quick, cheap way to compare ideas."},"isCorrect":true},
+        {"id":"c","content":{"text":"Sketches are the final product that is sold."},"isCorrect":false},
+        {"id":"d","content":{"text":"Sketches let you skip testing the design later."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sketching lets engineers compare ideas before spending materials."},
+      "difficultyTier": "medium",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-5-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"Which is faster and cheaper: drawing or building?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

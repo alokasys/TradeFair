@@ -1,0 +1,118 @@
+{
+  "skillId": "ss-7-climate-vegetation",
+  "subject": "social_studies",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_ff6272350b5130cd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"tropical\" climate like?"},
+      "options": [
+        {"id":"a","content":{"text":"Very dry, with hot days and cold nights"},"isCorrect":false},
+        {"id":"b","content":{"text":"Four seasons with mild temperatures"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cold all year, with frozen ground"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hot and humid all year, near the equator"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A tropical climate is hot and humid year-round, usually near the equator. It supports rainforests with incredible biodiversity."},
+      "difficultyTier": "easy",
+      "tags": ["climate","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_65151539bc434ea6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"desert\" climate like?"},
+      "options": [
+        {"id":"a","content":{"text":"Hot and humid all year, near the equator"},"isCorrect":false},
+        {"id":"b","content":{"text":"Very dry, with hot days and cold nights"},"isCorrect":true},
+        {"id":"c","content":{"text":"Four seasons with mild temperatures"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cold all year, with frozen ground"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A desert climate is very dry with little rainfall, hot days and often cold nights. It supports plants and animals adapted to survive with very little water."},
+      "difficultyTier": "easy",
+      "tags": ["climate","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7d8e0c28b12afcfd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"temperate\" climate like?"},
+      "options": [
+        {"id":"a","content":{"text":"Hot and humid all year, near the equator"},"isCorrect":false},
+        {"id":"b","content":{"text":"Very dry, with hot days and cold nights"},"isCorrect":false},
+        {"id":"c","content":{"text":"Four seasons with mild temperatures"},"isCorrect":true},
+        {"id":"d","content":{"text":"Cold all year, with frozen ground"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A temperate climate has four distinct seasons with moderate temperatures. It supports deciduous forests and much of the world's farmland."},
+      "difficultyTier": "easy",
+      "tags": ["climate","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aa2dca9b0c5f2f71",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A climate zone that supports few plants but animals adapted to extreme cold, like polar bears and penguins and is extremely cold year-round, found near the North and South Poles is called a(n) ____ climate."},
+      "answer": {"acceptedValues":["polar"],"displayAnswer":"polar"},
+      "explanation": {"text":"A polar climate supports few plants but animals adapted to extreme cold, like polar bears and penguins, and is extremely cold year-round, found near the North and South Poles."},
+      "difficultyTier": "medium",
+      "tags": ["climate","vegetation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1647abc9de3109b5",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A climate zone that supports olive trees, grapevines, and drought-resistant shrubs and is hot, dry summers and mild, wet winters is called a(n) ____ climate."},
+      "answer": {"acceptedValues":["mediterranean"],"displayAnswer":"Mediterranean"},
+      "explanation": {"text":"A Mediterranean climate supports olive trees, grapevines, and drought-resistant shrubs, and is hot, dry summers and mild, wet winters."},
+      "difficultyTier": "medium",
+      "tags": ["climate","vegetation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8a0e2e597c065dc9",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A climate zone that supports vegetation that changes dramatically from the base to the top of a mountain and is temperature drops as elevation increases, even near the equator is called a(n) ____ climate."},
+      "answer": {"acceptedValues":["highland (mountain)","highland","mountain"],"displayAnswer":"highland (mountain)"},
+      "explanation": {"text":"A highland (mountain) climate supports vegetation that changes dramatically from the base to the top of a mountain, and is temperature drops as elevation increases, even near the equator."},
+      "difficultyTier": "medium",
+      "tags": ["climate","vegetation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2eaa559ba1275ac4",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A climate zone that supports mosses, lichens, and low shrubs, but almost no trees and is extremely cold with a short growing season and permanently frozen ground beneath the surface (permafrost) is called a(n) ____ climate."},
+      "answer": {"acceptedValues":["tundra"],"displayAnswer":"tundra"},
+      "explanation": {"text":"A tundra climate supports mosses, lichens, and low shrubs, but almost no trees, and is extremely cold with a short growing season and permanently frozen ground beneath the surface (permafrost)."},
+      "difficultyTier": "medium",
+      "tags": ["climate","vegetation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2648566b59cdaf62",
+      "questionType": "matching",
+      "prompt": {"text":"Match each climate zone to how it affects the plants and animals that live there."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"tropical"},"rightId":"r0","rightContent":{"text":"supports rainforests with incredible biodiversity"}},
+        {"leftId":"l1","leftContent":{"text":"desert"},"rightId":"r1","rightContent":{"text":"supports plants and animals adapted to survive with very little water"}},
+        {"leftId":"l2","leftContent":{"text":"temperate"},"rightId":"r2","rightContent":{"text":"supports deciduous forests and most of the world’s farmland"}},
+        {"leftId":"l3","leftContent":{"text":"polar"},"rightId":"r3","rightContent":{"text":"supports few plants but animals adapted to extreme cold, like polar bears and penguins"}},
+        {"leftId":"l4","leftContent":{"text":"Mediterranean"},"rightId":"r4","rightContent":{"text":"supports olive trees, grapevines, and drought-resistant shrubs"}},
+        {"leftId":"l5","leftContent":{"text":"highland (mountain)"},"rightId":"r5","rightContent":{"text":"supports vegetation that changes dramatically from the base to the top of a mountain"}},
+        {"leftId":"l6","leftContent":{"text":"tundra"},"rightId":"r6","rightContent":{"text":"supports mosses, lichens, and low shrubs, but almost no trees"}}
+      ],
+      "explanation": {"text":"Climate strongly shapes which plants and animals (and ways of life for people) can thrive in a region."},
+      "difficultyTier": "medium",
+      "tags": ["climate","vegetation","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

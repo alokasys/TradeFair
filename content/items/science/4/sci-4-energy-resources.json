@@ -1,0 +1,956 @@
+{
+  "skillId": "sci-4-energy-resources",
+  "subject": "science",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_3400337c65ce985d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a renewable energy resource?"},
+      "options": [
+        {"id":"a","content":{"text":"one that takes millions of years to form"},"isCorrect":false},
+        {"id":"b","content":{"text":"one that is dug out of deep mines"},"isCorrect":false},
+        {"id":"c","content":{"text":"one that is replaced by nature quickly"},"isCorrect":true},
+        {"id":"d","content":{"text":"one that runs out after one use"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Renewable resources, like sunlight and wind, are replaced naturally and won't run out soon."},
+      "difficultyTier": "easy",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"Think about the sun rising every day."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2cc15752d0878ffc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a nonrenewable energy resource?"},
+      "options": [
+        {"id":"a","content":{"text":"one that the sun makes again each day"},"isCorrect":false},
+        {"id":"b","content":{"text":"one that the wind brings every week"},"isCorrect":false},
+        {"id":"c","content":{"text":"one that rain fills up every spring"},"isCorrect":false},
+        {"id":"d","content":{"text":"one that takes millions of years to form"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Fossil fuels like coal and oil took millions of years to form, so once used they are gone."},
+      "difficultyTier": "easy",
+      "tags": ["nonrenewable"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"Think about coal and oil."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5cffe8c70dff3baf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a renewable energy resource? ☀️"},
+      "options": [
+        {"id":"a","content":{"text":"coal"},"isCorrect":false},
+        {"id":"b","content":{"text":"sunlight"},"isCorrect":true},
+        {"id":"c","content":{"text":"oil"},"isCorrect":false},
+        {"id":"d","content":{"text":"natural gas"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sunlight keeps shining every day, so it is renewable."},
+      "difficultyTier": "easy",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"Which one comes back every day?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6280d8c05b6c1625",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a nonrenewable energy resource?"},
+      "options": [
+        {"id":"a","content":{"text":"wind"},"isCorrect":false},
+        {"id":"b","content":{"text":"sunlight"},"isCorrect":false},
+        {"id":"c","content":{"text":"flowing water"},"isCorrect":false},
+        {"id":"d","content":{"text":"coal"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Coal formed from ancient plants over millions of years, so it is nonrenewable."},
+      "difficultyTier": "easy",
+      "tags": ["nonrenewable"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"Which one is dug out of the ground?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ca955f92891bd51a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where did fossil fuels like coal and oil come from?"},
+      "options": [
+        {"id":"a","content":{"text":"volcanoes that erupted just a few years ago"},"isCorrect":false},
+        {"id":"b","content":{"text":"rainwater that soaked into the ground last year"},"isCorrect":false},
+        {"id":"c","content":{"text":"plants and animals that lived millions of years ago"},"isCorrect":true},
+        {"id":"d","content":{"text":"sunlight trapped inside rocks this century"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fossil fuels formed from the buried remains of ancient living things."},
+      "difficultyTier": "medium",
+      "tags": ["nonrenewable"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"The word \"fossil\" is a clue."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f72c327ca6319b89",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is one way burning fossil fuels affects the environment?"},
+      "options": [
+        {"id":"a","content":{"text":"It makes the air cleaner and fresher."},"isCorrect":false},
+        {"id":"b","content":{"text":"It adds more water to rivers and lakes."},"isCorrect":false},
+        {"id":"c","content":{"text":"It helps forests grow back more quickly."},"isCorrect":false},
+        {"id":"d","content":{"text":"It releases smoke and gases into the air."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Burning coal, oil and gas gives off smoke and gases that pollute the air."},
+      "difficultyTier": "medium",
+      "tags": ["effects"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"What comes out of a smokestack?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_71280d57c8334a23",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does a wind turbine make electricity? 🌬️"},
+      "options": [
+        {"id":"a","content":{"text":"It burns wind to make heat and steam."},"isCorrect":false},
+        {"id":"b","content":{"text":"It collects rain and pours it on wires."},"isCorrect":false},
+        {"id":"c","content":{"text":"Wind spins its blades, which turn a generator."},"isCorrect":true},
+        {"id":"d","content":{"text":"It digs up coal from under the ground."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Moving air spins the blades, and a generator turns that motion into electricity."},
+      "difficultyTier": "medium",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"What does the wind do to the blades?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_135c42ca74f28094",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does a dam make electricity from a river?"},
+      "options": [
+        {"id":"a","content":{"text":"Falling water spins turbines."},"isCorrect":true},
+        {"id":"b","content":{"text":"Still water melts the turbines."},"isCorrect":false},
+        {"id":"c","content":{"text":"The dam burns the river water."},"isCorrect":false},
+        {"id":"d","content":{"text":"Fish push the turbines around."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Water rushing through the dam spins turbines connected to generators."},
+      "difficultyTier": "medium",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"What does moving water do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_408ad7df49f996be",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is one way a dam on a river can affect the environment?"},
+      "options": [
+        {"id":"a","content":{"text":"The river makes much more oil each year."},"isCorrect":false},
+        {"id":"b","content":{"text":"The sun shines more on the land nearby."},"isCorrect":false},
+        {"id":"c","content":{"text":"Mountains nearby grow taller each year."},"isCorrect":false},
+        {"id":"d","content":{"text":"Fish may not be able to swim upstream."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Dams block rivers, which can stop fish like salmon from reaching their spawning grounds."},
+      "difficultyTier": "medium",
+      "tags": ["effects"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"What lives in the river?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bc3a20dc8316f01d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do solar panels use to make electricity?"},
+      "options": [
+        {"id":"a","content":{"text":"coal"},"isCorrect":false},
+        {"id":"b","content":{"text":"sunlight"},"isCorrect":true},
+        {"id":"c","content":{"text":"gasoline"},"isCorrect":false},
+        {"id":"d","content":{"text":"wood"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Solar panels change sunlight into electricity."},
+      "difficultyTier": "easy",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"\"Solar\" means sun."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c976235a0945cc76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why will fossil fuels run out someday?"},
+      "options": [
+        {"id":"a","content":{"text":"The sun stops making them each night."},"isCorrect":false},
+        {"id":"b","content":{"text":"They take millions of years to form."},"isCorrect":true},
+        {"id":"c","content":{"text":"Rain washes them away each spring."},"isCorrect":false},
+        {"id":"d","content":{"text":"Plants eat them as they grow."},"isCorrect":false}
+      ],
+      "explanation": {"text":"We use fossil fuels much faster than nature can make more."},
+      "difficultyTier": "medium",
+      "tags": ["nonrenewable"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"How long did they take to form?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_61731f3eb788bb48",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An oil spill happens in the ocean. Who is harmed most directly?"},
+      "options": [
+        {"id":"a","content":{"text":"sea birds, fish and other ocean life"},"isCorrect":true},
+        {"id":"b","content":{"text":"clouds and wind high above the sea"},"isCorrect":false},
+        {"id":"c","content":{"text":"rocks deep under the ocean floor"},"isCorrect":false},
+        {"id":"d","content":{"text":"people living far from any ocean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Oil coats birds' feathers and harms fish and other sea animals."},
+      "difficultyTier": "medium",
+      "tags": ["effects"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"Who lives in or on the ocean?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2cd672e0492c089a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mining for coal can change the land. Which is one effect?"},
+      "options": [
+        {"id":"a","content":{"text":"More rain falls on the mine site."},"isCorrect":false},
+        {"id":"b","content":{"text":"Forests and soil can be removed."},"isCorrect":true},
+        {"id":"c","content":{"text":"New mountains rise near the mine."},"isCorrect":false},
+        {"id":"d","content":{"text":"The sun shines more on the land."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Some mines remove forests and soil to reach the coal, which destroys habitats."},
+      "difficultyTier": "medium",
+      "tags": ["effects"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"What has to be dug away to reach the coal?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_28638e6f2322441b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is one downside of wind turbines?"},
+      "options": [
+        {"id":"a","content":{"text":"They give off black smoke into the air."},"isCorrect":false},
+        {"id":"b","content":{"text":"They use up all the wind in an area."},"isCorrect":false},
+        {"id":"c","content":{"text":"They can harm birds and bats that fly into them."},"isCorrect":true},
+        {"id":"d","content":{"text":"They pollute rivers with oil spills."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every energy source has some effect. Turbine blades can strike flying animals."},
+      "difficultyTier": "hard",
+      "tags": ["effects"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"What flies near spinning blades?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2f9cdff2b4ebd0c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is one downside of large solar farms?"},
+      "options": [
+        {"id":"a","content":{"text":"They give off smoke and soot."},"isCorrect":false},
+        {"id":"b","content":{"text":"They can cover large areas of land."},"isCorrect":true},
+        {"id":"c","content":{"text":"They run out after a few days."},"isCorrect":false},
+        {"id":"d","content":{"text":"They cause oil spills at sea."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Solar farms need lots of space, which can take land from plants and animals."},
+      "difficultyTier": "hard",
+      "tags": ["effects"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"How much space do many panels need?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ad823983c2e591af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"In 2022, most of the state's electricity came from natural gas. Only a small part came from wind.\" What does this tell you?"},
+      "options": [
+        {"id":"a","content":{"text":"The state used mostly a nonrenewable resource."},"isCorrect":true},
+        {"id":"b","content":{"text":"The state used mostly a renewable resource."},"isCorrect":false},
+        {"id":"c","content":{"text":"The state used no fossil fuels that year."},"isCorrect":false},
+        {"id":"d","content":{"text":"The state used no energy that year."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Natural gas is a fossil fuel, so most of the electricity came from a nonrenewable resource."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 3,
+      "hint": {"text":"Is natural gas renewable?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_069ef48fe7eb422e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which energy resource does NOT pollute the air while making electricity?"},
+      "options": [
+        {"id":"a","content":{"text":"coal"},"isCorrect":false},
+        {"id":"b","content":{"text":"wind"},"isCorrect":true},
+        {"id":"c","content":{"text":"oil"},"isCorrect":false},
+        {"id":"d","content":{"text":"natural gas"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wind turbines make electricity without burning anything."},
+      "difficultyTier": "easy",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"Which one doesn't need to be burned?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2e0fc679ca0ed393",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does the energy in wood for a campfire originally come from?"},
+      "options": [
+        {"id":"a","content":{"text":"the sun, stored by the tree as it grew"},"isCorrect":true},
+        {"id":"b","content":{"text":"the ground, pushed up through the roots"},"isCorrect":false},
+        {"id":"c","content":{"text":"the rain, soaked into the wood"},"isCorrect":false},
+        {"id":"d","content":{"text":"the wind, blown into the branches"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Trees use sunlight to grow. Burning wood releases that stored energy."},
+      "difficultyTier": "hard",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"What did the tree need to grow?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ed351f75154825de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is wood called a renewable resource?"},
+      "options": [
+        {"id":"a","content":{"text":"Wood takes millions of years to form."},"isCorrect":false},
+        {"id":"b","content":{"text":"Trees do not need to be replaced."},"isCorrect":false},
+        {"id":"c","content":{"text":"New trees can be planted and grown."},"isCorrect":true},
+        {"id":"d","content":{"text":"Wood comes from deep underground."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Trees can be replanted and regrow in years, not millions of years."},
+      "difficultyTier": "medium",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"Can we grow more trees?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6a100aa0caa53bd3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is geothermal energy?"},
+      "options": [
+        {"id":"a","content":{"text":"light from the sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"heat from deep inside Earth"},"isCorrect":true},
+        {"id":"c","content":{"text":"power from ocean waves"},"isCorrect":false},
+        {"id":"d","content":{"text":"heat from burning coal"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Geothermal energy uses Earth's inner heat, often from hot water underground."},
+      "difficultyTier": "medium",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"\"Geo\" means Earth, \"thermal\" means heat."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9661728e0278eded",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Gasoline for cars is made from which resource?"},
+      "options": [
+        {"id":"a","content":{"text":"oil"},"isCorrect":true},
+        {"id":"b","content":{"text":"wind"},"isCorrect":false},
+        {"id":"c","content":{"text":"sunlight"},"isCorrect":false},
+        {"id":"d","content":{"text":"water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gasoline is made from crude oil, a fossil fuel."},
+      "difficultyTier": "easy",
+      "tags": ["nonrenewable"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"It is pumped from under the ground."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8cde871c0c8e604e",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are renewable energy resources? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"oil"},"isCorrect":false},
+        {"id":"b","content":{"text":"flowing water"},"isCorrect":true},
+        {"id":"c","content":{"text":"coal"},"isCorrect":false},
+        {"id":"d","content":{"text":"sunlight"},"isCorrect":true},
+        {"id":"e","content":{"text":"wind"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Sunlight, wind and flowing water are replaced by nature. Coal and oil are not."},
+      "difficultyTier": "easy",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"Which ones nature keeps making?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_133b07ab041b4a57",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are fossil fuels? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"sunlight"},"isCorrect":false},
+        {"id":"b","content":{"text":"oil"},"isCorrect":true},
+        {"id":"c","content":{"text":"coal"},"isCorrect":true},
+        {"id":"d","content":{"text":"wind"},"isCorrect":false},
+        {"id":"e","content":{"text":"natural gas"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Coal, oil and natural gas formed from ancient living things."},
+      "difficultyTier": "medium",
+      "tags": ["nonrenewable"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"Which ones formed underground over millions of years?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f56865867def656c",
+      "questionType": "matching",
+      "prompt": {"text":"Match each resource with how it makes electricity."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"wind"},"rightId":"r0","rightContent":{"text":"spins turbine blades"}},
+        {"leftId":"l1","leftContent":{"text":"sunlight"},"rightId":"r1","rightContent":{"text":"hits solar panels"}},
+        {"leftId":"l2","leftContent":{"text":"flowing water"},"rightId":"r2","rightContent":{"text":"turns turbines in a dam"}},
+        {"leftId":"l3","leftContent":{"text":"coal"},"rightId":"r3","rightContent":{"text":"is burned to boil water"}}
+      ],
+      "explanation": {"text":"Each energy resource is turned into electricity in its own way."},
+      "difficultyTier": "medium",
+      "tags": ["information"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"Think about what each power plant looks like."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d4dfb7971b14ba7e",
+      "questionType": "matching",
+      "prompt": {"text":"Match each energy resource with one effect on the environment."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"coal"},"rightId":"r0","rightContent":{"text":"smoke in the air"}},
+        {"leftId":"l1","leftContent":{"text":"oil"},"rightId":"r1","rightContent":{"text":"spills that harm sea life"}},
+        {"leftId":"l2","leftContent":{"text":"dams"},"rightId":"r2","rightContent":{"text":"blocked fish paths"}},
+        {"leftId":"l3","leftContent":{"text":"wind turbines"},"rightId":"r3","rightContent":{"text":"danger to birds and bats"}}
+      ],
+      "explanation": {"text":"All energy resources affect the environment in some way."},
+      "difficultyTier": "hard",
+      "tags": ["effects"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 3,
+      "hint": {"text":"What could each one harm?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a529f303163c5ed1",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of how coal became electricity in order."},
+      "items": [
+        {"id":"a","content":{"text":"Plants died long ago and were buried."},"correctPosition":0},
+        {"id":"b","content":{"text":"Over millions of years they became coal."},"correctPosition":1},
+        {"id":"c","content":{"text":"People mine the coal and burn it."},"correctPosition":2},
+        {"id":"d","content":{"text":"The heat makes steam that spins a generator."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Ancient plants became coal; burning it makes steam that turns generators."},
+      "difficultyTier": "hard",
+      "tags": ["nonrenewable"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 3,
+      "hint": {"text":"What was coal made from?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c8b205168c1d6ba2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A town wants energy that won't run out and doesn't pollute the air much. Which choice fits best?"},
+      "options": [
+        {"id":"a","content":{"text":"solar panels"},"isCorrect":true},
+        {"id":"b","content":{"text":"a coal plant"},"isCorrect":false},
+        {"id":"c","content":{"text":"an oil plant"},"isCorrect":false},
+        {"id":"d","content":{"text":"a gas plant"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Solar energy is renewable and makes electricity without burning fuel."},
+      "difficultyTier": "medium",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"Which one is renewable and burns nothing?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_88f11fe4d9f90f1c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A town near a windy coast wants new electricity. Which resource would be a good fit?"},
+      "options": [
+        {"id":"a","content":{"text":"coal"},"isCorrect":false},
+        {"id":"b","content":{"text":"wind"},"isCorrect":true},
+        {"id":"c","content":{"text":"oil"},"isCorrect":false},
+        {"id":"d","content":{"text":"gasoline"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A windy place is good for wind turbines."},
+      "difficultyTier": "easy",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"What does the coast have plenty of?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d6a88372ee17d71b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why might a sunny desert town choose solar energy?"},
+      "options": [
+        {"id":"a","content":{"text":"It gets lots of strong sunlight."},"isCorrect":true},
+        {"id":"b","content":{"text":"It gets very little sunlight."},"isCorrect":false},
+        {"id":"c","content":{"text":"It has lots of coal mines."},"isCorrect":false},
+        {"id":"d","content":{"text":"It has fast-flowing rivers."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sunny places can make lots of electricity from solar panels."},
+      "difficultyTier": "medium",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"What does a desert have a lot of?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c309c3e34e2b9c34",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a way people can reduce the effects of energy use on the environment?"},
+      "options": [
+        {"id":"a","content":{"text":"use less energy by turning off lights"},"isCorrect":true},
+        {"id":"b","content":{"text":"leave the lights on all night long"},"isCorrect":false},
+        {"id":"c","content":{"text":"burn more coal for each home"},"isCorrect":false},
+        {"id":"d","content":{"text":"drive cars more often each day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Using less energy means less fuel burned and less pollution."},
+      "difficultyTier": "easy",
+      "tags": ["effects"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"Which one saves energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_28edabf842f65647",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two cities make the same amount of electricity. City A uses coal; City B uses wind. Which statement is most accurate?"},
+      "options": [
+        {"id":"a","content":{"text":"City B puts more smoke in the air."},"isCorrect":false},
+        {"id":"b","content":{"text":"Both put out the same smoke."},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither affects the environment."},"isCorrect":false},
+        {"id":"d","content":{"text":"City A puts more smoke in the air."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Burning coal gives off smoke; wind turbines do not."},
+      "difficultyTier": "medium",
+      "tags": ["effects"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"Which one burns fuel?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_85ce1466dc99c747",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Natural gas is piped from deep underground. Burning it to heat homes releases gases into the air.\" What two facts does the text give?"},
+      "options": [
+        {"id":"a","content":{"text":"how gas is made from sunlight each day"},"isCorrect":false},
+        {"id":"b","content":{"text":"why gas is a renewable resource"},"isCorrect":false},
+        {"id":"c","content":{"text":"how wind turbines heat homes"},"isCorrect":false},
+        {"id":"d","content":{"text":"where gas comes from and an effect of using it"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The text says gas comes from underground and that burning it releases gases."},
+      "difficultyTier": "medium",
+      "tags": ["information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"Read each sentence."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b6318ab89af1d79e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do scientists say we should use more renewable energy?"},
+      "options": [
+        {"id":"a","content":{"text":"It runs out faster than fossil fuels."},"isCorrect":false},
+        {"id":"b","content":{"text":"It makes much more smoke than coal."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is made from ancient buried plants."},"isCorrect":false},
+        {"id":"d","content":{"text":"It won't run out and often pollutes less."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Renewable resources are replaced by nature and many don't pollute the air."},
+      "difficultyTier": "hard",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 3,
+      "hint": {"text":"Think about running out and pollution."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_195a63de678fb23f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is biofuel?"},
+      "options": [
+        {"id":"a","content":{"text":"fuel made from ancient buried rock"},"isCorrect":false},
+        {"id":"b","content":{"text":"fuel made from plants grown today"},"isCorrect":true},
+        {"id":"c","content":{"text":"fuel made from ocean salt water"},"isCorrect":false},
+        {"id":"d","content":{"text":"fuel made from melted metal"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Biofuels like ethanol are made from crops such as corn, which can be regrown."},
+      "difficultyTier": "hard",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"\"Bio\" means life."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d32d3e92e52a54b4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which energy resource is replaced the fastest?"},
+      "options": [
+        {"id":"a","content":{"text":"sunlight"},"isCorrect":true},
+        {"id":"b","content":{"text":"coal"},"isCorrect":false},
+        {"id":"c","content":{"text":"oil"},"isCorrect":false},
+        {"id":"d","content":{"text":"natural gas"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sun shines every day. Fossil fuels take millions of years to form."},
+      "difficultyTier": "easy",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"Which one comes back tomorrow?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_239763d15b3d1c2c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question would help a town decide on an energy resource?"},
+      "options": [
+        {"id":"a","content":{"text":"What color are most of the houses in the town?"},"isCorrect":false},
+        {"id":"b","content":{"text":"How many dogs and cats live in the town?"},"isCorrect":false},
+        {"id":"c","content":{"text":"What is the town's favorite song to sing?"},"isCorrect":false},
+        {"id":"d","content":{"text":"What resources does this place have plenty of?"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A good choice depends on what resources are available and their effects."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 3,
+      "hint": {"text":"Which question is about energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e6cd50b14c3a866b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ocean waves can be used to make electricity. Is wave energy renewable?"},
+      "options": [
+        {"id":"a","content":{"text":"no, waves run out"},"isCorrect":false},
+        {"id":"b","content":{"text":"yes, waves keep coming"},"isCorrect":true},
+        {"id":"c","content":{"text":"no, it is a fossil fuel"},"isCorrect":false},
+        {"id":"d","content":{"text":"yes, it is made of coal"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wind keeps making waves, so wave energy is renewable."},
+      "difficultyTier": "medium",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"Do waves stop?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_14f5858e1dbb720b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do people say burning fossil fuels affects climate, not just air?"},
+      "options": [
+        {"id":"a","content":{"text":"The gases make the sun cooler."},"isCorrect":false},
+        {"id":"b","content":{"text":"The gases trap heat and warm Earth."},"isCorrect":true},
+        {"id":"c","content":{"text":"The gases make the moon brighter."},"isCorrect":false},
+        {"id":"d","content":{"text":"The gases stop the rain forever."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Some gases from burning fuels trap heat in the air, warming the planet."},
+      "difficultyTier": "hard",
+      "tags": ["effects"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"What do the gases do to heat?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9fb12df5b1c819f5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A family switches from a gas car to riding bikes for short trips. How does this help?"},
+      "options": [
+        {"id":"a","content":{"text":"More gasoline is burned, so more pollution."},"isCorrect":false},
+        {"id":"b","content":{"text":"Bikes make more smoke than cars."},"isCorrect":false},
+        {"id":"c","content":{"text":"Less gasoline is burned, so less pollution."},"isCorrect":true},
+        {"id":"d","content":{"text":"It makes no change at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Biking uses no fuel, so less gasoline is burned."},
+      "difficultyTier": "easy",
+      "tags": ["effects"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"Do bikes burn fuel?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_529da8ca4436383c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which energy source would work at night without batteries?"},
+      "options": [
+        {"id":"a","content":{"text":"solar panels"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sun-powered fan"},"isCorrect":false},
+        {"id":"c","content":{"text":"a solar oven"},"isCorrect":false},
+        {"id":"d","content":{"text":"a coal plant"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Solar panels need sunlight. A coal plant can run day and night."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"Which one doesn't need the sun?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2de1b36606bc2aa3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a weakness of solar energy that people must plan for?"},
+      "options": [
+        {"id":"a","content":{"text":"It makes black smoke in the day."},"isCorrect":false},
+        {"id":"b","content":{"text":"It runs out after ten years."},"isCorrect":false},
+        {"id":"c","content":{"text":"It doesn't make power at night."},"isCorrect":true},
+        {"id":"d","content":{"text":"It causes big oil spills."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Solar panels need sunlight, so power must be stored or come from elsewhere at night."},
+      "difficultyTier": "medium",
+      "tags": ["effects"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"When is there no sunlight?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7fccc1ec170550cd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A chart shows a country's energy: 40% oil, 30% coal, 20% gas, 10% renewable. What percent is from fossil fuels?"},
+      "options": [
+        {"id":"a","content":{"text":"10%"},"isCorrect":false},
+        {"id":"b","content":{"text":"40%"},"isCorrect":false},
+        {"id":"c","content":{"text":"90%"},"isCorrect":true},
+        {"id":"d","content":{"text":"70%"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Oil, coal and gas are fossil fuels: 40 + 30 + 20 = 90%."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 3,
+      "hint": {"text":"Add the fossil fuels together."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7f5fd45b9944482d",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: Coal, oil and natural gas are called ____ fuels."},
+      "answer": {"acceptedValues":["fossil"],"displayAnswer":"fossil"},
+      "explanation": {"text":"They formed from the remains of ancient living things, like fossils."},
+      "difficultyTier": "easy",
+      "tags": ["nonrenewable"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"They come from things that lived long ago."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b0b7dcd5a461d7ca",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens to land when trees are cut down to burn for fuel and are not replanted?"},
+      "options": [
+        {"id":"a","content":{"text":"More animals move in to live there."},"isCorrect":false},
+        {"id":"b","content":{"text":"The soil gets held in place better."},"isCorrect":false},
+        {"id":"c","content":{"text":"New mountains grow in their place."},"isCorrect":false},
+        {"id":"d","content":{"text":"Animals lose homes and soil can wash away."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Without trees, animals lose habitat and roots no longer hold the soil."},
+      "difficultyTier": "medium",
+      "tags": ["effects"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"What did the trees give animals and soil?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_00a9bda98c5ca885",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do power plants that burn coal need to be near a supply of water?"},
+      "options": [
+        {"id":"a","content":{"text":"They use water to make the coal grow."},"isCorrect":false},
+        {"id":"b","content":{"text":"They pour water on the coal to cool it."},"isCorrect":false},
+        {"id":"c","content":{"text":"They boil water into steam to spin turbines."},"isCorrect":true},
+        {"id":"d","content":{"text":"They use water to make sunlight."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The heat from burning coal turns water into steam, which spins turbines."},
+      "difficultyTier": "hard",
+      "tags": ["nonrenewable"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"What spins the turbines?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d01850222f7d2554",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a natural resource that people use for energy?"},
+      "options": [
+        {"id":"a","content":{"text":"flowing river water"},"isCorrect":true},
+        {"id":"b","content":{"text":"a plastic toy"},"isCorrect":false},
+        {"id":"c","content":{"text":"a paper book"},"isCorrect":false},
+        {"id":"d","content":{"text":"a glass cup"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Flowing water is a natural resource that can turn turbines."},
+      "difficultyTier": "easy",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"Which one comes from nature?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d649e4a7c906c7cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A school puts solar panels on its roof. What is the most likely result?"},
+      "options": [
+        {"id":"a","content":{"text":"The school uses more coal than it did before."},"isCorrect":false},
+        {"id":"b","content":{"text":"The school has no lights after dark at all."},"isCorrect":false},
+        {"id":"c","content":{"text":"The school buys less electricity from a power plant."},"isCorrect":true},
+        {"id":"d","content":{"text":"The school roof gets much wetter in the rain."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The panels make some of the school's electricity, so less comes from the power plant."},
+      "difficultyTier": "medium",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 2,
+      "hint": {"text":"Where does the school's electricity come from now?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_58eac40523b31ca2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ana reads two articles. One says wind power is clean. The other says turbines harm some birds. What is the best conclusion?"},
+      "options": [
+        {"id":"a","content":{"text":"Wind power has no effects at all."},"isCorrect":false},
+        {"id":"b","content":{"text":"Wind power is worse than burning coal."},"isCorrect":false},
+        {"id":"c","content":{"text":"One of the articles must be false."},"isCorrect":false},
+        {"id":"d","content":{"text":"Wind power has benefits and costs."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Combining information shows that every energy source has trade-offs."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 3,
+      "hint": {"text":"Can both articles be true?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ecdfdb09cc11db5e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which resource formed from tiny ocean living things buried millions of years ago?"},
+      "options": [
+        {"id":"a","content":{"text":"oil"},"isCorrect":true},
+        {"id":"b","content":{"text":"wind"},"isCorrect":false},
+        {"id":"c","content":{"text":"sunlight"},"isCorrect":false},
+        {"id":"d","content":{"text":"geothermal heat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Most oil formed from tiny sea organisms buried under layers of sediment."},
+      "difficultyTier": "hard",
+      "tags": ["nonrenewable"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 1,
+      "hint": {"text":"It is a liquid fossil fuel."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_52db98cb34ef27f5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a renewable resource that can also run out if people use it too fast?"},
+      "options": [
+        {"id":"a","content":{"text":"sunlight"},"isCorrect":false},
+        {"id":"b","content":{"text":"wind"},"isCorrect":false},
+        {"id":"c","content":{"text":"trees for wood"},"isCorrect":true},
+        {"id":"d","content":{"text":"ocean tides"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Trees regrow, but if they are cut faster than they grow, forests shrink."},
+      "difficultyTier": "hard",
+      "tags": ["renewable"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-1"],
+      "dok": 3,
+      "hint": {"text":"Which one grows back slowly?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

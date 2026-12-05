@@ -1,0 +1,97 @@
+{
+  "skillId": "math-4-multiply-multidigit",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_fc0eb7567f870d12",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"34 × 6 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"174"},"isCorrect":false},
+        {"id":"b","content":{"text":"204"},"isCorrect":true},
+        {"id":"c","content":{"text":"214"},"isCorrect":false},
+        {"id":"d","content":{"text":"234"},"isCorrect":false}
+      ],
+      "explanation": {"text":"34 × 6: (30 × 6) + (4 × 6) = 180 + 24 = 204."},
+      "difficultyTier": "medium",
+      "tags": ["multiplication","multi-digit"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_124ea896d611fd03",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"125 × 4 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"400"},"isCorrect":false},
+        {"id":"b","content":{"text":"450"},"isCorrect":false},
+        {"id":"c","content":{"text":"500"},"isCorrect":true},
+        {"id":"d","content":{"text":"520"},"isCorrect":false}
+      ],
+      "explanation": {"text":"125 × 4 = 500. (100 × 4) + (25 × 4) = 400 + 100 = 500."},
+      "difficultyTier": "medium",
+      "tags": ["multiplication","multi-digit"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5038403dc7c3d2f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A school orders 23 boxes of crayons. Each box has 12 crayons. How many total?"},
+      "options": [
+        {"id":"a","content":{"text":"256"},"isCorrect":false},
+        {"id":"b","content":{"text":"276"},"isCorrect":true},
+        {"id":"c","content":{"text":"286"},"isCorrect":false},
+        {"id":"d","content":{"text":"296"},"isCorrect":false}
+      ],
+      "explanation": {"text":"23 × 12 = (20 × 12) + (3 × 12) = 240 + 36 = 276."},
+      "difficultyTier": "hard",
+      "tags": ["multiplication","word-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b747b670de80b457",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"45 × 3 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"115"},"isCorrect":false},
+        {"id":"b","content":{"text":"125"},"isCorrect":false},
+        {"id":"c","content":{"text":"135"},"isCorrect":true},
+        {"id":"d","content":{"text":"145"},"isCorrect":false}
+      ],
+      "explanation": {"text":"45 × 3: (40 × 3) + (5 × 3) = 120 + 15 = 135."},
+      "difficultyTier": "medium",
+      "tags": ["multiplication","multi-digit"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_548ae2908d7767b2",
+      "questionType": "fill_blank",
+      "prompt": {"text":"26 × 4 = ___"},
+      "answer": {"acceptedValues":["104"],"displayAnswer":"104"},
+      "explanation": {"text":"26 × 4: (20 × 4) + (6 × 4) = 80 + 24 = 104."},
+      "difficultyTier": "medium",
+      "tags": ["multiplication","multi-digit"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e3a33a865cda7997",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these multiplication products in order from smallest to largest."},
+      "items": [
+        {"id":"a","content":{"text":"12 × 3"},"correctPosition":0},
+        {"id":"b","content":{"text":"15 × 4"},"correctPosition":1},
+        {"id":"c","content":{"text":"9 × 9"},"correctPosition":2}
+      ],
+      "explanation": {"text":"12 × 3 = 36, 15 × 4 = 60, 9 × 9 = 81. In order: 36, 60, 81."},
+      "difficultyTier": "medium",
+      "tags": ["multiplication","ordering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

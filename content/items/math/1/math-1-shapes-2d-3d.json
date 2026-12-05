@@ -1,0 +1,100 @@
+{
+  "skillId": "math-1-shapes-2d-3d",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_f80fae7ea3e2b988",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shape has exactly 3 sides?"},
+      "options": [
+        {"id":"a","content":{"text":"Square"},"isCorrect":false},
+        {"id":"b","content":{"text":"Triangle"},"isCorrect":true},
+        {"id":"c","content":{"text":"Circle"},"isCorrect":false},
+        {"id":"d","content":{"text":"Rectangle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A triangle has exactly 3 sides and 3 corners."},
+      "difficultyTier": "easy",
+      "tags": ["geometry","2d-shapes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b2795c9e2a60b92d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a 3D shape?"},
+      "options": [
+        {"id":"a","content":{"text":"Circle"},"isCorrect":false},
+        {"id":"b","content":{"text":"Triangle"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cube"},"isCorrect":true},
+        {"id":"d","content":{"text":"Square"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cube is a 3D (solid) shape — it has length, width, AND height. The others are flat, 2D shapes."},
+      "difficultyTier": "easy",
+      "tags": ["geometry","3d-shapes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_343e1f318103ed51",
+      "questionType": "true_false",
+      "prompt": {"text":"A shape must be red to be called a triangle."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No! Color does not change what shape something is. A triangle is a triangle whether it is red, blue, or any other color — what matters is that it has 3 straight sides."},
+      "difficultyTier": "easy",
+      "tags": ["geometry","attributes"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2bdd83a5ebab632f",
+      "questionType": "matching",
+      "prompt": {"text":"Match each shape to its number of sides."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Triangle"},"rightId":"r0","rightContent":{"text":"3 sides"}},
+        {"leftId":"l1","leftContent":{"text":"Square"},"rightId":"r1","rightContent":{"text":"4 sides"}},
+        {"leftId":"l2","leftContent":{"text":"Pentagon"},"rightId":"r2","rightContent":{"text":"5 sides"}}
+      ],
+      "explanation": {"text":"A triangle has 3 sides, a square has 4 sides, and a pentagon has 5 sides."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","2d-shapes"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_619dda523dbad466",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these shapes have exactly 4 sides? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Square"},"isCorrect":true},
+        {"id":"b","content":{"text":"Triangle"},"isCorrect":false},
+        {"id":"c","content":{"text":"Rectangle"},"isCorrect":true},
+        {"id":"d","content":{"text":"Hexagon"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"A square and a rectangle both have 4 sides. (A triangle has 3 sides and a hexagon has 6 sides.)"},
+      "difficultyTier": "medium",
+      "tags": ["geometry","2d-shapes"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6b01aec982285299",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these shapes in order from fewest sides to most sides."},
+      "items": [
+        {"id":"a","content":{"text":"Triangle"},"correctPosition":0},
+        {"id":"b","content":{"text":"Square"},"correctPosition":1},
+        {"id":"c","content":{"text":"Pentagon"},"correctPosition":2}
+      ],
+      "explanation": {"text":"A triangle has 3 sides, a square has 4 sides, and a pentagon has 5 sides — so that is already the order from fewest to most."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","2d-shapes","ordering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

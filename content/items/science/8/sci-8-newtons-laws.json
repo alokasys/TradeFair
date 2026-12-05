@@ -1,0 +1,135 @@
+{
+  "skillId": "sci-8-newtons-laws",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_d139cda3bcbd49d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does Newton's First Law state?"},
+      "options": [
+        {"id":"a","content":{"text":"for every action, there is an equal and opposite reaction"},"isCorrect":false},
+        {"id":"b","content":{"text":"force equals mass times acceleration (F = ma) — heavier objects need more force to accelerate the same amount"},"isCorrect":false},
+        {"id":"c","content":{"text":"an object at rest stays at rest, and an object in motion stays in motion, unless acted on by an unbalanced force"},"isCorrect":true},
+        {"id":"d","content":{"text":"heavier objects fall faster than lighter ones"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Newton's First Law states that an object at rest stays at rest, and an object in motion stays in motion, unless acted on by an unbalanced force."},
+      "difficultyTier": "medium",
+      "tags": ["newtons-laws","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0be8d34099bb7f63",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does Newton's Second Law state?"},
+      "options": [
+        {"id":"a","content":{"text":"an object at rest stays at rest, and an object in motion stays in motion, unless acted on by an unbalanced force"},"isCorrect":false},
+        {"id":"b","content":{"text":"for every action, there is an equal and opposite reaction"},"isCorrect":false},
+        {"id":"c","content":{"text":"force equals mass times acceleration (F = ma) — heavier objects need more force to accelerate the same amount"},"isCorrect":true},
+        {"id":"d","content":{"text":"heavier objects fall faster than lighter ones"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Newton's Second Law states that force equals mass times acceleration (F = ma) — heavier objects need more force to accelerate the same amount."},
+      "difficultyTier": "medium",
+      "tags": ["newtons-laws","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a17723dc5d3f3743",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does Newton's Third Law state?"},
+      "options": [
+        {"id":"a","content":{"text":"heavier objects fall faster than lighter ones"},"isCorrect":false},
+        {"id":"b","content":{"text":"an object at rest stays at rest, and an object in motion stays in motion, unless acted on by an unbalanced force"},"isCorrect":false},
+        {"id":"c","content":{"text":"force equals mass times acceleration (F = ma) — heavier objects need more force to accelerate the same amount"},"isCorrect":false},
+        {"id":"d","content":{"text":"for every action, there is an equal and opposite reaction"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Newton's Third Law states that for every action, there is an equal and opposite reaction."},
+      "difficultyTier": "medium",
+      "tags": ["newtons-laws","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2548311f4a182024",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rocket launches by pushing gas downward, which pushes the rocket upward. This demonstrates:"},
+      "options": [
+        {"id":"a","content":{"text":"Newton's Third Law (action-reaction)"},"isCorrect":true},
+        {"id":"b","content":{"text":"Newton's First Law (law of inertia)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Newton's Second Law (F=ma)"},"isCorrect":false},
+        {"id":"d","content":{"text":"The law of gravity"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The rocket pushes gas down (action) and the gas pushes the rocket up (reaction) — Newton’s Third Law."},
+      "difficultyTier": "hard",
+      "tags": ["newtons-laws","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e0c0dd50eb19c1c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A passenger lurches forward when a car suddenly stops. This demonstrates:"},
+      "options": [
+        {"id":"a","content":{"text":"The law of gravity"},"isCorrect":false},
+        {"id":"b","content":{"text":"Newton's Third Law (action-reaction)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Newton's First Law (inertia)"},"isCorrect":true},
+        {"id":"d","content":{"text":"Friction between the seat and passenger"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passenger’s body keeps moving forward due to inertia, even though the car stopped — Newton’s First Law."},
+      "difficultyTier": "hard",
+      "tags": ["newtons-laws","inertia","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0c57750033c810cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If the same force is applied to a heavier object and a lighter object, the heavier object will:"},
+      "options": [
+        {"id":"a","content":{"text":"Accelerate less than the lighter object"},"isCorrect":true},
+        {"id":"b","content":{"text":"Accelerate more than the lighter object"},"isCorrect":false},
+        {"id":"c","content":{"text":"Accelerate exactly the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not move at all, ever"},"isCorrect":false}
+      ],
+      "explanation": {"text":"By F = ma, for the same force, a larger mass results in smaller acceleration."},
+      "difficultyTier": "hard",
+      "tags": ["newtons-laws","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_46f8ea8ea2bf3096",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When you swim, you push water backward with your arms and the water pushes you forward. This is an example of:"},
+      "options": [
+        {"id":"a","content":{"text":"Newton's Second Law (F = ma)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Newton's First Law (inertia)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Newton's Third Law (action-reaction)"},"isCorrect":true},
+        {"id":"d","content":{"text":"Friction between you and the water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Your arms pushing water backward (action) and the water pushing you forward (reaction) demonstrate Newton’s Third Law."},
+      "difficultyTier": "hard",
+      "tags": ["newtons-laws","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_878d3dee94ec1090",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A soccer ball sitting still on the field will remain still forever unless:"},
+      "options": [
+        {"id":"a","content":{"text":"An hour passes"},"isCorrect":false},
+        {"id":"b","content":{"text":"A force, like a kick, acts on it"},"isCorrect":true},
+        {"id":"c","content":{"text":"It gets bored"},"isCorrect":false},
+        {"id":"d","content":{"text":"The grass grows around it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"By Newton’s First Law (inertia), an object at rest stays at rest unless an outside force acts on it."},
+      "difficultyTier": "medium",
+      "tags": ["newtons-laws","inertia","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

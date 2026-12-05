@@ -1,0 +1,149 @@
+{
+  "skillId": "ss-3-native-americans",
+  "subject": "social_studies",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_2d34b75e23435090",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Native Americans are:"},
+      "options": [
+        {"id":"a","content":{"text":"People who moved to America recently"},"isCorrect":false},
+        {"id":"b","content":{"text":"The first peoples living in America"},"isCorrect":true},
+        {"id":"c","content":{"text":"Settlers who came from Europe"},"isCorrect":false},
+        {"id":"d","content":{"text":"People from Asia who arrived in the 1800s"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Native Americans (Indigenous peoples) are the original inhabitants of North America, with hundreds of distinct nations and cultures."},
+      "difficultyTier": "medium",
+      "tags": ["native-americans","history"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_939dc256f82fb5cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a significant contribution of Native Americans to American culture?"},
+      "options": [
+        {"id":"a","content":{"text":"The English language and alphabet"},"isCorrect":false},
+        {"id":"b","content":{"text":"The U.S. Constitution"},"isCorrect":false},
+        {"id":"c","content":{"text":"Place names and crops like corn and squash"},"isCorrect":true},
+        {"id":"d","content":{"text":"The first railroads across the country"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Native Americans contributed many place names still in use today, agricultural knowledge (the \"Three Sisters\": corn, beans, squash), and many other cultural contributions."},
+      "difficultyTier": "hard",
+      "tags": ["native-americans","history","contributions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9ea9a84655196488",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A significant Native American contribution to farming was growing the \"Three Sisters,\" which are:"},
+      "options": [
+        {"id":"a","content":{"text":"Wheat, rice, and oats"},"isCorrect":false},
+        {"id":"b","content":{"text":"Corn, beans, and squash"},"isCorrect":true},
+        {"id":"c","content":{"text":"Apples, pears, and grapes"},"isCorrect":false},
+        {"id":"d","content":{"text":"Potatoes, carrots, and onions"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Corn, beans, and squash were planted together: the beans climb the corn, and the squash shades the soil."},
+      "difficultyTier": "medium",
+      "tags": ["native-americans","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4398cff563b9aa58",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Different Native American nations:"},
+      "options": [
+        {"id":"a","content":{"text":"All spoke the exact same language"},"isCorrect":false},
+        {"id":"b","content":{"text":"Had many different languages and ways of life"},"isCorrect":true},
+        {"id":"c","content":{"text":"All lived in identical houses"},"isCorrect":false},
+        {"id":"d","content":{"text":"Had no connection to the land they lived on"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There were hundreds of Native American nations, each with its own language, traditions, and kind of home suited to its region."},
+      "difficultyTier": "medium",
+      "tags": ["native-americans","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e08457626a09925a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Many places in the United States today have names that:"},
+      "options": [
+        {"id":"a","content":{"text":"Come from Native American languages"},"isCorrect":true},
+        {"id":"b","content":{"text":"Were invented in the last 10 years"},"isCorrect":false},
+        {"id":"c","content":{"text":"Were chosen by the first presidents"},"isCorrect":false},
+        {"id":"d","content":{"text":"Have no historical meaning"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Names like Ohio, Mississippi, Chicago, and Seattle come from Native American languages."},
+      "difficultyTier": "medium",
+      "tags": ["native-americans","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_12dbbcc73fc1524d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Many Native American nations developed ways of life closely connected to:"},
+      "options": [
+        {"id":"a","content":{"text":"The land, climate, and resources around them"},"isCorrect":true},
+        {"id":"b","content":{"text":"Trading goods with far-away countries"},"isCorrect":false},
+        {"id":"c","content":{"text":"Living together in large modern cities"},"isCorrect":false},
+        {"id":"d","content":{"text":"Staying away from nature"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Nations used what their region offered, like buffalo on the Plains, salmon and cedar in the Northwest, and farmland in the East."},
+      "difficultyTier": "medium",
+      "tags": ["native-americans","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4a5a5961c7c6a8a0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Oral tradition, used by many Native American nations, means passing down history and stories:"},
+      "options": [
+        {"id":"a","content":{"text":"By keeping them secret from others"},"isCorrect":false},
+        {"id":"b","content":{"text":"Through books written long ago"},"isCorrect":false},
+        {"id":"c","content":{"text":"Through movies and shows on television"},"isCorrect":false},
+        {"id":"d","content":{"text":"By telling them aloud to each new generation"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In an oral tradition, elders tell stories and history aloud, and listeners learn them and pass them on."},
+      "difficultyTier": "medium",
+      "tags": ["native-americans","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_153eca7b3e6c110b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Native American nations in the Pacific Northwest were known for building homes from:"},
+      "options": [
+        {"id":"a","content":{"text":"Adobe made from desert clay"},"isCorrect":false},
+        {"id":"b","content":{"text":"Blocks of packed snow and ice"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cedar wood from the region’s forests"},"isCorrect":true},
+        {"id":"d","content":{"text":"Buffalo hides stretched on poles"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Pacific Northwest has huge cedar forests, so nations there built large plank houses from cedar wood."},
+      "difficultyTier": "medium",
+      "tags": ["native-americans","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f1b3654d2b6b8540",
+      "questionType": "true_false",
+      "prompt": {"text":"Native American nations were diverse, with many different cultures, languages, and traditions."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — there were (and are) hundreds of distinct Native American nations, each with its own culture."},
+      "difficultyTier": "medium",
+      "tags": ["native-americans","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

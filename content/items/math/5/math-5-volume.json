@@ -1,0 +1,55 @@
+{
+  "skillId": "math-5-volume",
+  "subject": "math",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_f9640633e41aee7a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rectangular box is 3 cm × 4 cm × 5 cm. What is its volume?"},
+      "options": [
+        {"id":"a","content":{"text":"12 cm³"},"isCorrect":false},
+        {"id":"b","content":{"text":"20 cm³"},"isCorrect":false},
+        {"id":"c","content":{"text":"48 cm³"},"isCorrect":false},
+        {"id":"d","content":{"text":"60 cm³"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Volume = length × width × height = 3 × 4 × 5 = 60 cm³."},
+      "difficultyTier": "medium",
+      "tags": ["volume","3D-shapes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6bc0c9e9c0211e1c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which unit is used to measure volume?"},
+      "options": [
+        {"id":"a","content":{"text":"cm"},"isCorrect":false},
+        {"id":"b","content":{"text":"cm²"},"isCorrect":false},
+        {"id":"c","content":{"text":"cm³"},"isCorrect":true},
+        {"id":"d","content":{"text":"kg"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Volume is measured in cubic units such as cm³ (cubic centimeters)."},
+      "difficultyTier": "easy",
+      "tags": ["volume","units"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_50bfd54cb5788a0e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A box has a base area of 12 sq inches and a height of 5 inches. What is the volume?"},
+      "options": [
+        {"id":"a","content":{"text":"17 in³"},"isCorrect":false},
+        {"id":"b","content":{"text":"24 in³"},"isCorrect":false},
+        {"id":"c","content":{"text":"60 in³"},"isCorrect":true},
+        {"id":"d","content":{"text":"120 in³"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Volume = base area × height = 12 × 5 = 60 cubic inches."},
+      "difficultyTier": "medium",
+      "tags": ["volume","formula"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

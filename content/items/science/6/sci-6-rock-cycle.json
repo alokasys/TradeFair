@@ -1,0 +1,85 @@
+{
+  "skillId": "sci-6-rock-cycle",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_9597052609f96920",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"As part of the rock cycle, what process forms igneous rock?"},
+      "options": [
+        {"id":"a","content":{"text":"forms when existing rock is changed by intense heat and pressure, without fully melting"},"isCorrect":false},
+        {"id":"b","content":{"text":"forms when layers of sediment are compressed and cemented together over time"},"isCorrect":false},
+        {"id":"c","content":{"text":"forms when melted rock (magma or lava) cools and hardens"},"isCorrect":true},
+        {"id":"d","content":{"text":"forms when wind and water wear rock down into sand"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Igneous rock forms when melted rock (magma or lava) cools and hardens."},
+      "difficultyTier": "medium",
+      "tags": ["rock-cycle","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_56bd789b331cff75",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"As part of the rock cycle, what process forms sedimentary rock?"},
+      "options": [
+        {"id":"a","content":{"text":"forms when wind and water wear rock down into sand"},"isCorrect":false},
+        {"id":"b","content":{"text":"forms when existing rock is changed by intense heat and pressure, without fully melting"},"isCorrect":false},
+        {"id":"c","content":{"text":"forms when melted rock (magma or lava) cools and hardens"},"isCorrect":false},
+        {"id":"d","content":{"text":"forms when layers of sediment are compressed and cemented together over time"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Sedimentary rock forms when layers of sediment are compressed and cemented together over time."},
+      "difficultyTier": "medium",
+      "tags": ["rock-cycle","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3700bdb6f5168289",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"As part of the rock cycle, what process forms metamorphic rock?"},
+      "options": [
+        {"id":"a","content":{"text":"forms when wind and water wear rock down into sand"},"isCorrect":false},
+        {"id":"b","content":{"text":"forms when melted rock (magma or lava) cools and hardens"},"isCorrect":false},
+        {"id":"c","content":{"text":"forms when layers of sediment are compressed and cemented together over time"},"isCorrect":false},
+        {"id":"d","content":{"text":"forms when existing rock is changed by intense heat and pressure, without fully melting"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Metamorphic rock forms when existing rock is changed by intense heat and pressure, without fully melting."},
+      "difficultyTier": "medium",
+      "tags": ["rock-cycle","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ee9695f7bded27d9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The rock cycle describes how:"},
+      "options": [
+        {"id":"a","content":{"text":"Living things slowly turn into rocks over time"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rocks stay the same type once they form"},"isCorrect":false},
+        {"id":"c","content":{"text":"Igneous rock is the one type that exists"},"isCorrect":false},
+        {"id":"d","content":{"text":"Rocks change from one type into another over time"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The rock cycle shows that igneous, sedimentary, and metamorphic rocks can change into each other given enough time, heat, or pressure."},
+      "difficultyTier": "medium",
+      "tags": ["rock-cycle","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1518bccbd8d84605",
+      "questionType": "true_false",
+      "prompt": {"text":"A mineral is a naturally occurring solid with a specific chemical makeup and crystal structure."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — minerals are naturally formed, inorganic solids with a defined chemical composition and crystal structure."},
+      "difficultyTier": "medium",
+      "tags": ["rock-cycle","minerals","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

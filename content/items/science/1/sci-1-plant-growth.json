@@ -1,0 +1,550 @@
+{
+  "skillId": "sci-1-plant-growth",
+  "subject": "science",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_bc1025981e36fb98",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What grows from a seed?"},
+      "options": [
+        {"id":"a","content":{"text":"A rock"},"isCorrect":false},
+        {"id":"b","content":{"text":"A new plant"},"isCorrect":true},
+        {"id":"c","content":{"text":"An animal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Seeds contain everything needed to grow a new plant when given water, sunlight, and the right temperature."},
+      "difficultyTier": "easy",
+      "tags": ["plant-growth","seeds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8a9a9020ff6cab43",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens to a seed if it does not get water?"},
+      "options": [
+        {"id":"a","content":{"text":"It grows faster"},"isCorrect":false},
+        {"id":"b","content":{"text":"It turns into a rock"},"isCorrect":false},
+        {"id":"c","content":{"text":"It will not sprout"},"isCorrect":true},
+        {"id":"d","content":{"text":"It becomes a flower immediately"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Without water, a seed cannot germinate (start growing). Water activates the growth process."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","germination"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_eef46f14becdb9c5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the correct ORDER of a plant growing from a seed?"},
+      "options": [
+        {"id":"a","content":{"text":"Flower → Seed → Sprout → Plant"},"isCorrect":false},
+        {"id":"b","content":{"text":"Seed → Sprout → Plant → Flower"},"isCorrect":true},
+        {"id":"c","content":{"text":"Flower → Plant → Sprout → Seed"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sprout → Seed → Plant → Flower"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A seed germinates into a sprout, which grows into a plant, which may grow flowers."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","life-cycle","sequence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6ec51ffa197add2b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A growing plant needs something so that leaves use sunlight to make food for the plant, a process called photosynthesis. What is this?"},
+      "options": [
+        {"id":"a","content":{"text":"Plastic toys"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sunlight"},"isCorrect":true},
+        {"id":"c","content":{"text":"Loud music"},"isCorrect":false},
+        {"id":"d","content":{"text":"Television"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A plant needs sunlight to grow and stay healthy."},
+      "difficultyTier": "easy",
+      "tags": ["plant-growth","needs","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_570a96e8c8a8b606",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A growing plant needs something so that water carries nutrients from the soil up through the plant. What is this?"},
+      "options": [
+        {"id":"a","content":{"text":"Television"},"isCorrect":false},
+        {"id":"b","content":{"text":"Plastic toys"},"isCorrect":false},
+        {"id":"c","content":{"text":"Loud music"},"isCorrect":false},
+        {"id":"d","content":{"text":"Water"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A plant needs water to grow and stay healthy."},
+      "difficultyTier": "easy",
+      "tags": ["plant-growth","needs","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e896bcdcdfd76965",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A growing plant needs something so that soil holds the plant’s roots in place and has nutrients it needs. What is this?"},
+      "options": [
+        {"id":"a","content":{"text":"Plastic toys"},"isCorrect":false},
+        {"id":"b","content":{"text":"Soil"},"isCorrect":true},
+        {"id":"c","content":{"text":"Loud music"},"isCorrect":false},
+        {"id":"d","content":{"text":"Television"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A plant needs soil to grow and stay healthy."},
+      "difficultyTier": "easy",
+      "tags": ["plant-growth","needs","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f791bb423621d059",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A plant needs air because plants take in carbon dioxide from the air to help make food. Fill in: plants need ____ for this reason."},
+      "answer": {"acceptedValues":["air"],"displayAnswer":"air"},
+      "explanation": {"text":"Plants need air: plants take in carbon dioxide from the air to help make food."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","needs","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ca244fea79b9434a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A plant needs space because roots need room to grow so the plant can reach water and nutrients. Fill in: plants need ____ for this reason."},
+      "answer": {"acceptedValues":["space"],"displayAnswer":"space"},
+      "explanation": {"text":"Plants need space: roots need room to grow so the plant can reach water and nutrients."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","needs","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f3952e9eba4c018",
+      "questionType": "true_false",
+      "prompt": {"text":"The job of the roots is to soak up water and nutrients from the soil, and hold the plant in place."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The roots soak up water and nutrients from the soil, and hold the plant in place."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ba95f11ed80c8b39",
+      "questionType": "true_false",
+      "prompt": {"text":"The job of the stem is to carries water from the roots up to the leaves, and holds the plant upright."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The stem carries water from the roots up to the leaves, and holds the plant upright."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6fb2876fb6059212",
+      "questionType": "true_false",
+      "prompt": {"text":"The job of the leaves is to use sunlight to make food for the plant."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The leaves use sunlight to make food for the plant."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_edc9241462f9af8c",
+      "questionType": "true_false",
+      "prompt": {"text":"The job of the flower is to makes seeds so the plant can reproduce."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The flower makes seeds so the plant can reproduce."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e7ddb2005932f3c6",
+      "questionType": "true_false",
+      "prompt": {"text":"The job of the seed is to contains everything needed to grow into a brand-new plant."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The seed contains everything needed to grow into a brand-new plant."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","plant-parts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a511a72c00a2a704",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A sunflower seed is planted and watered. What will it eventually grow into?"},
+      "options": [
+        {"id":"a","content":{"text":"A new sunflower"},"isCorrect":true},
+        {"id":"b","content":{"text":"A rock"},"isCorrect":false},
+        {"id":"c","content":{"text":"An animal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Seeds grow into new plants, like a sunflower."},
+      "difficultyTier": "easy",
+      "tags": ["plant-growth","seeds","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4c9b24661e1c56e5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A oak tree seed is planted and watered. What will it eventually grow into?"},
+      "options": [
+        {"id":"a","content":{"text":"Rain"},"isCorrect":false},
+        {"id":"b","content":{"text":"A rock"},"isCorrect":false},
+        {"id":"c","content":{"text":"An animal"},"isCorrect":false},
+        {"id":"d","content":{"text":"A new oak tree"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Seeds grow into new plants, like a oak tree."},
+      "difficultyTier": "easy",
+      "tags": ["plant-growth","seeds","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_33ad43c928c15863",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bean plant seed is planted and watered. What will it eventually grow into?"},
+      "options": [
+        {"id":"a","content":{"text":"An animal"},"isCorrect":false},
+        {"id":"b","content":{"text":"A rock"},"isCorrect":false},
+        {"id":"c","content":{"text":"A new bean plant"},"isCorrect":true},
+        {"id":"d","content":{"text":"Rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Seeds grow into new plants, like a bean plant."},
+      "difficultyTier": "easy",
+      "tags": ["plant-growth","seeds","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_874c95a85927b9e9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cactus stores water in its thick stem. How does this help the cactus?"},
+      "options": [
+        {"id":"a","content":{"text":"It can float on pond water"},"isCorrect":false},
+        {"id":"b","content":{"text":"It can catch insects to eat"},"isCorrect":false},
+        {"id":"c","content":{"text":"It can spread seeds on the wind"},"isCorrect":false},
+        {"id":"d","content":{"text":"It can live where little rain falls"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The water saved in its stem lets a cactus live through long dry times in the desert, where little rain falls."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_121536bf0e74fa04",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An apple tree grows flowers in spring that turn into apples by fall. How do the apples help the tree?"},
+      "options": [
+        {"id":"a","content":{"text":"They store water for dry summers"},"isCorrect":false},
+        {"id":"b","content":{"text":"They catch insects for food"},"isCorrect":false},
+        {"id":"c","content":{"text":"They keep the tree warm in winter"},"isCorrect":false},
+        {"id":"d","content":{"text":"They hold seeds that can grow new trees"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Each apple holds seeds. When the seeds land in soil, they can grow into new apple trees."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4dddaf73bbba2db5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Grass grows from tiny seeds and also sends out new roots sideways. How does this help grass?"},
+      "options": [
+        {"id":"a","content":{"text":"It floats on top of ponds"},"isCorrect":false},
+        {"id":"b","content":{"text":"It catches insects for food"},"isCorrect":false},
+        {"id":"c","content":{"text":"It stores water in a thick stem"},"isCorrect":false},
+        {"id":"d","content":{"text":"It spreads to cover more ground"},"isCorrect":true}
+      ],
+      "explanation": {"text":"New roots growing sideways start new grass plants nearby, so grass spreads to cover more ground."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_47f8e6f9f1425f40",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A maple tree drops winged seeds that spin like helicopters. How does this help the tree?"},
+      "options": [
+        {"id":"a","content":{"text":"Its seeds float across the ocean"},"isCorrect":false},
+        {"id":"b","content":{"text":"Its seeds land far away from it"},"isCorrect":true},
+        {"id":"c","content":{"text":"Its seeds stay safe under the tree"},"isCorrect":false},
+        {"id":"d","content":{"text":"It gets food from catching insects"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Spinning wings let the seeds drift away from the tree, so new trees grow where they have room and light."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eef7d43958f79fe4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A dandelion grows fluffy white seeds. How does this help the dandelion?"},
+      "options": [
+        {"id":"a","content":{"text":"The seeds keep the flower warm"},"isCorrect":false},
+        {"id":"b","content":{"text":"The wind carries its seeds to new places"},"isCorrect":true},
+        {"id":"c","content":{"text":"The seeds store water for dry days"},"isCorrect":false},
+        {"id":"d","content":{"text":"The seeds catch insects for food"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The fluffy seeds are light, so the wind carries them to new places where new dandelions can grow."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0837cf6a86bc51c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A Venus flytrap snaps shut to catch insects. How does this help the plant?"},
+      "options": [
+        {"id":"a","content":{"text":"It gets nutrients its soil is missing"},"isCorrect":true},
+        {"id":"b","content":{"text":"It keeps insects from eating its seeds"},"isCorrect":false},
+        {"id":"c","content":{"text":"It stores water inside its leaves"},"isCorrect":false},
+        {"id":"d","content":{"text":"It spreads its seeds to new places"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Venus flytraps grow in poor soil. Catching insects gives them nutrients the soil is missing."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8b6c7b6fe3966c53",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A water lily grows wide, flat leaves that float on top of a pond. How does this help the plant?"},
+      "options": [
+        {"id":"a","content":{"text":"Its leaves catch insects to eat"},"isCorrect":false},
+        {"id":"b","content":{"text":"Its leaves store water for dry days"},"isCorrect":false},
+        {"id":"c","content":{"text":"Its leaves catch sunlight at the top"},"isCorrect":true},
+        {"id":"d","content":{"text":"Its leaves carry seeds on the wind"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Floating on the surface keeps the leaves in the sunlight, which the plant needs to make its food."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_886bdf579210bfdd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rose bush seed is planted and watered. What will it eventually grow into?"},
+      "options": [
+        {"id":"a","content":{"text":"An animal"},"isCorrect":false},
+        {"id":"b","content":{"text":"A rock"},"isCorrect":false},
+        {"id":"c","content":{"text":"A new rose bush"},"isCorrect":true},
+        {"id":"d","content":{"text":"Rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Seeds grow into new plants, like a rose bush."},
+      "difficultyTier": "easy",
+      "tags": ["plant-growth","seeds","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_16462711a3058e65",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A strawberry plant seed is planted and watered. What will it eventually grow into?"},
+      "options": [
+        {"id":"a","content":{"text":"A tall apple tree"},"isCorrect":false},
+        {"id":"b","content":{"text":"A new strawberry plant"},"isCorrect":true},
+        {"id":"c","content":{"text":"A bigger strawberry seed"},"isCorrect":false},
+        {"id":"d","content":{"text":"A different kind of plant"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A seed grows into the same kind of plant it came from, so a strawberry seed grows into a new strawberry plant."},
+      "difficultyTier": "easy",
+      "tags": ["plant-growth","seeds","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_08ca06e8166e6ae3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pine tree seed is planted and watered. What will it eventually grow into?"},
+      "options": [
+        {"id":"a","content":{"text":"An animal"},"isCorrect":false},
+        {"id":"b","content":{"text":"A rock"},"isCorrect":false},
+        {"id":"c","content":{"text":"A new pine tree"},"isCorrect":true},
+        {"id":"d","content":{"text":"Rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Seeds grow into new plants, like a pine tree."},
+      "difficultyTier": "easy",
+      "tags": ["plant-growth","seeds","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_75ca0484802b40d9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A corn plant grows very tall on a single strong stalk. How does this help the plant?"},
+      "options": [
+        {"id":"a","content":{"text":"It stores water for dry days"},"isCorrect":false},
+        {"id":"b","content":{"text":"It floats on top of water"},"isCorrect":false},
+        {"id":"c","content":{"text":"It catches insects for food"},"isCorrect":false},
+        {"id":"d","content":{"text":"It reaches up toward the sunlight"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Growing tall lifts the corn's leaves up into the sunlight, which it needs to make food."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5f009957a41b8dbd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pumpkin plant grows long vines along the ground. How does this help the plant?"},
+      "options": [
+        {"id":"a","content":{"text":"Its vines store water like a cactus"},"isCorrect":false},
+        {"id":"b","content":{"text":"Its vines catch insects for food"},"isCorrect":false},
+        {"id":"c","content":{"text":"Its seeds blow away on the wind"},"isCorrect":false},
+        {"id":"d","content":{"text":"Its leaves spread out to catch sunlight"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Long vines let the leaves spread out over a wide area, so more of them catch sunlight."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_53354b5f139adcb0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A coconut palm grows seeds called coconuts that can float. How does this help the palm?"},
+      "options": [
+        {"id":"a","content":{"text":"Its seeds can reach new islands"},"isCorrect":true},
+        {"id":"b","content":{"text":"Its seeds stay close to the tree"},"isCorrect":false},
+        {"id":"c","content":{"text":"It gets water from the ocean"},"isCorrect":false},
+        {"id":"d","content":{"text":"It can live underwater"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A coconut can float across the ocean and wash up on a new island, where it can grow into a new palm."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9ff340521b64a35a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A tomato plant's fruit grows heavy on a thin stem. Why do gardeners tie the stem to a stake?"},
+      "options": [
+        {"id":"a","content":{"text":"To give the plant more water"},"isCorrect":false},
+        {"id":"b","content":{"text":"To keep insects off the leaves"},"isCorrect":false},
+        {"id":"c","content":{"text":"To hold the stem up under the fruit"},"isCorrect":true},
+        {"id":"d","content":{"text":"To help the seeds blow away"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Heavy tomatoes can bend or break a thin stem, so a stake holds the stem up."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4a56bb38ad61668a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fern grows no flowers or seeds. It makes tiny spores instead. What do the spores do?"},
+      "options": [
+        {"id":"a","content":{"text":"Grow into new ferns"},"isCorrect":true},
+        {"id":"b","content":{"text":"Catch insects for food"},"isCorrect":false},
+        {"id":"c","content":{"text":"Store water for dry days"},"isCorrect":false},
+        {"id":"d","content":{"text":"Keep the fern warm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Spores do the job seeds do for other plants: each one can grow into a new fern."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_24b32b8e542d3c25",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cherry tree needs bees to visit its flowers. What do the bees do for the tree?"},
+      "options": [
+        {"id":"a","content":{"text":"Bring water down to its roots"},"isCorrect":false},
+        {"id":"b","content":{"text":"Keep insects off its leaves"},"isCorrect":false},
+        {"id":"c","content":{"text":"Help its flowers turn into cherries"},"isCorrect":true},
+        {"id":"d","content":{"text":"Carry its cherries to new places"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bees carry pollen from flower to flower. That pollen lets the flowers grow into cherries."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1c617ed341f7b1cf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A carrot plant stores food in its thick orange root underground. How does this help the plant?"},
+      "options": [
+        {"id":"a","content":{"text":"It has food saved for later"},"isCorrect":true},
+        {"id":"b","content":{"text":"It can float on top of water"},"isCorrect":false},
+        {"id":"c","content":{"text":"It can catch insects to eat"},"isCorrect":false},
+        {"id":"d","content":{"text":"Its seeds blow away on the wind"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The root saves food the plant made, so the plant has food to use later, like when it grows flowers the next year."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","adaptation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a3f670cbc7b7ab29",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the stages of a plant’s life in the correct order, from first to last."},
+      "items": [
+        {"id":"a","content":{"text":"seed"},"correctPosition":0},
+        {"id":"b","content":{"text":"sprout"},"correctPosition":1},
+        {"id":"c","content":{"text":"seedling"},"correctPosition":2},
+        {"id":"d","content":{"text":"mature plant"},"correctPosition":3},
+        {"id":"e","content":{"text":"flower"},"correctPosition":4},
+        {"id":"f","content":{"text":"fruit with new seeds"},"correctPosition":5}
+      ],
+      "explanation": {"text":"A plant starts as a seed, sprouts, grows into a seedling and then a mature plant, grows flowers, and finally makes fruit with new seeds inside."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","life-cycle","sequence","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d63b96c57a20bb5d",
+      "questionType": "matching",
+      "prompt": {"text":"Match each plant part to its job."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"roots"},"rightId":"r0","rightContent":{"text":"soak up water and nutrients from the soil, and hold the plant in place"}},
+        {"leftId":"l1","leftContent":{"text":"stem"},"rightId":"r1","rightContent":{"text":"carries water from the roots up to the leaves, and holds the plant upright"}},
+        {"leftId":"l2","leftContent":{"text":"leaves"},"rightId":"r2","rightContent":{"text":"use sunlight to make food for the plant"}},
+        {"leftId":"l3","leftContent":{"text":"flower"},"rightId":"r3","rightContent":{"text":"makes seeds so the plant can reproduce"}},
+        {"leftId":"l4","leftContent":{"text":"seed"},"rightId":"r4","rightContent":{"text":"contains everything needed to grow into a brand-new plant"}}
+      ],
+      "explanation": {"text":"Every part of a plant has a job that helps it survive and grow."},
+      "difficultyTier": "medium",
+      "tags": ["plant-growth","plant-parts","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

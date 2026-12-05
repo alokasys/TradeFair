@@ -1,0 +1,226 @@
+name: CI
+
+# Kept light, so a push gets its answer in minutes:
+#   checks — build, typecheck, lint, unit tests, engine tests, content
+#            (scripts/ci-local.sh runs the same steps in the pre-push hook)
+#   images — the production Docker images build and boot
+#   e2e    — Playwright (desktop) against the full local stack, only when run
+#            by hand: the whole suite (desktop, phone, tablet) runs locally in
+#            the pre-commit hook instead (scripts/e2e-full.sh)
+# deploy-prod.yml refuses to deploy a commit this workflow hasn't passed.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Build · Typecheck · Lint · Test · Verify content
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26 # same as the API's production image (apps/api/Dockerfile)
+          cache: npm
+
+      - name: Set up Python (adaptive engine)
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12' # same as services/adaptive-engine/Dockerfile
+          cache: pip
+          cache-dependency-path: services/adaptive-engine/requirements.txt
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Install adaptive engine dependencies
+        run: pip install -r services/adaptive-engine/requirements.txt
+
+      - name: Build
+        run: npx turbo run build --filter=@cognimesh/shared-types --filter=@cognimesh/api
+
+      # The same static export deploy-prod.yml ships to Firebase Hosting.
+      - name: Build web (static export, as deployed)
+        working-directory: apps/web
+        env:
+          STATIC_EXPORT: '1'
+          NEXT_PUBLIC_API_URL: https://api.invalid/api/v1
+        run: npm run build
+
+      - name: Typecheck & lint
+        run: |
+          npx turbo run typecheck
+          npx turbo run lint
+
+      - name: API unit tests
+        run: npx turbo run test:unit
+
+      - name: Adaptive engine tests
+        working-directory: services/adaptive-engine
+        run: python -m pytest tests -v
+
+      - name: Verify question bank content
+        run: npm run db:verify --workspace=@cognimesh/api
+
+  images:
+    name: Production images build and boot
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: ci
+          POSTGRES_PASSWORD: ci
+          POSTGRES_DB: ci
+        ports: ['5432:5432']
+        options: --health-cmd "pg_isready -U ci" --health-interval 5s --health-retries 20
+      mongodb:
+        image: mongo:7.0
+        ports: ['27017:27017']
+        options: --health-cmd "mongosh --quiet --eval 1" --health-interval 5s --health-retries 20
+      redis:
+        image: redis:7.2-alpine
+        ports: ['6379:6379']
+        options: --health-cmd "redis-cli ping" --health-interval 5s --health-retries 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Build API image
+        run: docker build -f apps/api/Dockerfile -t api:ci .
+
+      - name: Build adaptive engine image
+        run: docker build -t adaptive-engine:ci services/adaptive-engine
+
+      # NODE_ENV=production, as on Cloud Run, so the production-only paths
+      # (e.g. the Redis rate-limit store) start up too.
+      - name: API image starts and reports every database healthy
+        run: |
+          docker run -d --name api --network host \
+            -e NODE_ENV=production -e PORT=3001 \
+            -e DATABASE_URL=postgresql://ci:ci@localhost:5432/ci \
+            -e MONGODB_URI=mongodb://localhost:27017/ci \
+            -e REDIS_URL=redis://localhost:6379 \
+            -e JWT_SECRET="$(openssl rand -hex 32)" \
+            api:ci
+          for i in $(seq 1 30); do
+            if body=$(curl -sf http://localhost:3001/health); then echo "$body"; exit 0; fi
+            sleep 2
+          done
+          echo "::error::The API image didn't answer /health with 200 within a minute."
+          docker logs api
+          exit 1
+
+      - name: Adaptive engine image starts and answers /health
+        run: |
+          docker run -d --name engine -p 8000:8000 adaptive-engine:ci
+          for i in $(seq 1 30); do
+            if body=$(curl -sf http://localhost:8000/health); then echo "$body"; exit 0; fi
+            sleep 2
+          done
+          echo "::error::The adaptive engine image didn't answer /health within a minute."
+          docker logs engine
+          exit 1
+
+  e2e:
+    name: End-to-end (Playwright, desktop)
+    # Only when run by hand (Actions → CI → Run workflow). Every commit already
+    # passed the whole suite locally in pre-commit.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Skip when only docs or agent config changed
+        id: changes
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            if git diff --name-only "$BEFORE" "$GITHUB_SHA" | grep -qvE '(\.md$|^docs/|^\.qwen/|^\.claude/|^infra/monitoring/)'; then
+              echo "run=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "Only docs or agent config changed; skipping e2e."
+              echo "run=false" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Node.js
+        if: steps.changes.outputs.run == 'true'
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+
+      - name: Install Node dependencies
+        if: steps.changes.outputs.run == 'true'
+        run: npm ci
+
+      - name: Install Playwright's Chromium
+        if: steps.changes.outputs.run == 'true'
+        working-directory: apps/web
+        run: npx playwright install --with-deps chromium
+
+      # The same script developers use (databases, migrations, seeds, API,
+      # web, engine), so CI and local runs can't drift apart.
+      - name: Start the stack
+        if: steps.changes.outputs.run == 'true'
+        run: |
+          ./start-local.sh > /tmp/start-local.log 2>&1 &
+          for i in $(seq 1 180); do
+            if curl -sf http://localhost:3001/health >/dev/null && curl -s -o /dev/null http://localhost:3000; then
+              echo "Stack is up."; exit 0
+            fi
+            sleep 2
+          done
+          echo "::error::The stack didn't come up within 6 minutes."
+          cat /tmp/start-local.log
+          exit 1
+
+      # next dev compiles each page on its first visit; doing that here keeps
+      # the first test on each page from timing out.
+      - name: Compile the web pages once
+        if: steps.changes.outputs.run == 'true'
+        run: |
+          for p in / /login /register /register/student /class-login /dashboard /subjects /session /progress /awards /backpack /profile /classroom /privacy /terms; do
+            curl -s -o /dev/null -w "%{http_code} $p\n" --max-time 120 "http://localhost:3000$p" || true
+          done
+
+      - name: Run Playwright (desktop)
+        if: steps.changes.outputs.run == 'true'
+        working-directory: apps/web
+        run: npx playwright test --project=chromium
+
+      - name: Keep the report and server logs
+        if: failure() && steps.changes.outputs.run == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: e2e-report
+          path: |
+            apps/web/playwright-report
+            apps/web/test-results
+            /tmp/start-local.log
+            /tmp/cognimesh-api.log
+            /tmp/cognimesh-web.log
+          retention-days: 7

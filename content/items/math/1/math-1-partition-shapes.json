@@ -1,0 +1,96 @@
+{
+  "skillId": "math-1-partition-shapes",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_71a3aa721a334d7c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If you cut a circle into 2 equal parts, each part is called a ___."},
+      "options": [
+        {"id":"a","content":{"text":"half"},"isCorrect":true},
+        {"id":"b","content":{"text":"quarter"},"isCorrect":false},
+        {"id":"c","content":{"text":"whole"},"isCorrect":false},
+        {"id":"d","content":{"text":"third"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cutting a shape into 2 equal parts makes halves."},
+      "difficultyTier": "easy",
+      "tags": ["geometry","fractions","halves"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b25c70b0827b6c52",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If you cut a rectangle into 4 equal parts, each part is called a ___."},
+      "options": [
+        {"id":"a","content":{"text":"half"},"isCorrect":false},
+        {"id":"b","content":{"text":"third"},"isCorrect":false},
+        {"id":"c","content":{"text":"fourth"},"isCorrect":true},
+        {"id":"d","content":{"text":"fifth"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cutting a shape into 4 equal parts makes fourths (also called quarters)."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","fractions","fourths"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f5c8941c1ff238fd",
+      "questionType": "true_false",
+      "prompt": {"text":"Halves means a shape is split into 2 equal parts."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! Halves always means 2 equal-sized parts."},
+      "difficultyTier": "easy",
+      "tags": ["geometry","fractions","halves"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9daf9d6f21a84576",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A square cut into 4 equal parts has pieces called fourths or ___."},
+      "answer": {"acceptedValues":["quarters","quarter"],"displayAnswer":"quarters"},
+      "explanation": {"text":"4 equal parts can be called fourths OR quarters — both words mean the same thing."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","fractions","fourths"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_44be6b5394e3bfa2",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these words describe a shape split into 4 equal pieces? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Fourths"},"isCorrect":true},
+        {"id":"b","content":{"text":"Quarters"},"isCorrect":true},
+        {"id":"c","content":{"text":"Halves"},"isCorrect":false},
+        {"id":"d","content":{"text":"Thirds"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"A shape split into 4 equal pieces can be described as fourths or quarters. (Halves means 2 parts, and thirds means 3 parts.)"},
+      "difficultyTier": "medium",
+      "tags": ["geometry","fractions"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_40cb50c0ce29d040",
+      "questionType": "matching",
+      "prompt": {"text":"Match each description to the correct name."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"A circle cut into 2 equal parts"},"rightId":"r0","rightContent":{"text":"Halves"}},
+        {"leftId":"l1","leftContent":{"text":"A rectangle cut into 4 equal parts"},"rightId":"r1","rightContent":{"text":"Fourths"}},
+        {"leftId":"l2","leftContent":{"text":"A square cut into 4 equal parts"},"rightId":"r2","rightContent":{"text":"Quarters"}}
+      ],
+      "explanation": {"text":"2 equal parts are halves. 4 equal parts can be called fourths or quarters."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","fractions"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

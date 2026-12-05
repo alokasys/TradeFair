@@ -1,0 +1,97 @@
+{
+  "skillId": "math-1-subtract-within-20",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_a99b428ba229b4e3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"16 - 7 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"7"},"isCorrect":false},
+        {"id":"b","content":{"text":"8"},"isCorrect":false},
+        {"id":"c","content":{"text":"9"},"isCorrect":true},
+        {"id":"d","content":{"text":"10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"16 - 7 = 9. Think: what plus 7 equals 16? 7 + 9 = 16."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","within-20"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8e5a047d9ac0dacd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"15 - 8 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"6"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":true},
+        {"id":"c","content":{"text":"8"},"isCorrect":false},
+        {"id":"d","content":{"text":"9"},"isCorrect":false}
+      ],
+      "explanation": {"text":"15 - 8 = 7. Count back from 15 by 8, or think 8 + 7 = 15."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","within-20"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d770b206fcd650f6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"20 - 10 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"8"},"isCorrect":false},
+        {"id":"b","content":{"text":"9"},"isCorrect":false},
+        {"id":"c","content":{"text":"10"},"isCorrect":true},
+        {"id":"d","content":{"text":"11"},"isCorrect":false}
+      ],
+      "explanation": {"text":"20 - 10 = 10. Subtracting 10 from a multiple of 10 gives another multiple of 10."},
+      "difficultyTier": "easy",
+      "tags": ["subtraction","within-20","tens"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_fc54f09c94b8469e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"14 - 6 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"6"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":false},
+        {"id":"c","content":{"text":"8"},"isCorrect":true},
+        {"id":"d","content":{"text":"9"},"isCorrect":false}
+      ],
+      "explanation": {"text":"14 - 6 = 8."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","within-20"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2e8587daca5e8127",
+      "questionType": "fill_blank",
+      "prompt": {"text":"18 - 9 = ___"},
+      "answer": {"acceptedValues":["9"],"displayAnswer":"9"},
+      "explanation": {"text":"18 - 9 = 9. This is a doubles fact: 9 + 9 = 18."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","within-20","doubles"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5af8f6b7e63be02c",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these differences (all within 20) in order from smallest to largest."},
+      "items": [
+        {"id":"a","content":{"text":"20 - 15"},"correctPosition":0},
+        {"id":"b","content":{"text":"19 - 12"},"correctPosition":1},
+        {"id":"c","content":{"text":"17 - 9"},"correctPosition":2}
+      ],
+      "explanation": {"text":"20 - 15 = 5, 19 - 12 = 7, 17 - 9 = 8. In order: 5, 7, 8."},
+      "difficultyTier": "hard",
+      "tags": ["subtraction","within-20","ordering"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

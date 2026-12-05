@@ -1,0 +1,956 @@
+{
+  "skillId": "sci-4-coded-information",
+  "subject": "science",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_28e8c21a8e941049",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a code?"},
+      "options": [
+        {"id":"a","content":{"text":"a set of patterns that stand for information"},"isCorrect":true},
+        {"id":"b","content":{"text":"a picture that has no meaning at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"a sound that nobody can ever hear"},"isCorrect":false},
+        {"id":"d","content":{"text":"a light that stays the same all day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A code uses patterns, like dots and dashes or 1s and 0s, to stand for letters, words or pictures."},
+      "difficultyTier": "easy",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Think of Morse code."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4f52ac12328628c8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In Morse code, what are letters made of?"},
+      "options": [
+        {"id":"a","content":{"text":"colors of light that change from red to blue"},"isCorrect":false},
+        {"id":"b","content":{"text":"pictures of animals drawn on paper"},"isCorrect":false},
+        {"id":"c","content":{"text":"short and long signals called dots and dashes"},"isCorrect":true},
+        {"id":"d","content":{"text":"whole words spoken out loud"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each letter in Morse code is a pattern of dots (short) and dashes (long)."},
+      "difficultyTier": "easy",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Think of short and long beeps."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e7d7660008457945",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In Morse code, S is · · · and O is − − −. Which pattern spells SOS?"},
+      "options": [
+        {"id":"a","content":{"text":"− − −  · · ·  − − −"},"isCorrect":false},
+        {"id":"b","content":{"text":"· · ·  − − −  · · ·"},"isCorrect":true},
+        {"id":"c","content":{"text":"· · ·  · · ·  · · ·"},"isCorrect":false},
+        {"id":"d","content":{"text":"− − −  − − −  − − −"},"isCorrect":false}
+      ],
+      "explanation": {"text":"S, then O, then S: three dots, three dashes, three dots."},
+      "difficultyTier": "medium",
+      "tags": ["decode"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Spell S, O, S in order."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_38df55a6da9ef21a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why must both people know the same code?"},
+      "options": [
+        {"id":"a","content":{"text":"so the receiver can decode the message"},"isCorrect":true},
+        {"id":"b","content":{"text":"so the signal travels much farther than before"},"isCorrect":false},
+        {"id":"c","content":{"text":"so the light gets brighter each time"},"isCorrect":false},
+        {"id":"d","content":{"text":"so the sound gets louder each time"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A pattern only carries a message if the receiver knows what each part means."},
+      "difficultyTier": "medium",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What if the receiver used a different code?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_129c35e039d58569",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A picture is sent as a grid of squares. 1 means black and 0 means white. A row reads 0 1 1 0. What does the row look like?"},
+      "options": [
+        {"id":"a","content":{"text":"black, white, white, black"},"isCorrect":false},
+        {"id":"b","content":{"text":"all four squares black"},"isCorrect":false},
+        {"id":"c","content":{"text":"all four squares white"},"isCorrect":false},
+        {"id":"d","content":{"text":"white, black, black, white"},"isCorrect":true}
+      ],
+      "explanation": {"text":"0 is white and 1 is black, so 0 1 1 0 is white, black, black, white."},
+      "difficultyTier": "medium",
+      "tags": ["picture-grids"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Change each number to its color."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4b84c94b0a7a51ea",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A picture code uses 1 for black and 0 for white. Which row makes an all-black line?"},
+      "options": [
+        {"id":"a","content":{"text":"0 0 0 0"},"isCorrect":false},
+        {"id":"b","content":{"text":"1 1 1 1"},"isCorrect":true},
+        {"id":"c","content":{"text":"1 0 1 0"},"isCorrect":false},
+        {"id":"d","content":{"text":"0 1 0 1"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every square is 1, so every square is black."},
+      "difficultyTier": "easy",
+      "tags": ["picture-grids"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which number means black?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_58ee82b8550ca2c2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A 3-by-3 picture code (1 = black, 0 = white) reads 010 / 111 / 010, row by row. What shape is it?"},
+      "options": [
+        {"id":"a","content":{"text":"a square"},"isCorrect":false},
+        {"id":"b","content":{"text":"a plus sign"},"isCorrect":true},
+        {"id":"c","content":{"text":"a diagonal line"},"isCorrect":false},
+        {"id":"d","content":{"text":"the letter L"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The middle column and middle row are black, which makes a plus sign."},
+      "difficultyTier": "hard",
+      "tags": ["picture-grids"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 3,
+      "hint": {"text":"Shade the 1s in your head."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b270d7a0db67a965",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A 3-by-3 picture code (1 = black, 0 = white) reads 100 / 100 / 111, row by row. What letter does it show?"},
+      "options": [
+        {"id":"a","content":{"text":"T"},"isCorrect":false},
+        {"id":"b","content":{"text":"L"},"isCorrect":true},
+        {"id":"c","content":{"text":"H"},"isCorrect":false},
+        {"id":"d","content":{"text":"O"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The left column and the bottom row are black: the letter L."},
+      "difficultyTier": "hard",
+      "tags": ["picture-grids"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 3,
+      "hint": {"text":"Shade the 1s row by row."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dd9ea19d77b4549c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can a long message be sent with just two signals, like 1 and 0?"},
+      "options": [
+        {"id":"a","content":{"text":"Two signals can stand for just two things."},"isCorrect":false},
+        {"id":"b","content":{"text":"The message gets shorter as it is sent."},"isCorrect":false},
+        {"id":"c","content":{"text":"Each signal carries a whole word by itself."},"isCorrect":false},
+        {"id":"d","content":{"text":"Patterns of the two can stand for many things."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Combining two signals in different orders makes many patterns, enough for letters and pictures."},
+      "difficultyTier": "hard",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"How many patterns can 1s and 0s make together?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_aaba3f514691ec51",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team uses drum beats as a code: 1 beat means \"come,\" 2 beats mean \"wait,\" 3 beats mean \"go home.\" They hear 2 beats. What should they do?"},
+      "options": [
+        {"id":"a","content":{"text":"come"},"isCorrect":false},
+        {"id":"b","content":{"text":"go home"},"isCorrect":false},
+        {"id":"c","content":{"text":"run fast"},"isCorrect":false},
+        {"id":"d","content":{"text":"wait"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In their code, 2 beats mean \"wait.\""},
+      "difficultyTier": "easy",
+      "tags": ["decode"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Count the beats and check the code."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fd04ab7d3b77d5bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How is Braille a code that transfers information?"},
+      "options": [
+        {"id":"a","content":{"text":"Colors on the page stand for each word you see."},"isCorrect":false},
+        {"id":"b","content":{"text":"Patterns of raised dots stand for letters you feel."},"isCorrect":true},
+        {"id":"c","content":{"text":"Sounds from the paper stand for the letters."},"isCorrect":false},
+        {"id":"d","content":{"text":"Smells from the dots stand for the numbers."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Braille uses patterns of raised dots that people read by touch."},
+      "difficultyTier": "medium",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"How do people read Braille?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3f32fbe225c70c7b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A store scanner reads a barcode on a box of cereal. What is the barcode?"},
+      "options": [
+        {"id":"a","content":{"text":"a pattern of lines that stands for the product"},"isCorrect":true},
+        {"id":"b","content":{"text":"a picture of the cereal for decoration"},"isCorrect":false},
+        {"id":"c","content":{"text":"a list of all the cereal's ingredients"},"isCorrect":false},
+        {"id":"d","content":{"text":"a random set of lines with no meaning"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The pattern of thick and thin lines is a code that tells the computer which product it is."},
+      "difficultyTier": "medium",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What does the scanner learn from the lines?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7de296d173936294",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two ways to send \"help\" across a lake at night: Plan A, wave a flag. Plan B, flash a flashlight in Morse code. Which works better, and why?"},
+      "options": [
+        {"id":"a","content":{"text":"Plan A, because flags glow brightly at night"},"isCorrect":false},
+        {"id":"b","content":{"text":"Plan A, because flags are louder than lights"},"isCorrect":false},
+        {"id":"c","content":{"text":"Plan B, because light can be seen in the dark"},"isCorrect":true},
+        {"id":"d","content":{"text":"Plan B, because it makes no light in the dark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A flag can't be seen in the dark, but a flashlight's light can."},
+      "difficultyTier": "medium",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What can you see at night?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_88d415b45fc035e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two ways to send a message through thick fog: Plan A, flash lights. Plan B, sound a horn in a pattern. Which works better?"},
+      "options": [
+        {"id":"a","content":{"text":"Plan A, because fog lets light through"},"isCorrect":false},
+        {"id":"b","content":{"text":"Plan A, because horns are quieter"},"isCorrect":false},
+        {"id":"c","content":{"text":"Plan B, because sound travels through fog"},"isCorrect":true},
+        {"id":"d","content":{"text":"Neither can work at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fog scatters light, but a horn's sound can still be heard."},
+      "difficultyTier": "medium",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What does fog do to light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_04fe869775cea01a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mia sends a picture using a grid of 1s and 0s. Leo sends the same picture by describing it in words. What is one strength of Mia's method?"},
+      "options": [
+        {"id":"a","content":{"text":"It needs no shared code between the two."},"isCorrect":false},
+        {"id":"b","content":{"text":"The receiver can rebuild the exact picture."},"isCorrect":true},
+        {"id":"c","content":{"text":"It uses far fewer signals than the words."},"isCorrect":false},
+        {"id":"d","content":{"text":"It works without any rules or a grid."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Following the grid exactly rebuilds the same picture, square by square."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 3,
+      "hint": {"text":"Can the receiver copy it exactly?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dee014372521841f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is one weakness of Morse code with a flashlight?"},
+      "options": [
+        {"id":"a","content":{"text":"It is slow to send long messages."},"isCorrect":true},
+        {"id":"b","content":{"text":"It can't send letters at all."},"isCorrect":false},
+        {"id":"c","content":{"text":"It works just in the daytime."},"isCorrect":false},
+        {"id":"d","content":{"text":"It needs no one to read it."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sending each letter as dots and dashes takes a long time for long messages."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"How long would a whole story take?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9598aa03067c5721",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A message is sent with a mistake: one dot is missed. What might happen?"},
+      "options": [
+        {"id":"a","content":{"text":"A letter could be read as the wrong letter."},"isCorrect":true},
+        {"id":"b","content":{"text":"The message gets more correct than before."},"isCorrect":false},
+        {"id":"c","content":{"text":"Nothing about the message changes at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"The flashlight gets brighter and brighter."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a code, changing one part of a pattern can change its meaning."},
+      "difficultyTier": "medium",
+      "tags": ["decode"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What does each dot help spell?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_907747f8995038eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do people sometimes send a message twice?"},
+      "options": [
+        {"id":"a","content":{"text":"to check it arrived correctly"},"isCorrect":true},
+        {"id":"b","content":{"text":"to make the code longer"},"isCorrect":false},
+        {"id":"c","content":{"text":"to make the light dimmer"},"isCorrect":false},
+        {"id":"d","content":{"text":"to make the code secret"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sending twice helps catch mistakes, since both copies should match."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What if one copy had an error?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_494d2a63ae8bd358",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is an example of using a pattern to transfer information?"},
+      "options": [
+        {"id":"a","content":{"text":"a rock lying on the beach in the sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"a tree growing tall in an open field"},"isCorrect":false},
+        {"id":"c","content":{"text":"a cloud floating slowly across the sky"},"isCorrect":false},
+        {"id":"d","content":{"text":"a lighthouse with its own flash pattern"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Each lighthouse flashes in its own pattern, telling sailors which one they see."},
+      "difficultyTier": "easy",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which one sends a message?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_98ffa0ea658ff587",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A traffic light uses a code of colors. What does green mean?"},
+      "options": [
+        {"id":"a","content":{"text":"stop"},"isCorrect":false},
+        {"id":"b","content":{"text":"slow"},"isCorrect":false},
+        {"id":"c","content":{"text":"go"},"isCorrect":true},
+        {"id":"d","content":{"text":"turn around"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Green is the agreed signal for \"go.\""},
+      "difficultyTier": "easy",
+      "tags": ["decode"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"What do cars do at a green light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4c3be724ac689d13",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which use patterns to send information? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Braille"},"isCorrect":true},
+        {"id":"b","content":{"text":"a pile of rocks"},"isCorrect":false},
+        {"id":"c","content":{"text":"Morse code"},"isCorrect":true},
+        {"id":"d","content":{"text":"a puddle of water"},"isCorrect":false},
+        {"id":"e","content":{"text":"a barcode"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Morse code, Braille and barcodes are all patterns that stand for information."},
+      "difficultyTier": "easy",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which ones are codes?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ca92fa4ec62a967b",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which would help a code-based message get through correctly? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"the code changes halfway"},"isCorrect":false},
+        {"id":"b","content":{"text":"the signal is clear and strong"},"isCorrect":true},
+        {"id":"c","content":{"text":"both people agree on the code"},"isCorrect":true},
+        {"id":"d","content":{"text":"the message is checked when it arrives"},"isCorrect":true},
+        {"id":"e","content":{"text":"the signal is very faint"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"A shared code, a clear signal and checking help messages arrive correctly."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What could cause a mistake?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a7d001ed38f8d1ca",
+      "questionType": "matching",
+      "prompt": {"text":"Match each code with how it is received."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Morse code with a light"},"rightId":"r0","rightContent":{"text":"seeing"}},
+        {"leftId":"l1","leftContent":{"text":"Morse code with a buzzer"},"rightId":"r1","rightContent":{"text":"hearing"}},
+        {"leftId":"l2","leftContent":{"text":"Braille"},"rightId":"r2","rightContent":{"text":"touching"}},
+        {"leftId":"l3","leftContent":{"text":"a barcode"},"rightId":"r3","rightContent":{"text":"scanning"}}
+      ],
+      "explanation": {"text":"Codes can be sent through light, sound, touch or machines."},
+      "difficultyTier": "medium",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which sense or tool reads each one?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3dfb3722bed1faa6",
+      "questionType": "matching",
+      "prompt": {"text":"Match each picture-code row (1 = black, 0 = white) with what it looks like."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"1 1 1"},"rightId":"r0","rightContent":{"text":"all black"}},
+        {"leftId":"l1","leftContent":{"text":"0 0 0"},"rightId":"r1","rightContent":{"text":"all white"}},
+        {"leftId":"l2","leftContent":{"text":"1 0 1"},"rightId":"r2","rightContent":{"text":"black, white, black"}},
+        {"leftId":"l3","leftContent":{"text":"0 1 0"},"rightId":"r3","rightContent":{"text":"white, black, white"}}
+      ],
+      "explanation": {"text":"Each 1 is a black square and each 0 is a white square."},
+      "difficultyTier": "medium",
+      "tags": ["picture-grids"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Change each number to a color."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1ccdb2a17500a231",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of sending a picture by code in order."},
+      "items": [
+        {"id":"a","content":{"text":"Draw the picture on a grid."},"correctPosition":0},
+        {"id":"b","content":{"text":"Write 1 for black and 0 for white in each square."},"correctPosition":1},
+        {"id":"c","content":{"text":"Send the numbers to a friend."},"correctPosition":2},
+        {"id":"d","content":{"text":"Your friend shades the squares to rebuild the picture."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Grid, code, send, decode."},
+      "difficultyTier": "hard",
+      "tags": ["picture-grids"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 3,
+      "hint": {"text":"What must happen before you can write numbers?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a35a068da0444b8a",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of sending a Morse code message in order."},
+      "items": [
+        {"id":"a","content":{"text":"Write the message."},"correctPosition":0},
+        {"id":"b","content":{"text":"Change each letter to dots and dashes."},"correctPosition":1},
+        {"id":"c","content":{"text":"Send the dots and dashes with a light."},"correctPosition":2},
+        {"id":"d","content":{"text":"The receiver changes them back to letters."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Write, encode, send, decode."},
+      "difficultyTier": "medium",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"You need the message before coding it."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_999fabf29b6db500",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A drum code uses 1 beat for \"come,\" 2 beats for \"wait\" and 3 beats for \"go home.\" How would you tell someone to go home?"},
+      "options": [
+        {"id":"a","content":{"text":"1 beat"},"isCorrect":false},
+        {"id":"b","content":{"text":"2 beats"},"isCorrect":false},
+        {"id":"c","content":{"text":"4 beats"},"isCorrect":false},
+        {"id":"d","content":{"text":"3 beats"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In the code, 3 beats mean \"go home.\""},
+      "difficultyTier": "easy",
+      "tags": ["decode"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which number means go home?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c6b0571f741cb0f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class wants to send messages across the playground without talking. Which solution uses a pattern?"},
+      "options": [
+        {"id":"a","content":{"text":"raise a red card once for \"yes\" and twice for \"no\""},"isCorrect":true},
+        {"id":"b","content":{"text":"shout as loudly as possible across the field"},"isCorrect":false},
+        {"id":"c","content":{"text":"run across the field to tell them in person"},"isCorrect":false},
+        {"id":"d","content":{"text":"whisper the message to the person beside you"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Raising a card in a set pattern is a code that carries \"yes\" or \"no.\""},
+      "difficultyTier": "medium",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which one has an agreed pattern?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_468d695601025955",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do computers use patterns of 1s and 0s?"},
+      "options": [
+        {"id":"a","content":{"text":"Computers can read just one number."},"isCorrect":false},
+        {"id":"b","content":{"text":"Patterns of 1s and 0s make computers slower."},"isCorrect":false},
+        {"id":"c","content":{"text":"1s and 0s can stand for just two things."},"isCorrect":false},
+        {"id":"d","content":{"text":"Two clear signals are easy to send and read."},"isCorrect":true}
+      ],
+      "explanation": {"text":"On or off, 1 or 0, is simple and reliable, and patterns of them carry any information."},
+      "difficultyTier": "hard",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"How simple are two signals?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cd7aef076e617f1c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A 2-by-2 picture code (1 = black, 0 = white) reads 10 / 01. What does it look like?"},
+      "options": [
+        {"id":"a","content":{"text":"a black top row"},"isCorrect":false},
+        {"id":"b","content":{"text":"black squares on a diagonal"},"isCorrect":true},
+        {"id":"c","content":{"text":"a black left column"},"isCorrect":false},
+        {"id":"d","content":{"text":"all four squares black"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Top left and bottom right are black: a diagonal."},
+      "difficultyTier": "hard",
+      "tags": ["picture-grids"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which squares are 1?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9c114c0310790417",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ben and Kim compared two codes for sending a 10-letter name. Code A took 2 minutes. Code B took 30 seconds. Both arrived correctly. Which is better for speed?"},
+      "options": [
+        {"id":"a","content":{"text":"Code A"},"isCorrect":false},
+        {"id":"b","content":{"text":"both are the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"neither one"},"isCorrect":false},
+        {"id":"d","content":{"text":"Code B"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Both worked, but Code B was faster."},
+      "difficultyTier": "easy",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which took less time?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d2ae77bc2371a1cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Code A sends messages fast but makes many mistakes. Code B is slower but has no mistakes. Which would you choose for an emergency message, and why?"},
+      "options": [
+        {"id":"a","content":{"text":"Code A, because mistakes do not matter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Code A, because slower is worse"},"isCorrect":false},
+        {"id":"c","content":{"text":"Code B, because the message must be correct"},"isCorrect":true},
+        {"id":"d","content":{"text":"Code B, because it is faster"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In an emergency, a wrong message could be dangerous, so being correct matters more."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 3,
+      "hint": {"text":"What matters most in an emergency?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6cb6ec3544d5b86f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a way to send a message using a pattern of sound?"},
+      "options": [
+        {"id":"a","content":{"text":"waving a flag in the air"},"isCorrect":false},
+        {"id":"b","content":{"text":"holding up a picture"},"isCorrect":false},
+        {"id":"c","content":{"text":"pointing at a sign"},"isCorrect":false},
+        {"id":"d","content":{"text":"tapping a rhythm on a pipe"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Taps in a rhythm are a sound pattern that can carry a message."},
+      "difficultyTier": "easy",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which one makes sound?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_02dcc801f28fb873",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sailors once used flags in different positions to send letters. What did each position stand for?"},
+      "options": [
+        {"id":"a","content":{"text":"the color of the sea that day"},"isCorrect":false},
+        {"id":"b","content":{"text":"a letter or number in their code"},"isCorrect":true},
+        {"id":"c","content":{"text":"the name of the ship's cook"},"isCorrect":false},
+        {"id":"d","content":{"text":"the weather on land"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In flag signaling, each arm position stands for a letter or number."},
+      "difficultyTier": "medium",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"It was a code for spelling messages."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1680af41b5b886a7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A picture of a smiley face is sent with a grid code. The receiver gets every number but shades 1 as white and 0 as black. What happens?"},
+      "options": [
+        {"id":"a","content":{"text":"The picture comes out with colors swapped."},"isCorrect":true},
+        {"id":"b","content":{"text":"The picture comes out exactly right."},"isCorrect":false},
+        {"id":"c","content":{"text":"No picture can be made at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"The picture turns into words."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Using the code backwards swaps black and white, so the picture looks reversed."},
+      "difficultyTier": "hard",
+      "tags": ["picture-grids"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 3,
+      "hint": {"text":"What if the receiver mixes up the code?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4422854411c534e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best reason to use light instead of sound for a signal across a quiet valley at night?"},
+      "options": [
+        {"id":"a","content":{"text":"Sound cannot travel across valleys."},"isCorrect":false},
+        {"id":"b","content":{"text":"Light can be seen far away in the dark."},"isCorrect":true},
+        {"id":"c","content":{"text":"Light is much quieter than sound."},"isCorrect":false},
+        {"id":"d","content":{"text":"Sound works just in the daytime."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A bright light can be seen across a dark valley; either could work, but light carries well at night."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What is easy to see at night?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_df4e2d5d4c3a546e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does a QR code on a poster send information to a phone?"},
+      "options": [
+        {"id":"a","content":{"text":"The phone hears the poster talking aloud."},"isCorrect":false},
+        {"id":"b","content":{"text":"The poster sends light out to the phone."},"isCorrect":false},
+        {"id":"c","content":{"text":"The phone camera reads the pattern of squares."},"isCorrect":true},
+        {"id":"d","content":{"text":"The phone smells the ink on the poster."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The black-and-white square pattern is a code the phone's camera decodes."},
+      "difficultyTier": "easy",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What does the phone look at?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_eb6218181ad652be",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question would help compare two ways of sending a message?"},
+      "options": [
+        {"id":"a","content":{"text":"Which one has the prettiest colors of all?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Which one is my very favorite to look at?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Which one was invented first, long ago?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Which one gets the message there right and fast?"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A good comparison looks at how well each solves the problem: accuracy and speed."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 3,
+      "hint": {"text":"What is the job of a message system?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8237eb2943871d4e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: In Morse code, a short signal is called a dot and a long signal is called a ____."},
+      "answer": {"acceptedValues":["dash"],"displayAnswer":"dash"},
+      "explanation": {"text":"Morse code uses dots (short) and dashes (long)."},
+      "difficultyTier": "medium",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"It rhymes with \"cash.\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6469b1a347e55020",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A \"talking drum\" in West Africa copies the rise and fall of speech to send messages between villages. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Drums can be heard in just one room."},"isCorrect":false},
+        {"id":"b","content":{"text":"Sound patterns cannot carry any meaning."},"isCorrect":false},
+        {"id":"c","content":{"text":"Sound patterns can carry messages over distance."},"isCorrect":true},
+        {"id":"d","content":{"text":"Drums can send messages just in daylight."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Changing pitch and rhythm makes patterns that listeners understand."},
+      "difficultyTier": "medium",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What carries the message?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f6659f1f28d184ed",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A friend sends you · − (A) and − · · · (B) in Morse code. You receive · − then − · · ·. What did your friend send?"},
+      "options": [
+        {"id":"a","content":{"text":"BA"},"isCorrect":false},
+        {"id":"b","content":{"text":"AA"},"isCorrect":false},
+        {"id":"c","content":{"text":"AB"},"isCorrect":true},
+        {"id":"d","content":{"text":"BB"},"isCorrect":false}
+      ],
+      "explanation": {"text":"· − is A and − · · · is B, so the message is AB."},
+      "difficultyTier": "medium",
+      "tags": ["decode"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Match each pattern to its letter in order."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_69bd0370a3ae6661",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shows a solution using patterns for a deaf student to know the class bell rang?"},
+      "options": [
+        {"id":"a","content":{"text":"a louder bell that rings two times"},"isCorrect":false},
+        {"id":"b","content":{"text":"a bell that rings in a different room"},"isCorrect":false},
+        {"id":"c","content":{"text":"a light that flashes twice when the bell rings"},"isCorrect":true},
+        {"id":"d","content":{"text":"a bell with no sound at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A flashing light pattern carries the same message without sound."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 3,
+      "hint": {"text":"Which one doesn't need hearing?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c3dc3f59bfde2142",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A message in a grid code is 0110 / 1001 / 0110 (1 = black). If one 1 is changed to 0 by mistake, what happens to the picture?"},
+      "options": [
+        {"id":"a","content":{"text":"One square comes out white instead of black."},"isCorrect":true},
+        {"id":"b","content":{"text":"The whole picture turns black at once."},"isCorrect":false},
+        {"id":"c","content":{"text":"Nothing at all changes in the picture."},"isCorrect":false},
+        {"id":"d","content":{"text":"The picture turns into dots and dashes."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each number controls one square, so one mistake changes one square."},
+      "difficultyTier": "hard",
+      "tags": ["picture-grids"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"How many squares does one number control?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8d7900d2c8e91037",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do Morse code, picture grids and Braille have in common?"},
+      "options": [
+        {"id":"a","content":{"text":"They all need sound to work."},"isCorrect":false},
+        {"id":"b","content":{"text":"They all need to be read by touch."},"isCorrect":false},
+        {"id":"c","content":{"text":"They all use patterns to carry information."},"isCorrect":true},
+        {"id":"d","content":{"text":"They all use the colors of a rainbow."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each turns information into a pattern that can be sent and decoded."},
+      "difficultyTier": "medium",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What do all three use?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_33e8d7c684bbb4d8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two kids made codes for \"yes.\" Kid A: one clap. Kid B: one clap, but a clap also means \"maybe.\" Which code works better?"},
+      "options": [
+        {"id":"a","content":{"text":"Kid B's, because claps can mean more things"},"isCorrect":false},
+        {"id":"b","content":{"text":"Both work the same way"},"isCorrect":false},
+        {"id":"c","content":{"text":"Kid A's, because one clap means one thing"},"isCorrect":true},
+        {"id":"d","content":{"text":"Neither code can work"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A code works best when each pattern has only one meaning."},
+      "difficultyTier": "hard",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 3,
+      "hint": {"text":"What if one pattern means two things?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fc82277c285e781d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which tool could be used to send a pattern of light?"},
+      "options": [
+        {"id":"a","content":{"text":"a flashlight"},"isCorrect":true},
+        {"id":"b","content":{"text":"a drum"},"isCorrect":false},
+        {"id":"c","content":{"text":"a whistle"},"isCorrect":false},
+        {"id":"d","content":{"text":"a bell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A flashlight can be switched on and off in a pattern. The others make sound."},
+      "difficultyTier": "easy",
+      "tags": ["codes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which one makes light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_af35c03d3461e912",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Long ago, some people sent messages with puffs of smoke. Why did this work best on clear days?"},
+      "options": [
+        {"id":"a","content":{"text":"Smoke can be heard in clear weather."},"isCorrect":false},
+        {"id":"b","content":{"text":"Clouds help smoke send letters."},"isCorrect":false},
+        {"id":"c","content":{"text":"Smoke shines in the dark."},"isCorrect":false},
+        {"id":"d","content":{"text":"The puffs could be seen from far away."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Smoke puffs are seen, so clear weather let distant people see the pattern."},
+      "difficultyTier": "medium",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"How did people notice the smoke?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cf37656c15db3c4b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why did people invent codes for sending messages far away?"},
+      "options": [
+        {"id":"a","content":{"text":"Voices travel much too far."},"isCorrect":false},
+        {"id":"b","content":{"text":"Voices can't travel very far."},"isCorrect":true},
+        {"id":"c","content":{"text":"Codes make messages harder to send."},"isCorrect":false},
+        {"id":"d","content":{"text":"Paper can't hold any words."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A shout fades with distance, but light, sound and electric patterns can travel much farther."},
+      "difficultyTier": "easy",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"How far can you shout?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7dd5f0a49d082880",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A grid picture is 5 squares wide and 5 squares tall. How many 1s and 0s are needed to send it?"},
+      "options": [
+        {"id":"a","content":{"text":"10"},"isCorrect":false},
+        {"id":"b","content":{"text":"25"},"isCorrect":true},
+        {"id":"c","content":{"text":"5"},"isCorrect":false},
+        {"id":"d","content":{"text":"50"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each square needs one number: 5 × 5 = 25."},
+      "difficultyTier": "hard",
+      "tags": ["picture-grids"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"One number for each square."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9768a2591b32ad76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is an advantage of sending a picture as numbers instead of mailing the drawing?"},
+      "options": [
+        {"id":"a","content":{"text":"The numbers can be sent quickly over long distances."},"isCorrect":true},
+        {"id":"b","content":{"text":"The numbers weigh more than the drawing does."},"isCorrect":false},
+        {"id":"c","content":{"text":"The numbers need a stamp to be sent."},"isCorrect":false},
+        {"id":"d","content":{"text":"The numbers must travel by boat."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Numbers can be sent instantly by light, sound or electricity, much faster than mail."},
+      "difficultyTier": "medium",
+      "tags": ["compare-solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which travels faster?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

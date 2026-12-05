@@ -1,0 +1,103 @@
+{
+  "skillId": "ela-7-argument-claims-evidence",
+  "subject": "ela",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_131167325c5e3515",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Claim: \"Schools should start later in the morning.\" Evidence given: \"Multiple scientific studies show teenagers’ sleep cycles naturally shift later, and schools that delayed start times saw improved attendance and grades.\" Is this evidence sound (strong and relevant) support for the claim?"},
+      "options": [
+        {"id":"a","content":{"text":"Yes, it is sound evidence"},"isCorrect":true},
+        {"id":"b","content":{"text":"No, it is not sound evidence"},"isCorrect":false},
+        {"id":"c","content":{"text":"The claim is impossible to evaluate"},"isCorrect":false},
+        {"id":"d","content":{"text":"It depends on how long the evidence is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This evidence is sound because the evidence directly relates to the claim and comes from credible scientific studies with measurable results."},
+      "difficultyTier": "medium",
+      "tags": ["argument-claims-evidence","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a9f0b9e163358b34",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Claim: \"This new video game is the best game ever made.\" Evidence given: \"My friend said he liked it.\" Is this evidence sound (strong and relevant) support for the claim?"},
+      "options": [
+        {"id":"a","content":{"text":"Yes, it is sound evidence"},"isCorrect":false},
+        {"id":"b","content":{"text":"No, it is not sound evidence"},"isCorrect":true},
+        {"id":"c","content":{"text":"The claim is impossible to evaluate"},"isCorrect":false},
+        {"id":"d","content":{"text":"It depends on how long the evidence is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This evidence is NOT sound because one friend’s personal opinion is not strong or sufficient evidence to support such a broad claim."},
+      "difficultyTier": "medium",
+      "tags": ["argument-claims-evidence","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dc27c7fbc73548cf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Claim: \"Recycling programs reduce landfill waste.\" Evidence given: \"City data shows landfill waste dropped 30% in the five years after a mandatory recycling program began, with no other major policy changes during that time.\" Is this evidence sound (strong and relevant) support for the claim?"},
+      "options": [
+        {"id":"a","content":{"text":"It depends on how long the evidence is"},"isCorrect":false},
+        {"id":"b","content":{"text":"No, it is not sound evidence"},"isCorrect":false},
+        {"id":"c","content":{"text":"The claim is impossible to evaluate"},"isCorrect":false},
+        {"id":"d","content":{"text":"Yes, it is sound evidence"},"isCorrect":true}
+      ],
+      "explanation": {"text":"This evidence is sound because the evidence is specific, measurable, and directly tied to the claim with few other explanations for the change."},
+      "difficultyTier": "medium",
+      "tags": ["argument-claims-evidence","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_369586d8214a279c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Claim: \"Eating carrots will make you see in the dark.\" Evidence given: \"Carrots contain vitamin A, which is good for eye health.\" Is this evidence sound (strong and relevant) support for the claim?"},
+      "options": [
+        {"id":"a","content":{"text":"The claim is impossible to evaluate"},"isCorrect":false},
+        {"id":"b","content":{"text":"Yes, it is sound evidence"},"isCorrect":false},
+        {"id":"c","content":{"text":"No, it is not sound evidence"},"isCorrect":true},
+        {"id":"d","content":{"text":"It depends on how long the evidence is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This evidence is NOT sound because the evidence about general eye health does not actually support the specific, exaggerated claim about seeing in the dark."},
+      "difficultyTier": "hard",
+      "tags": ["argument-claims-evidence","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_680799e294f7fcd7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Claim: \"This brand of running shoes will make you run a marathon.\" Evidence given: \"A famous athlete appears in the shoe company’s advertisement.\" Is this evidence sound (strong and relevant) support for the claim?"},
+      "options": [
+        {"id":"a","content":{"text":"No, it is not sound evidence"},"isCorrect":true},
+        {"id":"b","content":{"text":"Yes, it is sound evidence"},"isCorrect":false},
+        {"id":"c","content":{"text":"The claim is impossible to evaluate"},"isCorrect":false},
+        {"id":"d","content":{"text":"It depends on how long the evidence is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This evidence is NOT sound because a celebrity endorsement in an ad is not scientific evidence that the shoes themselves improve running ability."},
+      "difficultyTier": "hard",
+      "tags": ["argument-claims-evidence","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7a03b684e414fc08",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Claim: \"Regular handwashing reduces the spread of illness.\" Evidence given: \"Multiple controlled studies across different schools found that students in classrooms with scheduled handwashing had significantly fewer sick days than those without.\" Is this evidence sound (strong and relevant) support for the claim?"},
+      "options": [
+        {"id":"a","content":{"text":"The claim is impossible to evaluate"},"isCorrect":false},
+        {"id":"b","content":{"text":"No, it is not sound evidence"},"isCorrect":false},
+        {"id":"c","content":{"text":"Yes, it is sound evidence"},"isCorrect":true},
+        {"id":"d","content":{"text":"It depends on how long the evidence is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This evidence is sound because the evidence comes from controlled studies with a clear, measurable link between the practice and the outcome."},
+      "difficultyTier": "hard",
+      "tags": ["argument-claims-evidence","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

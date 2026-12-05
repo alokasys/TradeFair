@@ -1,0 +1,359 @@
+{
+  "skillId": "ela-5-evidence-claims",
+  "subject": "ela",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_a78c4531dd30d6f3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"It strengthens the heart and lungs\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Recycling helps reduce landfill waste."},"isCorrect":false},
+        {"id":"b","content":{"text":"Reading regularly improves vocabulary."},"isCorrect":false},
+        {"id":"c","content":{"text":"Regular exercise improves overall health."},"isCorrect":true},
+        {"id":"d","content":{"text":"This evidence does not support any claim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"It strengthens the heart and lungs\" is evidence supporting the claim that regular exercise improves overall health."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1b39b58563f6984a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"It can improve mood and reduce stress\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Getting enough sleep improves school performance."},"isCorrect":false},
+        {"id":"b","content":{"text":"Recycling helps reduce landfill waste."},"isCorrect":false},
+        {"id":"c","content":{"text":"Regular exercise improves overall health."},"isCorrect":true},
+        {"id":"d","content":{"text":"This evidence does not support any claim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"It can improve mood and reduce stress\" is evidence supporting the claim that regular exercise improves overall health."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_784d045f90bb0cda",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"It helps maintain a healthy weight\"?"},
+      "options": [
+        {"id":"a","content":{"text":"This evidence does not support any claim"},"isCorrect":false},
+        {"id":"b","content":{"text":"Getting enough sleep improves school performance."},"isCorrect":false},
+        {"id":"c","content":{"text":"Planting trees helps fight climate change."},"isCorrect":false},
+        {"id":"d","content":{"text":"Regular exercise improves overall health."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"It helps maintain a healthy weight\" is evidence supporting the claim that regular exercise improves overall health."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2419998971ff5ed1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Claim: \"Regular exercise improves overall health.\" Which of these is the WEAKEST piece of evidence for this claim?"},
+      "options": [
+        {"id":"a","content":{"text":"My cousin thinks exercise is boring"},"isCorrect":true},
+        {"id":"b","content":{"text":"It strengthens the heart and lungs"},"isCorrect":false},
+        {"id":"c","content":{"text":"It can improve mood and reduce stress"},"isCorrect":false},
+        {"id":"d","content":{"text":"It helps maintain a healthy weight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"My cousin thinks exercise is boring\" is an opinion or irrelevant detail, not real evidence supporting the claim."},
+      "difficultyTier": "hard",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4a61996ac4e5a924",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"It exposes readers to new words in context\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Reading regularly improves vocabulary."},"isCorrect":true},
+        {"id":"b","content":{"text":"Regular exercise improves overall health."},"isCorrect":false},
+        {"id":"c","content":{"text":"Recycling helps reduce landfill waste."},"isCorrect":false},
+        {"id":"d","content":{"text":"This evidence does not support any claim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"It exposes readers to new words in context\" is evidence supporting the claim that reading regularly improves vocabulary."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_109b307182e336d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"Studies show frequent readers score higher on vocabulary tests\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Getting enough sleep improves school performance."},"isCorrect":false},
+        {"id":"b","content":{"text":"Recycling helps reduce landfill waste."},"isCorrect":false},
+        {"id":"c","content":{"text":"Reading regularly improves vocabulary."},"isCorrect":true},
+        {"id":"d","content":{"text":"This evidence does not support any claim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Studies show frequent readers score higher on vocabulary tests\" is evidence supporting the claim that reading regularly improves vocabulary."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_44df8b4d2986bc10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"It builds familiarity with sentence structure\"?"},
+      "options": [
+        {"id":"a","content":{"text":"This evidence does not support any claim"},"isCorrect":false},
+        {"id":"b","content":{"text":"Getting enough sleep improves school performance."},"isCorrect":false},
+        {"id":"c","content":{"text":"Planting trees helps fight climate change."},"isCorrect":false},
+        {"id":"d","content":{"text":"Reading regularly improves vocabulary."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"It builds familiarity with sentence structure\" is evidence supporting the claim that reading regularly improves vocabulary."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1b32056046056405",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Claim: \"Reading regularly improves vocabulary.\" Which of these is the WEAKEST piece of evidence for this claim?"},
+      "options": [
+        {"id":"a","content":{"text":"It builds familiarity with sentence structure"},"isCorrect":false},
+        {"id":"b","content":{"text":"It exposes readers to new words in context"},"isCorrect":false},
+        {"id":"c","content":{"text":"Studies show frequent readers score higher on vocabulary tests"},"isCorrect":false},
+        {"id":"d","content":{"text":"Books are usually longer than magazines"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Books are usually longer than magazines\" is an opinion or irrelevant detail, not real evidence supporting the claim."},
+      "difficultyTier": "hard",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e79f25e1983423df",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"Recycled materials are reused instead of thrown away\"?"},
+      "options": [
+        {"id":"a","content":{"text":"This evidence does not support any claim"},"isCorrect":false},
+        {"id":"b","content":{"text":"Regular exercise improves overall health."},"isCorrect":false},
+        {"id":"c","content":{"text":"Reading regularly improves vocabulary."},"isCorrect":false},
+        {"id":"d","content":{"text":"Recycling helps reduce landfill waste."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Recycled materials are reused instead of thrown away\" is evidence supporting the claim that recycling helps reduce landfill waste."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_34ebb726b13b2a18",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"Less trash means less space needed in landfills\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Reading regularly improves vocabulary."},"isCorrect":false},
+        {"id":"b","content":{"text":"Recycling helps reduce landfill waste."},"isCorrect":true},
+        {"id":"c","content":{"text":"Getting enough sleep improves school performance."},"isCorrect":false},
+        {"id":"d","content":{"text":"This evidence does not support any claim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Less trash means less space needed in landfills\" is evidence supporting the claim that recycling helps reduce landfill waste."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aeb1eab6bb94c844",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"Recycling conserves raw materials that would otherwise be used\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Getting enough sleep improves school performance."},"isCorrect":false},
+        {"id":"b","content":{"text":"Recycling helps reduce landfill waste."},"isCorrect":true},
+        {"id":"c","content":{"text":"Planting trees helps fight climate change."},"isCorrect":false},
+        {"id":"d","content":{"text":"This evidence does not support any claim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Recycling conserves raw materials that would otherwise be used\" is evidence supporting the claim that recycling helps reduce landfill waste."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f4c90d733dea34a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Claim: \"Recycling helps reduce landfill waste.\" Which of these is the WEAKEST piece of evidence for this claim?"},
+      "options": [
+        {"id":"a","content":{"text":"Some people do not like sorting their trash"},"isCorrect":true},
+        {"id":"b","content":{"text":"Recycled materials are reused instead of thrown away"},"isCorrect":false},
+        {"id":"c","content":{"text":"Less trash means less space needed in landfills"},"isCorrect":false},
+        {"id":"d","content":{"text":"Recycling conserves raw materials that would otherwise be used"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Some people do not like sorting their trash\" is an opinion or irrelevant detail, not real evidence supporting the claim."},
+      "difficultyTier": "hard",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_730a1bb35d5865ea",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"Sleep helps the brain organize and store memories from the day\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Reading regularly improves vocabulary."},"isCorrect":false},
+        {"id":"b","content":{"text":"Regular exercise improves overall health."},"isCorrect":false},
+        {"id":"c","content":{"text":"Getting enough sleep improves school performance."},"isCorrect":true},
+        {"id":"d","content":{"text":"This evidence does not support any claim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Sleep helps the brain organize and store memories from the day\" is evidence supporting the claim that getting enough sleep improves school performance."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4f86bca56ef1cf40",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"Well-rested students can concentrate better in class\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Getting enough sleep improves school performance."},"isCorrect":true},
+        {"id":"b","content":{"text":"Reading regularly improves vocabulary."},"isCorrect":false},
+        {"id":"c","content":{"text":"Recycling helps reduce landfill waste."},"isCorrect":false},
+        {"id":"d","content":{"text":"This evidence does not support any claim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Well-rested students can concentrate better in class\" is evidence supporting the claim that getting enough sleep improves school performance."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6d68180da5510a4d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"Studies link insufficient sleep to lower test scores\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Planting trees helps fight climate change."},"isCorrect":false},
+        {"id":"b","content":{"text":"Recycling helps reduce landfill waste."},"isCorrect":false},
+        {"id":"c","content":{"text":"Getting enough sleep improves school performance."},"isCorrect":true},
+        {"id":"d","content":{"text":"This evidence does not support any claim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Studies link insufficient sleep to lower test scores\" is evidence supporting the claim that getting enough sleep improves school performance."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c76f5468b97ee71e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Claim: \"Getting enough sleep improves school performance.\" Which of these is the WEAKEST piece of evidence for this claim?"},
+      "options": [
+        {"id":"a","content":{"text":"Well-rested students can concentrate better in class"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sleep helps the brain organize and store memories from the day"},"isCorrect":false},
+        {"id":"c","content":{"text":"Some students like staying up late"},"isCorrect":true},
+        {"id":"d","content":{"text":"Studies link insufficient sleep to lower test scores"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Some students like staying up late\" is an opinion or irrelevant detail, not real evidence supporting the claim."},
+      "difficultyTier": "hard",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5c3b8678ab067f92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"Trees absorb carbon dioxide from the air as they grow\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Regular exercise improves overall health."},"isCorrect":false},
+        {"id":"b","content":{"text":"Planting trees helps fight climate change."},"isCorrect":true},
+        {"id":"c","content":{"text":"Reading regularly improves vocabulary."},"isCorrect":false},
+        {"id":"d","content":{"text":"This evidence does not support any claim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Trees absorb carbon dioxide from the air as they grow\" is evidence supporting the claim that planting trees helps fight climate change."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ea222dcd54854067",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"Forests provide habitats that support biodiversity\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Recycling helps reduce landfill waste."},"isCorrect":false},
+        {"id":"b","content":{"text":"Reading regularly improves vocabulary."},"isCorrect":false},
+        {"id":"c","content":{"text":"Planting trees helps fight climate change."},"isCorrect":true},
+        {"id":"d","content":{"text":"This evidence does not support any claim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Forests provide habitats that support biodiversity\" is evidence supporting the claim that planting trees helps fight climate change."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_632b56f1b6d15d66",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which claim does this evidence support: \"Tree roots help prevent soil erosion\"?"},
+      "options": [
+        {"id":"a","content":{"text":"This evidence does not support any claim"},"isCorrect":false},
+        {"id":"b","content":{"text":"Recycling helps reduce landfill waste."},"isCorrect":false},
+        {"id":"c","content":{"text":"Getting enough sleep improves school performance."},"isCorrect":false},
+        {"id":"d","content":{"text":"Planting trees helps fight climate change."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Tree roots help prevent soil erosion\" is evidence supporting the claim that planting trees helps fight climate change."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_219c6fd0b8f62649",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Claim: \"Planting trees helps fight climate change.\" Which of these is the WEAKEST piece of evidence for this claim?"},
+      "options": [
+        {"id":"a","content":{"text":"Forests provide habitats that support biodiversity"},"isCorrect":false},
+        {"id":"b","content":{"text":"Trees absorb carbon dioxide from the air as they grow"},"isCorrect":false},
+        {"id":"c","content":{"text":"Some trees produce pretty flowers"},"isCorrect":true},
+        {"id":"d","content":{"text":"Tree roots help prevent soil erosion"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Some trees produce pretty flowers\" is an opinion or irrelevant detail, not real evidence supporting the claim."},
+      "difficultyTier": "hard",
+      "tags": ["evidence-claims","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2a442d83298634a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A \"claim\" in an argument is:"},
+      "options": [
+        {"id":"a","content":{"text":"A point the writer tries to prove"},"isCorrect":true},
+        {"id":"b","content":{"text":"A fact nobody could ever question"},"isCorrect":false},
+        {"id":"c","content":{"text":"A question with no answer"},"isCorrect":false},
+        {"id":"d","content":{"text":"The title of the passage"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A claim is the main point or position an author argues for, which should be backed up with evidence."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_18544dda6b1e185d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Strong evidence for a claim should be:"},
+      "options": [
+        {"id":"a","content":{"text":"Vague, so it fits many claims"},"isCorrect":false},
+        {"id":"b","content":{"text":"Someone’s opinion about the topic"},"isCorrect":false},
+        {"id":"c","content":{"text":"Interesting, even if off topic"},"isCorrect":false},
+        {"id":"d","content":{"text":"Factual and closely tied to the claim"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Strong evidence is specific, factual, and clearly connects to the claim it supports."},
+      "difficultyTier": "medium",
+      "tags": ["evidence-claims","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

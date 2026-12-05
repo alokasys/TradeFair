@@ -1,0 +1,55 @@
+{
+  "skillId": "math-2-place-value-100s",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_37bfa3ffde6d49a7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the value of the 3 in 356?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"30"},"isCorrect":false},
+        {"id":"c","content":{"text":"300"},"isCorrect":true},
+        {"id":"d","content":{"text":"356"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The digit 3 is in the hundreds place, so its value is 300."},
+      "difficultyTier": "medium",
+      "tags": ["place-value","hundreds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4e0ac115c69f1f5a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many tens are in 100?"},
+      "options": [
+        {"id":"a","content":{"text":"1"},"isCorrect":false},
+        {"id":"b","content":{"text":"10"},"isCorrect":true},
+        {"id":"c","content":{"text":"100"},"isCorrect":false},
+        {"id":"d","content":{"text":"1000"},"isCorrect":false}
+      ],
+      "explanation": {"text":"100 = 10 tens. Ten groups of ten make one hundred."},
+      "difficultyTier": "medium",
+      "tags": ["place-value","hundreds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c605aa4168020d96",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Write 400 + 60 + 5 as a single number."},
+      "options": [
+        {"id":"a","content":{"text":"465"},"isCorrect":true},
+        {"id":"b","content":{"text":"456"},"isCorrect":false},
+        {"id":"c","content":{"text":"645"},"isCorrect":false},
+        {"id":"d","content":{"text":"546"},"isCorrect":false}
+      ],
+      "explanation": {"text":"400 + 60 + 5 = 465. This is the expanded form."},
+      "difficultyTier": "medium",
+      "tags": ["place-value","expanded-form"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

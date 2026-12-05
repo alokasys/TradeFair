@@ -1,0 +1,94 @@
+{
+  "skillId": "math-4-area-perimeter",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_a1a0ffeed747fabd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rectangle is 6 cm long and 4 cm wide. What is its area?"},
+      "options": [
+        {"id":"a","content":{"text":"10 cm²"},"isCorrect":false},
+        {"id":"b","content":{"text":"20 cm²"},"isCorrect":false},
+        {"id":"c","content":{"text":"24 cm²"},"isCorrect":true},
+        {"id":"d","content":{"text":"28 cm²"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Area = length × width = 6 × 4 = 24 cm²."},
+      "difficultyTier": "medium",
+      "tags": ["area","formula"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5d8d63dcdf4e0e27",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rectangle is 5 in long and 3 in wide. What is its perimeter?"},
+      "options": [
+        {"id":"a","content":{"text":"8 in"},"isCorrect":false},
+        {"id":"b","content":{"text":"15 in"},"isCorrect":false},
+        {"id":"c","content":{"text":"16 in"},"isCorrect":true},
+        {"id":"d","content":{"text":"30 in"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Perimeter = 2 × (length + width) = 2 × (5 + 3) = 2 × 8 = 16 in."},
+      "difficultyTier": "medium",
+      "tags": ["perimeter","formula"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8ad2f3424dc6da68",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A square has a side length of 7 cm. What is its area?"},
+      "answer": {"acceptedValues":["49"],"displayAnswer":"49 cm²"},
+      "explanation": {"text":"Area of a square = side × side = 7 × 7 = 49 cm²."},
+      "difficultyTier": "medium",
+      "tags": ["area","square"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7a696170f16ae2a1",
+      "questionType": "true_false",
+      "prompt": {"text":"Perimeter measures the space inside a shape, while area measures the distance around it."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — it is the other way around! Area measures the space inside a shape, and perimeter measures the distance around its outside."},
+      "difficultyTier": "medium",
+      "tags": ["area","perimeter","vocabulary"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9fa602311e5f4c40",
+      "questionType": "matching",
+      "prompt": {"text":"Match each measurement term to its definition."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Area"},"rightId":"r0","rightContent":{"text":"The amount of space inside a shape"}},
+        {"leftId":"l1","leftContent":{"text":"Perimeter"},"rightId":"r1","rightContent":{"text":"The distance around the outside of a shape"}},
+        {"leftId":"l2","leftContent":{"text":"Area of a rectangle"},"rightId":"r2","rightContent":{"text":"length × width"}}
+      ],
+      "explanation": {"text":"Area is the space inside; perimeter is the distance around; for a rectangle, area = length × width."},
+      "difficultyTier": "medium",
+      "tags": ["area","perimeter","vocabulary"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a83c6ec16097a4c4",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these rectangles in order from smallest area to largest area: 3 cm × 4 cm, 5 cm × 5 cm, 2 cm × 8 cm."},
+      "items": [
+        {"id":"a","content":{"text":"3 cm × 4 cm"},"correctPosition":0},
+        {"id":"b","content":{"text":"2 cm × 8 cm"},"correctPosition":1},
+        {"id":"c","content":{"text":"5 cm × 5 cm"},"correctPosition":2}
+      ],
+      "explanation": {"text":"3 × 4 = 12 cm², 2 × 8 = 16 cm², 5 × 5 = 25 cm². In order: 12, 16, 25."},
+      "difficultyTier": "hard",
+      "tags": ["area","ordering"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

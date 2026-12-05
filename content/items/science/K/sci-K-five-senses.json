@@ -1,0 +1,1094 @@
+{
+  "skillId": "sci-K-five-senses",
+  "subject": "science",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_02ea5c5edddb0bb6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body part do you use to smell?"},
+      "options": [
+        {"id":"a","content":{"text":"Eyes"},"isCorrect":false},
+        {"id":"b","content":{"text":"Ears"},"isCorrect":false},
+        {"id":"c","content":{"text":"Nose"},"isCorrect":true},
+        {"id":"d","content":{"text":"Hands"},"isCorrect":false}
+      ],
+      "explanation": {"text":"You use your nose to smell things."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","body"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_1d3c7385fd087693",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You hear a dog barking. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hearing"},"isCorrect":true},
+        {"id":"c","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hearing (the sense of sound) uses your ears to detect sounds."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9b3f55d5f11589e9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many senses do humans have?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":false},
+        {"id":"c","content":{"text":"5"},"isCorrect":true},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Humans have 5 senses: sight, hearing, smell, taste, and touch."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9ce96cab75bfdbca",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you see a rainbow in the sky. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Sight"},"isCorrect":true},
+        {"id":"b","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"c","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you see a rainbow in the sky, you are using your sense of sight."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b1578d07c5983221",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you watch a bird fly by. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":true},
+        {"id":"c","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"d","content":{"text":"Touch"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you watch a bird fly by, you are using your sense of sight."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4c1c07be09c7a933",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you read the words in a book. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"b","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sight"},"isCorrect":true},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you read the words in a book, you are using your sense of sight."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c24310bac37b1d89",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you see your friend wave at you. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":true},
+        {"id":"c","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"d","content":{"text":"Smell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you see your friend wave at you, you are using your sense of sight."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_38edd433240c7365",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you watch fireworks light up the night sky. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sight"},"isCorrect":true},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you watch fireworks light up the night sky, you are using your sense of sight."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ac43fbac5b094b85",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you see a car coming down the street. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"b","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sight"},"isCorrect":true},
+        {"id":"d","content":{"text":"Touch"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you see a car coming down the street, you are using your sense of sight."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f297fe5dc05882a7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you watch a movie on a screen. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"b","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sight"},"isCorrect":true},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you watch a movie on a screen, you are using your sense of sight."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_732360505b932c94",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you see the colors of a sunset. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sight"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you see the colors of a sunset, you are using your sense of sight."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e77e37ac13d4b4a6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you notice your shadow on the sidewalk. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":true},
+        {"id":"c","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you notice your shadow on the sidewalk, you are using your sense of sight."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1912999f7a91fd03",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you see a spider spinning a web. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"b","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"c","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sight"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you see a spider spinning a web, you are using your sense of sight."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_88f5c66d4a15d824",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you look at the stars at night. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":true},
+        {"id":"c","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you look at the stars at night, you are using your sense of sight."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_76d250d448602a9c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you watch a ball roll across the floor. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":true},
+        {"id":"c","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"d","content":{"text":"Smell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you watch a ball roll across the floor, you are using your sense of sight."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ce6d50eceff64c2c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you hear a dog barking. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Hearing"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"c","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you hear a dog barking, you are using your sense of hearing."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e938a35387dba959",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you hear music playing. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Hearing"},"isCorrect":true},
+        {"id":"b","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"c","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"d","content":{"text":"Touch"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you hear music playing, you are using your sense of hearing."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3ca4d468c2713ddc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you hear thunder during a storm. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Hearing"},"isCorrect":true},
+        {"id":"b","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"c","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you hear thunder during a storm, you are using your sense of hearing."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eaee7816fdd9013b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you hear someone call your name. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you hear someone call your name, you are using your sense of hearing."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e096fdd317b06538",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you hear a siren from a fire truck. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"c","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you hear a siren from a fire truck, you are using your sense of hearing."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_adea76de2afe119a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you hear birds singing in the morning. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"b","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"c","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you hear birds singing in the morning, you are using your sense of hearing."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6de2367f9744ea27",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you hear the school bell ring. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"b","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hearing"},"isCorrect":true},
+        {"id":"d","content":{"text":"Sight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you hear the school bell ring, you are using your sense of hearing."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8f6288dbd292cb35",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you hear rain tapping on the window. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"b","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hearing"},"isCorrect":true},
+        {"id":"d","content":{"text":"Smell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you hear rain tapping on the window, you are using your sense of hearing."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b71fbd330b81ffc9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you hear a balloon pop. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"c","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you hear a balloon pop, you are using your sense of hearing."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ceefbbd9b3ff2aa3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you hear your favorite song on the radio. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Hearing"},"isCorrect":true},
+        {"id":"b","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"c","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"d","content":{"text":"Touch"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you hear your favorite song on the radio, you are using your sense of hearing."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_65a2b00edb65d55f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you hear leaves crunching under your feet. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Hearing"},"isCorrect":true},
+        {"id":"b","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"c","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you hear leaves crunching under your feet, you are using your sense of hearing."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b996e2505288fa02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you smell cookies baking in the oven. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":true},
+        {"id":"b","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you smell cookies baking in the oven, you are using your sense of smell."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8f7d5715e73c55d0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you smell a flower. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"b","content":{"text":"Smell"},"isCorrect":true},
+        {"id":"c","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you smell a flower, you are using your sense of smell."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_216c40071c30965f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you smell popcorn popping. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"c","content":{"text":"Smell"},"isCorrect":true},
+        {"id":"d","content":{"text":"Touch"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you smell popcorn popping, you are using your sense of smell."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aa063021ea29d218",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you smell rain in the air. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":true},
+        {"id":"b","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"c","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you smell rain in the air, you are using your sense of smell."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c3dbe43a0fd54191",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you smell fresh bread at the bakery. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"b","content":{"text":"Smell"},"isCorrect":true},
+        {"id":"c","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you smell fresh bread at the bakery, you are using your sense of smell."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5c184e5526c57f9d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you smell smoke from a campfire. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you smell smoke from a campfire, you are using your sense of smell."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_867e2fba776652a0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you smell pizza cooking. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"b","content":{"text":"Smell"},"isCorrect":true},
+        {"id":"c","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"d","content":{"text":"Touch"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you smell pizza cooking, you are using your sense of smell."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4f68120f72d34bd2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you smell freshly cut grass. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"b","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"c","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"d","content":{"text":"Smell"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you smell freshly cut grass, you are using your sense of smell."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1594fae37044218b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you smell your favorite soap. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":true},
+        {"id":"b","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you smell your favorite soap, you are using your sense of smell."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a91549d7fbef832f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you smell oranges being peeled. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"c","content":{"text":"Smell"},"isCorrect":true},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you smell oranges being peeled, you are using your sense of smell."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0e99582755bef0a7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you taste a sour lemon. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"c","content":{"text":"Taste"},"isCorrect":true},
+        {"id":"d","content":{"text":"Touch"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you taste a sour lemon, you are using your sense of taste."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dee81f6684820f46",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you taste a sweet cookie. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Taste"},"isCorrect":true},
+        {"id":"c","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you taste a sweet cookie, you are using your sense of taste."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_63ca58322b7046d0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you taste salty chips. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"b","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"c","content":{"text":"Taste"},"isCorrect":true},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you taste salty chips, you are using your sense of taste."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d1fb369eb217494f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you taste cold ice cream. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you taste cold ice cream, you are using your sense of taste."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_56f1bd8a00c98bb7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you taste a spicy pepper. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"c","content":{"text":"Taste"},"isCorrect":true},
+        {"id":"d","content":{"text":"Touch"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you taste a spicy pepper, you are using your sense of taste."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3691643da7506f00",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you taste a juicy watermelon. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Taste"},"isCorrect":true},
+        {"id":"c","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you taste a juicy watermelon, you are using your sense of taste."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_29c6d9a9ee96f1bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you taste warm soup. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"b","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you taste warm soup, you are using your sense of taste."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_13f869405ff1581d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you taste a crunchy apple. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you taste a crunchy apple, you are using your sense of taste."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_411bb8fa7c45b919",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you taste bitter medicine. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"b","content":{"text":"Taste"},"isCorrect":true},
+        {"id":"c","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"d","content":{"text":"Touch"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you taste bitter medicine, you are using your sense of taste."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b64162779cd8d718",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you taste buttery popcorn. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"b","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"c","content":{"text":"Touch"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you taste buttery popcorn, you are using your sense of taste."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e1f050d1c619c185",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you feel a soft, fuzzy blanket. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"b","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"c","content":{"text":"Touch"},"isCorrect":true},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you feel a soft, fuzzy blanket, you are using your sense of touch."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fa8ff0ec1dc2c25c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you feel a rough, bumpy rock. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"c","content":{"text":"Touch"},"isCorrect":true},
+        {"id":"d","content":{"text":"Smell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you feel a rough, bumpy rock, you are using your sense of touch."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_37f3398a4539ecd9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you pet a furry puppy. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Touch"},"isCorrect":true},
+        {"id":"b","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"c","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you pet a furry puppy, you are using your sense of touch."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b3e5c8398cc2d4f6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you feel warm sunshine on your skin. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Touch"},"isCorrect":true},
+        {"id":"b","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"c","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you feel warm sunshine on your skin, you are using your sense of touch."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fef8351dbf69c7a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you feel cold ice in your hand. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"b","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"c","content":{"text":"Touch"},"isCorrect":true},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you feel cold ice in your hand, you are using your sense of touch."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6a075f71b76c52a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you feel sticky glue on your fingers. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"b","content":{"text":"Touch"},"isCorrect":true},
+        {"id":"c","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"d","content":{"text":"Smell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you feel sticky glue on your fingers, you are using your sense of touch."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_313cdfe6c6c16c1a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you feel a smooth, round pebble. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"b","content":{"text":"Touch"},"isCorrect":true},
+        {"id":"c","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you feel a smooth, round pebble, you are using your sense of touch."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1c839dba237e75f0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you feel a sharp, pointy pin. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Touch"},"isCorrect":true},
+        {"id":"b","content":{"text":"Smell"},"isCorrect":false},
+        {"id":"c","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you feel a sharp, pointy pin, you are using your sense of touch."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_650032c054e57477",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you feel wet mud squish between your toes. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Taste"},"isCorrect":false},
+        {"id":"b","content":{"text":"Touch"},"isCorrect":true},
+        {"id":"c","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hearing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you feel wet mud squish between your toes, you are using your sense of touch."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8ade69ae06d7f0fd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you feel a bumpy pineapple. Which sense are you using?"},
+      "options": [
+        {"id":"a","content":{"text":"Touch"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sight"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hearing"},"isCorrect":false},
+        {"id":"d","content":{"text":"Smell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you feel a bumpy pineapple, you are using your sense of touch."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6c6ed40837999716",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body part do you mainly use for your sense of sight?"},
+      "options": [
+        {"id":"a","content":{"text":"ears"},"isCorrect":false},
+        {"id":"b","content":{"text":"eyes"},"isCorrect":true},
+        {"id":"c","content":{"text":"nose"},"isCorrect":false},
+        {"id":"d","content":{"text":"tongue"},"isCorrect":false}
+      ],
+      "explanation": {"text":"You use your eyes for the sense of sight."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_003bd32e5c4ca38e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Your eyes mainly let you do which of these?"},
+      "options": [
+        {"id":"a","content":{"text":"Taste things"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hear sounds"},"isCorrect":false},
+        {"id":"c","content":{"text":"Smell things"},"isCorrect":false},
+        {"id":"d","content":{"text":"See things"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Your eyes are mainly used to see things."},
+      "difficultyTier": "medium",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_51c801a134e07069",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body part do you mainly use for your sense of hearing?"},
+      "options": [
+        {"id":"a","content":{"text":"ears"},"isCorrect":true},
+        {"id":"b","content":{"text":"nose"},"isCorrect":false},
+        {"id":"c","content":{"text":"tongue"},"isCorrect":false},
+        {"id":"d","content":{"text":"skin and hands"},"isCorrect":false}
+      ],
+      "explanation": {"text":"You use your ears for the sense of hearing."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3f32268ec294eb14",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Your ears mainly let you do which of these?"},
+      "options": [
+        {"id":"a","content":{"text":"Feel things"},"isCorrect":false},
+        {"id":"b","content":{"text":"Smell things"},"isCorrect":false},
+        {"id":"c","content":{"text":"Taste things"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hear sounds"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Your ears are mainly used to hear sounds."},
+      "difficultyTier": "medium",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ad03eb54a7632de8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body part do you mainly use for your sense of smell?"},
+      "options": [
+        {"id":"a","content":{"text":"nose"},"isCorrect":true},
+        {"id":"b","content":{"text":"tongue"},"isCorrect":false},
+        {"id":"c","content":{"text":"skin and hands"},"isCorrect":false},
+        {"id":"d","content":{"text":"eyes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"You use your nose for the sense of smell."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d6cd2761f2413e63",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Your nose mainly let you do which of these?"},
+      "options": [
+        {"id":"a","content":{"text":"Taste things"},"isCorrect":false},
+        {"id":"b","content":{"text":"Smell things"},"isCorrect":true},
+        {"id":"c","content":{"text":"Feel things"},"isCorrect":false},
+        {"id":"d","content":{"text":"See things"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Your nose are mainly used to smell things."},
+      "difficultyTier": "medium",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_21fa9cb3ed4704df",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body part do you mainly use for your sense of taste?"},
+      "options": [
+        {"id":"a","content":{"text":"ears"},"isCorrect":false},
+        {"id":"b","content":{"text":"skin and hands"},"isCorrect":false},
+        {"id":"c","content":{"text":"eyes"},"isCorrect":false},
+        {"id":"d","content":{"text":"tongue"},"isCorrect":true}
+      ],
+      "explanation": {"text":"You use your tongue for the sense of taste."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_09c1945ca437e3ae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Your tongue mainly let you do which of these?"},
+      "options": [
+        {"id":"a","content":{"text":"Hear sounds"},"isCorrect":false},
+        {"id":"b","content":{"text":"Feel things"},"isCorrect":false},
+        {"id":"c","content":{"text":"See things"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste things"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Your tongue are mainly used to taste things."},
+      "difficultyTier": "medium",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eceee4401aeceadb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body part do you mainly use for your sense of touch?"},
+      "options": [
+        {"id":"a","content":{"text":"your nose"},"isCorrect":false},
+        {"id":"b","content":{"text":"your eyes"},"isCorrect":false},
+        {"id":"c","content":{"text":"your ears"},"isCorrect":false},
+        {"id":"d","content":{"text":"your skin"},"isCorrect":true}
+      ],
+      "explanation": {"text":"You use your skin and hands for the sense of touch."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_062058153d7d6362",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Your skin and hands mainly let you do which of these?"},
+      "options": [
+        {"id":"a","content":{"text":"Feel things"},"isCorrect":true},
+        {"id":"b","content":{"text":"See things"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hear sounds"},"isCorrect":false},
+        {"id":"d","content":{"text":"Smell things"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Your skin and hands are mainly used to feel things."},
+      "difficultyTier": "medium",
+      "tags": ["five-senses","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1cecfc4437b77825",
+      "questionType": "true_false",
+      "prompt": {"text":"Humans have 5 senses."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — the 5 senses are sight, hearing, smell, taste, and touch."},
+      "difficultyTier": "easy",
+      "tags": ["five-senses","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cd178efa4242c36e",
+      "questionType": "matching",
+      "prompt": {"text":"Match each sense to the body part used for it."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Sight"},"rightId":"r0","rightContent":{"text":"eyes"}},
+        {"leftId":"l1","leftContent":{"text":"Hearing"},"rightId":"r1","rightContent":{"text":"ears"}},
+        {"leftId":"l2","leftContent":{"text":"Smell"},"rightId":"r2","rightContent":{"text":"nose"}},
+        {"leftId":"l3","leftContent":{"text":"Taste"},"rightId":"r3","rightContent":{"text":"tongue"}},
+        {"leftId":"l4","leftContent":{"text":"Touch"},"rightId":"r4","rightContent":{"text":"skin and hands"}}
+      ],
+      "explanation": {"text":"Each sense has its own body part: eyes for sight, ears for hearing, a nose for smell, a tongue for taste, and skin/hands for touch."},
+      "difficultyTier": "medium",
+      "tags": ["five-senses","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

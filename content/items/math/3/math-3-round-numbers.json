@@ -1,0 +1,55 @@
+{
+  "skillId": "math-3-round-numbers",
+  "subject": "math",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_21206290dab4bfe1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Round 47 to the nearest 10."},
+      "options": [
+        {"id":"a","content":{"text":"40"},"isCorrect":false},
+        {"id":"b","content":{"text":"50"},"isCorrect":true},
+        {"id":"c","content":{"text":"45"},"isCorrect":false},
+        {"id":"d","content":{"text":"47"},"isCorrect":false}
+      ],
+      "explanation": {"text":"47 rounded to the nearest 10 is 50. Since 7 ≥ 5, round up."},
+      "difficultyTier": "easy",
+      "tags": ["rounding","tens"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_fe4120e7270193c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Round 343 to the nearest 100."},
+      "options": [
+        {"id":"a","content":{"text":"300"},"isCorrect":true},
+        {"id":"b","content":{"text":"340"},"isCorrect":false},
+        {"id":"c","content":{"text":"400"},"isCorrect":false},
+        {"id":"d","content":{"text":"350"},"isCorrect":false}
+      ],
+      "explanation": {"text":"343 rounded to the nearest 100 is 300. The tens digit is 4, which is less than 5, so round down."},
+      "difficultyTier": "medium",
+      "tags": ["rounding","hundreds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3e6da183f3c409f6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Round 85 to the nearest 10."},
+      "options": [
+        {"id":"a","content":{"text":"80"},"isCorrect":false},
+        {"id":"b","content":{"text":"85"},"isCorrect":false},
+        {"id":"c","content":{"text":"90"},"isCorrect":true},
+        {"id":"d","content":{"text":"100"},"isCorrect":false}
+      ],
+      "explanation": {"text":"85 rounded to the nearest 10 is 90. When the ones digit is 5, round up."},
+      "difficultyTier": "medium",
+      "tags": ["rounding","tens"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "skillId": "math-1-represent-data",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_46181988757bb6b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class voted for their favorite fruit: Apple = 5, Banana = 3, Grape = 2. How many students chose apple?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":false},
+        {"id":"c","content":{"text":"5"},"isCorrect":true},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"5 students chose apple, as shown in the data."},
+      "difficultyTier": "easy",
+      "tags": ["data","read-graph"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9bde529819673170",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Using the same data (Apple = 5, Banana = 3, Grape = 2), how many students were asked in total?"},
+      "options": [
+        {"id":"a","content":{"text":"8"},"isCorrect":false},
+        {"id":"b","content":{"text":"9"},"isCorrect":false},
+        {"id":"c","content":{"text":"10"},"isCorrect":true},
+        {"id":"d","content":{"text":"11"},"isCorrect":false}
+      ],
+      "explanation": {"text":"5 + 3 + 2 = 10 students in total."},
+      "difficultyTier": "medium",
+      "tags": ["data","total"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6cbab8cc4666a595",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Using the same data (Apple = 5, Banana = 3, Grape = 2), which fruit was chosen the fewest times?"},
+      "options": [
+        {"id":"a","content":{"text":"Apple"},"isCorrect":false},
+        {"id":"b","content":{"text":"Banana"},"isCorrect":false},
+        {"id":"c","content":{"text":"Grape"},"isCorrect":true},
+        {"id":"d","content":{"text":"They are tied"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Grape was chosen only 2 times, fewer than apple (5) or banana (3)."},
+      "difficultyTier": "easy",
+      "tags": ["data","compare"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_818f59623aef6764",
+      "questionType": "true_false",
+      "prompt": {"text":"In the fruit data above (Apple = 5, Banana = 3, Grape = 2), more students chose banana than apple."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No! 3 students chose banana, but 5 chose apple — more students chose apple."},
+      "difficultyTier": "medium",
+      "tags": ["data","compare"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_afab2bb79800f0a6",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Apple = 5, Banana = 3, Grape = 2. How many MORE students chose apple than grape?"},
+      "answer": {"acceptedValues":["3"],"displayAnswer":"3"},
+      "explanation": {"text":"5 - 2 = 3 more students chose apple than grape."},
+      "difficultyTier": "medium",
+      "tags": ["data","compare","subtraction"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b82e0c90d913795e",
+      "questionType": "multi_select",
+      "prompt": {"text":"Apple = 5, Banana = 3, Grape = 2. Which statements are true? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Apple was the most popular fruit"},"isCorrect":true},
+        {"id":"b","content":{"text":"Banana was chosen by exactly 3 students"},"isCorrect":true},
+        {"id":"c","content":{"text":"Grape and banana were chosen the same number of times"},"isCorrect":false},
+        {"id":"d","content":{"text":"10 students were counted in total"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Apple (5) was the most popular. Banana was chosen 3 times. Grape (2) and banana (3) are NOT the same. 5 + 3 + 2 = 10 total."},
+      "difficultyTier": "hard",
+      "tags": ["data","compare"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "skillId": "sci-5-human-body-systems",
+  "subject": "science",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_df986d5813537dad",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The main job of the respiratory system is to:"},
+      "options": [
+        {"id":"a","content":{"text":"Pump blood all through the body"},"isCorrect":false},
+        {"id":"b","content":{"text":"Break down food into nutrients"},"isCorrect":false},
+        {"id":"c","content":{"text":"Take in oxygen and remove carbon dioxide"},"isCorrect":true},
+        {"id":"d","content":{"text":"Send messages between brain and body"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The respiratory system (lungs, airways) exchanges gases: oxygen in, carbon dioxide out."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","respiratory"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_35b0928cbb91d341",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The heart is part of which body system?"},
+      "options": [
+        {"id":"a","content":{"text":"Digestive"},"isCorrect":false},
+        {"id":"b","content":{"text":"Respiratory"},"isCorrect":false},
+        {"id":"c","content":{"text":"Nervous"},"isCorrect":false},
+        {"id":"d","content":{"text":"Circulatory"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The heart is the main organ of the circulatory system, which pumps blood throughout the body."},
+      "difficultyTier": "easy",
+      "tags": ["human-body","circulatory"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6f9a71f4a6b7d652",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the job of the digestive system?"},
+      "options": [
+        {"id":"a","content":{"text":"Move the bones and muscles"},"isCorrect":false},
+        {"id":"b","content":{"text":"Break down food for energy and nutrients"},"isCorrect":true},
+        {"id":"c","content":{"text":"Carry messages to the brain"},"isCorrect":false},
+        {"id":"d","content":{"text":"Filter waste out of the blood as urine"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The digestive system breaks food into nutrients the body can absorb and use for energy."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","digestive"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6cdfffc4b499e3d5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main job of the respiratory system?"},
+      "options": [
+        {"id":"a","content":{"text":"supports the body’s shape and protects internal organs"},"isCorrect":false},
+        {"id":"b","content":{"text":"pumps blood throughout the body, carrying oxygen and nutrients"},"isCorrect":false},
+        {"id":"c","content":{"text":"breaks down food into nutrients the body can use for energy"},"isCorrect":false},
+        {"id":"d","content":{"text":"brings oxygen into the body and removes carbon dioxide"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The respiratory system brings oxygen into the body and removes carbon dioxide."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e062afa79b99d3bb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body parts make up the respiratory system?"},
+      "options": [
+        {"id":"a","content":{"text":"lungs and airways"},"isCorrect":true},
+        {"id":"b","content":{"text":"the stomach and intestines"},"isCorrect":false},
+        {"id":"c","content":{"text":"bones"},"isCorrect":false},
+        {"id":"d","content":{"text":"muscles"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The respiratory system is made up mainly of lungs and airways."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ccf1f9a833bc3bd2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main job of the circulatory system?"},
+      "options": [
+        {"id":"a","content":{"text":"breaks down food into nutrients the body can use for energy"},"isCorrect":false},
+        {"id":"b","content":{"text":"pumps blood throughout the body, carrying oxygen and nutrients"},"isCorrect":true},
+        {"id":"c","content":{"text":"supports the body’s shape and protects internal organs"},"isCorrect":false},
+        {"id":"d","content":{"text":"allows the body to move by contracting and relaxing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The circulatory system pumps blood throughout the body, carrying oxygen and nutrients."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0fb2b4b0b5068a8d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body parts make up the circulatory system?"},
+      "options": [
+        {"id":"a","content":{"text":"muscles"},"isCorrect":false},
+        {"id":"b","content":{"text":"bones"},"isCorrect":false},
+        {"id":"c","content":{"text":"the heart and blood vessels"},"isCorrect":true},
+        {"id":"d","content":{"text":"the brain, spinal cord, and nerves"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The circulatory system is made up mainly of the heart and blood vessels."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eb4d261e6cfc6aa4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main job of the digestive system?"},
+      "options": [
+        {"id":"a","content":{"text":"sends messages between the brain and the rest of the body"},"isCorrect":false},
+        {"id":"b","content":{"text":"supports the body’s shape and protects internal organs"},"isCorrect":false},
+        {"id":"c","content":{"text":"allows the body to move by contracting and relaxing"},"isCorrect":false},
+        {"id":"d","content":{"text":"breaks down food into nutrients the body can use for energy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The digestive system breaks down food into nutrients the body can use for energy."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6c5e0a30796ec35d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body parts make up the digestive system?"},
+      "options": [
+        {"id":"a","content":{"text":"muscles"},"isCorrect":false},
+        {"id":"b","content":{"text":"the stomach and intestines"},"isCorrect":true},
+        {"id":"c","content":{"text":"the brain, spinal cord, and nerves"},"isCorrect":false},
+        {"id":"d","content":{"text":"the kidneys, bladder, and skin"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The digestive system is made up mainly of the stomach and intestines."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eff27ede2f8d22e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main job of the skeletal system?"},
+      "options": [
+        {"id":"a","content":{"text":"allows the body to move by contracting and relaxing"},"isCorrect":false},
+        {"id":"b","content":{"text":"supports the body’s shape and protects internal organs"},"isCorrect":true},
+        {"id":"c","content":{"text":"sends messages between the brain and the rest of the body"},"isCorrect":false},
+        {"id":"d","content":{"text":"removes waste products from the body, like filtering waste out of the blood"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The skeletal system supports the body’s shape and protects internal organs."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d86dc84d6fd76585",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body parts make up the skeletal system?"},
+      "options": [
+        {"id":"a","content":{"text":"bones"},"isCorrect":true},
+        {"id":"b","content":{"text":"the brain, spinal cord, and nerves"},"isCorrect":false},
+        {"id":"c","content":{"text":"the kidneys, bladder, and skin"},"isCorrect":false},
+        {"id":"d","content":{"text":"white blood cells and lymph nodes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The skeletal system is made up mainly of bones."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_74d3038a6c40fa84",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main job of the muscular system?"},
+      "options": [
+        {"id":"a","content":{"text":"removes waste products from the body, like filtering waste out of the blood"},"isCorrect":false},
+        {"id":"b","content":{"text":"sends messages between the brain and the rest of the body"},"isCorrect":false},
+        {"id":"c","content":{"text":"allows the body to move by contracting and relaxing"},"isCorrect":true},
+        {"id":"d","content":{"text":"defends the body against germs, infections, and disease"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The muscular system allows the body to move by contracting and relaxing."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e02dc66f93540fa8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body parts make up the muscular system?"},
+      "options": [
+        {"id":"a","content":{"text":"muscles"},"isCorrect":true},
+        {"id":"b","content":{"text":"the kidneys, bladder, and skin"},"isCorrect":false},
+        {"id":"c","content":{"text":"white blood cells and lymph nodes"},"isCorrect":false},
+        {"id":"d","content":{"text":"lungs and airways"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The muscular system is made up mainly of muscles."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_110e994f2662840e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main job of the nervous system?"},
+      "options": [
+        {"id":"a","content":{"text":"defends the body against germs, infections, and disease"},"isCorrect":false},
+        {"id":"b","content":{"text":"removes waste products from the body, like filtering waste out of the blood"},"isCorrect":false},
+        {"id":"c","content":{"text":"sends messages between the brain and the rest of the body"},"isCorrect":true},
+        {"id":"d","content":{"text":"brings oxygen into the body and removes carbon dioxide"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The nervous system sends messages between the brain and the rest of the body."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_608667abe6662cb3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body parts make up the nervous system?"},
+      "options": [
+        {"id":"a","content":{"text":"the heart and blood vessels"},"isCorrect":false},
+        {"id":"b","content":{"text":"white blood cells and lymph nodes"},"isCorrect":false},
+        {"id":"c","content":{"text":"lungs and airways"},"isCorrect":false},
+        {"id":"d","content":{"text":"the brain, spinal cord, and nerves"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The nervous system is made up mainly of the brain, spinal cord, and nerves."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cbd3582f36e83bd7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main job of the excretory system?"},
+      "options": [
+        {"id":"a","content":{"text":"pumps blood throughout the body, carrying oxygen and nutrients"},"isCorrect":false},
+        {"id":"b","content":{"text":"defends the body against germs, infections, and disease"},"isCorrect":false},
+        {"id":"c","content":{"text":"brings oxygen into the body and removes carbon dioxide"},"isCorrect":false},
+        {"id":"d","content":{"text":"removes waste products from the body, like filtering waste out of the blood"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The excretory system removes waste products from the body, like filtering waste out of the blood."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bb62213bbb3a0f00",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body parts make up the excretory system?"},
+      "options": [
+        {"id":"a","content":{"text":"the kidneys, bladder, and skin"},"isCorrect":true},
+        {"id":"b","content":{"text":"lungs and airways"},"isCorrect":false},
+        {"id":"c","content":{"text":"the heart and blood vessels"},"isCorrect":false},
+        {"id":"d","content":{"text":"the stomach and intestines"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The excretory system is made up mainly of the kidneys, bladder, and skin."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_313beb03be82e252",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main job of the immune system?"},
+      "options": [
+        {"id":"a","content":{"text":"pumps blood throughout the body, carrying oxygen and nutrients"},"isCorrect":false},
+        {"id":"b","content":{"text":"brings oxygen into the body and removes carbon dioxide"},"isCorrect":false},
+        {"id":"c","content":{"text":"defends the body against germs, infections, and disease"},"isCorrect":true},
+        {"id":"d","content":{"text":"breaks down food into nutrients the body can use for energy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The immune system defends the body against germs, infections, and disease."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_323ff7316244bc5a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body parts make up the immune system?"},
+      "options": [
+        {"id":"a","content":{"text":"white blood cells and lymph nodes"},"isCorrect":true},
+        {"id":"b","content":{"text":"the heart and blood vessels"},"isCorrect":false},
+        {"id":"c","content":{"text":"the stomach and intestines"},"isCorrect":false},
+        {"id":"d","content":{"text":"bones"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The immune system is made up mainly of white blood cells and lymph nodes."},
+      "difficultyTier": "medium",
+      "tags": ["human-body","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bfc1e04094cf2596",
+      "questionType": "matching",
+      "prompt": {"text":"Match each of these body systems to its main job."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Respiratory"},"rightId":"r0","rightContent":{"text":"brings oxygen into the body and removes carbon dioxide"}},
+        {"leftId":"l1","leftContent":{"text":"Circulatory"},"rightId":"r1","rightContent":{"text":"pumps blood throughout the body, carrying oxygen and nutrients"}},
+        {"leftId":"l2","leftContent":{"text":"Digestive"},"rightId":"r2","rightContent":{"text":"breaks down food into nutrients the body can use for energy"}},
+        {"leftId":"l3","leftContent":{"text":"Skeletal"},"rightId":"r3","rightContent":{"text":"supports the body’s shape and protects internal organs"}},
+        {"leftId":"l4","leftContent":{"text":"Muscular"},"rightId":"r4","rightContent":{"text":"allows the body to move by contracting and relaxing"}},
+        {"leftId":"l5","leftContent":{"text":"Nervous"},"rightId":"r5","rightContent":{"text":"sends messages between the brain and the rest of the body"}},
+        {"leftId":"l6","leftContent":{"text":"Excretory"},"rightId":"r6","rightContent":{"text":"removes waste products from the body, like filtering waste out of the blood"}},
+        {"leftId":"l7","leftContent":{"text":"Immune"},"rightId":"r7","rightContent":{"text":"defends the body against germs, infections, and disease"}}
+      ],
+      "explanation": {"text":"Each body system has its own specialized job that helps keep the body working."},
+      "difficultyTier": "hard",
+      "tags": ["human-body","matching","advanced"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

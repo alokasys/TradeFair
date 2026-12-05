@@ -1,0 +1,100 @@
+{
+  "skillId": "math-4-decimals-intro",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_2e41fa66fee41015",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is 0.7 as a fraction?"},
+      "options": [
+        {"id":"a","content":{"text":"7/100"},"isCorrect":false},
+        {"id":"b","content":{"text":"7/10"},"isCorrect":true},
+        {"id":"c","content":{"text":"7/1"},"isCorrect":false},
+        {"id":"d","content":{"text":"1/7"},"isCorrect":false}
+      ],
+      "explanation": {"text":"0.7 means 7 tenths, which is 7/10 (the same as 70/100)."},
+      "difficultyTier": "medium",
+      "tags": ["decimals","fractions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_423991d95403442d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is greater: 0.5 or 0.3?"},
+      "options": [
+        {"id":"a","content":{"text":"0.3"},"isCorrect":false},
+        {"id":"b","content":{"text":"0.5"},"isCorrect":true},
+        {"id":"c","content":{"text":"They are equal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cannot tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"0.5 > 0.3. Five tenths is greater than three tenths."},
+      "difficultyTier": "easy",
+      "tags": ["decimals","compare"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_fbfa100d2c65f485",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Write 3/10 as a decimal."},
+      "options": [
+        {"id":"a","content":{"text":"3.0"},"isCorrect":false},
+        {"id":"b","content":{"text":"0.03"},"isCorrect":false},
+        {"id":"c","content":{"text":"0.3"},"isCorrect":true},
+        {"id":"d","content":{"text":"30.0"},"isCorrect":false}
+      ],
+      "explanation": {"text":"3/10 = 0.3. Three tenths is written as 0.3."},
+      "difficultyTier": "medium",
+      "tags": ["decimals","fractions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f171577e870a73da",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which decimal equals 9/10?"},
+      "options": [
+        {"id":"a","content":{"text":"0.09"},"isCorrect":false},
+        {"id":"b","content":{"text":"0.19"},"isCorrect":false},
+        {"id":"c","content":{"text":"0.9"},"isCorrect":true},
+        {"id":"d","content":{"text":"9.0"},"isCorrect":false}
+      ],
+      "explanation": {"text":"9/10 means 9 tenths, which is 0.9."},
+      "difficultyTier": "medium",
+      "tags": ["decimals","fractions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e5401d081bf871bf",
+      "questionType": "true_false",
+      "prompt": {"text":"0.25 is less than 0.3."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! 0.25 < 0.30 — twenty-five hundredths is less than thirty hundredths."},
+      "difficultyTier": "medium",
+      "tags": ["decimals","compare"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_38e20fd31d25aa2b",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these decimals in order from smallest to largest."},
+      "items": [
+        {"id":"a","content":{"text":"0.2"},"correctPosition":0},
+        {"id":"b","content":{"text":"0.45"},"correctPosition":1},
+        {"id":"c","content":{"text":"0.8"},"correctPosition":2}
+      ],
+      "explanation": {"text":"0.2 < 0.45 < 0.8."},
+      "difficultyTier": "medium",
+      "tags": ["decimals","ordering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

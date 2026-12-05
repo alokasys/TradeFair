@@ -1,0 +1,789 @@
+{
+  "skillId": "sci-5-gravity-down",
+  "subject": "science",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_8a9040fb77a09c87",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When you let go of a ball, which way does it fall?"},
+      "options": [
+        {"id":"a","content":{"text":"sideways, toward the wall"},"isCorrect":false},
+        {"id":"b","content":{"text":"nowhere; it floats"},"isCorrect":false},
+        {"id":"c","content":{"text":"down, toward the ground"},"isCorrect":true},
+        {"id":"d","content":{"text":"up, toward the sky"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth's gravity pulls the ball down toward the ground."},
+      "hint": {"text":"What happens every time you drop something?"},
+      "difficultyTier": "easy",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_898985c4cc0f4e37",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What force pulls a skydiver toward the ground?"},
+      "options": [
+        {"id":"a","content":{"text":"friction"},"isCorrect":false},
+        {"id":"b","content":{"text":"wind"},"isCorrect":false},
+        {"id":"c","content":{"text":"gravity"},"isCorrect":true},
+        {"id":"d","content":{"text":"magnetism"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity is the pull between Earth and other objects. It pulls the skydiver down toward Earth."},
+      "hint": {"text":"It's the same force that makes a dropped pencil fall."},
+      "difficultyTier": "easy",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_53ba136ce50fda74",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The force that pulls objects toward the center of Earth is called ____."},
+      "answer": {"acceptedValues":["gravity","the force of gravity","gravitational force"],"displayAnswer":"gravity"},
+      "explanation": {"text":"Gravity is the pull of Earth on every object near it."},
+      "hint": {"text":"It starts with the letter g."},
+      "difficultyTier": "easy",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5b9353cb52e6eebe",
+      "questionType": "true_false",
+      "prompt": {"text":"Gravity pulls dropped objects up toward the sky."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Earth's gravity pulls objects down, toward Earth's center."},
+      "hint": {"text":"Which way do dropped things go?"},
+      "difficultyTier": "easy",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_27e45dea7578d035",
+      "questionType": "true_false",
+      "prompt": {"text":"Earth's gravity pulls on objects even when they aren't touching the ground."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity acts at a distance. It pulls on a falling ball, a bird and even the Moon."},
+      "hint": {"text":"What pulls a ball down while it's in the air?"},
+      "difficultyTier": "easy",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fd7fb9e909fa2144",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When you jump, why do you come back down?"},
+      "options": [
+        {"id":"a","content":{"text":"Air pushes you down from above."},"isCorrect":false},
+        {"id":"b","content":{"text":"The ground pulls on your shoes."},"isCorrect":false},
+        {"id":"c","content":{"text":"Your legs pull you back down."},"isCorrect":false},
+        {"id":"d","content":{"text":"Earth's gravity pulls you down."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Gravity pulls you toward Earth the whole time you're in the air."},
+      "hint": {"text":"What pulls everything toward Earth?"},
+      "difficultyTier": "easy",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_48898339f6b95eb0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On Earth, what does \"down\" really point toward?"},
+      "options": [
+        {"id":"a","content":{"text":"the South Pole"},"isCorrect":false},
+        {"id":"b","content":{"text":"the bottom of the map"},"isCorrect":false},
+        {"id":"c","content":{"text":"the nearest ocean"},"isCorrect":false},
+        {"id":"d","content":{"text":"the center of Earth"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Gravity pulls everything toward Earth's center, so \"down\" is the direction toward the center from wherever you are."},
+      "hint": {"text":"Earth is a ball. Where does gravity pull from?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b5c5a6ad11127a80",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A child in the United States and a child in Australia each drop an apple at the same moment. Which way does each apple fall?"},
+      "options": [
+        {"id":"a","content":{"text":"Each falls toward Earth's center, to the ground under that child."},"isCorrect":true},
+        {"id":"b","content":{"text":"Both fall toward the North Pole, at the top of Earth."},"isCorrect":false},
+        {"id":"c","content":{"text":"The apple in Australia falls up, away from the ground."},"isCorrect":false},
+        {"id":"d","content":{"text":"Both fall toward the United States, where it is \"up\"."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth is round, and gravity pulls toward its center. So \"down\" is toward the ground for both children, even though they are on opposite sides."},
+      "hint": {"text":"Where does gravity pull from on a round Earth?"},
+      "difficultyTier": "hard",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f219ad2451d0845a",
+      "questionType": "true_false",
+      "prompt": {"text":"People in Australia don't fall off Earth, because gravity pulls them toward Earth's center too."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls toward Earth's center from every side of the planet, so everyone is pulled toward the ground under their feet."},
+      "hint": {"text":"Which way is \"down\" on the other side of a ball?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6fd865a306a7881e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student draws Earth as a circle with people standing all around its edge. How should the student draw arrows for gravity's pull on each person?"},
+      "options": [
+        {"id":"a","content":{"text":"every arrow pointing to the bottom of the page"},"isCorrect":false},
+        {"id":"b","content":{"text":"every arrow pointing away from the circle"},"isCorrect":false},
+        {"id":"c","content":{"text":"each arrow pointing toward the center of the circle"},"isCorrect":true},
+        {"id":"d","content":{"text":"every arrow pointing toward the North Pole"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls toward Earth's center, so on a round Earth the arrows all point inward, toward the middle."},
+      "hint": {"text":"Down is toward Earth's center."},
+      "difficultyTier": "hard",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_36fae79445dfa707",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"At the same moment, a student in Canada and a student in Chile each point \"down.\" How do their pointing directions compare?"},
+      "options": [
+        {"id":"a","content":{"text":"They point different ways in space, but both point toward Earth's center."},"isCorrect":true},
+        {"id":"b","content":{"text":"The student in Chile points up into space, away from Earth's center."},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither student points down, because down depends on the time of day."},"isCorrect":false},
+        {"id":"d","content":{"text":"They point the very same way, since down is the same direction for everyone."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Canada and Chile are far apart on a round Earth. Each \"down\" points to Earth's center, so the two directions aren't parallel."},
+      "hint": {"text":"Picture the two students on a globe."},
+      "difficultyTier": "hard",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_eb31a40396950508",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Three students stand at the North Pole, the equator and the South Pole. Each lets go of a rock. What do all three rocks have in common?"},
+      "options": [
+        {"id":"a","content":{"text":"Each one falls toward the equator."},"isCorrect":false},
+        {"id":"b","content":{"text":"Each one falls toward the North Pole."},"isCorrect":false},
+        {"id":"c","content":{"text":"Each falls toward the center of Earth."},"isCorrect":true},
+        {"id":"d","content":{"text":"Each one floats where it was let go."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wherever you are on Earth, gravity pulls toward the center, so each rock falls to the ground under the student."},
+      "hint": {"text":"Gravity pulls toward the same point from every place on Earth."},
+      "difficultyTier": "hard",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_efa0a6c2c88a021c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A plumb line is a weight hanging on a string. Builders use one to find which direction?"},
+      "options": [
+        {"id":"a","content":{"text":"toward the nearest magnet"},"isCorrect":false},
+        {"id":"b","content":{"text":"straight down, toward Earth's center"},"isCorrect":true},
+        {"id":"c","content":{"text":"the direction the wind blows"},"isCorrect":false},
+        {"id":"d","content":{"text":"due north, toward the North Pole"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls the weight straight down, so the string shows the true vertical line for building walls."},
+      "hint": {"text":"What pulls on the hanging weight?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_afdfc0091823528b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball rolls across a flat floor. Which way is gravity pulling on it?"},
+      "options": [
+        {"id":"a","content":{"text":"it isn't pulling on the ball"},"isCorrect":false},
+        {"id":"b","content":{"text":"backward, against its motion"},"isCorrect":false},
+        {"id":"c","content":{"text":"down, toward the floor"},"isCorrect":true},
+        {"id":"d","content":{"text":"forward, in the direction it rolls"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls the ball down the whole time, even while it rolls sideways. The floor pushes back up so it doesn't sink."},
+      "hint": {"text":"Does gravity stop when something moves sideways?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7b0a819597fb0c61",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A skydiver opens a parachute and falls more slowly. Which way is gravity still pulling on her?"},
+      "options": [
+        {"id":"a","content":{"text":"up, toward the parachute"},"isCorrect":false},
+        {"id":"b","content":{"text":"It stops pulling on her."},"isCorrect":false},
+        {"id":"c","content":{"text":"sideways, with the wind"},"isCorrect":false},
+        {"id":"d","content":{"text":"down, toward Earth"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Gravity still pulls her down. The parachute catches air, which pushes up and slows the fall."},
+      "hint": {"text":"Does she keep falling?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e7a983d30362a812",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Do birds and airplanes in the sky feel Earth's gravity?"},
+      "options": [
+        {"id":"a","content":{"text":"No; gravity stops at the tops of the tallest trees."},"isCorrect":false},
+        {"id":"b","content":{"text":"Yes; they use their wings to stay up against its pull."},"isCorrect":true},
+        {"id":"c","content":{"text":"Yes, but it pulls them up toward the clouds."},"isCorrect":false},
+        {"id":"d","content":{"text":"No; gravity can't reach anything that is moving."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls on things in the air too. Wings make lift that holds birds and planes up. Without it, they would fall."},
+      "hint": {"text":"What happens to a bird that stops flapping and gliding?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-direction"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cb971292efe5d1f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball is thrown straight up. Why does it come back down?"},
+      "options": [
+        {"id":"a","content":{"text":"Earth's gravity pulls it down the whole time."},"isCorrect":true},
+        {"id":"b","content":{"text":"The ball runs out of air at the top."},"isCorrect":false},
+        {"id":"c","content":{"text":"The sky pushes the ball back to the ground."},"isCorrect":false},
+        {"id":"d","content":{"text":"The ball gets heavier as it goes up."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls the ball down on the way up, slowing it, and on the way down, speeding it up."},
+      "hint": {"text":"What force acts on the ball as it rises?"},
+      "difficultyTier": "easy",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_053bc436f2bf90db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does rain fall from clouds to the ground?"},
+      "options": [
+        {"id":"a","content":{"text":"The cloud squeezes the drops out like a sponge."},"isCorrect":false},
+        {"id":"b","content":{"text":"Gravity pulls the water drops down toward Earth."},"isCorrect":true},
+        {"id":"c","content":{"text":"Clouds throw the drops down when they are full."},"isCorrect":false},
+        {"id":"d","content":{"text":"Wind pushes all the raindrops toward the ground."},"isCorrect":false}
+      ],
+      "explanation": {"text":"When drops in a cloud grow heavy enough, gravity pulls them down faster than air currents can hold them up."},
+      "hint": {"text":"What pulls everything toward Earth?"},
+      "difficultyTier": "easy",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f86f81117aec1755",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do rivers flow downhill toward the sea?"},
+      "options": [
+        {"id":"a","content":{"text":"Gravity pulls the water down to lower ground."},"isCorrect":true},
+        {"id":"b","content":{"text":"The sea pulls on rivers to fill itself up."},"isCorrect":false},
+        {"id":"c","content":{"text":"Wind blows the water from mountains to the sea."},"isCorrect":false},
+        {"id":"d","content":{"text":"Fish push the water along as they swim."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls water toward Earth's center, so it moves from higher ground to lower ground."},
+      "hint": {"text":"Which way does water run on a slope?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8f437097e24a374f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A sled slides down a snowy hill by itself, but it has to be pulled back up. What makes it slide down?"},
+      "options": [
+        {"id":"a","content":{"text":"Cold air blows it down the hill."},"isCorrect":false},
+        {"id":"b","content":{"text":"The snow pushes it toward the bottom."},"isCorrect":false},
+        {"id":"c","content":{"text":"The sled's runners pull it forward."},"isCorrect":false},
+        {"id":"d","content":{"text":"Gravity pulls it down the slope."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Gravity pulls the sled down, and the slope lets it slide. Going up means working against gravity."},
+      "hint": {"text":"Why is going up the hill hard?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_37a80e2132124d50",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball sits at the top of a ramp. A student lets go, and it rolls down. What makes it start rolling?"},
+      "options": [
+        {"id":"a","content":{"text":"gravity pulling it down"},"isCorrect":true},
+        {"id":"b","content":{"text":"the student's breath"},"isCorrect":false},
+        {"id":"c","content":{"text":"the ramp pushing it forward"},"isCorrect":false},
+        {"id":"d","content":{"text":"air pushing it from behind"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls the ball down, and the ramp turns that pull into rolling down the slope."},
+      "hint": {"text":"Nothing pushed it."},
+      "difficultyTier": "medium",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a0a57a769ecc6d5f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball rolls off the edge of a table. Which describes its path as it falls?"},
+      "options": [
+        {"id":"a","content":{"text":"It stops in midair before dropping straight down."},"isCorrect":false},
+        {"id":"b","content":{"text":"It moves straight out and stays at the table's height."},"isCorrect":false},
+        {"id":"c","content":{"text":"It goes straight up first, then curves back down."},"isCorrect":false},
+        {"id":"d","content":{"text":"It keeps moving forward and curves down to the floor."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The ball keeps its forward motion, but gravity pulls it down the whole time, so its path curves toward the floor."},
+      "hint": {"text":"Gravity starts pulling it down the moment it leaves the table."},
+      "difficultyTier": "hard",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5b4abf2e8356f3af",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these are caused by Earth's gravity? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"A rubbed balloon sticks to a wall."},"isCorrect":false},
+        {"id":"b","content":{"text":"A sled slides down a snowy hill."},"isCorrect":true},
+        {"id":"c","content":{"text":"Wind blows leaves along a street."},"isCorrect":false},
+        {"id":"d","content":{"text":"A magnet picks up a paper clip."},"isCorrect":false},
+        {"id":"e","content":{"text":"Rain falls from a cloud."},"isCorrect":true},
+        {"id":"f","content":{"text":"An apple falls from a tree."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Falling apples, sliding sleds and falling rain are pulled down by gravity. Magnets, static electricity and wind are other kinds of pushes and pulls."},
+      "hint": {"text":"Which ones are things falling or moving downhill?"},
+      "difficultyTier": "easy",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2d48d467c751bb6a",
+      "questionType": "matching",
+      "prompt": {"text":"Match each event with the push or pull that causes it."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a pencil falls off a desk"},"rightId":"r0","rightContent":{"text":"gravity"}},
+        {"leftId":"l1","leftContent":{"text":"a note stays on a fridge door"},"rightId":"r1","rightContent":{"text":"magnetism"}},
+        {"leftId":"l2","leftContent":{"text":"a rubbed balloon sticks to a wall"},"rightId":"r2","rightContent":{"text":"static electricity"}},
+        {"leftId":"l3","leftContent":{"text":"a kite is pushed across the sky"},"rightId":"r3","rightContent":{"text":"wind"}}
+      ],
+      "explanation": {"text":"Gravity pulls things down. Magnets attract some metals, static electricity makes rubbed objects stick, and moving air pushes kites."},
+      "hint": {"text":"Which one is the pull of Earth?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0724fee3a8876320",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which observation is the best evidence that Earth's gravity pulls down everywhere on Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"Balloons filled with helium rise into the air."},"isCorrect":false},
+        {"id":"b","content":{"text":"Magnets pull on iron objects from a distance."},"isCorrect":false},
+        {"id":"c","content":{"text":"Objects dropped in every country fall to the ground."},"isCorrect":true},
+        {"id":"d","content":{"text":"Objects dropped in one classroom fall to the floor."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Evidence from many places, not just one room, supports a claim about all of Earth."},
+      "hint": {"text":"Which evidence covers the whole Earth?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b68b78af9c258bc5",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which observations support the claim that Earth's gravity pulls objects toward its center? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Water flows downhill in every country."},"isCorrect":true},
+        {"id":"b","content":{"text":"A weight on a string hangs straight toward the ground in every place."},"isCorrect":true},
+        {"id":"c","content":{"text":"Dropped objects fall to the ground everywhere on Earth."},"isCorrect":true},
+        {"id":"d","content":{"text":"The Sun rises in the east."},"isCorrect":false},
+        {"id":"e","content":{"text":"Magnets attract iron nails."},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Falling objects, hanging weights and flowing water all show a pull toward the ground, which is toward Earth's center. Magnets and sunrise don't tell us about gravity."},
+      "hint": {"text":"Which observations are about things moving toward the ground?"},
+      "difficultyTier": "hard",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7585929919baf282",
+      "questionType": "true_false",
+      "prompt": {"text":"An apple hanging on a tree is being pulled down by gravity even before it falls."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls on the apple all the time. The stem holds it up until the stem breaks."},
+      "hint": {"text":"What keeps it from falling?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_052b15b1f9aaa913",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An apple hangs from a branch without moving. Which statement is correct?"},
+      "options": [
+        {"id":"a","content":{"text":"Gravity isn't pulling on the apple until the stem breaks."},"isCorrect":false},
+        {"id":"b","content":{"text":"Nothing is pulling on the apple, because it isn't moving."},"isCorrect":false},
+        {"id":"c","content":{"text":"The stem pulls the apple down, and gravity pulls it up."},"isCorrect":false},
+        {"id":"d","content":{"text":"Gravity pulls the apple down, and the stem pulls it up just as hard."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The apple stays still because two pulls balance: gravity down and the stem up. When the stem breaks, gravity wins and the apple falls."},
+      "hint": {"text":"Two pulls can cancel each other out."},
+      "difficultyTier": "hard",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5a6c78dbae1ef937",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these in order to describe a ball thrown straight up."},
+      "items": [
+        {"id":"a","content":{"text":"The ball leaves your hand moving up."},"correctPosition":0},
+        {"id":"b","content":{"text":"It slows down as it rises."},"correctPosition":1},
+        {"id":"c","content":{"text":"It stops for an instant at the top."},"correctPosition":2},
+        {"id":"d","content":{"text":"It speeds up as it falls back down."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Gravity pulls down the whole time: first slowing the ball as it rises, then speeding it up as it falls."},
+      "hint": {"text":"What does gravity do to a ball moving up?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_11716b72d6af1b0c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rocket burns a huge amount of fuel to lift off. Why does it need so much push?"},
+      "options": [
+        {"id":"a","content":{"text":"It needs to spin Earth around before it can leave."},"isCorrect":false},
+        {"id":"b","content":{"text":"It must heat the sky enough to let it through."},"isCorrect":false},
+        {"id":"c","content":{"text":"It must push harder than Earth's gravity pulls it down."},"isCorrect":true},
+        {"id":"d","content":{"text":"It has to push the air out of its way to the Moon."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls the heavy rocket down. To rise, the rocket must push up harder than gravity pulls."},
+      "hint": {"text":"What is pulling the rocket back toward Earth?"},
+      "difficultyTier": "hard",
+      "tags": ["gravity-evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7ce04e97197711f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student says, \"Gravity pulls on heavy things but not light things.\" Which observation shows the student is wrong?"},
+      "options": [
+        {"id":"a","content":{"text":"A magnet can lift a light paper clip off a table."},"isCorrect":false},
+        {"id":"b","content":{"text":"A feather dropped from a roof also falls to the ground."},"isCorrect":true},
+        {"id":"c","content":{"text":"A brick dropped from a roof falls to the ground fast."},"isCorrect":false},
+        {"id":"d","content":{"text":"A helium balloon floats up when someone lets it go."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Even a light feather falls, so gravity pulls on it too. A helium balloon rises because the heavier air around it pushes it up, not because gravity stops."},
+      "hint": {"text":"Does a light object fall?"},
+      "difficultyTier": "hard",
+      "tags": ["gravity-argument"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5bea559c6429872c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A feather and a rock are dropped at the same time from the same height. The rock lands first. Why does the feather fall slowly?"},
+      "options": [
+        {"id":"a","content":{"text":"Air pushes against the light, wide feather and slows it."},"isCorrect":true},
+        {"id":"b","content":{"text":"Feathers have no weight at all, so they float down."},"isCorrect":false},
+        {"id":"c","content":{"text":"The feather is pulled gently upward by the sky above it."},"isCorrect":false},
+        {"id":"d","content":{"text":"Gravity pulls on the rock but doesn't pull on feathers."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls on both. Air pushes back much more strongly on the feather for its weight, so it drifts down slowly."},
+      "hint": {"text":"What does the feather fall through?"},
+      "difficultyTier": "hard",
+      "tags": ["gravity-argument"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_933eb76c354a7cc9",
+      "questionType": "true_false",
+      "prompt": {"text":"On the Moon, where there is no air, a hammer and a feather dropped together land at the same time."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An astronaut tested this on the Moon in 1971. With no air to slow the feather, both fell together."},
+      "hint": {"text":"What slows a feather on Earth?"},
+      "difficultyTier": "hard",
+      "tags": ["gravity-argument"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6f842030e7550774",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence uses evidence to support the claim that gravity pulls objects down?"},
+      "options": [
+        {"id":"a","content":{"text":"Every object I dropped, from a pencil to a shoe, fell to the floor."},"isCorrect":true},
+        {"id":"b","content":{"text":"Gravity pulls down because it is the strongest force there is."},"isCorrect":false},
+        {"id":"c","content":{"text":"Gravity pulls down because down is the bottom of the page."},"isCorrect":false},
+        {"id":"d","content":{"text":"I think gravity pulls down because my friend told me it does."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Evidence is something observed or measured. Dropping many objects and watching each one fall is evidence."},
+      "hint": {"text":"Which one is based on something the student observed?"},
+      "difficultyTier": "hard",
+      "tags": ["gravity-argument"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cb1b38dfa32be4df",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which statement about Earth's gravity is correct?"},
+      "options": [
+        {"id":"a","content":{"text":"It works just on objects that are touching the ground below."},"isCorrect":false},
+        {"id":"b","content":{"text":"It pulls objects toward Earth's center from any place on Earth."},"isCorrect":true},
+        {"id":"c","content":{"text":"It pushes objects away from Earth's center wherever they are."},"isCorrect":false},
+        {"id":"d","content":{"text":"It pulls objects toward the North Pole from any place on Earth."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls toward Earth's center everywhere, and it acts on objects whether or not they touch the ground."},
+      "hint": {"text":"Think of a round Earth."},
+      "difficultyTier": "hard",
+      "tags": ["gravity-argument"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_771fcbd6c99d681a",
+      "questionType": "true_false",
+      "prompt": {"text":"There is no gravity on the International Space Station, which is why astronauts float there."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Earth's gravity is still strong that high up. Astronauts float because they and the station are falling around Earth together."},
+      "hint": {"text":"Gravity keeps the station circling Earth."},
+      "difficultyTier": "hard",
+      "tags": ["gravity-argument"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_051d4426569c7178",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student claims that gravity pulls things down. Which test would give the best evidence?"},
+      "options": [
+        {"id":"a","content":{"text":"Ask classmates whether they think the claim is true and count the votes."},"isCorrect":false},
+        {"id":"b","content":{"text":"Drop one ball once and decide from that one try whether the claim is true."},"isCorrect":false},
+        {"id":"c","content":{"text":"Look up the word \"gravity\" in a dictionary and copy what it says."},"isCorrect":false},
+        {"id":"d","content":{"text":"Drop many different objects in many places and watch which way each one falls."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Testing many objects in many places gives strong evidence. One try or a vote isn't enough."},
+      "hint": {"text":"Which test collects the most observations?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-argument"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ab2f045f7a5683e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does water poured from a pitcher fall into a glass instead of floating in the air?"},
+      "options": [
+        {"id":"a","content":{"text":"The glass pulls the water toward its bottom."},"isCorrect":false},
+        {"id":"b","content":{"text":"Gravity pulls the water down into the glass."},"isCorrect":true},
+        {"id":"c","content":{"text":"The air in the room pushes the water down."},"isCorrect":false},
+        {"id":"d","content":{"text":"The pitcher throws the water into the glass."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls the water down. Without gravity, as in space, poured water would float in blobs."},
+      "hint": {"text":"What pulls everything down?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-argument"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2bcf56592f4f9fa1",
+      "questionType": "true_false",
+      "prompt": {"text":"If you drop a ball on the other side of Earth, it falls toward the ground there."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls toward Earth's center from everywhere, so dropped objects fall to the ground wherever you are."},
+      "hint": {"text":"Which way is \"down\" on any part of Earth?"},
+      "difficultyTier": "easy",
+      "tags": ["gravity-argument"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3dc698442c119f80",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is an object's weight?"},
+      "options": [
+        {"id":"a","content":{"text":"how fast it can move"},"isCorrect":false},
+        {"id":"b","content":{"text":"how hard gravity pulls on it"},"isCorrect":true},
+        {"id":"c","content":{"text":"how much space it takes up"},"isCorrect":false},
+        {"id":"d","content":{"text":"how hot or cold it is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Weight is the pull of gravity on an object. On the Moon, which pulls less, you would weigh less."},
+      "hint": {"text":"What does a bathroom scale measure?"},
+      "difficultyTier": "easy",
+      "tags": ["gravity-argument"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a8f01d43a8dd10bf",
+      "questionType": "true_false",
+      "prompt": {"text":"A person standing on a scale on the Moon would weigh less than on Earth."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Moon's gravity is weaker than Earth's, so it pulls on you less and you weigh less, even though you are the same size."},
+      "hint": {"text":"Is the Moon's gravity stronger or weaker than Earth's?"},
+      "difficultyTier": "medium",
+      "tags": ["gravity-argument"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_30d34160cc10c042",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student says, \"Gravity pulls things toward the bottom of the world, near the South Pole.\" What is wrong with this claim?"},
+      "options": [
+        {"id":"a","content":{"text":"Gravity pulls toward Earth's center, not toward any pole."},"isCorrect":true},
+        {"id":"b","content":{"text":"Gravity pushes things away from the South Pole."},"isCorrect":false},
+        {"id":"c","content":{"text":"Gravity pulls toward the North Pole, not the South Pole."},"isCorrect":false},
+        {"id":"d","content":{"text":"Nothing; things everywhere fall toward the South Pole."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth has no \"bottom\" in space. Gravity pulls toward the center, so down points to the center from everywhere."},
+      "hint": {"text":"Does a dropped apple in Australia fall toward the South Pole?"},
+      "difficultyTier": "hard",
+      "tags": ["gravity-argument"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

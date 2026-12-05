@@ -1,0 +1,69 @@
+{
+  "skillId": "math-2-arrays",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_f4514e3423816c5a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An array has 3 rows with 5 stars in each row. Which addition sentence shows the total?"},
+      "options": [
+        {"id":"a","content":{"text":"5+5+5"},"isCorrect":true},
+        {"id":"b","content":{"text":"3+3+3+3+3"},"isCorrect":false},
+        {"id":"c","content":{"text":"3+5"},"isCorrect":false},
+        {"id":"d","content":{"text":"5×5"},"isCorrect":false}
+      ],
+      "explanation": {"text":"3 equal rows of 5 means adding 5 three times: 5+5+5 = 15."},
+      "difficultyTier": "easy",
+      "tags": ["arrays","repeated-addition"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_be4acfa5146988ae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An array has 4 rows with 4 dots in each row. How many dots in total?"},
+      "options": [
+        {"id":"a","content":{"text":"8"},"isCorrect":false},
+        {"id":"b","content":{"text":"12"},"isCorrect":false},
+        {"id":"c","content":{"text":"16"},"isCorrect":true},
+        {"id":"d","content":{"text":"20"},"isCorrect":false}
+      ],
+      "explanation": {"text":"4 rows of 4: 4+4+4+4 = 16."},
+      "difficultyTier": "medium",
+      "tags": ["arrays","repeated-addition"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3936cc43fe488171",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which array shows 2 rows of 6?"},
+      "options": [
+        {"id":"a","content":{"text":"2+2+2+2+2+2"},"isCorrect":false},
+        {"id":"b","content":{"text":"6+6"},"isCorrect":true},
+        {"id":"c","content":{"text":"2+6"},"isCorrect":false},
+        {"id":"d","content":{"text":"6×2×2"},"isCorrect":false}
+      ],
+      "explanation": {"text":"2 rows with 6 in each row is the same as 6+6 = 12."},
+      "difficultyTier": "medium",
+      "tags": ["arrays","repeated-addition"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_acf2af05da2e2fe9",
+      "questionType": "true_false",
+      "prompt": {"text":"An array with 3 rows and 4 columns has the same total as an array with 4 rows and 3 columns."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — 3 rows of 4 (3+3+3+3=12) and 4 rows of 3 (4+4+4=12) both total 12."},
+      "difficultyTier": "hard",
+      "tags": ["arrays","reasoning"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

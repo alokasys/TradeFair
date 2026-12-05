@@ -1,0 +1,945 @@
+{
+  "skillId": "sci-6-potential-kinetic-energy",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_5b7adfc5d80dcf83",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is potential energy?"},
+      "options": [
+        {"id":"a","content":{"text":"energy stored because of position or arrangement"},"isCorrect":true},
+        {"id":"b","content":{"text":"energy that flows from hot things to cold things"},"isCorrect":false},
+        {"id":"c","content":{"text":"energy an object has because it is moving"},"isCorrect":false},
+        {"id":"d","content":{"text":"energy carried by sound from place to place"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Potential energy is stored energy. It depends on how objects are arranged, like how high a ball is above Earth."},
+      "hint": {"text":"Potential means \"could happen.\""},
+      "difficultyTier": "easy",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_adf04589c8532159",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Energy stored because of the position of objects, like a book held high above the floor, is called ____ energy."},
+      "answer": {"acceptedValues":["potential","gravitational potential"],"displayAnswer":"potential"},
+      "explanation": {"text":"The book and Earth store potential energy. If the book falls, that stored energy changes into motion."},
+      "hint": {"text":"It is stored, waiting to be used."},
+      "difficultyTier": "easy",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6129313d79eac213",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two identical books sit on shelves, one high and one low. Which book-Earth system stores more gravitational potential energy?"},
+      "options": [
+        {"id":"a","content":{"text":"the one with the book on the low shelf"},"isCorrect":false},
+        {"id":"b","content":{"text":"Neither stores any energy."},"isCorrect":false},
+        {"id":"c","content":{"text":"Both store the same amount."},"isCorrect":false},
+        {"id":"d","content":{"text":"the one with the book on the high shelf"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The higher an object is above Earth, the more gravitational potential energy the object-Earth system stores."},
+      "hint": {"text":"Which book would hit the floor harder if it fell?"},
+      "difficultyTier": "easy",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_64ed929ec836f503",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A roller coaster cart is at the top of the first hill, then halfway down, then at the bottom. Where does the cart-Earth system store the most potential energy?"},
+      "options": [
+        {"id":"a","content":{"text":"The same at all three."},"isCorrect":false},
+        {"id":"b","content":{"text":"at the bottom of the hill"},"isCorrect":false},
+        {"id":"c","content":{"text":"halfway down the hill"},"isCorrect":false},
+        {"id":"d","content":{"text":"at the top of the hill"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Potential energy depends on height. The cart is highest at the top, so the system stores the most energy there."},
+      "hint": {"text":"Where is the cart highest?"},
+      "difficultyTier": "easy",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_29e446205ecc0871",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"As a roller coaster cart rolls from the top of a hill to the bottom, what happens to its energy?"},
+      "options": [
+        {"id":"a","content":{"text":"Kinetic energy changes into stored potential energy."},"isCorrect":false},
+        {"id":"b","content":{"text":"The cart's energy stays exactly the same kind."},"isCorrect":false},
+        {"id":"c","content":{"text":"Stored potential energy changes into kinetic energy."},"isCorrect":true},
+        {"id":"d","content":{"text":"The cart loses all of its energy on the way down."},"isCorrect":false}
+      ],
+      "explanation": {"text":"As the cart drops, the system's potential energy decreases and the cart speeds up, gaining kinetic energy."},
+      "hint": {"text":"Does the cart speed up or slow down going down?"},
+      "difficultyTier": "medium",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6a076c730f8811ce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two magnets are held with their north poles facing each other, so they push apart. When does the system store more potential energy?"},
+      "options": [
+        {"id":"a","content":{"text":"when the magnets are held far apart"},"isCorrect":false},
+        {"id":"b","content":{"text":"It stores the same at any distance."},"isCorrect":false},
+        {"id":"c","content":{"text":"It stores no energy when they push apart."},"isCorrect":false},
+        {"id":"d","content":{"text":"when the magnets are pushed close together"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Magnets that repel store more energy the closer they are forced together. Let go, and they fly apart as that energy turns into motion."},
+      "hint": {"text":"What happens when you let go of two repelling magnets held close?"},
+      "difficultyTier": "medium",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_71f349a9a7bff5ec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two magnets are held with opposite poles facing, so they pull toward each other. When does the system store more potential energy?"},
+      "options": [
+        {"id":"a","content":{"text":"It stores no energy when they attract."},"isCorrect":false},
+        {"id":"b","content":{"text":"when the magnets are held far apart"},"isCorrect":true},
+        {"id":"c","content":{"text":"It stores the same at any distance."},"isCorrect":false},
+        {"id":"d","content":{"text":"when the magnets are touching each other"},"isCorrect":false}
+      ],
+      "explanation": {"text":"For objects that attract, like Earth and a ball, more energy is stored when they are farther apart. Released, they speed toward each other."},
+      "hint": {"text":"Compare it with a ball held high above Earth."},
+      "difficultyTier": "hard",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5dda7b44851d1b57",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two magnets are held the same distance apart. A student flips one around so that like poles face each other instead of opposite poles. What changes?"},
+      "options": [
+        {"id":"a","content":{"text":"nothing, because the distance between them didn't change"},"isCorrect":false},
+        {"id":"b","content":{"text":"the mass of the magnets, because one of them was turned"},"isCorrect":false},
+        {"id":"c","content":{"text":"the color of the magnets, because the poles were swapped"},"isCorrect":false},
+        {"id":"d","content":{"text":"the amount of energy stored, because the pull becomes a push"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Stored energy depends on how objects are arranged, including which way magnets face, not just how far apart they are."},
+      "hint": {"text":"Does flipping a magnet change whether it attracts or repels?"},
+      "difficultyTier": "hard",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2912f9f81b94ed58",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A balloon rubbed on hair becomes charged. As it is brought closer to a classmate's hair, the hairs lift toward it. What happens to the electric potential energy stored between the balloon and the hair?"},
+      "options": [
+        {"id":"a","content":{"text":"It increases, because the hairs are moving faster now."},"isCorrect":false},
+        {"id":"b","content":{"text":"It decreases as it changes into the motion of the hairs."},"isCorrect":true},
+        {"id":"c","content":{"text":"It disappears, because electric energy can't be stored."},"isCorrect":false},
+        {"id":"d","content":{"text":"It stays the same, because nothing is touching yet."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The balloon and hair attract. As they get closer, stored energy decreases and becomes the kinetic energy of the moving hairs."},
+      "hint": {"text":"For attracting objects, is more energy stored when they're close or far?"},
+      "difficultyTier": "hard",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a500b44e741f5d54",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A paper clip is held near a magnet and then let go. It jumps to the magnet. What happened to the potential energy of the magnet-clip system?"},
+      "options": [
+        {"id":"a","content":{"text":"It decreased as it became the clip's kinetic energy."},"isCorrect":true},
+        {"id":"b","content":{"text":"It increased as the clip moved closer to the magnet."},"isCorrect":false},
+        {"id":"c","content":{"text":"It stayed the same, since the clip and magnet didn't change."},"isCorrect":false},
+        {"id":"d","content":{"text":"It moved into the magnet and made the magnet stronger."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The clip and magnet attract. As they come together, stored energy changes into the clip's motion."},
+      "hint": {"text":"What made the clip start moving?"},
+      "difficultyTier": "hard",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_21f91e6174ce7b8a",
+      "questionType": "true_false",
+      "prompt": {"text":"Lifting a backpack from the floor to a desk increases the gravitational potential energy stored in the backpack-Earth system."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Raising an object farther from Earth increases the energy the system stores."},
+      "hint": {"text":"Is the backpack higher or lower after it's lifted?"},
+      "difficultyTier": "easy",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e6c2603ab49ddd8a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You lift a backpack from the floor onto a desk. Where did the extra potential energy in the backpack-Earth system come from?"},
+      "options": [
+        {"id":"a","content":{"text":"from the air, which carried the backpack up to the desk"},"isCorrect":false},
+        {"id":"b","content":{"text":"from the desk, which pulled the backpack up off the floor"},"isCorrect":false},
+        {"id":"c","content":{"text":"from your muscles, which pushed the backpack up against gravity"},"isCorrect":true},
+        {"id":"d","content":{"text":"from the floor, which pushed the backpack up into the air"},"isCorrect":false}
+      ],
+      "explanation": {"text":"You transferred energy from your body to the system by lifting against gravity. That energy is now stored."},
+      "hint": {"text":"What did the work of lifting?"},
+      "difficultyTier": "medium",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1a15ea970472c44a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A heavy rock and a light rock sit on the same cliff ledge. Which rock-Earth system stores more gravitational potential energy?"},
+      "options": [
+        {"id":"a","content":{"text":"Neither, because rocks can't store energy."},"isCorrect":false},
+        {"id":"b","content":{"text":"the one with the heavy rock"},"isCorrect":true},
+        {"id":"c","content":{"text":"Both store the same, since they're at the same height."},"isCorrect":false},
+        {"id":"d","content":{"text":"the one with the light rock"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravitational potential energy depends on both height and mass. At the same height, more mass means more stored energy."},
+      "hint": {"text":"Which rock would hit the ground harder?"},
+      "difficultyTier": "hard",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a709839c2ef4a69c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two divers have the same mass. One stands on a 10-meter platform and the other on a 3-meter board. Which diver-Earth system stores more potential energy?"},
+      "options": [
+        {"id":"a","content":{"text":"the one with the diver on the 3-meter board"},"isCorrect":false},
+        {"id":"b","content":{"text":"Neither stores any energy."},"isCorrect":false},
+        {"id":"c","content":{"text":"the one with the diver on the 10-meter platform"},"isCorrect":true},
+        {"id":"d","content":{"text":"Both store the same amount."},"isCorrect":false}
+      ],
+      "explanation": {"text":"With the same mass, the diver who is higher above the water stores more gravitational potential energy."},
+      "hint": {"text":"Who is higher?"},
+      "difficultyTier": "easy",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bf25ac1359243cdf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball is lifted to a shelf twice as high as before. About how does the stored gravitational potential energy compare?"},
+      "options": [
+        {"id":"a","content":{"text":"about four times as much"},"isCorrect":false},
+        {"id":"b","content":{"text":"about twice as much"},"isCorrect":true},
+        {"id":"c","content":{"text":"about half as much"},"isCorrect":false},
+        {"id":"d","content":{"text":"about the same"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravitational potential energy grows in step with height, so twice the height stores about twice the energy."},
+      "hint": {"text":"Height doubled. What happens to the stored energy?"},
+      "difficultyTier": "medium",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e5afaf9bc8aa08f5",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these involve potential energy stored by objects interacting at a distance? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a ball held above the ground"},"isCorrect":true},
+        {"id":"b","content":{"text":"two magnets held apart"},"isCorrect":true},
+        {"id":"c","content":{"text":"a charged balloon held near a wall"},"isCorrect":true},
+        {"id":"d","content":{"text":"a hot cup of cocoa"},"isCorrect":false},
+        {"id":"e","content":{"text":"a ball rolling along a flat floor"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Gravity, magnetism and electric charge all act at a distance, so these arrangements store energy. A rolling ball has kinetic energy, and cocoa has thermal energy."},
+      "hint": {"text":"Which ones have a pull or push across a gap?"},
+      "difficultyTier": "hard",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9448d336845beb15",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student draws an energy bar chart for a ball at the top of a ramp: a tall bar for potential energy and a short bar for kinetic energy. What should the bars look like when the ball reaches the bottom?"},
+      "options": [
+        {"id":"a","content":{"text":"two empty bars, since the ball has stopped storing energy"},"isCorrect":false},
+        {"id":"b","content":{"text":"two tall bars, since rolling adds energy to the ball"},"isCorrect":false},
+        {"id":"c","content":{"text":"a short potential energy bar and a tall kinetic energy bar"},"isCorrect":true},
+        {"id":"d","content":{"text":"a tall potential energy bar and a short kinetic energy bar"},"isCorrect":false}
+      ],
+      "explanation": {"text":"As the ball rolls down, stored energy becomes motion energy, so potential energy shrinks and kinetic energy grows."},
+      "hint": {"text":"Is the ball higher or faster at the bottom?"},
+      "difficultyTier": "hard",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e177dc3ac3751f67",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these from least to most gravitational potential energy for the same ball and Earth."},
+      "items": [
+        {"id":"a","content":{"text":"the ball on the floor"},"correctPosition":0},
+        {"id":"b","content":{"text":"the ball on a chair"},"correctPosition":1},
+        {"id":"c","content":{"text":"the ball on a table"},"correctPosition":2},
+        {"id":"d","content":{"text":"the ball on top of a refrigerator"},"correctPosition":3}
+      ],
+      "explanation": {"text":"The higher the ball, the more energy the ball-Earth system stores."},
+      "hint": {"text":"Order them by height."},
+      "difficultyTier": "medium",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c53115435d4ee3e3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pendulum swings from its highest point down to its lowest point. What happens to its energy?"},
+      "options": [
+        {"id":"a","content":{"text":"The energy is destroyed at the lowest point."},"isCorrect":false},
+        {"id":"b","content":{"text":"The pendulum gains energy from the air around it."},"isCorrect":false},
+        {"id":"c","content":{"text":"Kinetic energy changes into stored potential energy."},"isCorrect":false},
+        {"id":"d","content":{"text":"Stored potential energy changes into kinetic energy."},"isCorrect":true}
+      ],
+      "explanation": {"text":"At the top, the pendulum is highest and slowest. As it swings down, it speeds up as stored energy changes into motion."},
+      "hint": {"text":"Where is the pendulum moving fastest?"},
+      "difficultyTier": "medium",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e37f585f1f85d8d5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does water held behind a tall dam store energy?"},
+      "options": [
+        {"id":"a","content":{"text":"The water is high up, so the water-Earth system stores potential energy."},"isCorrect":true},
+        {"id":"b","content":{"text":"The water is deep, so the fish swimming in it give it extra energy."},"isCorrect":false},
+        {"id":"c","content":{"text":"The water is cold, so it stores up energy taken from the ice in it."},"isCorrect":false},
+        {"id":"d","content":{"text":"The water is still, so it saves up its energy by not moving at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the water is let through, it falls, and that stored energy can spin turbines to make electricity."},
+      "hint": {"text":"What happens to the water when it is let out?"},
+      "difficultyTier": "medium",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_96d26c2db340ce80",
+      "questionType": "true_false",
+      "prompt": {"text":"Gravitational potential energy is stored in a system of interacting objects, like a ball and Earth, not in the ball alone."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The energy depends on how the ball and Earth are arranged, so it belongs to the system of both."},
+      "hint": {"text":"Could the ball store this energy with no Earth to pull it?"},
+      "difficultyTier": "hard",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8e5c56adbd9a37f9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which object and Earth store gravitational potential energy compared with the ground?"},
+      "options": [
+        {"id":"a","content":{"text":"an apple hanging on a tree"},"isCorrect":true},
+        {"id":"b","content":{"text":"a car parked in a flat lot"},"isCorrect":false},
+        {"id":"c","content":{"text":"a ball resting on the floor"},"isCorrect":false},
+        {"id":"d","content":{"text":"an apple lying on the ground"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The apple is above the ground, so the apple-Earth system stores energy that would change to motion if it fell."},
+      "hint": {"text":"Which one could fall?"},
+      "difficultyTier": "easy",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4378774ec376982e",
+      "questionType": "true_false",
+      "prompt": {"text":"When a book falls off a shelf, the book-Earth system stores less potential energy after it lands."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The book ends closer to Earth, so less energy is stored. That energy became motion, then sound and heat when it landed."},
+      "hint": {"text":"Is the book higher or lower after falling?"},
+      "difficultyTier": "easy",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8f8f5d294da516c7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hiker carries a heavy pack from the base of a mountain to the top. What is true at the top?"},
+      "options": [
+        {"id":"a","content":{"text":"The pack-Earth system stores the same energy at every height."},"isCorrect":false},
+        {"id":"b","content":{"text":"The pack-Earth system stores more potential energy than it did at the base."},"isCorrect":true},
+        {"id":"c","content":{"text":"The pack-Earth system stores less potential energy than it did at the base."},"isCorrect":false},
+        {"id":"d","content":{"text":"The pack has more mass at the top because the air there is thinner."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The pack is higher above Earth's center, so the system stores more gravitational potential energy. The hiker's muscles supplied it."},
+      "hint": {"text":"Is the pack higher or lower at the top?"},
+      "difficultyTier": "medium",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3e0cf131265cd2d0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A magnet is held just above a steel paper clip on a table, and the clip is pulled toward it. A student slowly raises the magnet higher. What happens to the potential energy stored in the magnet-clip system?"},
+      "options": [
+        {"id":"a","content":{"text":"It increases, because attracting objects are being pulled farther apart."},"isCorrect":true},
+        {"id":"b","content":{"text":"It disappears, because magnets lose their pull when they are lifted."},"isCorrect":false},
+        {"id":"c","content":{"text":"It decreases, because the magnet is getting farther from the paper clip."},"isCorrect":false},
+        {"id":"d","content":{"text":"It stays the same, because the paper clip hasn't moved on the table."},"isCorrect":false}
+      ],
+      "explanation": {"text":"For objects that attract, separating them stores more energy, just as lifting a ball away from Earth does. The student's hand supplies it."},
+      "hint": {"text":"Compare it with lifting a ball away from Earth."},
+      "difficultyTier": "hard",
+      "tags": ["potential-energy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_29b2777d2847e69d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is kinetic energy?"},
+      "options": [
+        {"id":"a","content":{"text":"the energy an object has because it is moving"},"isCorrect":true},
+        {"id":"b","content":{"text":"energy stored because of an object's height"},"isCorrect":false},
+        {"id":"c","content":{"text":"energy held inside food and fuels"},"isCorrect":false},
+        {"id":"d","content":{"text":"energy that light carries from the Sun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Any moving object has kinetic energy. The faster it moves, the more it has."},
+      "hint": {"text":"Kinetic means \"having to do with motion.\""},
+      "difficultyTier": "easy",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_21712fca97ead36b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which object is gaining kinetic energy?"},
+      "options": [
+        {"id":"a","content":{"text":"a car slowing down as it nears a red light"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sprinter speeding up after the starting signal"},"isCorrect":true},
+        {"id":"c","content":{"text":"a bike coasting slowly to a stop at a corner"},"isCorrect":false},
+        {"id":"d","content":{"text":"a ball resting on a high shelf in a closet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Speeding up means gaining kinetic energy. The others are slowing down or not moving."},
+      "hint": {"text":"Which one is speeding up?"},
+      "difficultyTier": "easy",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9ee09a02cb9f4922",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A soccer ball is sitting still. A player kicks it, and it flies across the field. What happened to its kinetic energy, and why?"},
+      "options": [
+        {"id":"a","content":{"text":"It stayed the same, because the ball's mass didn't change."},"isCorrect":false},
+        {"id":"b","content":{"text":"It increased, because the ball made new energy all by itself."},"isCorrect":false},
+        {"id":"c","content":{"text":"It increased, because energy was transferred from the foot to the ball."},"isCorrect":true},
+        {"id":"d","content":{"text":"It decreased, because the foot took energy away from the ball."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ball went from still to moving, so its kinetic energy increased. That energy came from the player's foot."},
+      "hint": {"text":"Where did the ball's motion come from?"},
+      "difficultyTier": "medium",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6662af6a59e42b99",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball rolls across grass and slows to a stop. Where did its kinetic energy go?"},
+      "options": [
+        {"id":"a","content":{"text":"back into the person who first rolled the ball"},"isCorrect":false},
+        {"id":"b","content":{"text":"nowhere, because energy is used up when objects stop"},"isCorrect":false},
+        {"id":"c","content":{"text":"into the grass and air, mostly as heat, plus a little sound"},"isCorrect":true},
+        {"id":"d","content":{"text":"into the ball, where it was stored up for later use"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Friction with the grass and air transfers the ball's energy, mostly as thermal energy. It isn't destroyed."},
+      "hint": {"text":"What does rubbing do to things?"},
+      "difficultyTier": "medium",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_726aa94ba713d8d8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A car brakes and comes to a stop. Its kinetic energy decreases. Where does that energy go?"},
+      "options": [
+        {"id":"a","content":{"text":"The energy is destroyed the moment that the car stops."},"isCorrect":false},
+        {"id":"b","content":{"text":"The energy is stored in the engine to use when the car starts."},"isCorrect":false},
+        {"id":"c","content":{"text":"The brakes and tires heat up as energy is transferred to them."},"isCorrect":true},
+        {"id":"d","content":{"text":"The energy moves into the gasoline in the car's tank."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Friction in the brakes turns the car's motion energy into thermal energy, which is why brakes get hot."},
+      "hint": {"text":"Why are brakes hot after a long downhill drive?"},
+      "difficultyTier": "hard",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_59cd2dee2b461683",
+      "questionType": "true_false",
+      "prompt": {"text":"When an object speeds up, energy has been transferred to it."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"More speed means more kinetic energy, and that energy had to come from somewhere, such as a push or a fall."},
+      "hint": {"text":"Can an object speed up with no push or pull?"},
+      "difficultyTier": "easy",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fecbf0fcf3e7c2d6",
+      "questionType": "true_false",
+      "prompt": {"text":"When a moving object slows down, its energy simply disappears."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Energy is transferred to other things, often as heat and sound. It is never destroyed."},
+      "hint": {"text":"Where does a sliding book's energy go?"},
+      "difficultyTier": "hard",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3a56e520ca322341",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which observation is evidence that energy was transferred out of a bike as it braked?"},
+      "options": [
+        {"id":"a","content":{"text":"The rider sat on the same seat the whole time."},"isCorrect":false},
+        {"id":"b","content":{"text":"The bike was painted red both before and after braking."},"isCorrect":false},
+        {"id":"c","content":{"text":"The brake pads felt warm right after the bike stopped."},"isCorrect":true},
+        {"id":"d","content":{"text":"The tires had the same amount of air in them."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Warm brake pads show that the bike's kinetic energy was transferred into thermal energy."},
+      "hint": {"text":"Which observation shows energy showing up somewhere else?"},
+      "difficultyTier": "hard",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0042b9f470a496da",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bowling ball rolls into the pins and slows down as the pins go flying. What happened?"},
+      "options": [
+        {"id":"a","content":{"text":"The pins transferred their own stored energy into the ball."},"isCorrect":false},
+        {"id":"b","content":{"text":"The ball made brand-new energy and then gave it to the pins."},"isCorrect":false},
+        {"id":"c","content":{"text":"Some of the ball's kinetic energy was transferred to the pins."},"isCorrect":true},
+        {"id":"d","content":{"text":"The pins started moving without getting any energy at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ball slowed (lost kinetic energy) and the pins sped up (gained it). Energy moved from the ball to the pins."},
+      "hint": {"text":"Which object slowed and which sped up?"},
+      "difficultyTier": "medium",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a9ac46ed0e211a95",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hockey puck slides much farther on ice than on a rubber floor after the same hit. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Less energy is transferred out of the puck by friction on ice."},"isCorrect":true},
+        {"id":"b","content":{"text":"The puck can't lose any energy when it slides on a rubber floor."},"isCorrect":false},
+        {"id":"c","content":{"text":"More energy is put into the puck by the ice than by rubber."},"isCorrect":false},
+        {"id":"d","content":{"text":"The puck has more mass when it slides on ice than on rubber."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rubber has more friction, so it transfers the puck's kinetic energy away faster and the puck stops sooner."},
+      "hint": {"text":"Which surface rubs against the puck more?"},
+      "difficultyTier": "hard",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9048d55742d32a1d",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are examples of energy being transferred to an object, increasing its kinetic energy? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"A car brakes at a stop sign."},"isCorrect":false},
+        {"id":"b","content":{"text":"A bat hits a baseball."},"isCorrect":true},
+        {"id":"c","content":{"text":"A rolling ball slows on carpet."},"isCorrect":false},
+        {"id":"d","content":{"text":"A person pushes a swing higher."},"isCorrect":true},
+        {"id":"e","content":{"text":"Wind pushes a sailboat faster."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"A bat, the wind and a push all transfer energy to an object, making it move faster. Braking and friction take energy away."},
+      "hint": {"text":"Which objects speed up?"},
+      "difficultyTier": "medium",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2796a7711731c9d5",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are examples of energy being transferred from an object as its kinetic energy decreases? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"A skateboard slows on rough pavement."},"isCorrect":true},
+        {"id":"b","content":{"text":"A parachute slows a falling skydiver."},"isCorrect":true},
+        {"id":"c","content":{"text":"A rocket's engines push it upward faster."},"isCorrect":false},
+        {"id":"d","content":{"text":"A pitcher throws a baseball."},"isCorrect":false},
+        {"id":"e","content":{"text":"A catcher's mitt stops a fastball."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Slowing down means energy is leaving the object, to the pavement, the mitt or the air. Throwing and rocket engines add energy."},
+      "hint": {"text":"Which objects slow down?"},
+      "difficultyTier": "medium",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e7355b477cd35987",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A catcher's hand stings after catching a very fast pitch. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"The catcher's hand gave extra energy to the ball as it hit."},"isCorrect":false},
+        {"id":"b","content":{"text":"Energy from the ball was transferred into the mitt and the hand."},"isCorrect":true},
+        {"id":"c","content":{"text":"The sting means the ball's energy was destroyed in the mitt."},"isCorrect":false},
+        {"id":"d","content":{"text":"The ball gained energy as it slowed down inside the mitt."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ball stopped, so its kinetic energy had to go somewhere: into the mitt and hand as sound, heat and the sting."},
+      "hint": {"text":"The ball stopped. Where did its energy go?"},
+      "difficultyTier": "hard",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ee95deece2d13fb0",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these events in order to show how energy moves when a player kicks a ball across a field."},
+      "items": [
+        {"id":"a","content":{"text":"The player's leg swings forward."},"correctPosition":0},
+        {"id":"b","content":{"text":"The foot hits the ball and transfers energy to it."},"correctPosition":1},
+        {"id":"c","content":{"text":"The ball speeds away across the field."},"correctPosition":2},
+        {"id":"d","content":{"text":"Friction with the grass slows the ball to a stop."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Energy moves from the leg to the ball, then from the ball to the grass and air as it slows."},
+      "hint": {"text":"Start with the leg moving."},
+      "difficultyTier": "medium",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fae77e1c614f6e8e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two identical carts roll at the same speed. Cart A hits a pillow and stops. Cart B hits a wall and stops. Which statement is true?"},
+      "options": [
+        {"id":"a","content":{"text":"Cart A kept its kinetic energy because the pillow was soft and gentle."},"isCorrect":false},
+        {"id":"b","content":{"text":"Cart B gained kinetic energy when it bounced against the hard wall."},"isCorrect":false},
+        {"id":"c","content":{"text":"Cart A's energy moved into the pillow, but cart B's energy vanished."},"isCorrect":false},
+        {"id":"d","content":{"text":"Both carts lost the same amount of kinetic energy to their surroundings."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Both carts started with the same kinetic energy and ended at rest, so each transferred the same amount, to the pillow or to the wall, as heat and sound."},
+      "hint": {"text":"Both started the same and both stopped."},
+      "difficultyTier": "hard",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_84414521abecf96e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do your hands get warm when you rub them together quickly?"},
+      "options": [
+        {"id":"a","content":{"text":"Your hands store up sunlight when they move back and forth."},"isCorrect":false},
+        {"id":"b","content":{"text":"Friction turns the hands' motion energy into thermal energy."},"isCorrect":true},
+        {"id":"c","content":{"text":"Your hands pull warmth out of the cold air in the room."},"isCorrect":false},
+        {"id":"d","content":{"text":"Rubbing pushes the blood out of your hands and makes heat."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Moving hands have kinetic energy. Friction between them transfers it into thermal energy, which you feel as warmth."},
+      "hint": {"text":"What happens when two surfaces rub?"},
+      "difficultyTier": "easy",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c1ead2d85fb8164c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student says, \"A ball rolling to a stop proves that energy can be destroyed.\" Which evidence goes against this claim?"},
+      "options": [
+        {"id":"a","content":{"text":"The ball looks the same color after it stops as it did before it rolled."},"isCorrect":false},
+        {"id":"b","content":{"text":"The ball can be rolled again, which uses up a little more energy."},"isCorrect":false},
+        {"id":"c","content":{"text":"The ball rolls farther on a smooth floor than it does on a carpet."},"isCorrect":false},
+        {"id":"d","content":{"text":"Careful measurements show the floor and air warm up slightly as the ball slows."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The warming shows the ball's energy was transferred, not destroyed."},
+      "hint": {"text":"Where could the energy have gone?"},
+      "difficultyTier": "hard",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1986e2ab36a7c616",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pinball is launched by a spring and races up the table. What transferred energy to the ball?"},
+      "options": [
+        {"id":"a","content":{"text":"the score on the screen"},"isCorrect":false},
+        {"id":"b","content":{"text":"the spring pushing on it"},"isCorrect":true},
+        {"id":"c","content":{"text":"the lights on the table"},"isCorrect":false},
+        {"id":"d","content":{"text":"the glass over the table"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The compressed spring pushes the ball, transferring energy that becomes the ball's kinetic energy."},
+      "hint": {"text":"What touched the ball when it launched?"},
+      "difficultyTier": "medium",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_939c905c814850f5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A toy car rolls down a ramp and then across the floor until it stops. Which describes its energy?"},
+      "options": [
+        {"id":"a","content":{"text":"Stored energy became motion, then moved to the floor and air as heat."},"isCorrect":true},
+        {"id":"b","content":{"text":"The car kept the same energy the whole time without any changes."},"isCorrect":false},
+        {"id":"c","content":{"text":"The car made new energy on the ramp and then destroyed it on the floor."},"isCorrect":false},
+        {"id":"d","content":{"text":"Motion became stored energy, then turned into new energy on the floor."},"isCorrect":false}
+      ],
+      "explanation": {"text":"On the ramp, potential energy becomes kinetic energy. On the floor, friction transfers that energy away as heat."},
+      "hint": {"text":"Follow the energy from the top of the ramp to the stop."},
+      "difficultyTier": "medium",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_35949e1ae1823a00",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these has kinetic energy?"},
+      "options": [
+        {"id":"a","content":{"text":"a rock sitting on the ground"},"isCorrect":false},
+        {"id":"b","content":{"text":"a car parked in a garage"},"isCorrect":false},
+        {"id":"c","content":{"text":"a book resting on a desk"},"isCorrect":false},
+        {"id":"d","content":{"text":"a ball rolling down a hill"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Kinetic energy is the energy of motion. Only the rolling ball is moving."},
+      "hint": {"text":"Which one is moving?"},
+      "difficultyTier": "easy",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9ed5e4dcec8da6cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A spacecraft's engines fire, and it speeds up. Where did its added kinetic energy come from?"},
+      "options": [
+        {"id":"a","content":{"text":"the burning fuel, whose energy was transferred as the engines pushed"},"isCorrect":true},
+        {"id":"b","content":{"text":"the spacecraft itself, which made new energy out of nothing"},"isCorrect":false},
+        {"id":"c","content":{"text":"the stars, which shine on the spacecraft and push it faster"},"isCorrect":false},
+        {"id":"d","content":{"text":"the empty space around it, which pushed the spacecraft along"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Burning fuel releases energy, and the engines transfer it to the spacecraft, which speeds up."},
+      "hint": {"text":"What did the engines use up?"},
+      "difficultyTier": "hard",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_31bbd9748befe91a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which argument best supports the claim that energy was transferred to a soccer ball when it was kicked?"},
+      "options": [
+        {"id":"a","content":{"text":"The ball was still before the kick and moving after it, so it gained kinetic energy."},"isCorrect":true},
+        {"id":"b","content":{"text":"The ball is made of leather, which stores energy from the player's shoe."},"isCorrect":false},
+        {"id":"c","content":{"text":"The ball is round, so it can hold more energy than a square object can."},"isCorrect":false},
+        {"id":"d","content":{"text":"The player is strong, so the player has more energy than any ball."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A change in motion is evidence. The ball's kinetic energy increased, so energy must have been transferred to it."},
+      "hint": {"text":"What changed about the ball?"},
+      "difficultyTier": "hard",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ccc41dc977d48ad1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A slow-motion video shows a golf club slowing down just after it hits a ball, while the ball shoots off. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"The club and the ball both lost energy for good."},"isCorrect":false},
+        {"id":"b","content":{"text":"The ball made its own energy when it was struck."},"isCorrect":false},
+        {"id":"c","content":{"text":"Energy was transferred from the ball to the club."},"isCorrect":false},
+        {"id":"d","content":{"text":"Energy was transferred from the club to the ball."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The club lost kinetic energy and the ball gained it, which is evidence that energy moved from the club to the ball."},
+      "hint": {"text":"Which one slowed down, and which sped up?"},
+      "difficultyTier": "hard",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6c0f0c7042185620",
+      "questionType": "matching",
+      "prompt": {"text":"Match each event with what happens to the moving object's kinetic energy."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a sled speeds down a snowy hill"},"rightId":"r0","rightContent":{"text":"it increases"}},
+        {"leftId":"l1","leftContent":{"text":"a sliding book slows on a table"},"rightId":"r1","rightContent":{"text":"it decreases"}},
+        {"leftId":"l2","leftContent":{"text":"a car cruises at a steady speed on a flat road"},"rightId":"r2","rightContent":{"text":"it stays the same"}}
+      ],
+      "explanation": {"text":"Speeding up means kinetic energy increases, slowing means it decreases, and a steady speed means it stays the same."},
+      "hint": {"text":"Look at the speed in each event."},
+      "difficultyTier": "medium",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6f5aaec87890311f",
+      "questionType": "true_false",
+      "prompt": {"text":"A ball that bounces lower each time is transferring some of its energy to the floor and air with every bounce."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each bounce makes sound and a little heat, so the ball has less energy and rises less each time."},
+      "hint": {"text":"Why doesn't it bounce back to the same height?"},
+      "difficultyTier": "medium",
+      "tags": ["kinetic-energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-PS3-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

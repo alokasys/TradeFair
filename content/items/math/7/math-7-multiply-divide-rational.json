@@ -1,0 +1,103 @@
+{
+  "skillId": "math-7-multiply-divide-rational",
+  "subject": "math",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_83d1165563d9cbd9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"-4 × 3 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-12"},"isCorrect":true},
+        {"id":"b","content":{"text":"-1"},"isCorrect":false},
+        {"id":"c","content":{"text":"1"},"isCorrect":false},
+        {"id":"d","content":{"text":"12"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A negative times a positive is negative: -4 × 3 = -12."},
+      "difficultyTier": "easy",
+      "tags": ["integers","multiplication"],
+      "irt": {"a":1,"b":-1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_89c6365edc56dd5a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"-6 × -2 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-12"},"isCorrect":false},
+        {"id":"b","content":{"text":"-4"},"isCorrect":false},
+        {"id":"c","content":{"text":"4"},"isCorrect":false},
+        {"id":"d","content":{"text":"12"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A negative times a negative is positive: -6 × -2 = 12."},
+      "difficultyTier": "easy",
+      "tags": ["integers","multiplication"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8f845e2f6e88176f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"-15 ÷ -3 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-5"},"isCorrect":false},
+        {"id":"b","content":{"text":"-12"},"isCorrect":false},
+        {"id":"c","content":{"text":"5"},"isCorrect":true},
+        {"id":"d","content":{"text":"45"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A negative divided by a negative is positive: -15 ÷ -3 = 5."},
+      "difficultyTier": "medium",
+      "tags": ["integers","division"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_82ce29219a9f346e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"20 ÷ -4 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-5"},"isCorrect":true},
+        {"id":"b","content":{"text":"-16"},"isCorrect":false},
+        {"id":"c","content":{"text":"5"},"isCorrect":false},
+        {"id":"d","content":{"text":"16"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A positive divided by a negative is negative: 20 ÷ -4 = -5."},
+      "difficultyTier": "medium",
+      "tags": ["integers","division"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d51c605960780a36",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"-2 × -3 × -1 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-6"},"isCorrect":true},
+        {"id":"b","content":{"text":"-5"},"isCorrect":false},
+        {"id":"c","content":{"text":"5"},"isCorrect":false},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Multiply step by step: -2 × -3 = 6, then 6 × -1 = -6."},
+      "difficultyTier": "medium",
+      "tags": ["integers","multiplication"],
+      "irt": {"a":1,"b":0.3,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_45d587ca5520c0b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"-3/4 × 2/3 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-9/8"},"isCorrect":false},
+        {"id":"b","content":{"text":"-1/2"},"isCorrect":true},
+        {"id":"c","content":{"text":"1/2"},"isCorrect":false},
+        {"id":"d","content":{"text":"9/8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Multiply: (-3×2)/(4×3) = -6/12 = -1/2."},
+      "difficultyTier": "hard",
+      "tags": ["rational-numbers","fractions"],
+      "irt": {"a":1,"b":1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

@@ -1,0 +1,951 @@
+{
+  "skillId": "sci-6-natural-hazards",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_10b01101c47dbc64",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which natural hazard can scientists usually forecast several days ahead?"},
+      "options": [
+        {"id":"a","content":{"text":"a single lightning strike"},"isCorrect":false},
+        {"id":"b","content":{"text":"an earthquake"},"isCorrect":false},
+        {"id":"c","content":{"text":"a hurricane"},"isCorrect":true},
+        {"id":"d","content":{"text":"a sudden rockfall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hurricanes form over the ocean and grow for days, so satellites and aircraft can track them. Earthquakes strike with no reliable warning."},
+      "hint": {"text":"Which one builds slowly over the ocean?"},
+      "difficultyTier": "easy",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e731c981fd3a1256",
+      "questionType": "true_false",
+      "prompt": {"text":"Scientists can predict the exact day and time of the next big earthquake."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Scientists can say where earthquakes are likely and how often they happen, but not exactly when the next one will strike."},
+      "hint": {"text":"Do earthquakes give clear warnings?"},
+      "difficultyTier": "medium",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e147554384f195b1",
+      "questionType": "true_false",
+      "prompt": {"text":"Some natural hazards, like hurricanes, can be forecast in time for people to evacuate."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hurricanes are tracked for days before landfall, so officials can order evacuations."},
+      "hint": {"text":"How do people know a hurricane is coming?"},
+      "difficultyTier": "easy",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_98da9a174c4991ae",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which signs can warn that a volcano may erupt soon? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"the ground on its slopes bulging upward"},"isCorrect":true},
+        {"id":"b","content":{"text":"more volcanic gas escaping from vents"},"isCorrect":true},
+        {"id":"c","content":{"text":"swarms of small earthquakes beneath it"},"isCorrect":true},
+        {"id":"d","content":{"text":"a full moon rising over it"},"isCorrect":false},
+        {"id":"e","content":{"text":"a week of sunny weather"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Rising magma cracks rock (small quakes), pushes the ground up and releases gas. The Moon and weather aren't warning signs."},
+      "hint": {"text":"What would rising magma do?"},
+      "difficultyTier": "medium",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5ff243075baeffd6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are hurricanes easier to forecast than earthquakes?"},
+      "options": [
+        {"id":"a","content":{"text":"Hurricanes are smaller than earthquakes, so they are simpler to see."},"isCorrect":false},
+        {"id":"b","content":{"text":"Hurricanes happen less often than earthquakes, so there is more time."},"isCorrect":false},
+        {"id":"c","content":{"text":"Hurricanes grow over days and can be watched; earthquakes strike suddenly."},"isCorrect":true},
+        {"id":"d","content":{"text":"Earthquakes happen in space, where scientists can't place sensors."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A hurricane can be followed by satellite as it forms and moves. An earthquake happens when rocks suddenly slip, with no reliable warning beforehand."},
+      "hint": {"text":"Which hazard can be seen coming?"},
+      "difficultyTier": "hard",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ffc4b9a71f38f924",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Earthquake forecasts usually say something like \"a 60 percent chance of a major earthquake in this region in the next 30 years.\" Why don't they give a date?"},
+      "options": [
+        {"id":"a","content":{"text":"Scientists know where stress builds up but can't tell exactly when rock will break."},"isCorrect":true},
+        {"id":"b","content":{"text":"Scientists already know the date but keep it secret so people won't worry."},"isCorrect":false},
+        {"id":"c","content":{"text":"The chance is so small that scientists don't think it's worth studying."},"isCorrect":false},
+        {"id":"d","content":{"text":"Earthquakes happen on a fixed schedule that is too long to write down."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Past data show which faults are active and how often they slip, which gives a probability. The exact moment of slipping can't yet be predicted."},
+      "hint": {"text":"What can past data tell scientists, and what can't it?"},
+      "difficultyTier": "medium",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c78dd928d03d8a03",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do tornado warnings usually come just minutes ahead, while hurricane warnings come days ahead?"},
+      "options": [
+        {"id":"a","content":{"text":"Tornadoes form quickly inside storms; hurricanes build slowly over the ocean."},"isCorrect":true},
+        {"id":"b","content":{"text":"Hurricanes are louder, so people can hear them days in advance."},"isCorrect":false},
+        {"id":"c","content":{"text":"Tornadoes are much larger than hurricanes, so they are harder to see."},"isCorrect":false},
+        {"id":"d","content":{"text":"Tornadoes form underground, so radar can't detect them at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A tornado can form within minutes in a thunderstorm and last a short time. A hurricane is a huge storm that develops over days."},
+      "hint": {"text":"How fast does each one form?"},
+      "difficultyTier": "hard",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1be78d16104832b7",
+      "questionType": "true_false",
+      "prompt": {"text":"An earthquake early-warning system predicts earthquakes before they begin."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"It detects an earthquake that has already started and sends an alert before the strongest shaking reaches people farther away."},
+      "hint": {"text":"When do the sensors notice the earthquake?"},
+      "difficultyTier": "hard",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c5b2a618c7f63135",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Some regions have earthquake early-warning systems that alert people seconds before strong shaking arrives. How is this possible?"},
+      "options": [
+        {"id":"a","content":{"text":"Sensors detect the earthquake days before it starts by listening to the rocks creak underground."},"isCorrect":false},
+        {"id":"b","content":{"text":"Sensors near the quake detect the first, faster waves and send an alert that travels faster than the shaking."},"isCorrect":true},
+        {"id":"c","content":{"text":"The alert is sent after the shaking ends, so people know it is safe to go back inside."},"isCorrect":false},
+        {"id":"d","content":{"text":"Animals sense the earthquake first and press buttons that send out the alerts to phones."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Electronic alerts move much faster than seismic waves. Detecting the quake early gives people farther away a few seconds to take cover."},
+      "hint": {"text":"What travels faster: an electronic message or a wave through rock?"},
+      "difficultyTier": "hard",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2b1374b5c488c742",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A world map shows that most earthquakes and volcanoes occur along certain lines. What are those lines?"},
+      "options": [
+        {"id":"a","content":{"text":"the paths of large rivers"},"isCorrect":false},
+        {"id":"b","content":{"text":"the lines of latitude on a globe"},"isCorrect":false},
+        {"id":"c","content":{"text":"the borders between countries"},"isCorrect":false},
+        {"id":"d","content":{"text":"the boundaries between tectonic plates"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Plates grind, collide and pull apart at their boundaries, which causes most earthquakes and volcanoes."},
+      "hint": {"text":"Where do Earth's plates meet?"},
+      "difficultyTier": "easy",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2c3e4d7101911d02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A town's records show major floods in 1950, 1975, 1999 and 2024, about every 25 years. What can planners reasonably conclude?"},
+      "options": [
+        {"id":"a","content":{"text":"More floods are likely in the coming decades, so building on the floodplain is risky."},"isCorrect":true},
+        {"id":"b","content":{"text":"The next flood will happen in exactly 2049, so the town can wait until then."},"isCorrect":false},
+        {"id":"c","content":{"text":"Floods have stopped happening, since the last one was not long ago."},"isCorrect":false},
+        {"id":"d","content":{"text":"Floods will happen every year from now on, so the town must move."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The pattern shows floods return, though not on an exact schedule. Planners should limit building where floods are likely."},
+      "hint": {"text":"Does the pattern give an exact date?"},
+      "difficultyTier": "hard",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e2df9e7eb919db27",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Data show that most U.S. tornadoes strike the central plains in spring. How can communities there use this?"},
+      "options": [
+        {"id":"a","content":{"text":"by building homes out of thinner materials each year"},"isCorrect":false},
+        {"id":"b","content":{"text":"by ignoring tornadoes, since they can't be predicted"},"isCorrect":false},
+        {"id":"c","content":{"text":"by preparing shelters and warning sirens before tornado season"},"isCorrect":true},
+        {"id":"d","content":{"text":"by moving all their schools to the coast every spring"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Knowing where and when tornadoes are most likely helps communities prepare before they strike."},
+      "hint": {"text":"How can knowing the season help?"},
+      "difficultyTier": "medium",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_38c60deaa96a00eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which data would best help forecasters predict a hurricane's path?"},
+      "options": [
+        {"id":"a","content":{"text":"satellite images and wind and pressure readings over the ocean"},"isCorrect":true},
+        {"id":"b","content":{"text":"the number of people who live in nearby coastal cities"},"isCorrect":false},
+        {"id":"c","content":{"text":"the age of the rocks on the beaches along the coast"},"isCorrect":false},
+        {"id":"d","content":{"text":"the number of earthquakes in the area over the last year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Satellites and instruments show where the storm is, how strong it is and which way the winds are steering it."},
+      "hint": {"text":"What would you measure about a storm?"},
+      "difficultyTier": "medium",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1a65fc23033f25af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Data from a volcano show the ground has risen 10 cm in a month, and small earthquakes beneath it jumped from 5 to 200 a day. What should scientists do?"},
+      "options": [
+        {"id":"a","content":{"text":"wait until the volcano erupts before saying anything"},"isCorrect":false},
+        {"id":"b","content":{"text":"stop measuring, since the numbers are getting too high"},"isCorrect":false},
+        {"id":"c","content":{"text":"warn nearby communities that an eruption may be coming"},"isCorrect":true},
+        {"id":"d","content":{"text":"tell people the volcano is calming down and safe"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Swelling ground and a surge in earthquakes suggest magma is rising. Warning people early gives them time to prepare or evacuate."},
+      "hint": {"text":"What do these changes suggest is happening underground?"},
+      "difficultyTier": "hard",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0d8494e238b6f0ef",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Records for a region show a very large earthquake about every 200 years. The last one was 190 years ago. What can scientists say?"},
+      "options": [
+        {"id":"a","content":{"text":"A large earthquake will happen in exactly 10 years, on the same day as the last one."},"isCorrect":false},
+        {"id":"b","content":{"text":"A large earthquake is impossible for at least another 200 years from today."},"isCorrect":false},
+        {"id":"c","content":{"text":"A large earthquake can't happen again, since one already happened in the region."},"isCorrect":false},
+        {"id":"d","content":{"text":"A large earthquake is possible in the coming decades, but its exact date can't be predicted."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The pattern suggests the risk is high, but faults don't slip on an exact schedule."},
+      "hint": {"text":"Is \"about every 200 years\" an exact schedule?"},
+      "difficultyTier": "hard",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b9bd323250c4f421",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do scientists keep long records of where and how often natural hazards happen?"},
+      "options": [
+        {"id":"a","content":{"text":"Patterns in past events help forecast where future ones are likely."},"isCorrect":true},
+        {"id":"b","content":{"text":"Long records stop hazards from happening in the same place."},"isCorrect":false},
+        {"id":"c","content":{"text":"Old records show the exact date of every future hazard."},"isCorrect":false},
+        {"id":"d","content":{"text":"Records are needed to give each hazard an official name."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mapping past events shows where hazards repeat, which guides forecasts and planning."},
+      "hint": {"text":"How do you spot a pattern?"},
+      "difficultyTier": "medium",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6924e6eb10c66234",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which data would best help forecast a drought?"},
+      "options": [
+        {"id":"a","content":{"text":"the number of earthquakes in the area this year"},"isCorrect":false},
+        {"id":"b","content":{"text":"the colors of the rocks in the nearby hills"},"isCorrect":false},
+        {"id":"c","content":{"text":"months of rainfall, soil moisture and temperature records"},"isCorrect":true},
+        {"id":"d","content":{"text":"how many people visited the area last summer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Droughts build slowly. Falling rainfall and soil moisture plus high temperatures are early warning signs."},
+      "hint": {"text":"What is a drought a shortage of?"},
+      "difficultyTier": "medium",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2468d360fb2719c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does Doppler weather radar help forecasters detect?"},
+      "options": [
+        {"id":"a","content":{"text":"cracks forming in a glacier high up on a mountain"},"isCorrect":false},
+        {"id":"b","content":{"text":"earthquakes as they start deep under the ground below"},"isCorrect":false},
+        {"id":"c","content":{"text":"spinning winds inside thunderstorms that may form tornadoes"},"isCorrect":true},
+        {"id":"d","content":{"text":"magma rising slowly up inside a volcano's crater"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Doppler radar measures how air is moving within storms, so it can spot the rotation that comes before many tornadoes."},
+      "hint": {"text":"Radar looks at storms."},
+      "difficultyTier": "medium",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_10712b4c31df4f25",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Wildfire records show the most fires in late summer, when it is hot, dry and windy. How can communities use this data?"},
+      "options": [
+        {"id":"a","content":{"text":"by ignoring the data, since fires can start at any time of year"},"isCorrect":false},
+        {"id":"b","content":{"text":"by limiting outdoor burning and readying firefighters in those months"},"isCorrect":true},
+        {"id":"c","content":{"text":"by cutting firefighting crews during the late summer months"},"isCorrect":false},
+        {"id":"d","content":{"text":"by holding big outdoor campfires in late summer each year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Knowing when fire risk peaks helps communities prevent fires and prepare to fight them quickly."},
+      "hint": {"text":"When is the risk highest?"},
+      "difficultyTier": "hard",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0d833356a5527f30",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A town is choosing a site for a new hospital. The River Zone flooded 4 times in 50 years. The Hill Zone hasn't flooded and has stable ground. The Coast Zone faces hurricane storm surge. Where should the hospital go?"},
+      "options": [
+        {"id":"a","content":{"text":"the River Zone"},"isCorrect":false},
+        {"id":"b","content":{"text":"the Hill Zone"},"isCorrect":true},
+        {"id":"c","content":{"text":"any zone, since hazards are random"},"isCorrect":false},
+        {"id":"d","content":{"text":"the Coast Zone"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hazard data show the Hill Zone has the lowest risk, so the hospital is most likely to stay open when it is needed most."},
+      "hint": {"text":"Which zone has the fewest hazards?"},
+      "difficultyTier": "hard",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c141dab482f66b60",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which hazards are caused by processes inside Earth? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"hurricanes"},"isCorrect":false},
+        {"id":"b","content":{"text":"earthquakes"},"isCorrect":true},
+        {"id":"c","content":{"text":"volcanic eruptions"},"isCorrect":true},
+        {"id":"d","content":{"text":"tornadoes"},"isCorrect":false},
+        {"id":"e","content":{"text":"droughts"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Earthquakes and volcanoes come from movement and heat inside Earth. Hurricanes, tornadoes and droughts are weather hazards."},
+      "hint": {"text":"Which ones start underground?"},
+      "difficultyTier": "easy",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2d1ddea54fb2fb51",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which tool records the shaking of the ground during an earthquake?"},
+      "options": [
+        {"id":"a","content":{"text":"a barometer"},"isCorrect":false},
+        {"id":"b","content":{"text":"a rain gauge"},"isCorrect":false},
+        {"id":"c","content":{"text":"a thermometer"},"isCorrect":false},
+        {"id":"d","content":{"text":"a seismometer"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A seismometer detects ground motion. Its records show where and how strongly earthquakes happen."},
+      "hint": {"text":"\"Seismic\" means having to do with earthquakes."},
+      "difficultyTier": "easy",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6a83100235912175",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is a tsunami warning issued after a large undersea earthquake?"},
+      "options": [
+        {"id":"a","content":{"text":"A sudden shift of the sea floor can push up huge waves that cross the ocean."},"isCorrect":true},
+        {"id":"b","content":{"text":"Undersea earthquakes cause hurricanes to form over the shaking area."},"isCorrect":false},
+        {"id":"c","content":{"text":"Undersea earthquakes make the ocean freeze and crack apart near shore."},"isCorrect":false},
+        {"id":"d","content":{"text":"Undersea earthquakes pull the water away from the ocean forever."},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the sea floor jumps up or drops, it moves the whole column of water above it, making tsunami waves."},
+      "hint": {"text":"What happens to the water above a moving sea floor?"},
+      "difficultyTier": "medium",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_249595e54b3a23de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Deep-ocean sensors detect a tsunami far from shore. Why does this give coastal towns time to evacuate?"},
+      "options": [
+        {"id":"a","content":{"text":"The waves take minutes to hours to reach shore, but the alert arrives almost at once."},"isCorrect":true},
+        {"id":"b","content":{"text":"The alert travels slower than the waves, so the towns are warned afterward."},"isCorrect":false},
+        {"id":"c","content":{"text":"The sensors slow the tsunami down so that it takes days to reach any shore."},"isCorrect":false},
+        {"id":"d","content":{"text":"The tsunami gets smaller and stops before it can ever reach the coastline."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Tsunamis cross oceans fast, but electronic alerts are faster still, so people near the coast get a head start."},
+      "hint": {"text":"Which is faster: the wave or the alert?"},
+      "difficultyTier": "hard",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e2946ef54572ec49",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ash clouds from erupting volcanoes can damage jet engines. How do scientists help keep planes safe?"},
+      "options": [
+        {"id":"a","content":{"text":"They fly planes straight through the ash to blow the clouds away."},"isCorrect":false},
+        {"id":"b","content":{"text":"They pour water on volcanoes to stop ash from ever being released."},"isCorrect":false},
+        {"id":"c","content":{"text":"They close every airport in the world when any volcano erupts."},"isCorrect":false},
+        {"id":"d","content":{"text":"They track ash clouds with satellites and warn pilots to fly around them."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Monitoring centers use satellite data to map where ash is drifting so flights can be rerouted."},
+      "hint": {"text":"How could planes avoid the ash?"},
+      "difficultyTier": "hard",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9134b22f5cfac60a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Avalanches are more likely after heavy snow on steep slopes. Which data would best help a ski area forecast avalanche danger?"},
+      "options": [
+        {"id":"a","content":{"text":"the distance from the ski area to the nearest large city"},"isCorrect":false},
+        {"id":"b","content":{"text":"the number of skiers who bought lift tickets on the weekend"},"isCorrect":false},
+        {"id":"c","content":{"text":"recent snowfall, temperature changes and how steep each slope is"},"isCorrect":true},
+        {"id":"d","content":{"text":"the color of the ski lifts and the signs along each trail"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fresh snow loads, warming that weakens the snow and steep angles all raise avalanche risk, so they are what forecasters measure."},
+      "hint": {"text":"What makes snow slide?"},
+      "difficultyTier": "medium",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3edd2c8311d255b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hurricane's forecast path is drawn as a cone that gets wider farther into the future. Why does it widen?"},
+      "options": [
+        {"id":"a","content":{"text":"The farther ahead the forecast, the less certain the storm's exact path."},"isCorrect":true},
+        {"id":"b","content":{"text":"The storm is sure to hit every place inside the cone at once."},"isCorrect":false},
+        {"id":"c","content":{"text":"The hurricane is sure to grow wider as it travels across the ocean."},"isCorrect":false},
+        {"id":"d","content":{"text":"The cone shows where the hurricane has already been in the past."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Small differences in steering winds add up over time, so forecasters show a wider range of possible paths for later days."},
+      "hint": {"text":"Is tomorrow's forecast more certain than next week's?"},
+      "difficultyTier": "hard",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6d9ba4b63f8d96d8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do many homes in tornado-prone areas have basements or storm shelters?"},
+      "options": [
+        {"id":"a","content":{"text":"They keep tornadoes from forming anywhere near the house."},"isCorrect":false},
+        {"id":"b","content":{"text":"They give people a safe place underground, away from flying debris."},"isCorrect":true},
+        {"id":"c","content":{"text":"They make the house heavier so the wind blows right past it."},"isCorrect":false},
+        {"id":"d","content":{"text":"They store extra water for use during the dry summer months."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Being below ground protects people from the strongest winds and the objects they throw."},
+      "hint": {"text":"Where is safest from strong winds?"},
+      "difficultyTier": "easy",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_dbf9cbe592f203dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How are many buildings in earthquake zones designed to reduce damage?"},
+      "options": [
+        {"id":"a","content":{"text":"with flexible frames and supports that absorb shaking"},"isCorrect":true},
+        {"id":"b","content":{"text":"with stiff glass walls that can't bend at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"with very tall, thin walls of unreinforced brick"},"isCorrect":false},
+        {"id":"d","content":{"text":"with heavy rooftop tanks that add more weight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Flexible frames, cross-braces and base isolators let a building sway and absorb energy instead of cracking."},
+      "hint": {"text":"Would you want a building to bend or snap?"},
+      "difficultyTier": "medium",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b2c319766df96dee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do some cities build levees along rivers?"},
+      "options": [
+        {"id":"a","content":{"text":"to store drinking water in dry months"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make the river flow faster through town"},"isCorrect":false},
+        {"id":"c","content":{"text":"to stop rain from falling on the city"},"isCorrect":false},
+        {"id":"d","content":{"text":"to hold back floodwater when the river rises"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Levees are raised banks of earth or concrete that keep a swollen river from spreading over nearby land."},
+      "hint": {"text":"What happens when a river rises too high?"},
+      "difficultyTier": "easy",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_25d93c6c55121166",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How can a reservoir behind a dam help a region during a drought?"},
+      "options": [
+        {"id":"a","content":{"text":"It turns salt water into fresh water each day."},"isCorrect":false},
+        {"id":"b","content":{"text":"It stores water from wet years to use in dry years."},"isCorrect":true},
+        {"id":"c","content":{"text":"It stops the ground from soaking up any water."},"isCorrect":false},
+        {"id":"d","content":{"text":"It creates rain clouds over the region's farms."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Saving water when it is plentiful provides a supply when rain is scarce."},
+      "hint": {"text":"What does a reservoir hold?"},
+      "difficultyTier": "medium",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cf4954dbedcee51f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do weather satellites help scientists do?"},
+      "options": [
+        {"id":"a","content":{"text":"measure how strongly the ground shakes in an earthquake"},"isCorrect":false},
+        {"id":"b","content":{"text":"stop storms out at sea before they can reach the coast"},"isCorrect":false},
+        {"id":"c","content":{"text":"watch storms like hurricanes form and track their paths"},"isCorrect":true},
+        {"id":"d","content":{"text":"drill into volcanoes to release the pressure inside"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Satellites give a view from space, so forecasters can follow storms over oceans where there are few other instruments."},
+      "hint": {"text":"What can you see from space?"},
+      "difficultyTier": "easy",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_47c8e22bea785571",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are some coastal homes in hurricane areas built on tall stilts?"},
+      "options": [
+        {"id":"a","content":{"text":"so they are easier to see from passing ships"},"isCorrect":false},
+        {"id":"b","content":{"text":"so the wind can lift them out of the way of the storm"},"isCorrect":false},
+        {"id":"c","content":{"text":"so they get more sunshine during the winter"},"isCorrect":false},
+        {"id":"d","content":{"text":"so storm-surge floodwater can pass underneath them"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Raising homes above expected flood levels keeps the living space dry during storm surges."},
+      "hint": {"text":"Where does the water go?"},
+      "difficultyTier": "medium",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8056270d9982581f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Satellites with heat sensors can spot new wildfires in remote forests. How does this help?"},
+      "options": [
+        {"id":"a","content":{"text":"The sensors put the fires out from space with cold beams."},"isCorrect":false},
+        {"id":"b","content":{"text":"The satellites stop lightning from starting any fires."},"isCorrect":false},
+        {"id":"c","content":{"text":"The data shows that forests can't burn in the summer."},"isCorrect":false},
+        {"id":"d","content":{"text":"Firefighters can respond while the fires are still small."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Small fires are much easier to control. Early detection is a technology that reduces fire damage."},
+      "hint": {"text":"When is a fire easiest to put out?"},
+      "difficultyTier": "hard",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fbc6233498470200",
+      "questionType": "matching",
+      "prompt": {"text":"Match each hazard with a technology that reduces its harm."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"tornado"},"rightId":"r0","rightContent":{"text":"an underground storm shelter"}},
+        {"leftId":"l1","leftContent":{"text":"earthquake"},"rightId":"r1","rightContent":{"text":"a flexible building frame"}},
+        {"leftId":"l2","leftContent":{"text":"river flood"},"rightId":"r2","rightContent":{"text":"a levee"}},
+        {"leftId":"l3","leftContent":{"text":"drought"},"rightId":"r3","rightContent":{"text":"a water reservoir"}}
+      ],
+      "explanation": {"text":"Each solution targets the way that hazard does harm: wind, shaking, rising water or lack of water."},
+      "hint": {"text":"How does each hazard cause damage?"},
+      "difficultyTier": "medium",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_45eb173188e6c95a",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are ways to reduce harm from volcanic eruptions? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"building more homes on the volcano's slopes"},"isCorrect":false},
+        {"id":"b","content":{"text":"ignoring swarms of small earthquakes"},"isCorrect":false},
+        {"id":"c","content":{"text":"drawing maps of where lava and mudflows may go"},"isCorrect":true},
+        {"id":"d","content":{"text":"making evacuation plans for nearby towns"},"isCorrect":true},
+        {"id":"e","content":{"text":"monitoring the volcano with earthquake and gas sensors"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Monitoring, planning and hazard maps help people get out of the way in time. Building on the slopes or ignoring warnings raises the risk."},
+      "hint": {"text":"Which choices help people prepare?"},
+      "difficultyTier": "hard",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6fc9d2334568483b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A town has a map showing which areas flooded in the past. How should it use the map?"},
+      "options": [
+        {"id":"a","content":{"text":"throw the map away, since past floods don't matter"},"isCorrect":false},
+        {"id":"b","content":{"text":"build more homes in the areas that flooded most often"},"isCorrect":false},
+        {"id":"c","content":{"text":"move the river to a new place every few years"},"isCorrect":false},
+        {"id":"d","content":{"text":"avoid building schools and hospitals in the highest-risk areas"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Hazard maps guide where to build safely, so key buildings stay out of harm's way."},
+      "hint": {"text":"Where would you want a hospital?"},
+      "difficultyTier": "hard",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a2c88d65b6f19cc5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Landslides often happen on steep slopes after heavy rain. Which action would reduce the risk?"},
+      "options": [
+        {"id":"a","content":{"text":"building houses at the bottom of the steepest slopes"},"isCorrect":false},
+        {"id":"b","content":{"text":"removing all the trees so rain reaches the soil faster"},"isCorrect":false},
+        {"id":"c","content":{"text":"planting vegetation and adding drains so slopes don't get soaked"},"isCorrect":true},
+        {"id":"d","content":{"text":"piling extra soil at the top of the steepest slopes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Roots hold soil, and drains keep water from saturating the slope, both making slides less likely."},
+      "hint": {"text":"What makes a slope slide?"},
+      "difficultyTier": "medium",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_914a162051b6efdd",
+      "questionType": "true_false",
+      "prompt": {"text":"Tornado sirens are a technology that helps reduce harm from severe weather."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sirens give people warning to take shelter in the minutes before a tornado arrives."},
+      "hint": {"text":"What do sirens do?"},
+      "difficultyTier": "easy",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_501bf27916cbe29d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two cities face the same chance of strong earthquakes. City A enforces strict building codes; City B doesn't. A strong earthquake hits both. Which result is most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"City A has less damage and fewer injuries."},"isCorrect":true},
+        {"id":"b","content":{"text":"Both cities have exactly the same damage."},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither city has any damage at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"City B has less damage and fewer injuries."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Building codes require designs that withstand shaking, so they save lives even though the earthquake can't be prevented."},
+      "hint": {"text":"What do building codes do?"},
+      "difficultyTier": "hard",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ce4bcdb0a412c770",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps of a hurricane warning system in order."},
+      "items": [
+        {"id":"a","content":{"text":"Satellites spot a storm forming over the ocean."},"correctPosition":0},
+        {"id":"b","content":{"text":"Scientists measure its winds and track its path."},"correctPosition":1},
+        {"id":"c","content":{"text":"Forecasters predict where it will reach land."},"correctPosition":2},
+        {"id":"d","content":{"text":"Officials tell coastal residents to evacuate."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Data from monitoring leads to a forecast, which leads to action that protects people."},
+      "hint": {"text":"Start with spotting the storm."},
+      "difficultyTier": "medium",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_276224f2c952cf80",
+      "questionType": "true_false",
+      "prompt": {"text":"Because earthquakes can't be predicted, nothing can be done to reduce their harm."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Strong building codes, early-warning systems, drills and hazard maps all reduce harm, even without knowing the exact time."},
+      "hint": {"text":"Can you prepare for something without knowing when it will happen?"},
+      "difficultyTier": "hard",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9bfc468f36d7a3bc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What should people near a coast do right after strong earthquake shaking?"},
+      "options": [
+        {"id":"a","content":{"text":"go to the beach to watch the waves"},"isCorrect":false},
+        {"id":"b","content":{"text":"move to high ground or inland right away"},"isCorrect":true},
+        {"id":"c","content":{"text":"stand near tall windows to look outside"},"isCorrect":false},
+        {"id":"d","content":{"text":"wait at home for the shaking to start again"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A strong quake near the coast can cause a tsunami within minutes, so people should head for high ground without waiting for an official warning."},
+      "hint": {"text":"What can follow an earthquake near the ocean?"},
+      "difficultyTier": "easy",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9ce871e2c5f1f150",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do sea walls along a coast help protect against?"},
+      "options": [
+        {"id":"a","content":{"text":"earthquakes deep below the land"},"isCorrect":false},
+        {"id":"b","content":{"text":"storm surges and high waves"},"isCorrect":true},
+        {"id":"c","content":{"text":"droughts in the nearby farmland"},"isCorrect":false},
+        {"id":"d","content":{"text":"tornadoes forming over the land"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sea walls block or soften waves and surge, protecting land and buildings behind them."},
+      "hint": {"text":"What does the ocean do in a big storm?"},
+      "difficultyTier": "easy",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2a9ded3092a232de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do earthquake drills teach students to \"drop, cover and hold on\"?"},
+      "options": [
+        {"id":"a","content":{"text":"to help them run outside as fast as possible"},"isCorrect":false},
+        {"id":"b","content":{"text":"to keep the school building from shaking"},"isCorrect":false},
+        {"id":"c","content":{"text":"to stop the earthquake from getting stronger"},"isCorrect":false},
+        {"id":"d","content":{"text":"to protect them from falling objects during shaking"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Getting under a sturdy desk protects you from things that fall or fly during the shaking."},
+      "hint": {"text":"What is most dangerous inside during a quake?"},
+      "difficultyTier": "easy",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5abdba74d29cf2e6",
+      "questionType": "true_false",
+      "prompt": {"text":"Hurricanes form over warm ocean water, which is why forecasters watch ocean temperatures."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Warm water provides the energy hurricanes need, so warm seas raise the chance of strong storms."},
+      "hint": {"text":"Where do hurricanes get their energy?"},
+      "difficultyTier": "medium",
+      "tags": ["forecasting"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_146fe2d60ad9ab8b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A volcano observatory raises its alert level. What does this tell nearby residents?"},
+      "options": [
+        {"id":"a","content":{"text":"The volcano will erupt at exactly noon next Monday, as planned."},"isCorrect":false},
+        {"id":"b","content":{"text":"The chance of an eruption has gone up, so they should be ready to act."},"isCorrect":true},
+        {"id":"c","content":{"text":"The eruption has ended, so everyone can return to their homes."},"isCorrect":false},
+        {"id":"d","content":{"text":"The volcano is now extinct, so it is safe to climb to the top."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Alert levels turn monitoring data into clear messages, so people know when to prepare or leave."},
+      "hint": {"text":"What does a higher alert mean?"},
+      "difficultyTier": "medium",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5562cdb25c7e8afc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A city on a fault has no way to predict its next earthquake. Which plan would reduce harm the most?"},
+      "options": [
+        {"id":"a","content":{"text":"build all new schools from unreinforced brick, which is cheaper and faster"},"isCorrect":false},
+        {"id":"b","content":{"text":"strengthen older buildings, hold regular drills and set up an early-warning system"},"isCorrect":true},
+        {"id":"c","content":{"text":"wait for a forecast with an exact date before doing anything to prepare at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"tell residents that earthquakes are too rare there to plan for, so skip it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Even without predictions, preparing buildings and people greatly reduces deaths and damage."},
+      "hint": {"text":"What can be done before the quake?"},
+      "difficultyTier": "hard",
+      "tags": ["mitigation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1c3f34a938cbf5bb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Rain gauges upstream show 15 cm of rain in one day, and the river is rising fast. What is the best use of this data?"},
+      "options": [
+        {"id":"a","content":{"text":"close the rain gauges until the storm is over"},"isCorrect":false},
+        {"id":"b","content":{"text":"warn towns downstream that a flood may arrive soon"},"isCorrect":true},
+        {"id":"c","content":{"text":"wait until the river overflows before warning anyone"},"isCorrect":false},
+        {"id":"d","content":{"text":"tell towns downstream the river is going down"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Upstream data gives downstream towns hours of warning to move people and property."},
+      "hint": {"text":"Where will the water go next?"},
+      "difficultyTier": "hard",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_96f87eb5418b4453",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a weather hazard rather than one caused by processes inside Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"a tsunami from a quake"},"isCorrect":false},
+        {"id":"b","content":{"text":"a volcanic eruption"},"isCorrect":false},
+        {"id":"c","content":{"text":"a hurricane"},"isCorrect":true},
+        {"id":"d","content":{"text":"an earthquake"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hurricanes form in the atmosphere over warm oceans. The others start with movement or heat inside Earth."},
+      "hint": {"text":"Which one forms in the air?"},
+      "difficultyTier": "easy",
+      "tags": ["hazard-data"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS3-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

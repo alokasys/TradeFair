@@ -1,0 +1,956 @@
+{
+  "skillId": "sci-4-hazard-solutions",
+  "subject": "science",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_c4f96e3b2023e779",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"People can't stop earthquakes. What can they do to reduce the harm?"},
+      "options": [
+        {"id":"a","content":{"text":"build more buildings out of loose bricks"},"isCorrect":false},
+        {"id":"b","content":{"text":"move every city to the top of a volcano"},"isCorrect":false},
+        {"id":"c","content":{"text":"paint buildings bright colors to scare quakes"},"isCorrect":false},
+        {"id":"d","content":{"text":"build buildings that can sway without falling"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Earthquake-resistant designs let buildings bend and shake without collapsing."},
+      "difficultyTier": "easy",
+      "tags": ["earthquakes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"What part of an earthquake hurts people most?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4c94d3293cfc38e3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do some buildings in earthquake zones sit on rubber pads?"},
+      "options": [
+        {"id":"a","content":{"text":"The pads soak up shaking so the building moves less."},"isCorrect":true},
+        {"id":"b","content":{"text":"The pads make the ground shake even harder."},"isCorrect":false},
+        {"id":"c","content":{"text":"The pads keep rain from getting inside."},"isCorrect":false},
+        {"id":"d","content":{"text":"The pads let the building float on floods."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Base isolators absorb some of the ground's motion so less reaches the building."},
+      "difficultyTier": "medium",
+      "tags": ["earthquakes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What does rubber do when it is squeezed and shaken?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_25927b6fa4fb5fbe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which describes a levee?"},
+      "options": [
+        {"id":"a","content":{"text":"a tower that warns of a coming volcano"},"isCorrect":false},
+        {"id":"b","content":{"text":"a raised bank that keeps a river from flooding"},"isCorrect":true},
+        {"id":"c","content":{"text":"a building that sways during earthquakes"},"isCorrect":false},
+        {"id":"d","content":{"text":"a road that leads up to the hills"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Levees hold a river in during high water."},
+      "difficultyTier": "easy",
+      "tags": ["floods"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"It is built along a river."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d8ab2693b5888989",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a tsunami?"},
+      "options": [
+        {"id":"a","content":{"text":"a strong wind storm that spins over flat land"},"isCorrect":false},
+        {"id":"b","content":{"text":"a giant ocean wave often caused by an undersea earthquake"},"isCorrect":true},
+        {"id":"c","content":{"text":"a stream of hot lava that flows from a volcano"},"isCorrect":false},
+        {"id":"d","content":{"text":"a long dry spell with no rain for months"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earthquakes under the sea can push up huge waves called tsunamis."},
+      "difficultyTier": "medium",
+      "tags": ["tsunamis"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"It is a wave."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_820bdc8a46951a68",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do towns near the ocean put up tsunami warning sirens?"},
+      "options": [
+        {"id":"a","content":{"text":"to tell people to move to higher ground fast"},"isCorrect":true},
+        {"id":"b","content":{"text":"to make the waves turn around and go back"},"isCorrect":false},
+        {"id":"c","content":{"text":"to stop earthquakes from happening at sea"},"isCorrect":false},
+        {"id":"d","content":{"text":"to call boats into the harbor right away"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A siren gives people time to get away from the coast before the wave arrives."},
+      "difficultyTier": "easy",
+      "tags": ["tsunamis"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"What should people do when a tsunami is coming?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d94c78fcfec3e072",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do scientists warn people that a volcano might erupt soon?"},
+      "options": [
+        {"id":"a","content":{"text":"They wait until lava reaches the nearest town."},"isCorrect":false},
+        {"id":"b","content":{"text":"They count the trees growing on the volcano."},"isCorrect":false},
+        {"id":"c","content":{"text":"They measure how much rain falls on the top."},"isCorrect":false},
+        {"id":"d","content":{"text":"They measure small earthquakes and gases near it."},"isCorrect":true}
+      ],
+      "explanation": {"text":"More small quakes, swelling ground and changing gases can mean an eruption is coming."},
+      "difficultyTier": "medium",
+      "tags": ["volcanoes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What changes before an eruption?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bb45cd135b3a1cd0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best way to protect people from a volcano that is about to erupt?"},
+      "options": [
+        {"id":"a","content":{"text":"build a wall around the top of it"},"isCorrect":false},
+        {"id":"b","content":{"text":"pour water down into the crater"},"isCorrect":false},
+        {"id":"c","content":{"text":"hold a meeting next to the crater"},"isCorrect":false},
+        {"id":"d","content":{"text":"move people away before it erupts"},"isCorrect":true}
+      ],
+      "explanation": {"text":"People can't stop an eruption, but they can leave the danger zone in time."},
+      "difficultyTier": "easy",
+      "tags": ["volcanoes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Can people stop a volcano?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b30421da54c00eee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a way to reduce flood damage to homes?"},
+      "options": [
+        {"id":"a","content":{"text":"build homes right next to the river bank"},"isCorrect":false},
+        {"id":"b","content":{"text":"build homes in the lowest part of town"},"isCorrect":false},
+        {"id":"c","content":{"text":"build homes on higher ground or on stilts"},"isCorrect":true},
+        {"id":"d","content":{"text":"build homes with basements full of boxes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Floodwater fills low places, so higher homes stay drier."},
+      "difficultyTier": "easy",
+      "tags": ["floods"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Where does floodwater collect?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_380e4d12187d7d27",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two plans protect a town from floods. Plan A: build a tall levee. Plan B: let a nearby wetland flood instead of the town. What is one strength of Plan B?"},
+      "options": [
+        {"id":"a","content":{"text":"It is the very tallest kind of wall."},"isCorrect":false},
+        {"id":"b","content":{"text":"It stops floods from happening at all."},"isCorrect":false},
+        {"id":"c","content":{"text":"It works just when there is no rain."},"isCorrect":false},
+        {"id":"d","content":{"text":"It costs less and keeps the wetland's habitat."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Wetlands soak up floodwater naturally and are home to animals, at lower cost."},
+      "difficultyTier": "hard",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"Think about cost and wildlife."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dfa4dd9245885928",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Plan A: build a tall levee. Plan B: let a nearby wetland soak up floods. What is one strength of Plan A?"},
+      "options": [
+        {"id":"a","content":{"text":"It can hold back very high water."},"isCorrect":true},
+        {"id":"b","content":{"text":"It costs nothing to build."},"isCorrect":false},
+        {"id":"c","content":{"text":"It gives frogs a place to live."},"isCorrect":false},
+        {"id":"d","content":{"text":"It grows taller by itself."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A levee is built to hold back high river water close to the town."},
+      "difficultyTier": "hard",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"Which plan is a strong wall?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2cbea31ce29db0fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do some cities build tsunami escape towers along the beach?"},
+      "options": [
+        {"id":"a","content":{"text":"The towers push the waves back out to sea."},"isCorrect":false},
+        {"id":"b","content":{"text":"People can climb above the wave there."},"isCorrect":true},
+        {"id":"c","content":{"text":"The towers warn ships far out in the ocean."},"isCorrect":false},
+        {"id":"d","content":{"text":"The towers store water for after the wave."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In flat places far from hills, a tall strong tower gives people a high place to go."},
+      "difficultyTier": "hard",
+      "tags": ["tsunamis"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What if there is no hill nearby?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7a27c247131ee74f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do schools in earthquake areas practice \"Drop, Cover and Hold On\"?"},
+      "options": [
+        {"id":"a","content":{"text":"so students can stop the earthquake together"},"isCorrect":false},
+        {"id":"b","content":{"text":"so students know how to stay safe during shaking"},"isCorrect":true},
+        {"id":"c","content":{"text":"so students can run outside during the shaking"},"isCorrect":false},
+        {"id":"d","content":{"text":"so students can find the earthquake's center"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dropping under a sturdy desk and holding on protects you from falling objects."},
+      "difficultyTier": "easy",
+      "tags": ["earthquakes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"What falls during an earthquake?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_942804c6d39a4f7b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Engineers build a model house on a shake table. The house with cross-braces stays up; the one without falls. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Cross-braces make buildings fall faster."},"isCorrect":false},
+        {"id":"b","content":{"text":"Shake tables cannot test buildings."},"isCorrect":false},
+        {"id":"c","content":{"text":"Cross-braces help buildings survive shaking."},"isCorrect":true},
+        {"id":"d","content":{"text":"All houses fall in earthquakes."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The test shows the cross-braced design stands up to shaking better."},
+      "difficultyTier": "medium",
+      "tags": ["earthquakes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Which house stayed up?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ee24c5095e8fb111",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class tested two model buildings on a shake table. Tall and thin: fell at level 3. Short and wide: stayed up at level 6. Which design is better for earthquakes?"},
+      "options": [
+        {"id":"a","content":{"text":"tall and thin"},"isCorrect":false},
+        {"id":"b","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"short and wide"},"isCorrect":true},
+        {"id":"d","content":{"text":"neither one"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The short, wide model stood up to much stronger shaking."},
+      "difficultyTier": "medium",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Which stayed up longer?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3b436fdc7d43eded",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is NOT a way to reduce harm from floods?"},
+      "options": [
+        {"id":"a","content":{"text":"building levees along the river"},"isCorrect":false},
+        {"id":"b","content":{"text":"building homes on stilts"},"isCorrect":false},
+        {"id":"c","content":{"text":"keeping wetlands to soak up water"},"isCorrect":false},
+        {"id":"d","content":{"text":"building houses on low land by the river"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Building on low riverside land puts homes in the flood's path."},
+      "difficultyTier": "medium",
+      "tags": ["floods"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Which one makes flooding worse for people?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_53d22f236839badc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are flood maps useful to towns?"},
+      "options": [
+        {"id":"a","content":{"text":"They show which places are likely to flood."},"isCorrect":true},
+        {"id":"b","content":{"text":"They show where volcanoes are going to erupt next."},"isCorrect":false},
+        {"id":"c","content":{"text":"They show which roads have the most traffic."},"isCorrect":false},
+        {"id":"d","content":{"text":"They show where earthquakes will start next year."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Flood maps show low areas likely to flood, guiding where to build."},
+      "difficultyTier": "medium",
+      "tags": ["floods"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What do the maps show?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c3be7ce6bcb3ff9a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What should people do right after feeling a strong earthquake near the coast?"},
+      "options": [
+        {"id":"a","content":{"text":"go down to the beach to watch the water"},"isCorrect":false},
+        {"id":"b","content":{"text":"wait in a car parked by the shore"},"isCorrect":false},
+        {"id":"c","content":{"text":"go swimming to see the waves up close"},"isCorrect":false},
+        {"id":"d","content":{"text":"move to high ground in case a tsunami follows"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Undersea earthquakes can cause tsunamis, so people should get to high ground."},
+      "difficultyTier": "hard",
+      "tags": ["tsunamis"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"What can follow an undersea earthquake?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c4caee9e7ac2ce52",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A town is near a volcano. Which plan would reduce harm most?"},
+      "options": [
+        {"id":"a","content":{"text":"a new playground right next to the crater"},"isCorrect":false},
+        {"id":"b","content":{"text":"a tall wall around the town made of paper"},"isCorrect":false},
+        {"id":"c","content":{"text":"a warning system and marked evacuation roads"},"isCorrect":true},
+        {"id":"d","content":{"text":"a rule that people must stay inside during eruptions"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Warnings and clear escape routes help people leave before lava or ash arrive."},
+      "difficultyTier": "hard",
+      "tags": ["volcanoes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"How can people get away in time?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fe203e666c059184",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a reason some families keep an emergency kit with water, food and flashlights?"},
+      "options": [
+        {"id":"a","content":{"text":"so they can stop an earthquake from happening"},"isCorrect":false},
+        {"id":"b","content":{"text":"so they can get by if power and water go out"},"isCorrect":true},
+        {"id":"c","content":{"text":"so they can make a volcano erupt more slowly"},"isCorrect":false},
+        {"id":"d","content":{"text":"so they can turn a flood into a calm river"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After disasters, power and water may be out for days. A kit helps families get by."},
+      "difficultyTier": "medium",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What might be missing after a disaster?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a74d0777e7e103df",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Volcanic ash falls on a town. What is one way to reduce harm?"},
+      "options": [
+        {"id":"a","content":{"text":"go outside and breathe deeply"},"isCorrect":false},
+        {"id":"b","content":{"text":"wear masks and stay indoors"},"isCorrect":true},
+        {"id":"c","content":{"text":"open all the windows wide"},"isCorrect":false},
+        {"id":"d","content":{"text":"drive fast through the ash"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ash is harmful to breathe, so masks and staying inside help."},
+      "difficultyTier": "easy",
+      "tags": ["volcanoes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What does ash do to your lungs?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8283a3f774855c44",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are ways to reduce harm from earthquakes? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"building strong, flexible buildings"},"isCorrect":true},
+        {"id":"b","content":{"text":"building with loose bricks"},"isCorrect":false},
+        {"id":"c","content":{"text":"standing next to tall windows"},"isCorrect":false},
+        {"id":"d","content":{"text":"bolting bookshelves to walls"},"isCorrect":true},
+        {"id":"e","content":{"text":"practicing earthquake drills"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Strong designs, drills and secured furniture all reduce harm."},
+      "difficultyTier": "medium",
+      "tags": ["earthquakes"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Which ones make people safer?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_053d947c57ed3743",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are ways to reduce harm from tsunamis? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"warning sirens"},"isCorrect":true},
+        {"id":"b","content":{"text":"marked routes to high ground"},"isCorrect":true},
+        {"id":"c","content":{"text":"walking to the shore to watch"},"isCorrect":false},
+        {"id":"d","content":{"text":"escape towers"},"isCorrect":true},
+        {"id":"e","content":{"text":"building homes on the beach"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Warnings, routes and towers help people get away from the wave."},
+      "difficultyTier": "medium",
+      "tags": ["tsunamis"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Which ones help people get away?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c1b7242b2963a8a1",
+      "questionType": "matching",
+      "prompt": {"text":"Match each hazard with a solution."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"earthquake"},"rightId":"r0","rightContent":{"text":"flexible buildings"}},
+        {"leftId":"l1","leftContent":{"text":"flood"},"rightId":"r1","rightContent":{"text":"levees"}},
+        {"leftId":"l2","leftContent":{"text":"tsunami"},"rightId":"r2","rightContent":{"text":"warning sirens"}},
+        {"leftId":"l3","leftContent":{"text":"volcano"},"rightId":"r3","rightContent":{"text":"measuring gases and quakes"}}
+      ],
+      "explanation": {"text":"Each hazard has its own kinds of solutions."},
+      "difficultyTier": "medium",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What would help with each one?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_56f1b1dd0e158ad5",
+      "questionType": "matching",
+      "prompt": {"text":"Match each solution with how it helps."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a levee"},"rightId":"r0","rightContent":{"text":"holds back river water"}},
+        {"leftId":"l1","leftContent":{"text":"a shake table test"},"rightId":"r1","rightContent":{"text":"checks if a building can stand shaking"}},
+        {"leftId":"l2","leftContent":{"text":"an evacuation route"},"rightId":"r2","rightContent":{"text":"helps people leave quickly"}},
+        {"leftId":"l3","leftContent":{"text":"a tsunami tower"},"rightId":"r3","rightContent":{"text":"gives a high place to climb"}}
+      ],
+      "explanation": {"text":"Solutions reduce harm by protecting, testing or helping people escape."},
+      "difficultyTier": "hard",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What does each one do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4f3b05ea3828dbab",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of a tsunami warning in order."},
+      "items": [
+        {"id":"a","content":{"text":"An earthquake happens under the sea."},"correctPosition":0},
+        {"id":"b","content":{"text":"Scientists detect it and send a warning."},"correctPosition":1},
+        {"id":"c","content":{"text":"Sirens sound along the coast."},"correctPosition":2},
+        {"id":"d","content":{"text":"People move to higher ground."},"correctPosition":3}
+      ],
+      "explanation": {"text":"The quake triggers the warning, which reaches people in time to move."},
+      "difficultyTier": "medium",
+      "tags": ["tsunamis"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What causes the tsunami?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_79a50df523a08f58",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps for choosing a flood solution in order."},
+      "items": [
+        {"id":"a","content":{"text":"Study where floods happen."},"correctPosition":0},
+        {"id":"b","content":{"text":"Think of several solutions."},"correctPosition":1},
+        {"id":"c","content":{"text":"Compare their costs and effects."},"correctPosition":2},
+        {"id":"d","content":{"text":"Choose and build the best one."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Understand the problem, generate options, compare them, then decide."},
+      "difficultyTier": "hard",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"What do engineers do before thinking of solutions?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b14438901850d293",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A town compares two flood solutions. A levee costs a lot but protects well. Raised houses cost less but take years. Which question would help them decide?"},
+      "options": [
+        {"id":"a","content":{"text":"What color should the levee be painted?"},"isCorrect":false},
+        {"id":"b","content":{"text":"How many trees are in the town park?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Who will cut the ribbon at the opening?"},"isCorrect":false},
+        {"id":"d","content":{"text":"How soon is the next big flood likely?"},"isCorrect":true}
+      ],
+      "explanation": {"text":"If a flood is coming soon, the faster solution matters more."},
+      "difficultyTier": "hard",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"Which question is about the problem?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_29c3a549715e25bc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can't people stop natural hazards like earthquakes and volcanoes?"},
+      "options": [
+        {"id":"a","content":{"text":"They are caused by people in big cities."},"isCorrect":false},
+        {"id":"b","content":{"text":"They happen just in movies and books."},"isCorrect":false},
+        {"id":"c","content":{"text":"They are caused by weather on the moon."},"isCorrect":false},
+        {"id":"d","content":{"text":"They are caused by powerful forces inside Earth."},"isCorrect":true}
+      ],
+      "explanation": {"text":"These hazards come from Earth's inner forces, so people focus on reducing harm."},
+      "difficultyTier": "medium",
+      "tags": ["earthquakes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Where do earthquakes start?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c1e98cd6bc229724",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which design would most likely do best in a flood?"},
+      "options": [
+        {"id":"a","content":{"text":"a house raised on strong posts"},"isCorrect":true},
+        {"id":"b","content":{"text":"a house with a deep basement"},"isCorrect":false},
+        {"id":"c","content":{"text":"a house on the riverbank"},"isCorrect":false},
+        {"id":"d","content":{"text":"a house built of cardboard"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Raising a house keeps living spaces above floodwater."},
+      "difficultyTier": "easy",
+      "tags": ["floods"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Where does floodwater go?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b99813368d022110",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do engineers test models before building real earthquake-resistant buildings?"},
+      "options": [
+        {"id":"a","content":{"text":"to make the real building cost much more"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make sure the model gets broken first"},"isCorrect":false},
+        {"id":"c","content":{"text":"to find and fix weaknesses cheaply and safely"},"isCorrect":true},
+        {"id":"d","content":{"text":"to make the earthquake happen sooner"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Testing models is cheaper and safer than finding problems in a real building."},
+      "difficultyTier": "hard",
+      "tags": ["earthquakes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Why test a small version first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7dc9ea4e42b99410",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which tool helps scientists know an earthquake is happening far away?"},
+      "options": [
+        {"id":"a","content":{"text":"a thermometer"},"isCorrect":false},
+        {"id":"b","content":{"text":"a rain gauge"},"isCorrect":false},
+        {"id":"c","content":{"text":"a telescope"},"isCorrect":false},
+        {"id":"d","content":{"text":"a seismometer"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Seismometers detect and record ground shaking."},
+      "difficultyTier": "medium",
+      "tags": ["earthquakes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"It measures shaking."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bf822f639702c8f9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do some cities pass rules that new buildings must be earthquake-safe?"},
+      "options": [
+        {"id":"a","content":{"text":"to make buildings cheaper to build"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make earthquakes happen less"},"isCorrect":false},
+        {"id":"c","content":{"text":"to protect people in future earthquakes"},"isCorrect":true},
+        {"id":"d","content":{"text":"to make buildings shorter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Building rules make sure new buildings can stand up to shaking."},
+      "difficultyTier": "medium",
+      "tags": ["earthquakes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What could happen in an old, weak building?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_74944d357b4c01c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ben says, \"We can't do anything about natural hazards.\" Which example shows he is wrong?"},
+      "options": [
+        {"id":"a","content":{"text":"Tsunami sirens gave people time to escape."},"isCorrect":true},
+        {"id":"b","content":{"text":"Volcanoes have erupted for millions of years."},"isCorrect":false},
+        {"id":"c","content":{"text":"Earthquakes happen at plate edges."},"isCorrect":false},
+        {"id":"d","content":{"text":"Floods happen after heavy rain."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Warnings and designs reduce harm even when the hazard can't be stopped."},
+      "difficultyTier": "hard",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"Find an example of people reducing harm."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8def5c982caf5e48",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which solution helps with both floods and wildlife?"},
+      "options": [
+        {"id":"a","content":{"text":"building a parking lot by the river"},"isCorrect":false},
+        {"id":"b","content":{"text":"paving over the river's banks"},"isCorrect":false},
+        {"id":"c","content":{"text":"protecting wetlands by rivers"},"isCorrect":true},
+        {"id":"d","content":{"text":"cutting down trees by the river"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wetlands soak up floodwater and give animals homes."},
+      "difficultyTier": "hard",
+      "tags": ["floods"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What soaks up water and is a habitat?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b613b74befb036a5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main job of a tsunami warning system?"},
+      "options": [
+        {"id":"a","content":{"text":"to stop the wave from forming"},"isCorrect":false},
+        {"id":"b","content":{"text":"to give people time to get away"},"isCorrect":true},
+        {"id":"c","content":{"text":"to make the wave much smaller"},"isCorrect":false},
+        {"id":"d","content":{"text":"to measure the beach sand"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Warnings can't stop a tsunami, but they give people time to escape."},
+      "difficultyTier": "easy",
+      "tags": ["tsunamis"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"What can people do with extra time?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_12afaf02be456fae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bookshelf fell over during an earthquake drill test. Which fix would reduce harm next time?"},
+      "options": [
+        {"id":"a","content":{"text":"bolt the bookshelf to the wall"},"isCorrect":true},
+        {"id":"b","content":{"text":"put more heavy books on top"},"isCorrect":false},
+        {"id":"c","content":{"text":"move it to block the door"},"isCorrect":false},
+        {"id":"d","content":{"text":"stand next to it during shaking"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bolting it keeps it from tipping over during shaking."},
+      "difficultyTier": "easy",
+      "tags": ["earthquakes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"How can you stop it from tipping?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_de4260fac393791c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two towns near a volcano: Town A has warning alarms; Town B does not. An eruption begins. Which town is likely to have fewer people hurt?"},
+      "options": [
+        {"id":"a","content":{"text":"Town B"},"isCorrect":false},
+        {"id":"b","content":{"text":"Town A"},"isCorrect":true},
+        {"id":"c","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither town"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Alarms give people in Town A time to leave."},
+      "difficultyTier": "easy",
+      "tags": ["volcanoes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Which town gets a warning?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e198e39be0c0a3ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do people build sea walls in places hit by storms and tsunamis?"},
+      "options": [
+        {"id":"a","content":{"text":"to make the waves taller and stronger"},"isCorrect":false},
+        {"id":"b","content":{"text":"to bring more water into the town"},"isCorrect":false},
+        {"id":"c","content":{"text":"to make the beach sand much hotter"},"isCorrect":false},
+        {"id":"d","content":{"text":"to block waves from reaching the town"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Sea walls stand between the ocean and the town to break waves."},
+      "difficultyTier": "medium",
+      "tags": ["tsunamis"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Where are sea walls built?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_797b735e7bea5340",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is one weakness of sea walls?"},
+      "options": [
+        {"id":"a","content":{"text":"They make the town flood every day."},"isCorrect":false},
+        {"id":"b","content":{"text":"They pull the ocean closer to town."},"isCorrect":false},
+        {"id":"c","content":{"text":"Very large waves can still go over them."},"isCorrect":true},
+        {"id":"d","content":{"text":"They cause the earthquakes that make waves."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Even strong walls can be topped by the biggest tsunamis, so warnings are still needed."},
+      "difficultyTier": "hard",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"What if the wave is taller than the wall?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dc4b2cfa21229bed",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shows a flood solution that works with nature?"},
+      "options": [
+        {"id":"a","content":{"text":"planting trees along a river to slow runoff"},"isCorrect":true},
+        {"id":"b","content":{"text":"paving over a field with concrete"},"isCorrect":false},
+        {"id":"c","content":{"text":"filling in a wetland with dirt"},"isCorrect":false},
+        {"id":"d","content":{"text":"straightening the river into a pipe"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Trees and plants slow and soak up water, reducing flooding."},
+      "difficultyTier": "hard",
+      "tags": ["floods"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Which one uses plants?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2753649ad480c64e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question is best for comparing two earthquake designs?"},
+      "options": [
+        {"id":"a","content":{"text":"Which model is painted the prettier color?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Which model stayed standing at stronger shaking?"},"isCorrect":true},
+        {"id":"c","content":{"text":"Which model has the longer and fancier name?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Which model did my best friend make for me?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The goal is to survive shaking, so compare how each model did on the test."},
+      "difficultyTier": "medium",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What is the design supposed to do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7dcf8dec4a2f5ed9",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: A giant ocean wave caused by an undersea earthquake is a ____."},
+      "answer": {"acceptedValues":["tsunami"],"displayAnswer":"tsunami"},
+      "explanation": {"text":"Tsunamis are huge waves set off by undersea earthquakes or landslides."},
+      "difficultyTier": "medium",
+      "tags": ["tsunamis"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"It starts with \"t.\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_99544ec6f5653f3d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best evidence that earthquake-resistant buildings work?"},
+      "options": [
+        {"id":"a","content":{"text":"The new buildings are taller than the old ones."},"isCorrect":false},
+        {"id":"b","content":{"text":"The new buildings have more windows than before."},"isCorrect":false},
+        {"id":"c","content":{"text":"In a real quake, new ones stood and old ones fell."},"isCorrect":true},
+        {"id":"d","content":{"text":"The new buildings were built in a different year."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Comparing what happened to new and old buildings in a real quake is strong evidence."},
+      "difficultyTier": "hard",
+      "tags": ["earthquakes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"Look for a result after an earthquake."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_00377a408dfe6004",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a reason to have more than one solution for a hazard?"},
+      "options": [
+        {"id":"a","content":{"text":"Two solutions make the hazard stronger."},"isCorrect":false},
+        {"id":"b","content":{"text":"If one solution fails, another can still help."},"isCorrect":true},
+        {"id":"c","content":{"text":"One solution is enough every time."},"isCorrect":false},
+        {"id":"d","content":{"text":"Solutions stop working when combined."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Layered solutions, like walls plus warnings, protect people better."},
+      "difficultyTier": "hard",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"What if a wall is too short?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b0592595b0ec4261",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why might a town build a flood channel that carries extra water around the town?"},
+      "options": [
+        {"id":"a","content":{"text":"to steer floodwater away from homes"},"isCorrect":true},
+        {"id":"b","content":{"text":"to bring floodwater into homes"},"isCorrect":false},
+        {"id":"c","content":{"text":"to make the river dry all year"},"isCorrect":false},
+        {"id":"d","content":{"text":"to make floods happen more"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A channel gives extra water a path around the town instead of through it."},
+      "difficultyTier": "medium",
+      "tags": ["floods"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Where does the extra water go?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ea7dd6ab5f87de72",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a natural hazard covered by earthquake warnings in some countries?"},
+      "options": [
+        {"id":"a","content":{"text":"a heat wave coming next month"},"isCorrect":false},
+        {"id":"b","content":{"text":"a big snowstorm next winter"},"isCorrect":false},
+        {"id":"c","content":{"text":"strong shaking arriving in seconds"},"isCorrect":true},
+        {"id":"d","content":{"text":"a long dry season next year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Some warning systems detect a quake and alert people seconds before shaking arrives."},
+      "difficultyTier": "hard",
+      "tags": ["earthquakes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What arrives quickly in an earthquake?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fafaf2b4bc328bd5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do floods, earthquakes, tsunamis and volcanoes have in common?"},
+      "options": [
+        {"id":"a","content":{"text":"They are all caused by people in cities."},"isCorrect":false},
+        {"id":"b","content":{"text":"They all happen every single day."},"isCorrect":false},
+        {"id":"c","content":{"text":"They are natural hazards that can harm people."},"isCorrect":true},
+        {"id":"d","content":{"text":"They all happen on the moon."},"isCorrect":false}
+      ],
+      "explanation": {"text":"All four are natural Earth processes that can damage homes and hurt people."},
+      "difficultyTier": "easy",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Who causes them?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8c909df9596fa332",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A family lives near a river that floods most springs. Which is the best long-term plan?"},
+      "options": [
+        {"id":"a","content":{"text":"move or raise the house above flood level"},"isCorrect":true},
+        {"id":"b","content":{"text":"add more thick carpet to the basement"},"isCorrect":false},
+        {"id":"c","content":{"text":"plant pretty flowers next to the door"},"isCorrect":false},
+        {"id":"d","content":{"text":"paint the whole house a bright new color"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Getting the living space above the water level protects the home every spring."},
+      "difficultyTier": "medium",
+      "tags": ["floods"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What keeps the house dry when the river rises?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_69f1ceb82bf33aca",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do people living near volcanoes still farm there?"},
+      "options": [
+        {"id":"a","content":{"text":"Volcanic soil is very rich for crops."},"isCorrect":true},
+        {"id":"b","content":{"text":"Volcanoes keep the soil frozen."},"isCorrect":false},
+        {"id":"c","content":{"text":"Volcanoes stop all rain there."},"isCorrect":false},
+        {"id":"d","content":{"text":"Volcanic soil has no minerals."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ash breaks down into fertile soil, so people weigh the benefits against the risks."},
+      "difficultyTier": "hard",
+      "tags": ["volcanoes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What does ash become over time?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c33d6f703684f6f7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which natural hazard covers land that is usually dry with water?"},
+      "options": [
+        {"id":"a","content":{"text":"an earthquake"},"isCorrect":false},
+        {"id":"b","content":{"text":"a flood"},"isCorrect":true},
+        {"id":"c","content":{"text":"a volcano"},"isCorrect":false},
+        {"id":"d","content":{"text":"a drought"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A flood is water covering land that is usually dry."},
+      "difficultyTier": "easy",
+      "tags": ["floods"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Which one is about too much water?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

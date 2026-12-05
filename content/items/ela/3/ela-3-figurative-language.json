@@ -1,0 +1,359 @@
+{
+  "skillId": "ela-3-figurative-language",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_ca88112ede797600",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"The stars are diamonds in the sky\" is an example of:"},
+      "options": [
+        {"id":"a","content":{"text":"simile"},"isCorrect":false},
+        {"id":"b","content":{"text":"metaphor"},"isCorrect":true},
+        {"id":"c","content":{"text":"alliteration"},"isCorrect":false},
+        {"id":"d","content":{"text":"onomatopoeia"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A metaphor directly compares two things without using \"like\" or \"as\". The stars ARE diamonds (not \"like\" diamonds)."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","metaphor"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3992f1f8dced1377",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"Her smile was as bright as the sun\" is an example of:"},
+      "options": [
+        {"id":"a","content":{"text":"metaphor"},"isCorrect":false},
+        {"id":"b","content":{"text":"simile"},"isCorrect":true},
+        {"id":"c","content":{"text":"hyperbole"},"isCorrect":false},
+        {"id":"d","content":{"text":"personification"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A simile compares two things using \"like\" or \"as\". This uses \"as ... as\"."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","simile"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8211582fe9a65e92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"The thunder BOOMED across the sky.\" \"Boomed\" is an example of:"},
+      "options": [
+        {"id":"a","content":{"text":"simile"},"isCorrect":false},
+        {"id":"b","content":{"text":"metaphor"},"isCorrect":false},
+        {"id":"c","content":{"text":"alliteration"},"isCorrect":false},
+        {"id":"d","content":{"text":"onomatopoeia"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Onomatopoeia is when a word sounds like the sound it describes. \"Boom\" sounds like thunder."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","onomatopoeia"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ec8a43842599eb04",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"The classroom was a zoo during the fire drill.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Metaphor"},"isCorrect":true},
+        {"id":"b","content":{"text":"Simile"},"isCorrect":false},
+        {"id":"c","content":{"text":"Personification"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hyperbole"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The classroom was a zoo during the fire drill.\" is an example of metaphor."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_830c06c0d75a2af6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"Her smile was as bright as the sun.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Personification"},"isCorrect":false},
+        {"id":"b","content":{"text":"Simile"},"isCorrect":true},
+        {"id":"c","content":{"text":"Hyperbole"},"isCorrect":false},
+        {"id":"d","content":{"text":"Alliteration"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Her smile was as bright as the sun.\" is an example of simile."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f92980b1f669fb00",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"The wind whispered through the trees.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Alliteration"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hyperbole"},"isCorrect":false},
+        {"id":"c","content":{"text":"Personification"},"isCorrect":true},
+        {"id":"d","content":{"text":"Metaphor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The wind whispered through the trees.\" is an example of personification."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3c00281aa5d38997",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"I’ve told you a million times to clean your room.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Metaphor"},"isCorrect":false},
+        {"id":"b","content":{"text":"Alliteration"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hyperbole"},"isCorrect":true},
+        {"id":"d","content":{"text":"Simile"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"I’ve told you a million times to clean your room.\" is an example of hyperbole."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9241ffaecbeecef9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"Peter Piper picked a peck of pickled peppers.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Alliteration"},"isCorrect":true},
+        {"id":"b","content":{"text":"Metaphor"},"isCorrect":false},
+        {"id":"c","content":{"text":"Simile"},"isCorrect":false},
+        {"id":"d","content":{"text":"Personification"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Peter Piper picked a peck of pickled peppers.\" is an example of alliteration."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f061733bdf29c7bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"The thunder roared across the sky.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Simile"},"isCorrect":false},
+        {"id":"b","content":{"text":"Personification"},"isCorrect":true},
+        {"id":"c","content":{"text":"Hyperbole"},"isCorrect":false},
+        {"id":"d","content":{"text":"Alliteration"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The thunder roared across the sky.\" is an example of personification."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d6dcc10d001d683d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"He runs as fast as a cheetah.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Metaphor"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hyperbole"},"isCorrect":false},
+        {"id":"c","content":{"text":"Alliteration"},"isCorrect":false},
+        {"id":"d","content":{"text":"Simile"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"He runs as fast as a cheetah.\" is an example of simile."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_01ba5b9bc852a1a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"My backpack weighs a ton.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Alliteration"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hyperbole"},"isCorrect":true},
+        {"id":"c","content":{"text":"Metaphor"},"isCorrect":false},
+        {"id":"d","content":{"text":"Simile"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"My backpack weighs a ton.\" is an example of hyperbole."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_653fb9c45b0460dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"Time is money.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Hyperbole"},"isCorrect":false},
+        {"id":"b","content":{"text":"Simile"},"isCorrect":false},
+        {"id":"c","content":{"text":"Personification"},"isCorrect":false},
+        {"id":"d","content":{"text":"Metaphor"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Time is money.\" is an example of metaphor."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b586d8b36ecf31c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"Sally sells seashells by the seashore.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Alliteration"},"isCorrect":true},
+        {"id":"b","content":{"text":"Simile"},"isCorrect":false},
+        {"id":"c","content":{"text":"Personification"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hyperbole"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Sally sells seashells by the seashore.\" is an example of alliteration."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0361136d1078e797",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"The snow blanketed the entire town overnight.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Metaphor"},"isCorrect":true},
+        {"id":"b","content":{"text":"Hyperbole"},"isCorrect":false},
+        {"id":"c","content":{"text":"Alliteration"},"isCorrect":false},
+        {"id":"d","content":{"text":"Simile"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The snow blanketed the entire town overnight.\" is an example of metaphor."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3bebd69c432422fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"Her voice was as smooth as silk.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Simile"},"isCorrect":true},
+        {"id":"b","content":{"text":"Alliteration"},"isCorrect":false},
+        {"id":"c","content":{"text":"Metaphor"},"isCorrect":false},
+        {"id":"d","content":{"text":"Personification"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Her voice was as smooth as silk.\" is an example of simile."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_55cbcc928ebd2e46",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"The old car groaned as it climbed the hill.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Simile"},"isCorrect":false},
+        {"id":"b","content":{"text":"Metaphor"},"isCorrect":false},
+        {"id":"c","content":{"text":"Personification"},"isCorrect":true},
+        {"id":"d","content":{"text":"Hyperbole"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The old car groaned as it climbed the hill.\" is an example of personification."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c92ee4e024bdf154",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"I could sleep for a hundred years after that race.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Alliteration"},"isCorrect":false},
+        {"id":"b","content":{"text":"Simile"},"isCorrect":false},
+        {"id":"c","content":{"text":"Personification"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hyperbole"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"I could sleep for a hundred years after that race.\" is an example of hyperbole."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0756278a3beb9665",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is used in: \"Fred’s friends fried fresh fish on Friday.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Alliteration"},"isCorrect":true},
+        {"id":"b","content":{"text":"Personification"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hyperbole"},"isCorrect":false},
+        {"id":"d","content":{"text":"Metaphor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Fred’s friends fried fresh fish on Friday.\" is an example of alliteration."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_55640e6dbb176b8a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A simile compares two things using:"},
+      "options": [
+        {"id":"a","content":{"text":"Numbers and measurements"},"isCorrect":false},
+        {"id":"b","content":{"text":"No comparing words at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"The words \"like\" or \"as\""},"isCorrect":true},
+        {"id":"d","content":{"text":"A question and an answer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A simile makes a comparison using \"like\" or \"as,\" such as \"brave as a lion.\""},
+      "difficultyTier": "easy",
+      "tags": ["figurative-language","simile","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9685a3c551cfeb5d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A metaphor compares two things by:"},
+      "options": [
+        {"id":"a","content":{"text":"Listing facts about both things"},"isCorrect":false},
+        {"id":"b","content":{"text":"Using the word \"like\" or \"as\""},"isCorrect":false},
+        {"id":"c","content":{"text":"Asking a question about them"},"isCorrect":false},
+        {"id":"d","content":{"text":"Saying one thing is another thing"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A metaphor directly states that one thing is another, such as \"the classroom was a zoo.\""},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","metaphor","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7ad60e186527431c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Personification gives human qualities to:"},
+      "options": [
+        {"id":"a","content":{"text":"A word that names a place"},"isCorrect":false},
+        {"id":"b","content":{"text":"A real person in a true story"},"isCorrect":false},
+        {"id":"c","content":{"text":"A made-up person in a story"},"isCorrect":false},
+        {"id":"d","content":{"text":"An animal, object, or idea"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Personification describes a non-human thing as if it can act or feel like a person, such as \"the wind whispered.\""},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","personification","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f52021b5210099e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Hyperbole is:"},
+      "options": [
+        {"id":"a","content":{"text":"A big exaggeration not meant literally"},"isCorrect":true},
+        {"id":"b","content":{"text":"A statement that is exactly true"},"isCorrect":false},
+        {"id":"c","content":{"text":"A question asked just for effect"},"isCorrect":false},
+        {"id":"d","content":{"text":"A comparison using like or as"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hyperbole uses extreme exaggeration for effect, like \"I’m so hungry I could eat a horse.\""},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","hyperbole","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

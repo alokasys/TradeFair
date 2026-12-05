@@ -1,0 +1,259 @@
+{
+  "skillId": "sci-3-forces-motion",
+  "subject": "science",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_df75e7a6618bd044",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is friction?"},
+      "options": [
+        {"id":"a","content":{"text":"A force that pulls things toward Earth"},"isCorrect":false},
+        {"id":"b","content":{"text":"A force that slows things that rub together"},"isCorrect":true},
+        {"id":"c","content":{"text":"How fast an object is moving"},"isCorrect":false},
+        {"id":"d","content":{"text":"How heavy an object is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Friction is the force that opposes motion when two surfaces rub against each other. It slows things down."},
+      "difficultyTier": "medium",
+      "tags": ["forces","friction"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3c458caebd9bf5eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If equal forces push an object from both sides, the object will:"},
+      "options": [
+        {"id":"a","content":{"text":"Move toward the right side"},"isCorrect":false},
+        {"id":"b","content":{"text":"Move toward the left side"},"isCorrect":false},
+        {"id":"c","content":{"text":"Not move (remain balanced)"},"isCorrect":true},
+        {"id":"d","content":{"text":"Start to speed up"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When equal forces act in opposite directions, they balance out and the object does not move (net force = 0)."},
+      "difficultyTier": "hard",
+      "tags": ["forces","balanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6c64708d77348365",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A force is:"},
+      "options": [
+        {"id":"a","content":{"text":"A push but not a pull"},"isCorrect":false},
+        {"id":"b","content":{"text":"A push or a pull on an object"},"isCorrect":true},
+        {"id":"c","content":{"text":"A type of energy from the sun"},"isCorrect":false},
+        {"id":"d","content":{"text":"The speed of an object"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A force is any push or pull. Kicking a ball is a push; opening a drawer is a pull."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fc8a595f6665e174",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Motion means:"},
+      "options": [
+        {"id":"a","content":{"text":"An object is staying still"},"isCorrect":false},
+        {"id":"b","content":{"text":"An object is changing position"},"isCorrect":true},
+        {"id":"c","content":{"text":"An object has weight"},"isCorrect":false},
+        {"id":"d","content":{"text":"An object is getting bigger"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Something is in motion when its position changes, like a car moving down the street."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_43f5822f82c66e2a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Gravity is a force that:"},
+      "options": [
+        {"id":"a","content":{"text":"Pushes objects away from the Earth"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pulls objects toward the Earth"},"isCorrect":true},
+        {"id":"c","content":{"text":"Pulls metal objects toward magnets"},"isCorrect":false},
+        {"id":"d","content":{"text":"Makes objects float in water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls objects toward Earth. That's why a dropped ball falls down."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_92d9bcaa80e040cd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Friction is a force that:"},
+      "options": [
+        {"id":"a","content":{"text":"Speeds up objects that are moving"},"isCorrect":false},
+        {"id":"b","content":{"text":"Slows down surfaces that rub together"},"isCorrect":true},
+        {"id":"c","content":{"text":"Pulls objects down toward Earth"},"isCorrect":false},
+        {"id":"d","content":{"text":"Makes objects heavier"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When two surfaces rub, friction pushes against the motion, which is why a sliding book slows down and stops."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4bbcc2888ac4bbf0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which surface would create MORE friction?"},
+      "options": [
+        {"id":"a","content":{"text":"Rough sandpaper"},"isCorrect":true},
+        {"id":"b","content":{"text":"Smooth ice"},"isCorrect":false},
+        {"id":"c","content":{"text":"Polished glass"},"isCorrect":false},
+        {"id":"d","content":{"text":"Wet soap"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rough surfaces grip each other more than smooth ones, so rough sandpaper makes more friction than ice, glass, or soap."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c812230f49bd0423",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Speed describes:"},
+      "options": [
+        {"id":"a","content":{"text":"How tall an object is"},"isCorrect":false},
+        {"id":"b","content":{"text":"How heavy an object is"},"isCorrect":false},
+        {"id":"c","content":{"text":"What color an object is"},"isCorrect":false},
+        {"id":"d","content":{"text":"How fast an object is moving"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Speed tells how fast something moves: how far it goes in a certain amount of time."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1b2f648df9d555ec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If you push a toy car harder, it will usually:"},
+      "options": [
+        {"id":"a","content":{"text":"Change color"},"isCorrect":false},
+        {"id":"b","content":{"text":"Move slower"},"isCorrect":false},
+        {"id":"c","content":{"text":"Not move at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"Move faster or farther"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A bigger push is a bigger force, and a bigger force makes the car speed up more, so it goes faster and farther."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_74c0fce06581af4c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball rolling on grass slows down faster than a ball rolling on a smooth floor because grass has:"},
+      "options": [
+        {"id":"a","content":{"text":"More friction"},"isCorrect":true},
+        {"id":"b","content":{"text":"Less friction"},"isCorrect":false},
+        {"id":"c","content":{"text":"More gravity"},"isCorrect":false},
+        {"id":"d","content":{"text":"Less gravity"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Grass is rougher than a smooth floor, so it rubs against the ball more. That extra friction slows the ball down faster."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b364ccb2152306c5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An object will stay still or keep moving the same way unless:"},
+      "options": [
+        {"id":"a","content":{"text":"An hour passes"},"isCorrect":false},
+        {"id":"b","content":{"text":"It gets tired"},"isCorrect":false},
+        {"id":"c","content":{"text":"A force acts on it"},"isCorrect":true},
+        {"id":"d","content":{"text":"It changes color"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Objects keep doing what they are doing until a force, like a push, a pull, or friction, changes their motion."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d38ea5e85d0d8212",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which would roll farther after the same push: a ball on ice, or a ball on sand?"},
+      "options": [
+        {"id":"a","content":{"text":"Neither would move at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"The ball on sand, because sand has less friction"},"isCorrect":false},
+        {"id":"c","content":{"text":"They would roll the exact same distance"},"isCorrect":false},
+        {"id":"d","content":{"text":"The ball on ice, because ice has less friction"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Ice is smooth and slippery, so it has less friction than sand. Less friction means the ball slows down less and rolls farther."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bc482cdb38ab3810",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A heavier object usually needs:"},
+      "options": [
+        {"id":"a","content":{"text":"More force to start it moving"},"isCorrect":true},
+        {"id":"b","content":{"text":"Less force to start it moving"},"isCorrect":false},
+        {"id":"c","content":{"text":"The same amount of force no matter what"},"isCorrect":false},
+        {"id":"d","content":{"text":"No force at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Heavier objects have more mass, so it takes a bigger push to get them moving. Compare pushing a full cart with an empty one."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1dc87de8e99ebe28",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two forces pushing an object in opposite directions with EQUAL strength will:"},
+      "options": [
+        {"id":"a","content":{"text":"Cancel the pull of gravity on the object"},"isCorrect":false},
+        {"id":"b","content":{"text":"Make the object move faster"},"isCorrect":false},
+        {"id":"c","content":{"text":"Make the object spin around"},"isCorrect":false},
+        {"id":"d","content":{"text":"Balance out, so the object does not move"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Equal pushes in opposite directions cancel each other out, so the forces are balanced and the object stays put."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0b2782f02dcbb7f8",
+      "questionType": "true_false",
+      "prompt": {"text":"Without gravity, dropped objects would not fall toward the ground."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — gravity is the force that pulls objects toward the Earth, which is why things fall when dropped."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","gravity","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f69679ed5abc7e37",
+      "questionType": "true_false",
+      "prompt": {"text":"A ball sitting still on a flat table will start moving on its own, with no force applied."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — an object at rest stays at rest unless a force (like a push) acts on it."},
+      "difficultyTier": "medium",
+      "tags": ["forces-motion","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

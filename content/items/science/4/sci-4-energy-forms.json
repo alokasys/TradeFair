@@ -1,0 +1,300 @@
+{
+  "skillId": "sci-4-energy-forms",
+  "subject": "science",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_daafdc50691f64d9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is an example of THERMAL (heat) energy?"},
+      "options": [
+        {"id":"a","content":{"text":"A rolling ball"},"isCorrect":false},
+        {"id":"b","content":{"text":"A lit candle"},"isCorrect":true},
+        {"id":"c","content":{"text":"A bouncing spring"},"isCorrect":false},
+        {"id":"d","content":{"text":"A battery"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A lit candle produces thermal (heat) energy and light energy."},
+      "difficultyTier": "easy",
+      "tags": ["energy-forms","thermal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f123ac1308d7e592",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sound energy is created by:"},
+      "options": [
+        {"id":"a","content":{"text":"Light"},"isCorrect":false},
+        {"id":"b","content":{"text":"Vibrations"},"isCorrect":true},
+        {"id":"c","content":{"text":"Heat"},"isCorrect":false},
+        {"id":"d","content":{"text":"Gravity"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sound is created by vibrations that travel through a medium (like air) as waves."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms","sound"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e31220a2d6fc607a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When you turn on a lamp, electrical energy is converted to:"},
+      "options": [
+        {"id":"a","content":{"text":"Sound and heat"},"isCorrect":false},
+        {"id":"b","content":{"text":"Light and heat"},"isCorrect":true},
+        {"id":"c","content":{"text":"Motion and sound"},"isCorrect":false},
+        {"id":"d","content":{"text":"Motion and light"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A lamp converts electrical energy into light energy and heat energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms","energy-conversion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ceb9ce769c5886fa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which type of energy is shown by this example: a lit candle warming the air around it?"},
+      "options": [
+        {"id":"a","content":{"text":"sound"},"isCorrect":false},
+        {"id":"b","content":{"text":"light"},"isCorrect":false},
+        {"id":"c","content":{"text":"Thermal (heat)"},"isCorrect":true},
+        {"id":"d","content":{"text":"electrical"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A lit candle warming the air around it is an example of thermal (heat) energy."},
+      "difficultyTier": "easy",
+      "tags": ["energy-forms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3469cb691b72d1ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which type of energy is shown by this example: a flashlight shining in the dark?"},
+      "options": [
+        {"id":"a","content":{"text":"sound"},"isCorrect":false},
+        {"id":"b","content":{"text":"thermal (heat)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Light"},"isCorrect":true},
+        {"id":"d","content":{"text":"electrical"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A flashlight shining in the dark is an example of light energy."},
+      "difficultyTier": "easy",
+      "tags": ["energy-forms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f03f3836cbf77146",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which type of energy is shown by this example: a guitar string vibrating to make music?"},
+      "options": [
+        {"id":"a","content":{"text":"electrical"},"isCorrect":false},
+        {"id":"b","content":{"text":"thermal (heat)"},"isCorrect":false},
+        {"id":"c","content":{"text":"light"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sound"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A guitar string vibrating to make music is an example of sound energy."},
+      "difficultyTier": "easy",
+      "tags": ["energy-forms","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dd206ee0d5f6cbad",
+      "questionType": "true_false",
+      "prompt": {"text":"Electricity flowing through a wire to power a lamp is an example of electrical energy."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Electricity flowing through a wire to power a lamp is electrical energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_52bc2b47b2baf834",
+      "questionType": "true_false",
+      "prompt": {"text":"A rolling ball moving across the floor is an example of mechanical (motion) energy."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A rolling ball moving across the floor is mechanical (motion) energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_94fc429e5c2f84f2",
+      "questionType": "true_false",
+      "prompt": {"text":"Energy stored in food or a battery before it is used is an example of chemical energy."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Energy stored in food or a battery before it is used is chemical energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8fcf46f2ee590f4d",
+      "questionType": "true_false",
+      "prompt": {"text":"A ball held up high, ready to fall is an example of potential (stored) energy."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A ball held up high, ready to fall is potential (stored) energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ca8c5a29f6f6147e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When a lamp is used, what does it mainly convert electrical energy into?"},
+      "options": [
+        {"id":"a","content":{"text":"Magnetic energy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Nothing, energy disappears"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sound energy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Light and heat energy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A lamp converts electrical energy into light and heat energy."},
+      "difficultyTier": "easy",
+      "tags": ["energy-forms","energy-conversion","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a2365099b8f83692",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When a toaster is used, what does it mainly convert electrical energy into?"},
+      "options": [
+        {"id":"a","content":{"text":"Nothing, energy disappears"},"isCorrect":false},
+        {"id":"b","content":{"text":"Thermal (heat) energy"},"isCorrect":true},
+        {"id":"c","content":{"text":"Sound energy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Magnetic energy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A toaster converts electrical energy into thermal (heat) energy."},
+      "difficultyTier": "easy",
+      "tags": ["energy-forms","energy-conversion","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_07de09bc1d230bb6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When a speaker is used, what does it mainly convert electrical energy into?"},
+      "options": [
+        {"id":"a","content":{"text":"Heat energy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Nothing, energy disappears"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sound energy"},"isCorrect":true},
+        {"id":"d","content":{"text":"Light energy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A speaker converts electrical energy into sound energy."},
+      "difficultyTier": "easy",
+      "tags": ["energy-forms","energy-conversion","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_64c64dd85d15ce11",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A car engine converts chemical energy (fuel) into ____."},
+      "answer": {"acceptedValues":["mechanical (motion) energy","mechanical energy","motion energy"],"displayAnswer":"mechanical (motion) energy"},
+      "explanation": {"text":"A car engine converts chemical energy (fuel) into mechanical (motion) energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms","energy-conversion","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3b11faceae04551d",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A solar panel converts light energy into ____."},
+      "answer": {"acceptedValues":["electrical energy"],"displayAnswer":"electrical energy"},
+      "explanation": {"text":"A solar panel converts light energy into electrical energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms","energy-conversion","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_510e99825e8297ab",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Your body eating food converts chemical energy into ____."},
+      "answer": {"acceptedValues":["mechanical (motion) energy","mechanical energy","motion energy"],"displayAnswer":"mechanical (motion) energy"},
+      "explanation": {"text":"Your body eating food converts chemical energy into mechanical (motion) energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms","energy-conversion","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_61a230773da5a121",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A guitar converts mechanical energy (plucking) into ____."},
+      "answer": {"acceptedValues":["sound energy"],"displayAnswer":"sound energy"},
+      "explanation": {"text":"A guitar converts mechanical energy (plucking) into sound energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms","energy-conversion","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_afa91c66ebc11d11",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A wind turbine converts mechanical energy (spinning blades) into ____."},
+      "answer": {"acceptedValues":["electrical energy"],"displayAnswer":"electrical energy"},
+      "explanation": {"text":"A wind turbine converts mechanical energy (spinning blades) into electrical energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms","energy-conversion","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ae2de6bcc010e36c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A microwave converts electrical energy into ____."},
+      "answer": {"acceptedValues":["thermal (heat) energy","thermal energy","heat energy"],"displayAnswer":"thermal (heat) energy"},
+      "explanation": {"text":"A microwave converts electrical energy into thermal (heat) energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms","energy-conversion","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_debc47fac10aa159",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A flashlight converts chemical energy (battery) into ____."},
+      "answer": {"acceptedValues":["light energy"],"displayAnswer":"light energy"},
+      "explanation": {"text":"A flashlight converts chemical energy (battery) into light energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms","energy-conversion","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5eb4b33743ae63af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When a hydroelectric dam is used, what does it mainly convert mechanical energy (flowing water) into?"},
+      "options": [
+        {"id":"a","content":{"text":"mechanical energy (flowing water)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Nothing, energy disappears"},"isCorrect":false},
+        {"id":"c","content":{"text":"Electrical energy"},"isCorrect":true},
+        {"id":"d","content":{"text":"Light energy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A hydroelectric dam converts mechanical energy (flowing water) into electrical energy."},
+      "difficultyTier": "easy",
+      "tags": ["energy-forms","energy-conversion","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

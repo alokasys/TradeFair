@@ -1,0 +1,956 @@
+{
+  "skillId": "sci-2-seeds-and-pollen",
+  "subject": "science",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_beb04f29a33db278",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bee visits a flower to drink nectar. What sticks to the bee's fuzzy body? 🐝"},
+      "options": [
+        {"id":"a","content":{"text":"pollen"},"isCorrect":true},
+        {"id":"b","content":{"text":"sand"},"isCorrect":false},
+        {"id":"c","content":{"text":"water"},"isCorrect":false},
+        {"id":"d","content":{"text":"leaves"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pollen is a yellow dust in flowers. It sticks to a bee's fuzzy body."},
+      "difficultyTier": "easy",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"It is a yellow dust inside a flower."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f51f37a87a67b6ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do plants need bees to carry pollen from flower to flower?"},
+      "options": [
+        {"id":"a","content":{"text":"so the plants can grow roots"},"isCorrect":false},
+        {"id":"b","content":{"text":"so the flowers can close up"},"isCorrect":false},
+        {"id":"c","content":{"text":"so the leaves can turn red"},"isCorrect":false},
+        {"id":"d","content":{"text":"so the plants can make seeds"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Moving pollen between flowers lets plants make seeds and fruit."},
+      "difficultyTier": "easy",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"What do flowers turn into after pollen is moved?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2100e71cc58cdb2e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A burr has tiny hooks. A dog runs through a field and comes home with burrs in its fur. What has the dog done? 🐕"},
+      "options": [
+        {"id":"a","content":{"text":"planted a tree in the yard"},"isCorrect":false},
+        {"id":"b","content":{"text":"eaten the seeds for lunch"},"isCorrect":false},
+        {"id":"c","content":{"text":"carried seeds to a new place"},"isCorrect":true},
+        {"id":"d","content":{"text":"made the seeds grow bigger"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Burrs are seeds. Their hooks grab fur, so animals carry them far from the plant."},
+      "difficultyTier": "easy",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"Burrs hold seeds inside."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ccd3b3aa46f17502",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bird eats berries. Later, the seeds come out in its droppings far away. What did the bird do for the plant? 🐦"},
+      "options": [
+        {"id":"a","content":{"text":"made it taller"},"isCorrect":false},
+        {"id":"b","content":{"text":"spread its seeds"},"isCorrect":true},
+        {"id":"c","content":{"text":"gave it water"},"isCorrect":false},
+        {"id":"d","content":{"text":"cut its roots"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Birds eat fruit and drop the seeds in new places, where new plants can grow."},
+      "difficultyTier": "easy",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"Where did the seeds end up?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6ccfe21f5ddcecc2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A squirrel buries acorns and forgets some of them. What can happen? 🐿️"},
+      "options": [
+        {"id":"a","content":{"text":"An oak tree can grow there."},"isCorrect":true},
+        {"id":"b","content":{"text":"The acorns turn into rocks."},"isCorrect":false},
+        {"id":"c","content":{"text":"The squirrel grows roots."},"isCorrect":false},
+        {"id":"d","content":{"text":"The ground turns to water."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Forgotten acorns can sprout into new oak trees, so the squirrel helped spread the seeds."},
+      "difficultyTier": "easy",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"An acorn is a seed."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0f8ff74b50ea0d10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animal helps pollinate flowers? 🦋"},
+      "options": [
+        {"id":"a","content":{"text":"a fish"},"isCorrect":false},
+        {"id":"b","content":{"text":"a butterfly"},"isCorrect":true},
+        {"id":"c","content":{"text":"a worm"},"isCorrect":false},
+        {"id":"d","content":{"text":"a snail"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Butterflies drink nectar and carry pollen from flower to flower."},
+      "difficultyTier": "easy",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"Which one flies from flower to flower?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2b2c099d7d8af4e1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animal helps spread seeds by carrying them in its fur?"},
+      "options": [
+        {"id":"a","content":{"text":"a goldfish"},"isCorrect":false},
+        {"id":"b","content":{"text":"a beetle in a pond"},"isCorrect":false},
+        {"id":"c","content":{"text":"a fox"},"isCorrect":true},
+        {"id":"d","content":{"text":"a frog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Seeds with hooks stick to a fox's fur and fall off in new places."},
+      "difficultyTier": "easy",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"Which one has fur?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c161d4382838198b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Kai wants to make a model of a bee's fuzzy body. Which material should he use?"},
+      "options": [
+        {"id":"a","content":{"text":"a smooth glass marble"},"isCorrect":false},
+        {"id":"b","content":{"text":"a shiny metal spoon"},"isCorrect":false},
+        {"id":"c","content":{"text":"a slippery plastic bag"},"isCorrect":false},
+        {"id":"d","content":{"text":"a fuzzy pipe cleaner"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A fuzzy pipe cleaner picks up powder the way a bee's hairs pick up pollen."},
+      "difficultyTier": "medium",
+      "tags": ["model"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"A bee's body is fuzzy."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d479b39baf27de85",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a model, a class uses chalk dust as pollen and a cotton swab as a bee. What does the cotton swab do?"},
+      "options": [
+        {"id":"a","content":{"text":"washes all of the chalk off the flowers"},"isCorrect":false},
+        {"id":"b","content":{"text":"blows the chalk away from the flowers"},"isCorrect":false},
+        {"id":"c","content":{"text":"picks up chalk and drops it on the next flower"},"isCorrect":true},
+        {"id":"d","content":{"text":"paints the flowers a new color"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The swab picks up \"pollen\" from one paper flower and leaves some on the next, like a bee."},
+      "difficultyTier": "medium",
+      "tags": ["model"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"What does a bee do with pollen?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_22b1e5fc9ba13d24",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Leo puts a fuzzy sock on his hand and pats a pile of burrs. Some burrs stick. What is his sock a model of?"},
+      "options": [
+        {"id":"a","content":{"text":"a bird's beak"},"isCorrect":false},
+        {"id":"b","content":{"text":"an animal's fur"},"isCorrect":true},
+        {"id":"c","content":{"text":"a fish's scales"},"isCorrect":false},
+        {"id":"d","content":{"text":"a bee's wings"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The fuzzy sock acts like fur, which burrs hook onto."},
+      "difficultyTier": "medium",
+      "tags": ["model"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"What do burrs stick to on animals?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_36bbf2ae5ccc19ed",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do many flowers have bright colors and a sweet smell? 🌸"},
+      "options": [
+        {"id":"a","content":{"text":"to scare away bees and butterflies"},"isCorrect":false},
+        {"id":"b","content":{"text":"to keep the rain off their leaves"},"isCorrect":false},
+        {"id":"c","content":{"text":"to help their roots grow longer"},"isCorrect":false},
+        {"id":"d","content":{"text":"to attract animals that carry pollen"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Bright colors and sweet smells bring pollinators, which move pollen for the plant."},
+      "difficultyTier": "medium",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"Who do flowers want to visit them?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2a4d58426058203a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hummingbird drinks nectar from a long, red flower. How does it help the flower? 🐦"},
+      "options": [
+        {"id":"a","content":{"text":"It eats the flower's roots and leaves."},"isCorrect":false},
+        {"id":"b","content":{"text":"It carries pollen on its beak to other flowers."},"isCorrect":true},
+        {"id":"c","content":{"text":"It keeps bees away from the flower."},"isCorrect":false},
+        {"id":"d","content":{"text":"It makes the flower grow taller."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pollen rubs onto the hummingbird's beak and head, and it carries it to the next flower."},
+      "difficultyTier": "medium",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"What touches the bird's beak inside the flower?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c0ef94f748b0a6b4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Some bats drink nectar at night. What else do they do for the plants?"},
+      "options": [
+        {"id":"a","content":{"text":"eat all of the flowers"},"isCorrect":false},
+        {"id":"b","content":{"text":"dig up the roots"},"isCorrect":false},
+        {"id":"c","content":{"text":"carry pollen between flowers"},"isCorrect":true},
+        {"id":"d","content":{"text":"turn the flowers white"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Nectar bats get pollen on their faces and carry it to other flowers."},
+      "difficultyTier": "medium",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"What sticks to an animal that drinks nectar?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1c178bf5fb7ab8fa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ants carry some seeds back to their nest and leave them there. How does this help the plant? 🐜"},
+      "options": [
+        {"id":"a","content":{"text":"Seeds get planted in a new spot."},"isCorrect":true},
+        {"id":"b","content":{"text":"Seeds get eaten up by the plant."},"isCorrect":false},
+        {"id":"c","content":{"text":"Seeds get carried up to the sky."},"isCorrect":false},
+        {"id":"d","content":{"text":"Seeds get stuck on the leaves."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ants move seeds away from the parent plant, where they can sprout in a new spot."},
+      "difficultyTier": "medium",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"Where do the seeds end up?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_308412b0125c8736",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is it good for a plant's seeds to be carried far away?"},
+      "options": [
+        {"id":"a","content":{"text":"The seeds stop needing any water at all."},"isCorrect":false},
+        {"id":"b","content":{"text":"The parent plant grows a lot faster."},"isCorrect":false},
+        {"id":"c","content":{"text":"The new plants have more room to grow."},"isCorrect":true},
+        {"id":"d","content":{"text":"The seeds turn into little animals."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Seeds that land far from the parent don't have to share light, water and soil with it."},
+      "difficultyTier": "hard",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"What would happen if all seeds fell right under the parent?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_aa35fad420699bc8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A plant's seeds are inside sweet berries. How does this help spread the seeds?"},
+      "options": [
+        {"id":"a","content":{"text":"The berries roll far down the hills."},"isCorrect":false},
+        {"id":"b","content":{"text":"The berries float on the ocean."},"isCorrect":false},
+        {"id":"c","content":{"text":"Animals eat the berries and carry the seeds."},"isCorrect":true},
+        {"id":"d","content":{"text":"The berries are blown away by wind."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sweet berries invite animals to eat them, and the animals spread the seeds."},
+      "difficultyTier": "hard",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"Who likes to eat sweet berries?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a7b7033a6246953f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A man noticed burrs stuck to his dog's fur. He invented a fastener with tiny hooks and loops. What is it?"},
+      "options": [
+        {"id":"a","content":{"text":"a zipper with teeth"},"isCorrect":false},
+        {"id":"b","content":{"text":"a shoelace"},"isCorrect":false},
+        {"id":"c","content":{"text":"hook-and-loop tape"},"isCorrect":true},
+        {"id":"d","content":{"text":"a button"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hook-and-loop tape copies how burrs hook onto fur."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"It copies the hooks on a burr."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f714279419630356",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which animals help pollinate flowers? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"butterflies"},"isCorrect":true},
+        {"id":"b","content":{"text":"earthworms"},"isCorrect":false},
+        {"id":"c","content":{"text":"hummingbirds"},"isCorrect":true},
+        {"id":"d","content":{"text":"goldfish"},"isCorrect":false},
+        {"id":"e","content":{"text":"bees"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Bees, butterflies and hummingbirds visit flowers and carry pollen."},
+      "difficultyTier": "easy",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"Which ones visit flowers?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ffc1c060acbe8158",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are ways animals spread seeds? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"growing seeds on their backs"},"isCorrect":false},
+        {"id":"b","content":{"text":"burying nuts and forgetting them"},"isCorrect":true},
+        {"id":"c","content":{"text":"blowing seeds with their breath"},"isCorrect":false},
+        {"id":"d","content":{"text":"carrying burrs in their fur"},"isCorrect":true},
+        {"id":"e","content":{"text":"eating fruit and dropping seeds"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Animals spread seeds by carrying them, eating fruit and burying nuts."},
+      "difficultyTier": "medium",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"Think about fur, fruit and nuts."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2bec09be8e6bb0d5",
+      "questionType": "matching",
+      "prompt": {"text":"Match each animal with how it helps plants."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"bee"},"rightId":"r0","rightContent":{"text":"carries pollen"}},
+        {"leftId":"l1","leftContent":{"text":"squirrel"},"rightId":"r1","rightContent":{"text":"buries acorns"}},
+        {"leftId":"l2","leftContent":{"text":"robin"},"rightId":"r2","rightContent":{"text":"eats berries and drops seeds"}},
+        {"leftId":"l3","leftContent":{"text":"dog"},"rightId":"r3","rightContent":{"text":"carries burrs in its fur"}}
+      ],
+      "explanation": {"text":"Some animals move pollen, and some move seeds."},
+      "difficultyTier": "medium",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"What does each animal do with plants?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1ed2656b71fa40b3",
+      "questionType": "matching",
+      "prompt": {"text":"Match each model material with the animal part it copies."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a fuzzy pipe cleaner"},"rightId":"r0","rightContent":{"text":"a bee's hairy body"}},
+        {"leftId":"l1","leftContent":{"text":"a furry sock"},"rightId":"r1","rightContent":{"text":"a fox's fur"}},
+        {"leftId":"l2","leftContent":{"text":"a cotton swab"},"rightId":"r2","rightContent":{"text":"a hummingbird's beak"}},
+        {"leftId":"l3","leftContent":{"text":"a sticky tape loop"},"rightId":"r3","rightContent":{"text":"a duck's muddy feet"}}
+      ],
+      "explanation": {"text":"Each material in a model acts like the animal part that carries pollen or seeds. Pollen sticks to a hummingbird's beak, and seeds stick in the mud on a duck's feet."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"What does each material do that the animal part does?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_96580942744e594e",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of pollination in order."},
+      "items": [
+        {"id":"a","content":{"text":"A bee lands on a flower."},"correctPosition":0},
+        {"id":"b","content":{"text":"Pollen sticks to the bee."},"correctPosition":1},
+        {"id":"c","content":{"text":"The bee flies to another flower."},"correctPosition":2},
+        {"id":"d","content":{"text":"Pollen rubs off on the new flower."},"correctPosition":3}
+      ],
+      "explanation": {"text":"The bee picks up pollen at one flower and leaves some at the next."},
+      "difficultyTier": "medium",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"Pollen has to stick before it can be carried."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0c03a0f3c25ccf4a",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the story of a seed and a bird in order."},
+      "items": [
+        {"id":"a","content":{"text":"A bird eats a berry."},"correctPosition":0},
+        {"id":"b","content":{"text":"The bird flies far away."},"correctPosition":1},
+        {"id":"c","content":{"text":"The seed drops to the ground."},"correctPosition":2},
+        {"id":"d","content":{"text":"A new plant sprouts."},"correctPosition":3}
+      ],
+      "explanation": {"text":"The bird eats the fruit, flies off, drops the seed, and a new plant grows somewhere new."},
+      "difficultyTier": "medium",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"What does the bird do first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_73f9fc009a037dfd",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of a pollen model in order."},
+      "items": [
+        {"id":"a","content":{"text":"Put chalk dust on a paper flower."},"correctPosition":0},
+        {"id":"b","content":{"text":"Touch the flower with a pipe cleaner."},"correctPosition":1},
+        {"id":"c","content":{"text":"Touch a second flower with it."},"correctPosition":2},
+        {"id":"d","content":{"text":"Look for chalk on the second flower."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Set up the \"pollen,\" pick it up, move it, then check whether it was carried."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 3,
+      "hint": {"text":"You need pollen on the flower first."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0767d0d3544aa0cd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class tested three \"bee\" models on chalk \"pollen.\" A fuzzy pipe cleaner picked up a lot. A cotton ball picked up some. A smooth straw picked up none. Which model is most like a real bee?"},
+      "options": [
+        {"id":"a","content":{"text":"the fuzzy pipe cleaner"},"isCorrect":true},
+        {"id":"b","content":{"text":"the smooth straw"},"isCorrect":false},
+        {"id":"c","content":{"text":"the cotton ball"},"isCorrect":false},
+        {"id":"d","content":{"text":"they are all the same"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Real bees are fuzzy and pick up lots of pollen, like the pipe cleaner did."},
+      "difficultyTier": "medium",
+      "tags": ["model"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"Which one picked up the most?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_edca759cac33bb33",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class tested \"bee\" models on chalk \"pollen.\" A fuzzy pipe cleaner picked up a lot of chalk. A smooth straw picked up none. Why did the straw pick up none?"},
+      "options": [
+        {"id":"a","content":{"text":"It is too fuzzy and full of hairs."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is the wrong color for chalk."},"isCorrect":false},
+        {"id":"c","content":{"text":"It has no hairs for pollen to stick to."},"isCorrect":true},
+        {"id":"d","content":{"text":"It is too long to touch the chalk."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Smooth surfaces don't hold powder. A bee's hairs are what grab pollen."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 3,
+      "hint": {"text":"What does the pipe cleaner have that the straw does not?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3643799bb221ed48",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mia wants to model a bird spreading seeds. Which model works best?"},
+      "options": [
+        {"id":"a","content":{"text":"a toy fish swimming in a bowl of water"},"isCorrect":false},
+        {"id":"b","content":{"text":"a toy bird that drops beads across a table"},"isCorrect":true},
+        {"id":"c","content":{"text":"a paper flower glued to the table"},"isCorrect":false},
+        {"id":"d","content":{"text":"a ball that stays still in one spot"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dropping beads in new spots copies a bird carrying seeds and dropping them far away."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 3,
+      "hint": {"text":"A model should do what the animal does."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b321a7f7a17bda2f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one shows an animal helping a plant make seeds?"},
+      "options": [
+        {"id":"a","content":{"text":"a moth carrying pollen between flowers"},"isCorrect":true},
+        {"id":"b","content":{"text":"a cow chewing grass in a field"},"isCorrect":false},
+        {"id":"c","content":{"text":"a deer drinking water from a stream"},"isCorrect":false},
+        {"id":"d","content":{"text":"a cat sleeping under a tree"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Carrying pollen helps flowers make seeds."},
+      "difficultyTier": "medium",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"Which animal moves pollen?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ab236002ddab8c46",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do many bee-pollinated flowers have a landing spot, like a wide petal?"},
+      "options": [
+        {"id":"a","content":{"text":"so the rain can wash pollen off"},"isCorrect":false},
+        {"id":"b","content":{"text":"so the flower can fly away"},"isCorrect":false},
+        {"id":"c","content":{"text":"so birds can sleep on it"},"isCorrect":false},
+        {"id":"d","content":{"text":"so bees can land and reach the nectar"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A wide petal gives a bee a place to land, where it picks up pollen while drinking nectar."},
+      "difficultyTier": "hard",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"Where does a bee stand while it drinks?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6d21d06f9182bd21",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A garden has no bees this year. What will most likely happen?"},
+      "options": [
+        {"id":"a","content":{"text":"The plants will make fewer fruits and seeds."},"isCorrect":true},
+        {"id":"b","content":{"text":"The plants will make more fruits and seeds."},"isCorrect":false},
+        {"id":"c","content":{"text":"The plants will grow fur and long tails."},"isCorrect":false},
+        {"id":"d","content":{"text":"The plants will stop needing any water."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Without bees to move pollen, many flowers can't make fruit and seeds."},
+      "difficultyTier": "hard",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"What do bees help flowers make?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e69b81f5905091ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which seed is made to be carried by an animal's fur?"},
+      "options": [
+        {"id":"a","content":{"text":"a seed with a fluffy parachute"},"isCorrect":false},
+        {"id":"b","content":{"text":"a seed with tiny hooks"},"isCorrect":true},
+        {"id":"c","content":{"text":"a seed that floats on water"},"isCorrect":false},
+        {"id":"d","content":{"text":"a seed with thin wings"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hooks grab fur. Parachutes and wings use wind, and floating seeds use water."},
+      "difficultyTier": "medium",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"What would catch on fur?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1f8c496a69595800",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Dandelion seeds have fluffy parachutes. What carries them? 🌬️"},
+      "options": [
+        {"id":"a","content":{"text":"a bird's beak"},"isCorrect":false},
+        {"id":"b","content":{"text":"a dog's fur"},"isCorrect":false},
+        {"id":"c","content":{"text":"an ant"},"isCorrect":false},
+        {"id":"d","content":{"text":"the wind"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The fluffy tops catch the wind. Not all seeds need animals."},
+      "difficultyTier": "easy",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"What happens when you blow on a dandelion?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6069b4fe0f541da8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do some animals bury nuts in the fall?"},
+      "options": [
+        {"id":"a","content":{"text":"to plant a garden on purpose"},"isCorrect":false},
+        {"id":"b","content":{"text":"to save food for winter"},"isCorrect":true},
+        {"id":"c","content":{"text":"to keep the nuts warm"},"isCorrect":false},
+        {"id":"d","content":{"text":"to hide nuts from the rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Squirrels and jays bury nuts to eat later. The ones they forget can grow into trees."},
+      "difficultyTier": "medium",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"What will the animal eat when food is hard to find?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b6e3c3d010fa6bde",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A blue jay carries acorns a long way and buries them. Why is this good for oak trees?"},
+      "options": [
+        {"id":"a","content":{"text":"Oaks will stop making acorns."},"isCorrect":false},
+        {"id":"b","content":{"text":"Oaks will grow under the sea."},"isCorrect":false},
+        {"id":"c","content":{"text":"Oaks will turn into bushes."},"isCorrect":false},
+        {"id":"d","content":{"text":"Oaks can grow in new places."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Acorns buried far away can grow into oak trees in places the parent tree could never reach."},
+      "difficultyTier": "hard",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"Where do the acorns end up?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_19ce915e80735043",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best evidence that a bee carries pollen?"},
+      "options": [
+        {"id":"a","content":{"text":"Yellow dust is seen on its legs after visiting flowers."},"isCorrect":true},
+        {"id":"b","content":{"text":"The bee makes a buzzing sound while flying around."},"isCorrect":false},
+        {"id":"c","content":{"text":"The bee has black and yellow stripes on its body."},"isCorrect":false},
+        {"id":"d","content":{"text":"The bee lives in a hive with many other bees."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Seeing pollen on the bee's legs shows it picked up pollen from flowers."},
+      "difficultyTier": "hard",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 3,
+      "hint": {"text":"Look for evidence about pollen."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0b881cb877030571",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ben says, \"Animals and plants help each other.\" Which example supports him?"},
+      "options": [
+        {"id":"a","content":{"text":"A bee stings a person who gets too close to it."},"isCorrect":false},
+        {"id":"b","content":{"text":"A plant grows taller in the sunlight by itself."},"isCorrect":false},
+        {"id":"c","content":{"text":"A dog barks at the mail carrier every day."},"isCorrect":false},
+        {"id":"d","content":{"text":"A bee gets nectar and the flower gets pollen moved."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The bee gets food and the flower gets help making seeds, so they help each other."},
+      "difficultyTier": "hard",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 3,
+      "hint": {"text":"Find an example where both get something."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5bab6288722bd393",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do butterflies visit flowers? 🦋"},
+      "options": [
+        {"id":"a","content":{"text":"to drink nectar"},"isCorrect":true},
+        {"id":"b","content":{"text":"to build nests"},"isCorrect":false},
+        {"id":"c","content":{"text":"to dig holes"},"isCorrect":false},
+        {"id":"d","content":{"text":"to find water to swim in"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Butterflies drink sweet nectar from flowers. They pick up pollen while they drink."},
+      "difficultyTier": "easy",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"What sweet drink is inside flowers?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f17c4f7f2c9c72c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class makes a model of a fox spreading burrs. They roll a fuzzy ball through a pile of paper burrs with tape loops. What should they check after?"},
+      "options": [
+        {"id":"a","content":{"text":"how many burrs stuck to the ball"},"isCorrect":true},
+        {"id":"b","content":{"text":"what color the fuzzy ball is"},"isCorrect":false},
+        {"id":"c","content":{"text":"how loud the ball was rolling"},"isCorrect":false},
+        {"id":"d","content":{"text":"how heavy the table is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Counting stuck burrs shows how well the model carries seeds."},
+      "difficultyTier": "medium",
+      "tags": ["model"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"What is the model supposed to carry?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_404032cc543053ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are many fruits that animals eat brightly colored when they are ripe? 🍒"},
+      "options": [
+        {"id":"a","content":{"text":"so animals stay away from them"},"isCorrect":false},
+        {"id":"b","content":{"text":"so animals notice and eat them"},"isCorrect":true},
+        {"id":"c","content":{"text":"so the fruit stays on the plant"},"isCorrect":false},
+        {"id":"d","content":{"text":"so the seeds stay inside"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bright ripe fruit gets animals to eat it, and the animals spread the seeds."},
+      "difficultyTier": "hard",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"Who do the bright colors invite?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_66334b86b84f32d1",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: Moving pollen from flower to flower is called ____."},
+      "answer": {"acceptedValues":["pollination","pollinating"],"displayAnswer":"pollination"},
+      "explanation": {"text":"Pollination is moving pollen between flowers, which lets plants make seeds."},
+      "difficultyTier": "hard",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"It starts with the word \"pollen.\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_81f80ec957819235",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a flower give a bee in return for carrying pollen?"},
+      "options": [
+        {"id":"a","content":{"text":"rocks"},"isCorrect":false},
+        {"id":"b","content":{"text":"water"},"isCorrect":false},
+        {"id":"c","content":{"text":"fur"},"isCorrect":false},
+        {"id":"d","content":{"text":"nectar"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Flowers give bees sweet nectar, which bees use as food."},
+      "difficultyTier": "easy",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"It is sweet and bees make honey from it."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_45209b0177f32985",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A strawberry's seeds are on the outside. A mouse eats it under a bush far away. What may happen there?"},
+      "options": [
+        {"id":"a","content":{"text":"A new mouse may grow from it."},"isCorrect":false},
+        {"id":"b","content":{"text":"The bush may turn into a strawberry."},"isCorrect":false},
+        {"id":"c","content":{"text":"The seeds may turn into rocks."},"isCorrect":false},
+        {"id":"d","content":{"text":"A new strawberry plant may grow."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The seeds pass through or fall from the mouse and can sprout into a new strawberry plant."},
+      "difficultyTier": "medium",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"What grows from a strawberry seed?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e9324c6dd5ec5d66",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why might a model of a bee be made bigger than a real bee?"},
+      "options": [
+        {"id":"a","content":{"text":"so it is much harder to see up close"},"isCorrect":false},
+        {"id":"b","content":{"text":"so it is easier to see how it works"},"isCorrect":true},
+        {"id":"c","content":{"text":"so it can sting more people at once"},"isCorrect":false},
+        {"id":"d","content":{"text":"so it cannot pick up any of the pollen"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Models are often bigger or smaller than the real thing so we can study how it works."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"Why do scientists use models?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6fba4a6bb8083e7b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which part of an animal carries burrs best?"},
+      "options": [
+        {"id":"a","content":{"text":"smooth, wet skin"},"isCorrect":false},
+        {"id":"b","content":{"text":"thick, fluffy fur"},"isCorrect":true},
+        {"id":"c","content":{"text":"hard, shiny shell"},"isCorrect":false},
+        {"id":"d","content":{"text":"slippery scales"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Burr hooks catch on thick, fluffy fur."},
+      "difficultyTier": "medium",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"What do hooks catch on?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b60e10f4a37aa215",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question could a class answer with a pipe-cleaner bee model?"},
+      "options": [
+        {"id":"a","content":{"text":"How many eyes does a real bee have on its head?"},"isCorrect":false},
+        {"id":"b","content":{"text":"What color is a bee's hive on the inside?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Do fuzzy bodies pick up more pollen than smooth ones?"},"isCorrect":true},
+        {"id":"d","content":{"text":"How far can a bee fly before it gets tired?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The model tests how a fuzzy body picks up powder, so it can answer that question."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 3,
+      "hint": {"text":"What can a pipe cleaner show about bees?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3f6a95647799edea",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animal would most likely spread the seeds of a fruit tree?"},
+      "options": [
+        {"id":"a","content":{"text":"a fish under the river"},"isCorrect":false},
+        {"id":"b","content":{"text":"a worm deep in the soil"},"isCorrect":false},
+        {"id":"c","content":{"text":"a snail on a rock"},"isCorrect":false},
+        {"id":"d","content":{"text":"a monkey that eats the fruit"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Monkeys eat fruit and drop or pass the seeds as they travel."},
+      "difficultyTier": "easy",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"Which animal eats the fruit?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_becf48cdfe550fcb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ella shakes a flower over paper and sees yellow powder. What is the powder?"},
+      "options": [
+        {"id":"a","content":{"text":"pollen"},"isCorrect":true},
+        {"id":"b","content":{"text":"nectar"},"isCorrect":false},
+        {"id":"c","content":{"text":"sap"},"isCorrect":false},
+        {"id":"d","content":{"text":"soil"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The yellow powder is pollen, which animals carry from flower to flower."},
+      "difficultyTier": "medium",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"Bees carry it on their legs."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8339f3015c0b85c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ella wants to show how a bee moves pollen using her model. What should she do with her paper flowers?"},
+      "options": [
+        {"id":"a","content":{"text":"keep all the \"pollen\" on one flower"},"isCorrect":false},
+        {"id":"b","content":{"text":"move \"pollen\" from one flower to another"},"isCorrect":true},
+        {"id":"c","content":{"text":"throw the flowers into a bucket"},"isCorrect":false},
+        {"id":"d","content":{"text":"paint the flowers all black"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pollination means moving pollen between flowers, so the model must show that movement."},
+      "difficultyTier": "medium",
+      "tags": ["model"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 2,
+      "hint": {"text":"Bees go from flower to flower."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cfee6b2f21767e9c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where do bees find pollen? 🌼"},
+      "options": [
+        {"id":"a","content":{"text":"inside rocks"},"isCorrect":false},
+        {"id":"b","content":{"text":"under the water"},"isCorrect":false},
+        {"id":"c","content":{"text":"inside flowers"},"isCorrect":true},
+        {"id":"d","content":{"text":"up in the clouds"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pollen is made inside flowers, so bees find it there."},
+      "difficultyTier": "easy",
+      "tags": ["pollination"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"Bees fly from bloom to bloom."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8d365d02c8a3d75d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do the tiny hooks on a burr catch on?"},
+      "options": [
+        {"id":"a","content":{"text":"an animal's fur"},"isCorrect":true},
+        {"id":"b","content":{"text":"a fish's fins"},"isCorrect":false},
+        {"id":"c","content":{"text":"a smooth stone"},"isCorrect":false},
+        {"id":"d","content":{"text":"a pond's water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Burr hooks grab fur, so animals carry the seeds to new places."},
+      "difficultyTier": "easy",
+      "tags": ["seed-dispersal"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-LS2-2"],
+      "dok": 1,
+      "hint": {"text":"Think about a dog after a walk in a field."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

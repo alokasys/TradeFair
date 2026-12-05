@@ -1,0 +1,995 @@
+{
+  "skillId": "sci-1-light-and-materials",
+  "subject": "science",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_be8a88f88bd14295",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Tom shines a flashlight through a clear glass. What does he see on the wall behind it? 🔦"},
+      "options": [
+        {"id":"a","content":{"text":"a dark shadow"},"isCorrect":false},
+        {"id":"b","content":{"text":"a bright spot of light"},"isCorrect":true},
+        {"id":"c","content":{"text":"no light at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"a rainbow of colors"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Clear glass lets almost all of the light through, so the wall gets a bright spot."},
+      "difficultyTier": "easy",
+      "tags": ["all-through"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Can you see through clear glass?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e41a0115a601b36b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Tom shines a flashlight at a thick book. What does he see on the wall behind the book?"},
+      "options": [
+        {"id":"a","content":{"text":"a shadow"},"isCorrect":true},
+        {"id":"b","content":{"text":"a bright spot"},"isCorrect":false},
+        {"id":"c","content":{"text":"a rainbow"},"isCorrect":false},
+        {"id":"d","content":{"text":"a reflection"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The book blocks the light, so a shadow forms behind it."},
+      "difficultyTier": "easy",
+      "tags": ["blocked"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Can light get through a thick book?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_de973f7f9d36c506",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one lets light pass right through it?"},
+      "options": [
+        {"id":"a","content":{"text":"a wooden board"},"isCorrect":false},
+        {"id":"b","content":{"text":"clear plastic wrap"},"isCorrect":true},
+        {"id":"c","content":{"text":"a metal pan"},"isCorrect":false},
+        {"id":"d","content":{"text":"a cardboard box"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Clear plastic wrap lets light through. Wood, metal and cardboard block it."},
+      "difficultyTier": "easy",
+      "tags": ["all-through"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which one can you see through?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_12f0b923dbeb6771",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one blocks light?"},
+      "options": [
+        {"id":"a","content":{"text":"a clear glass window"},"isCorrect":false},
+        {"id":"b","content":{"text":"a clear plastic cup"},"isCorrect":false},
+        {"id":"c","content":{"text":"the air in the room"},"isCorrect":false},
+        {"id":"d","content":{"text":"a piece of cardboard"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Cardboard stops light from going through, so it makes a shadow."},
+      "difficultyTier": "easy",
+      "tags": ["blocked"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which one can you not see through?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1d8b4cc4e03875a2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens when a flashlight shines on a mirror? 🪞"},
+      "options": [
+        {"id":"a","content":{"text":"The light goes inside it."},"isCorrect":false},
+        {"id":"b","content":{"text":"The light bounces off it."},"isCorrect":true},
+        {"id":"c","content":{"text":"The light turns dark."},"isCorrect":false},
+        {"id":"d","content":{"text":"The light gets stuck."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mirror is very shiny and smooth, so light bounces off it in a new direction."},
+      "difficultyTier": "easy",
+      "tags": ["reflected"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"What do you see when you look in a mirror?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_50b4c861bd5e40d1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does a shadow form?"},
+      "options": [
+        {"id":"a","content":{"text":"right in front of the flashlight"},"isCorrect":false},
+        {"id":"b","content":{"text":"inside a clear glass of water"},"isCorrect":false},
+        {"id":"c","content":{"text":"behind something that blocks light"},"isCorrect":true},
+        {"id":"d","content":{"text":"on top of the light bulb itself"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When something blocks light, the place behind it does not get light. That dark place is a shadow."},
+      "difficultyTier": "easy",
+      "tags": ["blocked"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Think about where the light cannot reach."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cd71446073f33477",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are windows made of clear glass? 🪟"},
+      "options": [
+        {"id":"a","content":{"text":"to let light in so we can see out"},"isCorrect":true},
+        {"id":"b","content":{"text":"to keep all of the light out"},"isCorrect":false},
+        {"id":"c","content":{"text":"to make the room very dark"},"isCorrect":false},
+        {"id":"d","content":{"text":"to bounce light back outside"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Clear glass lets light through, so rooms get sunlight and we can see outside."},
+      "difficultyTier": "easy",
+      "tags": ["all-through"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"What comes in through a window on a sunny day?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1a2083187201e06e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Kim holds her hand in front of a flashlight. What appears on the wall? ✋"},
+      "options": [
+        {"id":"a","content":{"text":"a bright light shaped like a star"},"isCorrect":false},
+        {"id":"b","content":{"text":"a shadow shaped like her hand"},"isCorrect":true},
+        {"id":"c","content":{"text":"a picture of her face"},"isCorrect":false},
+        {"id":"d","content":{"text":"nothing at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Her hand blocks the light, so a hand-shaped shadow appears on the wall."},
+      "difficultyTier": "easy",
+      "tags": ["blocked"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Can light pass through a hand?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_658de74a762ba060",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one lets some light through, but not all of it?"},
+      "options": [
+        {"id":"a","content":{"text":"clear glass"},"isCorrect":false},
+        {"id":"b","content":{"text":"a brick"},"isCorrect":false},
+        {"id":"c","content":{"text":"wax paper"},"isCorrect":true},
+        {"id":"d","content":{"text":"a wooden door"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wax paper lets some light through, so you see a dim glow behind it."},
+      "difficultyTier": "medium",
+      "tags": ["some-through"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which one looks cloudy when you hold it up to a light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d55b316f8927db9c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ben shines a flashlight through tissue paper. What does he see on the wall?"},
+      "options": [
+        {"id":"a","content":{"text":"a dim, soft glow"},"isCorrect":true},
+        {"id":"b","content":{"text":"a dark, sharp shadow"},"isCorrect":false},
+        {"id":"c","content":{"text":"no light at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"a very bright spot"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Tissue paper lets some light through, so the wall gets a dim glow."},
+      "difficultyTier": "medium",
+      "tags": ["some-through"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Does tissue paper block all light, some light, or none?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8d1bd3cefa155ba6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do bedrooms often have thick curtains?"},
+      "options": [
+        {"id":"a","content":{"text":"to let in more sunlight at night"},"isCorrect":false},
+        {"id":"b","content":{"text":"to bounce light around the room"},"isCorrect":false},
+        {"id":"c","content":{"text":"to block light so people can sleep"},"isCorrect":true},
+        {"id":"d","content":{"text":"to help people see outside"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Thick curtains block light, which makes the room darker for sleeping."},
+      "difficultyTier": "medium",
+      "tags": ["blocked"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Is it easier to sleep in a bright room or a dark room?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d8e73105f0f69aa4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bathroom window is made of bumpy, cloudy glass. Why? 🚿"},
+      "options": [
+        {"id":"a","content":{"text":"It blocks all light so the room is dark."},"isCorrect":false},
+        {"id":"b","content":{"text":"It lets light in but blurs the view."},"isCorrect":true},
+        {"id":"c","content":{"text":"It lets people see in very clearly."},"isCorrect":false},
+        {"id":"d","content":{"text":"It bounces all the light back outside."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cloudy glass lets some light through but blurs what is behind it, so people cannot see in."},
+      "difficultyTier": "medium",
+      "tags": ["some-through"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Bathrooms need light and privacy."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c7306d20c39d745c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can you see the fish in a clear fish tank? 🐠"},
+      "options": [
+        {"id":"a","content":{"text":"The glass and water block all light."},"isCorrect":false},
+        {"id":"b","content":{"text":"The fish make their own light."},"isCorrect":false},
+        {"id":"c","content":{"text":"Light goes through the glass and water."},"isCorrect":true},
+        {"id":"d","content":{"text":"The water bounces all light away."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Glass and water let light through, so light from the fish reaches your eyes."},
+      "difficultyTier": "medium",
+      "tags": ["all-through"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Can light pass through clear glass and clear water?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a386992cd0a9c37d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can't you see through a wooden door? 🚪"},
+      "options": [
+        {"id":"a","content":{"text":"Wood blocks light."},"isCorrect":true},
+        {"id":"b","content":{"text":"Wood bounces light."},"isCorrect":false},
+        {"id":"c","content":{"text":"Wood is too clear."},"isCorrect":false},
+        {"id":"d","content":{"text":"Wood is too shiny."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wood stops light from passing through, so you cannot see what is on the other side."},
+      "difficultyTier": "medium",
+      "tags": ["blocked"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Does light pass through wood?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3765283fdcbec4b6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do bikes have small shiny reflectors? 🚲"},
+      "options": [
+        {"id":"a","content":{"text":"They bounce car lights back so drivers see the bike."},"isCorrect":true},
+        {"id":"b","content":{"text":"They block light so the bike stays hidden at night."},"isCorrect":false},
+        {"id":"c","content":{"text":"They let light pass through the bike to the road."},"isCorrect":false},
+        {"id":"d","content":{"text":"They make the bike go faster in the dark."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Reflectors bounce light from car headlights back toward the driver, so the bike is easy to see."},
+      "difficultyTier": "medium",
+      "tags": ["reflected"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What does a shiny thing do to light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_64a719caed65d892",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which would make the darkest shadow?"},
+      "options": [
+        {"id":"a","content":{"text":"tissue paper"},"isCorrect":false},
+        {"id":"b","content":{"text":"a metal pan"},"isCorrect":true},
+        {"id":"c","content":{"text":"clear plastic"},"isCorrect":false},
+        {"id":"d","content":{"text":"wax paper"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A metal pan blocks all the light, so the shadow behind it is darkest."},
+      "difficultyTier": "medium",
+      "tags": ["blocked"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which one blocks the most light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_10af20b85b8a6427",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a lamp have a shade made of thin cloth? 💡"},
+      "options": [
+        {"id":"a","content":{"text":"to block all of the light from the bulb"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make the lamp give off no light"},"isCorrect":false},
+        {"id":"c","content":{"text":"to bounce all the light up to the ceiling"},"isCorrect":false},
+        {"id":"d","content":{"text":"to let some light through and soften it"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Thin cloth lets some light through, so the room gets a soft, gentle light."},
+      "difficultyTier": "medium",
+      "tags": ["some-through"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Can light get through thin cloth?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ee53350542805fe0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What will you see on the wall if you shine a flashlight through a glass of clear water?"},
+      "options": [
+        {"id":"a","content":{"text":"light on the wall"},"isCorrect":true},
+        {"id":"b","content":{"text":"a dark shadow"},"isCorrect":false},
+        {"id":"c","content":{"text":"no light at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"a mirror"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Clear water lets light through, so light reaches the wall."},
+      "difficultyTier": "medium",
+      "tags": ["all-through"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Can you see through clear water?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_efd38ead45221d5e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Light hits a shiny metal spoon. What can happen to the light? 🥄"},
+      "options": [
+        {"id":"a","content":{"text":"It can go through the spoon."},"isCorrect":false},
+        {"id":"b","content":{"text":"It can make the spoon clear."},"isCorrect":false},
+        {"id":"c","content":{"text":"It can make the spoon melt."},"isCorrect":false},
+        {"id":"d","content":{"text":"It can bounce off the spoon."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Shiny, smooth things like spoons bounce light, which is why you can see a reflection in one."},
+      "difficultyTier": "medium",
+      "tags": ["reflected"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What do you see when you look into a shiny spoon?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a90af27694db9081",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which ones would make a shadow? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"clear plastic wrap"},"isCorrect":false},
+        {"id":"b","content":{"text":"a book"},"isCorrect":true},
+        {"id":"c","content":{"text":"a wooden block"},"isCorrect":true},
+        {"id":"d","content":{"text":"your hand"},"isCorrect":true},
+        {"id":"e","content":{"text":"a clear glass"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"A book, a block and your hand block light, so they make shadows. Clear glass and clear plastic let light through."},
+      "difficultyTier": "easy",
+      "tags": ["blocked"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which ones block light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ad8c4097d00dd8f4",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which ones let some light through, but not all? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a thin sheet"},"isCorrect":true},
+        {"id":"b","content":{"text":"a clear window"},"isCorrect":false},
+        {"id":"c","content":{"text":"tissue paper"},"isCorrect":true},
+        {"id":"d","content":{"text":"wax paper"},"isCorrect":true},
+        {"id":"e","content":{"text":"a brick"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Wax paper, tissue paper and thin cloth let some light through. A brick blocks it, and a clear window lets almost all through."},
+      "difficultyTier": "medium",
+      "tags": ["some-through"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which ones look cloudy or dim when held up to a light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e59385fc3b021a0f",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which ones bounce light? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a wool sock"},"isCorrect":false},
+        {"id":"b","content":{"text":"shiny foil"},"isCorrect":true},
+        {"id":"c","content":{"text":"a mirror"},"isCorrect":true},
+        {"id":"d","content":{"text":"a still pond"},"isCorrect":true},
+        {"id":"e","content":{"text":"a paper bag"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Smooth, shiny things like mirrors, foil and still water bounce light."},
+      "difficultyTier": "hard",
+      "tags": ["reflected"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which ones can you see yourself in?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_76f97b45bc72f46d",
+      "questionType": "matching",
+      "prompt": {"text":"Match each material with what happens when light shines on it."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"clear glass"},"rightId":"r0","rightContent":{"text":"light goes through"}},
+        {"leftId":"l1","leftContent":{"text":"wax paper"},"rightId":"r1","rightContent":{"text":"some light goes through"}},
+        {"leftId":"l2","leftContent":{"text":"cardboard"},"rightId":"r2","rightContent":{"text":"light is blocked"}},
+        {"leftId":"l3","leftContent":{"text":"a mirror"},"rightId":"r3","rightContent":{"text":"light bounces off"}}
+      ],
+      "explanation": {"text":"Materials can let all light through, let some through, block it or bounce it."},
+      "difficultyTier": "medium",
+      "tags": ["investigate"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Think about what you would see on the wall behind each one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_988816e28188805c",
+      "questionType": "matching",
+      "prompt": {"text":"Match each thing with what it does to light."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a window"},"rightId":"r0","rightContent":{"text":"lets light in"}},
+        {"leftId":"l1","leftContent":{"text":"a blackout curtain"},"rightId":"r1","rightContent":{"text":"keeps light out"}},
+        {"leftId":"l2","leftContent":{"text":"a lampshade"},"rightId":"r2","rightContent":{"text":"softens light"}},
+        {"leftId":"l3","leftContent":{"text":"a bike reflector"},"rightId":"r3","rightContent":{"text":"bounces light back"}}
+      ],
+      "explanation": {"text":"Each thing uses a material that does something special to light."},
+      "difficultyTier": "hard",
+      "tags": ["investigate"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What is each one used for?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8a63a0158e3a4777",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these from the most light through to the least."},
+      "items": [
+        {"id":"a","content":{"text":"clear plastic"},"correctPosition":0},
+        {"id":"b","content":{"text":"wax paper"},"correctPosition":1},
+        {"id":"c","content":{"text":"thick cardboard"},"correctPosition":2}
+      ],
+      "explanation": {"text":"Clear plastic lets almost all light through, wax paper lets some through, and thick cardboard blocks it."},
+      "difficultyTier": "hard",
+      "tags": ["investigate"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which one can you see through best?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_08ace369c5a4e67c",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of a light test in order."},
+      "items": [
+        {"id":"a","content":{"text":"Hold a material in front of a flashlight."},"correctPosition":0},
+        {"id":"b","content":{"text":"Turn on the flashlight."},"correctPosition":1},
+        {"id":"c","content":{"text":"Look at the wall behind the material."},"correctPosition":2},
+        {"id":"d","content":{"text":"Write down what you see."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Set up the material, turn on the light, look at the wall and record what you see."},
+      "difficultyTier": "medium",
+      "tags": ["investigate"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What do you do last in a test?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_eafb5d08b9bd1793",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Lia tests which material blocks light best. What should stay the same each time?"},
+      "options": [
+        {"id":"a","content":{"text":"the material she is testing each time"},"isCorrect":false},
+        {"id":"b","content":{"text":"nothing; she should change it all"},"isCorrect":false},
+        {"id":"c","content":{"text":"the flashlight and how far away it is"},"isCorrect":true},
+        {"id":"d","content":{"text":"the color of her shirt each time"},"isCorrect":false}
+      ],
+      "explanation": {"text":"To make a fair test, Lia changes only the material and keeps the flashlight and its distance the same."},
+      "difficultyTier": "hard",
+      "tags": ["investigate"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 3,
+      "hint": {"text":"Only the material should change."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_88ba6c16fa1fd651",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class tested three materials. Clear plastic: bright spot. Tissue paper: dim spot. Wood: no light. Which material blocked the most light?"},
+      "options": [
+        {"id":"a","content":{"text":"clear plastic"},"isCorrect":false},
+        {"id":"b","content":{"text":"tissue paper"},"isCorrect":false},
+        {"id":"c","content":{"text":"wood"},"isCorrect":true},
+        {"id":"d","content":{"text":"all were the same"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wood let no light through, so it blocked the most light."},
+      "difficultyTier": "medium",
+      "tags": ["investigate"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which one let no light reach the wall?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ff0dcf5043465419",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class tested three materials. Clear plastic: bright spot. Tissue paper: dim spot. Wood: no light. Which one let some light through, but not all of it?"},
+      "options": [
+        {"id":"a","content":{"text":"clear plastic"},"isCorrect":false},
+        {"id":"b","content":{"text":"wood"},"isCorrect":false},
+        {"id":"c","content":{"text":"none of them"},"isCorrect":false},
+        {"id":"d","content":{"text":"tissue paper"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The dim spot shows that tissue paper let some, but not all, light through."},
+      "difficultyTier": "hard",
+      "tags": ["investigate"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which one made a dim spot?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_af25459ddac9049d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sam says, \"All materials block light.\" Which result shows he is wrong?"},
+      "options": [
+        {"id":"a","content":{"text":"A book made a dark shadow on the wall."},"isCorrect":false},
+        {"id":"b","content":{"text":"A wooden block made a shadow on the wall."},"isCorrect":false},
+        {"id":"c","content":{"text":"Light shone through clear plastic onto the wall."},"isCorrect":true},
+        {"id":"d","content":{"text":"A metal lid made a shadow on the wall."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light passing through clear plastic shows that some materials do not block light."},
+      "difficultyTier": "hard",
+      "tags": ["investigate"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 3,
+      "hint": {"text":"Find a result where light was not blocked."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f6b85278802092f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which would make the best window for a greenhouse, where plants need lots of sunlight? 🌱"},
+      "options": [
+        {"id":"a","content":{"text":"wooden boards"},"isCorrect":false},
+        {"id":"b","content":{"text":"clear glass"},"isCorrect":true},
+        {"id":"c","content":{"text":"thick cardboard"},"isCorrect":false},
+        {"id":"d","content":{"text":"metal sheets"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Clear glass lets the most sunlight through, which plants need."},
+      "difficultyTier": "medium",
+      "tags": ["all-through"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which one lets the most light through?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_03ce55c165dd0999",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens to the light in a room if you cover the window with foil?"},
+      "options": [
+        {"id":"a","content":{"text":"The room gets brighter."},"isCorrect":false},
+        {"id":"b","content":{"text":"The room gets darker."},"isCorrect":true},
+        {"id":"c","content":{"text":"The light turns green."},"isCorrect":false},
+        {"id":"d","content":{"text":"Nothing changes at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Foil blocks light and bounces it away, so less sunlight comes into the room."},
+      "difficultyTier": "medium",
+      "tags": ["blocked"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Can light go through foil?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ad2cb22c74252f55",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which material would you use to make a shadow puppet?"},
+      "options": [
+        {"id":"a","content":{"text":"clear plastic"},"isCorrect":false},
+        {"id":"b","content":{"text":"wax paper"},"isCorrect":false},
+        {"id":"c","content":{"text":"a glass sheet"},"isCorrect":false},
+        {"id":"d","content":{"text":"black paper"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Black paper blocks light, so it makes a sharp, dark shadow for the puppet."},
+      "difficultyTier": "medium",
+      "tags": ["blocked"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"A puppet's shadow should be dark and sharp."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4de1a894f9f70ef6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A disco ball is covered in tiny mirrors. Why does it make spots of light all over the room? 🪩"},
+      "options": [
+        {"id":"a","content":{"text":"The mirrors soak up the light and keep it inside."},"isCorrect":false},
+        {"id":"b","content":{"text":"The mirrors let the light pass through them."},"isCorrect":false},
+        {"id":"c","content":{"text":"The mirrors bounce the light in many directions."},"isCorrect":true},
+        {"id":"d","content":{"text":"The mirrors make the room darker in spots."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each tiny mirror bounces light in a different direction, so spots of light land all around."},
+      "difficultyTier": "hard",
+      "tags": ["reflected"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What does each mirror do to light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6b82d3390d9f2ac2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Can you see a shadow in a room with no light at all?"},
+      "options": [
+        {"id":"a","content":{"text":"Yes, shadows glow."},"isCorrect":false},
+        {"id":"b","content":{"text":"No, shadows need light."},"isCorrect":true},
+        {"id":"c","content":{"text":"Yes, they are brighter."},"isCorrect":false},
+        {"id":"d","content":{"text":"No, shadows need water."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A shadow is a place where light is blocked. With no light at all, there is nothing to block."},
+      "difficultyTier": "hard",
+      "tags": ["blocked"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"A shadow forms where light is blocked."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d85a58d33a1379eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which water bottle would let light through?"},
+      "options": [
+        {"id":"a","content":{"text":"a metal bottle"},"isCorrect":false},
+        {"id":"b","content":{"text":"a bottle wrapped in foil"},"isCorrect":false},
+        {"id":"c","content":{"text":"a clear plastic bottle"},"isCorrect":true},
+        {"id":"d","content":{"text":"a thick painted bottle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Clear plastic lets light through. Metal, foil and thick paint block it."},
+      "difficultyTier": "easy",
+      "tags": ["all-through"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which one can you see the water inside?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_924cdad646eee850",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is a car's windshield clear? 🚗"},
+      "options": [
+        {"id":"a","content":{"text":"so the driver can see the road"},"isCorrect":true},
+        {"id":"b","content":{"text":"so the car stays very dark"},"isCorrect":false},
+        {"id":"c","content":{"text":"so light bounces off the car"},"isCorrect":false},
+        {"id":"d","content":{"text":"so the car can go faster"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A clear windshield lets light through, so the driver can see out."},
+      "difficultyTier": "easy",
+      "tags": ["all-through"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"What does the driver need to see?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_add99fa1a2b41b38",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can you trace a picture through thin tracing paper? ✏️"},
+      "options": [
+        {"id":"a","content":{"text":"It blocks all light, so you see the lines."},"isCorrect":false},
+        {"id":"b","content":{"text":"It bounces the light back up to your eyes."},"isCorrect":false},
+        {"id":"c","content":{"text":"It makes the picture under it glow."},"isCorrect":false},
+        {"id":"d","content":{"text":"It lets some light through, so you see the lines."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Tracing paper lets some light through, so the dark lines below show up faintly."},
+      "difficultyTier": "hard",
+      "tags": ["some-through"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Can a little light pass through thin paper?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ff9b0115efb6d312",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a cloudy day, the sunlight is dimmer. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"Clouds bounce sunlight up to the sun."},"isCorrect":false},
+        {"id":"b","content":{"text":"Clouds make the sun much smaller."},"isCorrect":false},
+        {"id":"c","content":{"text":"Clouds make the sun go to sleep."},"isCorrect":false},
+        {"id":"d","content":{"text":"Clouds block some of the sunlight."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Clouds let some sunlight through but block part of it, so the day is dimmer."},
+      "difficultyTier": "hard",
+      "tags": ["some-through"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Do clouds let all, some or none of the light through?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_02596ea59a33aaf8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can you see yourself in a still pond but not in a muddy, splashing one?"},
+      "options": [
+        {"id":"a","content":{"text":"Muddy water lets more light through it."},"isCorrect":false},
+        {"id":"b","content":{"text":"A still pond makes its own light."},"isCorrect":false},
+        {"id":"c","content":{"text":"Splashing water is too clear to see."},"isCorrect":false},
+        {"id":"d","content":{"text":"Smooth water bounces light back to your eyes."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Smooth, still water bounces light like a mirror. Splashing breaks it up."},
+      "difficultyTier": "hard",
+      "tags": ["reflected"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What makes a mirror work?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6a708d9b2db9a842",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do sunglasses help on a bright day? 😎"},
+      "options": [
+        {"id":"a","content":{"text":"They let more light reach your eyes."},"isCorrect":false},
+        {"id":"b","content":{"text":"They make your own light."},"isCorrect":false},
+        {"id":"c","content":{"text":"They make the sun smaller."},"isCorrect":false},
+        {"id":"d","content":{"text":"They let less light reach your eyes."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Sunglasses let some light through but block part of it, so the light is less bright."},
+      "difficultyTier": "medium",
+      "tags": ["some-through"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Are sunglasses darker than clear glasses?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_68fd87e0a1b6c1ee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which object would let you see a flashlight's glow but not see clearly through it?"},
+      "options": [
+        {"id":"a","content":{"text":"a sheet of wax paper"},"isCorrect":true},
+        {"id":"b","content":{"text":"a sheet of clear plastic"},"isCorrect":false},
+        {"id":"c","content":{"text":"a thick wooden board"},"isCorrect":false},
+        {"id":"d","content":{"text":"a heavy metal plate"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wax paper lets some light through, so you see a glow, but things behind it look blurry."},
+      "difficultyTier": "hard",
+      "tags": ["some-through"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which one lets some light through?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b4f865c143f09d86",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: An object that blocks light makes a ____ behind it."},
+      "answer": {"acceptedValues":["shadow"],"displayAnswer":"shadow"},
+      "explanation": {"text":"When light is blocked, a dark shadow forms behind the object."},
+      "difficultyTier": "medium",
+      "tags": ["blocked"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"It is the dark shape you see on the ground when you stand in the sun."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6e47fa94a4d09ee6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A clear umbrella and a black umbrella are both open in the sun. Under which one can you see the sky?"},
+      "options": [
+        {"id":"a","content":{"text":"the clear umbrella"},"isCorrect":true},
+        {"id":"b","content":{"text":"the black umbrella"},"isCorrect":false},
+        {"id":"c","content":{"text":"both of them"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither of them"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light comes through the clear umbrella, so you can see the sky. The black one blocks light."},
+      "difficultyTier": "medium",
+      "tags": ["all-through"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which one can you see through?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ae0c552f14ffef1b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A night-light has a cover made of thin, cloudy plastic. What does the cover do to the light? 🌙"},
+      "options": [
+        {"id":"a","content":{"text":"It makes the light much brighter."},"isCorrect":false},
+        {"id":"b","content":{"text":"It blocks every bit of the light."},"isCorrect":false},
+        {"id":"c","content":{"text":"It makes the light soft and dim."},"isCorrect":true},
+        {"id":"d","content":{"text":"It sends the light into a mirror."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cloudy plastic lets some light through, so the glow is gentle for sleeping."},
+      "difficultyTier": "medium",
+      "tags": ["some-through"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Does cloudy plastic let all, some or none of the light through?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d648ebdbf8ddb49b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Kai shines a flashlight on a mirror in a dark room. Light shows up on the ceiling. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"The mirror bounced the light up."},"isCorrect":true},
+        {"id":"b","content":{"text":"The light went through the mirror."},"isCorrect":false},
+        {"id":"c","content":{"text":"The ceiling made its own light."},"isCorrect":false},
+        {"id":"d","content":{"text":"The mirror soaked up the light."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The mirror bounced the light in a new direction, toward the ceiling."},
+      "difficultyTier": "hard",
+      "tags": ["reflected"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What does a mirror do to light that hits it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b87a6d490bc29cd2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one is the best evidence that air lets light through?"},
+      "options": [
+        {"id":"a","content":{"text":"You can see across the room."},"isCorrect":true},
+        {"id":"b","content":{"text":"Air is all around us."},"isCorrect":false},
+        {"id":"c","content":{"text":"Wind can blow leaves."},"isCorrect":false},
+        {"id":"d","content":{"text":"You breathe in air."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light travels through the air from things to your eyes, so you can see across the room."},
+      "difficultyTier": "hard",
+      "tags": ["all-through"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 3,
+      "hint": {"text":"What would happen if air blocked light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_63cf0ade4a5d6fb0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a shadow on the wall look like the shape of the thing blocking the light?"},
+      "options": [
+        {"id":"a","content":{"text":"The thing paints its picture on the wall."},"isCorrect":false},
+        {"id":"b","content":{"text":"The light is blocked just where the thing is."},"isCorrect":true},
+        {"id":"c","content":{"text":"The light bends around and draws the shape."},"isCorrect":false},
+        {"id":"d","content":{"text":"The wall copies everything in the room."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light reaches the wall everywhere except right behind the thing, so the dark spot has its shape."},
+      "difficultyTier": "hard",
+      "tags": ["blocked"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"Where is the light blocked?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2d3f14d1df6096c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mia wants to keep sunlight off her sleeping puppy but still let her see it. Which cover is best?"},
+      "options": [
+        {"id":"a","content":{"text":"a thick, dark blanket"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sheet of clear plastic"},"isCorrect":false},
+        {"id":"c","content":{"text":"a shiny mirror"},"isCorrect":false},
+        {"id":"d","content":{"text":"thin, light cloth"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Thin cloth lets some light through, so it softens the sun but Mia can still peek at the puppy."},
+      "difficultyTier": "hard",
+      "tags": ["some-through"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 3,
+      "hint": {"text":"She wants some light blocked, but not all."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cc1e060a86a1c6d8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one would light pass through most easily?"},
+      "options": [
+        {"id":"a","content":{"text":"a wooden spoon"},"isCorrect":false},
+        {"id":"b","content":{"text":"a rubber ball"},"isCorrect":false},
+        {"id":"c","content":{"text":"a clear ice cube"},"isCorrect":true},
+        {"id":"d","content":{"text":"a clay pot"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Clear ice lets light through, like clear water. Wood, rubber and clay block it."},
+      "difficultyTier": "easy",
+      "tags": ["all-through"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which one can you see through?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6988b05f21d27f8a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do people put foil shades behind car windshields on hot days?"},
+      "options": [
+        {"id":"a","content":{"text":"to let more sunlight inside"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make the windshield clear"},"isCorrect":false},
+        {"id":"c","content":{"text":"to make the car brighter"},"isCorrect":false},
+        {"id":"d","content":{"text":"to bounce sunlight back out"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Shiny foil bounces sunlight away, so less of it gets into the car."},
+      "difficultyTier": "medium",
+      "tags": ["reflected"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 2,
+      "hint": {"text":"What does shiny foil do to light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0a2b2f2a83b7a438",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence is true about light and materials?"},
+      "options": [
+        {"id":"a","content":{"text":"All materials let all the light pass through."},"isCorrect":false},
+        {"id":"b","content":{"text":"Some materials let light through, and some do not."},"isCorrect":true},
+        {"id":"c","content":{"text":"No materials ever let any light pass through."},"isCorrect":false},
+        {"id":"d","content":{"text":"All materials bounce light back like mirrors."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Materials are different: some let light through, some let a little through, some block it and some bounce it."},
+      "difficultyTier": "easy",
+      "tags": ["investigate"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.1-PS4-3"],
+      "dok": 1,
+      "hint": {"text":"Think about glass, wax paper and wood."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

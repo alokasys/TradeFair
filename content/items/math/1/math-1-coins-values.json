@@ -1,0 +1,120 @@
+{
+  "skillId": "math-1-coins-values",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_e8d19bc098463c9c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which coin is worth 10 cents?"},
+      "options": [
+        {"id":"a","content":{"text":"penny"},"isCorrect":false},
+        {"id":"b","content":{"text":"nickel"},"isCorrect":false},
+        {"id":"c","content":{"text":"dime"},"isCorrect":true},
+        {"id":"d","content":{"text":"quarter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A dime is worth 10 cents. It is the smallest coin."},
+      "difficultyTier": "easy",
+      "tags": ["money","coins"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_24d0eb1a215a8ea6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many pennies equal 1 nickel?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":false},
+        {"id":"c","content":{"text":"5"},"isCorrect":true},
+        {"id":"d","content":{"text":"10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A nickel is worth 5 cents. Since a penny is 1 cent, you need 5 pennies to equal 1 nickel."},
+      "difficultyTier": "easy",
+      "tags": ["money","coins","equivalence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f46510d6abe41fec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You have 1 dime and 1 nickel. How many cents is that?"},
+      "options": [
+        {"id":"a","content":{"text":"10"},"isCorrect":false},
+        {"id":"b","content":{"text":"15"},"isCorrect":true},
+        {"id":"c","content":{"text":"20"},"isCorrect":false},
+        {"id":"d","content":{"text":"25"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dime = 10 cents, nickel = 5 cents. 10 + 5 = 15 cents."},
+      "difficultyTier": "easy",
+      "tags": ["money","addition"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_dd9f2097865ac466",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A quarter is worth how many cents?"},
+      "options": [
+        {"id":"a","content":{"text":"10"},"isCorrect":false},
+        {"id":"b","content":{"text":"20"},"isCorrect":false},
+        {"id":"c","content":{"text":"25"},"isCorrect":true},
+        {"id":"d","content":{"text":"50"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A quarter is worth 25 cents."},
+      "difficultyTier": "easy",
+      "tags": ["money","coins"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_cc7fa807e4489218",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which coin is worth the least?"},
+      "options": [
+        {"id":"a","content":{"text":"nickel"},"isCorrect":false},
+        {"id":"b","content":{"text":"dime"},"isCorrect":false},
+        {"id":"c","content":{"text":"penny"},"isCorrect":true},
+        {"id":"d","content":{"text":"quarter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A penny is worth 1 cent, the smallest value of these four coins."},
+      "difficultyTier": "easy",
+      "tags": ["money","coins"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_240a071bcb0c6f8e",
+      "questionType": "matching",
+      "prompt": {"text":"Match each coin to its value."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"penny"},"rightId":"r0","rightContent":{"text":"1 cent"}},
+        {"leftId":"l1","leftContent":{"text":"nickel"},"rightId":"r1","rightContent":{"text":"5 cents"}},
+        {"leftId":"l2","leftContent":{"text":"dime"},"rightId":"r2","rightContent":{"text":"10 cents"}},
+        {"leftId":"l3","leftContent":{"text":"quarter"},"rightId":"r3","rightContent":{"text":"25 cents"}}
+      ],
+      "explanation": {"text":"Penny = 1¢, nickel = 5¢, dime = 10¢, quarter = 25¢."},
+      "difficultyTier": "medium",
+      "tags": ["money","coins"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_929237785f485cbf",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which combinations of coins equal 25 cents? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"1 quarter"},"isCorrect":true},
+        {"id":"b","content":{"text":"2 dimes + 1 nickel"},"isCorrect":true},
+        {"id":"c","content":{"text":"5 nickels"},"isCorrect":true},
+        {"id":"d","content":{"text":"1 dime + 1 nickel"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"1 quarter = 25¢. 2 dimes + 1 nickel = 20¢ + 5¢ = 25¢. 5 nickels = 5 × 5¢ = 25¢. (1 dime + 1 nickel = 15¢, not 25¢.)"},
+      "difficultyTier": "hard",
+      "tags": ["money","coins","equivalence"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

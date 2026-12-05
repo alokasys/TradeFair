@@ -1,0 +1,71 @@
+{
+  "skillId": "math-2-subtract-within-100",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_97ab5784dc91e43e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"56 - 23 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"23"},"isCorrect":false},
+        {"id":"b","content":{"text":"33"},"isCorrect":true},
+        {"id":"c","content":{"text":"43"},"isCorrect":false},
+        {"id":"d","content":{"text":"79"},"isCorrect":false}
+      ],
+      "explanation": {"text":"56 - 23: subtract the tens (50-20=30), then the ones (6-3=3). 30+3=33."},
+      "difficultyTier": "easy",
+      "tags": ["subtraction","within-100"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f4536d6660ee0f1e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"81 - 47 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"24"},"isCorrect":false},
+        {"id":"b","content":{"text":"34"},"isCorrect":true},
+        {"id":"c","content":{"text":"44"},"isCorrect":false},
+        {"id":"d","content":{"text":"128"},"isCorrect":false}
+      ],
+      "explanation": {"text":"81 - 47 = 34. Regroup: 81 = 70+11, 11-7=4, 70-40=30. 30+4=34."},
+      "difficultyTier": "hard",
+      "tags": ["subtraction","within-100","regrouping"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_93d479ad9ba63a9f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class has 32 students. 15 go to lunch first. How many are left in the classroom?"},
+      "options": [
+        {"id":"a","content":{"text":"15"},"isCorrect":false},
+        {"id":"b","content":{"text":"17"},"isCorrect":true},
+        {"id":"c","content":{"text":"18"},"isCorrect":false},
+        {"id":"d","content":{"text":"47"},"isCorrect":false}
+      ],
+      "explanation": {"text":"32 - 15 = 17 students left."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","word-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f5b14b4840e539f0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"90 - 36 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"44"},"isCorrect":false},
+        {"id":"b","content":{"text":"54"},"isCorrect":true},
+        {"id":"c","content":{"text":"56"},"isCorrect":false},
+        {"id":"d","content":{"text":"64"},"isCorrect":false}
+      ],
+      "explanation": {"text":"90 - 36 = 54."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","within-100"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

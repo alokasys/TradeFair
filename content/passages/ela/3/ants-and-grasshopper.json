@@ -1,0 +1,133 @@
+{
+  "id": "ants-and-grasshopper",
+  "skillId": "ela-3-reading-literature",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "title": "The Ants and the Grasshopper",
+  "kind": "literary",
+  "attribution": "A fable by Aesop, from The Aesop for Children (1919)",
+  "source": {"type":"public-domain","author":"Aesop","work":"The Aesop for Children, with pictures by Milo Winter (Rand McNally, 1919)","published":1919,"url":"https://www.gutenberg.org/ebooks/19994","note":"The moral printed at the end is left out, so students work out the lesson themselves."},
+  "paragraphs": [
+    "One bright day in late autumn a family of Ants were bustling about in the warm sunshine, drying out the grain they had stored up during the summer, when a starving Grasshopper, his fiddle under his arm, came up and humbly begged for a bite to eat.",
+    "\"What!\" cried the Ants in surprise, \"haven't you stored anything away for the winter? What in the world were you doing all last summer?\"",
+    "\"I didn't have time to store up any food,\" whined the Grasshopper; \"I was so busy making music that before I knew it the summer was gone.\"",
+    "The Ants shrugged their shoulders in disgust.",
+    "\"Making music, were you?\" they cried. \"Very well; now dance!\" And they turned their backs on the Grasshopper and went on with their work."
+  ],
+  "items": [
+    {
+      "id": "q_ed776555636f3e22",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What are the Ants doing when the Grasshopper comes?"},
+      "options": [
+        {"id":"a","content":{"text":"playing music in the sunshine"},"isCorrect":false},
+        {"id":"b","content":{"text":"looking for food to store"},"isCorrect":false},
+        {"id":"c","content":{"text":"drying the grain they stored"},"isCorrect":true},
+        {"id":"d","content":{"text":"building a home for winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 1 says the Ants were drying out the grain they had stored up during the summer."},
+      "difficultyTier": "easy",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.1"],
+      "dok": 1,
+      "hint": {"text":"Read the first sentence of the fable."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_880e44d443486dfe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is the Grasshopper starving?"},
+      "options": [
+        {"id":"a","content":{"text":"The Ants took the food he had stored for the winter."},"isCorrect":false},
+        {"id":"b","content":{"text":"He spent the summer making music instead of storing food."},"isCorrect":true},
+        {"id":"c","content":{"text":"He was sick all summer and could not find food."},"isCorrect":false},
+        {"id":"d","content":{"text":"A storm in the fall washed away all of his food."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In paragraph 3 the Grasshopper says he was so busy making music that he did not store any food."},
+      "difficultyTier": "medium",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.3"],
+      "dok": 2,
+      "hint": {"text":"What does the Grasshopper say he was doing all summer?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_37b3d1754c892580",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In paragraph 3, the Grasshopper \"whined.\" What does this word show about how he spoke?"},
+      "options": [
+        {"id":"a","content":{"text":"He complained in a sad, unhappy voice."},"isCorrect":true},
+        {"id":"b","content":{"text":"He spoke in a proud and happy voice."},"isCorrect":false},
+        {"id":"c","content":{"text":"He sang his answer in a cheerful tune."},"isCorrect":false},
+        {"id":"d","content":{"text":"He whispered so the Ants could not hear."},"isCorrect":false}
+      ],
+      "explanation": {"text":"To whine is to complain in a high, unhappy voice. The hungry Grasshopper is making an excuse."},
+      "difficultyTier": "medium",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.4"],
+      "dok": 2,
+      "hint": {"text":"Is the Grasshopper happy or unhappy right now?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6a19a0c4b49adb8f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Ants tell the Grasshopper, \"Very well; now dance!\" What do the Ants think of him?"},
+      "options": [
+        {"id":"a","content":{"text":"He is a good dancer who should perform for them."},"isCorrect":false},
+        {"id":"b","content":{"text":"He should rest and dance once he has eaten."},"isCorrect":false},
+        {"id":"c","content":{"text":"He can earn food by dancing for them all winter."},"isCorrect":false},
+        {"id":"d","content":{"text":"He played all summer, so he should not get their food."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Ants shrug in disgust (paragraph 4). Since he made music all summer, they tell him to dance now, and they turn their backs on him."},
+      "difficultyTier": "hard",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.3"],
+      "dok": 3,
+      "hint": {"text":"Do the Ants give him any food?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e6eb39a8a43d4ad4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Ants turn their backs on the hungry Grasshopper. Which reader's opinion is DIFFERENT from the Ants' point of view?"},
+      "options": [
+        {"id":"a","content":{"text":"He should have stored food while he had the chance."},"isCorrect":false},
+        {"id":"b","content":{"text":"He wasted the summer, so the food belongs to the Ants."},"isCorrect":false},
+        {"id":"c","content":{"text":"He made his own trouble by playing all summer long."},"isCorrect":false},
+        {"id":"d","content":{"text":"They should share a little, even though he did not work."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Ants think the Grasshopper deserves no food. A reader who thinks they should share anyway disagrees with them; every other choice agrees with the Ants."},
+      "difficultyTier": "hard",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.6"],
+      "dok": 3,
+      "hint": {"text":"Which choice would the Ants argue with?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2241868d05e9bbc3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What lesson does the fable teach?"},
+      "options": [
+        {"id":"a","content":{"text":"Prepare today for the things you will need later."},"isCorrect":true},
+        {"id":"b","content":{"text":"Music is more important than hard work."},"isCorrect":false},
+        {"id":"c","content":{"text":"Ants are better friends than grasshoppers."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is rude to visit while others are working."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Ants worked in summer and have food in autumn. The Grasshopper played and now has nothing."},
+      "difficultyTier": "medium",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.2"],
+      "dok": 2,
+      "hint": {"text":"Compare what the Ants and the Grasshopper did in summer."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

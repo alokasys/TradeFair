@@ -1,0 +1,167 @@
+{
+  "skillId": "ela-5-inference",
+  "subject": "ela",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_895fc71c8a991f69",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The text says a character grabs an umbrella before leaving the house. You can infer:"},
+      "options": [
+        {"id":"a","content":{"text":"The character is cold."},"isCorrect":false},
+        {"id":"b","content":{"text":"It might rain."},"isCorrect":true},
+        {"id":"c","content":{"text":"The character is going to school."},"isCorrect":false},
+        {"id":"d","content":{"text":"The umbrella is new."},"isCorrect":false}
+      ],
+      "explanation": {"text":"An inference uses text clues + background knowledge. Grabbing an umbrella suggests rain is expected."},
+      "difficultyTier": "medium",
+      "tags": ["inference","reading-comprehension"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3973872d87fe9046",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An inference must be:"},
+      "options": [
+        {"id":"a","content":{"text":"Directly stated in the text"},"isCorrect":false},
+        {"id":"b","content":{"text":"A guess with no clues behind it"},"isCorrect":false},
+        {"id":"c","content":{"text":"Supported by evidence from the text"},"isCorrect":true},
+        {"id":"d","content":{"text":"The author's opinion"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A good inference is supported by evidence in the text plus what you already know — it is not a random guess."},
+      "difficultyTier": "hard",
+      "tags": ["inference","evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_1d976a3eda2ab92e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Maria walked into the kitchen and saw broken glass on the floor, and her dog was hiding under the table with his ears back.\" What can you INFER (figure out, even though it is not directly stated)?"},
+      "options": [
+        {"id":"a","content":{"text":"A storm blew the window open"},"isCorrect":false},
+        {"id":"b","content":{"text":"Maria broke the glass on purpose"},"isCorrect":false},
+        {"id":"c","content":{"text":"The dog probably broke something"},"isCorrect":true},
+        {"id":"d","content":{"text":"Maria dropped a glass while cooking"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The broken glass and the dog hiding with his ears back suggest the dog knocked something over and feels guilty."},
+      "difficultyTier": "medium",
+      "tags": ["inference","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a8c3e979e4f5cab9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Jamal packed his suitcase, printed his boarding pass, and set three alarms for 4 a.m.\" What can you INFER (figure out, even though it is not directly stated)?"},
+      "options": [
+        {"id":"a","content":{"text":"Jamal is moving to a new house permanently"},"isCorrect":false},
+        {"id":"b","content":{"text":"Jamal is going to bed early for no reason"},"isCorrect":false},
+        {"id":"c","content":{"text":"Jamal has an early flight to catch"},"isCorrect":true},
+        {"id":"d","content":{"text":"Jamal is going for a walk"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Based on the clues given, you can infer: Jamal has an early flight to catch."},
+      "difficultyTier": "medium",
+      "tags": ["inference","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4a66df0376eeb4ca",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The library was completely silent except for the soft sound of pages turning, and a sign on the door read \"Quiet Please.\"\" What can you INFER (figure out, even though it is not directly stated)?"},
+      "options": [
+        {"id":"a","content":{"text":"The library is having a loud party"},"isCorrect":false},
+        {"id":"b","content":{"text":"The library is closed for the night"},"isCorrect":false},
+        {"id":"c","content":{"text":"Nobody is allowed to go inside the library"},"isCorrect":false},
+        {"id":"d","content":{"text":"People are expected to be quiet in the library"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Only pages turning can be heard, and a sign says Quiet Please, so people are expected to be quiet there."},
+      "difficultyTier": "medium",
+      "tags": ["inference","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f23f48f71a95431d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Grandpa rubbed his sore knees and slowly sat down in his favorite chair with a sigh.\" What can you INFER (figure out, even though it is not directly stated)?"},
+      "options": [
+        {"id":"a","content":{"text":"Grandpa is probably sore or tired"},"isCorrect":true},
+        {"id":"b","content":{"text":"Grandpa just won a race"},"isCorrect":false},
+        {"id":"c","content":{"text":"Grandpa is extremely happy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Grandpa is about to go for a run"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rubbing sore knees, sitting down slowly, and sighing are clues that Grandpa is uncomfortable or tired."},
+      "difficultyTier": "medium",
+      "tags": ["inference","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_11074b283f250a6b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The streets were flooded, cars had their headlights on in the middle of the day, and everyone carried umbrellas.\" What can you INFER (figure out, even though it is not directly stated)?"},
+      "options": [
+        {"id":"a","content":{"text":"It is raining heavily outside"},"isCorrect":true},
+        {"id":"b","content":{"text":"It is a sunny, clear day"},"isCorrect":false},
+        {"id":"c","content":{"text":"There is a drought"},"isCorrect":false},
+        {"id":"d","content":{"text":"It is snowing heavily"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Based on the clues given, you can infer: It is raining heavily outside."},
+      "difficultyTier": "medium",
+      "tags": ["inference","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bdfab1945ebe36e1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Every surface in the kitchen was covered in flour, there were three mixing bowls in the sink, and the smell of chocolate filled the air.\" What can you INFER (figure out, even though it is not directly stated)?"},
+      "options": [
+        {"id":"a","content":{"text":"Someone is about to go grocery shopping"},"isCorrect":false},
+        {"id":"b","content":{"text":"Someone just cleaned the kitchen"},"isCorrect":false},
+        {"id":"c","content":{"text":"Nobody has used the kitchen today"},"isCorrect":false},
+        {"id":"d","content":{"text":"Someone has been baking something chocolate"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Flour everywhere, used mixing bowls, and the smell of chocolate are clues that someone baked something chocolate."},
+      "difficultyTier": "medium",
+      "tags": ["inference","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5c7b1ff2ae02f73c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The stadium erupted in cheers, confetti rained down from the ceiling, and players lifted a large trophy over their heads.\" What can you INFER (figure out, even though it is not directly stated)?"},
+      "options": [
+        {"id":"a","content":{"text":"It is halftime"},"isCorrect":false},
+        {"id":"b","content":{"text":"The team just lost the game"},"isCorrect":false},
+        {"id":"c","content":{"text":"The game has not started yet"},"isCorrect":false},
+        {"id":"d","content":{"text":"The team just won a championship"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Based on the clues given, you can infer: The team just won a championship."},
+      "difficultyTier": "medium",
+      "tags": ["inference","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_565bb09d1ba679c1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Making an inference means:"},
+      "options": [
+        {"id":"a","content":{"text":"Using what you already know and skipping the text"},"isCorrect":false},
+        {"id":"b","content":{"text":"Repeating word for word what the text says"},"isCorrect":false},
+        {"id":"c","content":{"text":"Guessing at random without any clues"},"isCorrect":false},
+        {"id":"d","content":{"text":"Using text clues and what you know to figure something out"},"isCorrect":true}
+      ],
+      "explanation": {"text":"An inference combines textual clues with background knowledge to reach a logical conclusion."},
+      "difficultyTier": "medium",
+      "tags": ["inference","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

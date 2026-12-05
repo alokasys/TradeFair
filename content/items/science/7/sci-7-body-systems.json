@@ -1,0 +1,155 @@
+{
+  "skillId": "sci-7-body-systems",
+  "subject": "science",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_f00cbe3345ea607e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the circulatory system do?"},
+      "options": [
+        {"id":"a","content":{"text":"Breaks down food into nutrients"},"isCorrect":false},
+        {"id":"b","content":{"text":"Takes in oxygen and removes carbon dioxide"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sends signals between the brain and body"},"isCorrect":false},
+        {"id":"d","content":{"text":"Moves blood, oxygen, and nutrients around the body"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The circulatory system transports blood, oxygen, and nutrients throughout the body. It includes the heart and blood vessels."},
+      "difficultyTier": "easy",
+      "tags": ["body-systems","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_775257f0722e0062",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the respiratory system do?"},
+      "options": [
+        {"id":"a","content":{"text":"Moves blood all around the body"},"isCorrect":false},
+        {"id":"b","content":{"text":"Takes in oxygen and removes carbon dioxide"},"isCorrect":true},
+        {"id":"c","content":{"text":"Breaks down food into nutrients"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sends signals between the brain and body"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The respiratory system brings oxygen into the body and removes carbon dioxide. It includes the lungs, trachea, and diaphragm."},
+      "difficultyTier": "easy",
+      "tags": ["body-systems","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d8a5e43d8719d058",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the digestive system do?"},
+      "options": [
+        {"id":"a","content":{"text":"Breaks down food into nutrients the body can use"},"isCorrect":true},
+        {"id":"b","content":{"text":"Moves blood all around the body"},"isCorrect":false},
+        {"id":"c","content":{"text":"Takes in oxygen and removes carbon dioxide"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sends signals between the brain and body"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The digestive system breaks down food into nutrients the body can use. It includes the stomach, intestines, and esophagus."},
+      "difficultyTier": "easy",
+      "tags": ["body-systems","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9ad4955cf8017dd0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body system mainly includes the brain, spinal cord, and nerves?"},
+      "options": [
+        {"id":"a","content":{"text":"Nervous system"},"isCorrect":true},
+        {"id":"b","content":{"text":"circulatory system"},"isCorrect":false},
+        {"id":"c","content":{"text":"respiratory system"},"isCorrect":false},
+        {"id":"d","content":{"text":"digestive system"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The nervous system includes the brain, spinal cord, and nerves and works to sends signals that control the body and let you sense the world."},
+      "difficultyTier": "medium",
+      "tags": ["body-systems","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_02293c04705afe26",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body system mainly includes the bones and joints?"},
+      "options": [
+        {"id":"a","content":{"text":"digestive system"},"isCorrect":false},
+        {"id":"b","content":{"text":"circulatory system"},"isCorrect":false},
+        {"id":"c","content":{"text":"respiratory system"},"isCorrect":false},
+        {"id":"d","content":{"text":"Skeletal system"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The skeletal system includes the bones and joints and works to supports the body’s shape and protects internal organs."},
+      "difficultyTier": "medium",
+      "tags": ["body-systems","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_888e34253cafeead",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body system mainly includes muscles?"},
+      "options": [
+        {"id":"a","content":{"text":"digestive system"},"isCorrect":false},
+        {"id":"b","content":{"text":"circulatory system"},"isCorrect":false},
+        {"id":"c","content":{"text":"respiratory system"},"isCorrect":false},
+        {"id":"d","content":{"text":"Muscular system"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The muscular system includes muscles and works to allows the body to move by contracting and relaxing."},
+      "difficultyTier": "medium",
+      "tags": ["body-systems","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_933464f39695efbc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body system mainly includes the kidneys, bladder, and skin?"},
+      "options": [
+        {"id":"a","content":{"text":"digestive system"},"isCorrect":false},
+        {"id":"b","content":{"text":"circulatory system"},"isCorrect":false},
+        {"id":"c","content":{"text":"respiratory system"},"isCorrect":false},
+        {"id":"d","content":{"text":"Excretory system"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The excretory system includes the kidneys, bladder, and skin and works to removes waste products from the body."},
+      "difficultyTier": "medium",
+      "tags": ["body-systems","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4810475a590d2cca",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body system mainly includes white blood cells and the lymphatic system?"},
+      "options": [
+        {"id":"a","content":{"text":"digestive system"},"isCorrect":false},
+        {"id":"b","content":{"text":"circulatory system"},"isCorrect":false},
+        {"id":"c","content":{"text":"respiratory system"},"isCorrect":false},
+        {"id":"d","content":{"text":"Immune system"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The immune system includes white blood cells and the lymphatic system and works to defends the body against germs and illness."},
+      "difficultyTier": "medium",
+      "tags": ["body-systems","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2b8eceed254b1b9d",
+      "questionType": "matching",
+      "prompt": {"text":"Match each body system to its main job."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"circulatory system"},"rightId":"r0","rightContent":{"text":"transports blood, oxygen, and nutrients throughout the body"}},
+        {"leftId":"l1","leftContent":{"text":"respiratory system"},"rightId":"r1","rightContent":{"text":"brings oxygen into the body and removes carbon dioxide"}},
+        {"leftId":"l2","leftContent":{"text":"digestive system"},"rightId":"r2","rightContent":{"text":"breaks down food into nutrients the body can use"}},
+        {"leftId":"l3","leftContent":{"text":"nervous system"},"rightId":"r3","rightContent":{"text":"sends signals that control the body and let you sense the world"}},
+        {"leftId":"l4","leftContent":{"text":"skeletal system"},"rightId":"r4","rightContent":{"text":"supports the body’s shape and protects internal organs"}},
+        {"leftId":"l5","leftContent":{"text":"muscular system"},"rightId":"r5","rightContent":{"text":"allows the body to move by contracting and relaxing"}},
+        {"leftId":"l6","leftContent":{"text":"excretory system"},"rightId":"r6","rightContent":{"text":"removes waste products from the body"}},
+        {"leftId":"l7","leftContent":{"text":"immune system"},"rightId":"r7","rightContent":{"text":"defends the body against germs and illness"}}
+      ],
+      "explanation": {"text":"Each body system has specialized organs that work together to keep the whole body functioning."},
+      "difficultyTier": "medium",
+      "tags": ["body-systems","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

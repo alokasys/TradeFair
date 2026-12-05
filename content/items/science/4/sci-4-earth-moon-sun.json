@@ -1,0 +1,392 @@
+{
+  "skillId": "sci-4-earth-moon-sun",
+  "subject": "science",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_0d2bea0994f17f3a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How long does it take Earth to spin once on its axis?"},
+      "options": [
+        {"id":"a","content":{"text":"About one month"},"isCorrect":false},
+        {"id":"b","content":{"text":"About 365 days"},"isCorrect":false},
+        {"id":"c","content":{"text":"About 24 hours"},"isCorrect":true},
+        {"id":"d","content":{"text":"About one hour"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth spins (rotates) once on its axis about every 24 hours, which makes one day."},
+      "difficultyTier": "easy",
+      "tags": ["earth-moon-sun","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fe0ec21a3e795770",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How long does it take Earth to travel once around the sun?"},
+      "options": [
+        {"id":"a","content":{"text":"About 365 days"},"isCorrect":true},
+        {"id":"b","content":{"text":"About 24 hours"},"isCorrect":false},
+        {"id":"c","content":{"text":"About 29 days"},"isCorrect":false},
+        {"id":"d","content":{"text":"About 7 days"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth travels (revolves) around the sun once about every 365 days, which makes one year."},
+      "difficultyTier": "easy",
+      "tags": ["earth-moon-sun","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1e4b37f467d246b4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Earth both spins and travels around the sun. Which of these causes day and night?"},
+      "options": [
+        {"id":"a","content":{"text":"Earth moving around the sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"Earth spinning on its axis"},"isCorrect":true},
+        {"id":"c","content":{"text":"The moon blocking the sun"},"isCorrect":false},
+        {"id":"d","content":{"text":"The sun turning off at night"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Day and night happen because Earth spins on its axis, turning each place toward the sun and then away from it."},
+      "difficultyTier": "easy",
+      "tags": ["earth-moon-sun","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_269b0b8b6cabccfa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"About how long does the moon take to go through all of its phases?"},
+      "options": [
+        {"id":"a","content":{"text":"About a month (29.5 days)"},"isCorrect":true},
+        {"id":"b","content":{"text":"About a day (24 hours)"},"isCorrect":false},
+        {"id":"c","content":{"text":"About a week (7 days)"},"isCorrect":false},
+        {"id":"d","content":{"text":"About a year (365 days)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The moon goes through all of its phases in about 29.5 days, which is about one month."},
+      "difficultyTier": "easy",
+      "tags": ["earth-moon-sun","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cfc56cc8992d5279",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does the sun seem to rise in the east and set in the west?"},
+      "options": [
+        {"id":"a","content":{"text":"The moon pushes the sun across the sky"},"isCorrect":false},
+        {"id":"b","content":{"text":"The sun circles Earth every day"},"isCorrect":false},
+        {"id":"c","content":{"text":"Earth spins from west to east"},"isCorrect":true},
+        {"id":"d","content":{"text":"Clouds carry the sun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth spins from west to east, so the sun appears to rise in the east and set in the west."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2315bb8550cc4521",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do stars seem to move across the night sky?"},
+      "options": [
+        {"id":"a","content":{"text":"The moon pulls them along"},"isCorrect":false},
+        {"id":"b","content":{"text":"The stars are racing across space"},"isCorrect":false},
+        {"id":"c","content":{"text":"The wind blows them"},"isCorrect":false},
+        {"id":"d","content":{"text":"Earth is spinning"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Stars seem to move across the night sky because Earth is spinning."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3e35dd0452035368",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens during a lunar eclipse?"},
+      "options": [
+        {"id":"a","content":{"text":"The moon leaves its orbit"},"isCorrect":false},
+        {"id":"b","content":{"text":"The moon blocks the sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Earth’s shadow falls on the moon"},"isCorrect":true},
+        {"id":"d","content":{"text":"The stars cover the moon"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a lunar eclipse, Earth passes between the sun and the moon, and Earth’s shadow falls on the moon."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5b30ff4b28d27fed",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens during a solar eclipse?"},
+      "options": [
+        {"id":"a","content":{"text":"The moon blocks sunlight from part of Earth"},"isCorrect":true},
+        {"id":"b","content":{"text":"Earth’s shadow falls across the full moon"},"isCorrect":false},
+        {"id":"c","content":{"text":"The sun stops shining for a short while"},"isCorrect":false},
+        {"id":"d","content":{"text":"The moon moves behind the sun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a solar eclipse, the moon passes between the sun and Earth and blocks sunlight from reaching part of Earth."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2b908dd40179fc8d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does the moon seem to change shape?"},
+      "options": [
+        {"id":"a","content":{"text":"Earth’s shadow covers part of it every night"},"isCorrect":false},
+        {"id":"b","content":{"text":"We see different amounts of its sunlit half"},"isCorrect":true},
+        {"id":"c","content":{"text":"The moon grows and shrinks"},"isCorrect":false},
+        {"id":"d","content":{"text":"Clouds cover parts of it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Half of the moon is always lit by the sun. As the moon orbits Earth, we see different amounts of that sunlit half. These are the moon’s phases."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f35c30e2c25489c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What causes Earth’s seasons?"},
+      "options": [
+        {"id":"a","content":{"text":"How far Earth is from the sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"The tilt of Earth’s axis"},"isCorrect":true},
+        {"id":"c","content":{"text":"The phases of the moon"},"isCorrect":false},
+        {"id":"d","content":{"text":"How fast Earth spins"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Seasons happen because Earth’s axis is tilted, so each hemisphere gets more direct sunlight at some times of year than at others."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cda4f05984e65e36",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When the Northern Hemisphere is tilted toward the sun, what season is it there?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"b","content":{"text":"Winter"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"There are no seasons"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the Northern Hemisphere is tilted toward the sun, it gets more direct sunlight and longer days, so it is summer there."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_296e744c457ebaa7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When it is summer in the Northern Hemisphere, what season is it in the Southern Hemisphere?"},
+      "options": [
+        {"id":"a","content":{"text":"Winter"},"isCorrect":true},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"d","content":{"text":"Every place has the same season"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The two hemispheres have opposite seasons. When the north is tilted toward the sun, the south is tilted away and has winter."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c7245524c3d32b52",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we see different constellations in different seasons?"},
+      "options": [
+        {"id":"a","content":{"text":"The moon hides different stars each month"},"isCorrect":false},
+        {"id":"b","content":{"text":"The stars move away each winter"},"isCorrect":false},
+        {"id":"c","content":{"text":"Earth moves around the sun during the year"},"isCorrect":true},
+        {"id":"d","content":{"text":"Some stars shine in summer but not winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"As Earth travels around the sun, the night side of Earth faces different parts of space, so we see different constellations in different seasons."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_21516547400ef1df",
+      "questionType": "true_false",
+      "prompt": {"text":"Summer happens because Earth is closest to the sun then."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Earth’s distance from the sun changes only a little, and the Northern Hemisphere’s summer actually comes when Earth is slightly farther away. Seasons are caused by the tilt of Earth’s axis."},
+      "difficultyTier": "hard",
+      "tags": ["earth-moon-sun","misconceptions","advanced"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9f3ccd899c42b19e",
+      "questionType": "true_false",
+      "prompt": {"text":"The sun travels around Earth once every day."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Earth spins on its axis once a day. That spinning makes the sun look like it moves across the sky."},
+      "difficultyTier": "hard",
+      "tags": ["earth-moon-sun","misconceptions","advanced"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5bfd6e850bbabfc5",
+      "questionType": "true_false",
+      "prompt": {"text":"The moon glows because it produces its own light."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The moon reflects light from the sun. It does not make its own light."},
+      "difficultyTier": "hard",
+      "tags": ["earth-moon-sun","misconceptions","advanced"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6739cdfc2eaa8070",
+      "questionType": "true_false",
+      "prompt": {"text":"The moon’s phases are caused by Earth’s shadow."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Phases come from how much of the moon’s sunlit half we can see. Earth’s shadow only falls on the moon during a lunar eclipse."},
+      "difficultyTier": "hard",
+      "tags": ["earth-moon-sun","misconceptions","advanced"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1e1af3249d980329",
+      "questionType": "true_false",
+      "prompt": {"text":"Earth’s axis is tilted."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth’s axis is tilted, and that tilt is what gives us seasons."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","seasons","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_de79713539e1637b",
+      "questionType": "true_false",
+      "prompt": {"text":"The moon travels around Earth."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The moon orbits Earth about once a month."},
+      "difficultyTier": "easy",
+      "tags": ["earth-moon-sun","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0e7ddead266990e5",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The word for Earth spinning on its axis, which causes day and night is ____."},
+      "answer": {"acceptedValues":["rotation"],"displayAnswer":"rotation"},
+      "explanation": {"text":"Rotation is Earth spinning on its axis, which causes day and night."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a150bbc52773a34b",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The word for Earth traveling around the sun, which takes one year is ____."},
+      "answer": {"acceptedValues":["revolution"],"displayAnswer":"revolution"},
+      "explanation": {"text":"Revolution is Earth traveling around the sun, which takes one year."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_918b511782884980",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The word for the imaginary line that Earth spins around is ____."},
+      "answer": {"acceptedValues":["axis"],"displayAnswer":"axis"},
+      "explanation": {"text":"Axis is the imaginary line that Earth spins around."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2ea203e5bb6c503d",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The word for the curved path one object takes around another in space is ____."},
+      "answer": {"acceptedValues":["orbit"],"displayAnswer":"orbit"},
+      "explanation": {"text":"Orbit is the curved path one object takes around another in space."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2364db27e0119ad1",
+      "questionType": "matching",
+      "prompt": {"text":"Match each word to its meaning."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Rotation"},"rightId":"r0","rightContent":{"text":"Earth spinning on its axis, which causes day and night"}},
+        {"leftId":"l1","leftContent":{"text":"Revolution"},"rightId":"r1","rightContent":{"text":"Earth traveling around the sun, which takes one year"}},
+        {"leftId":"l2","leftContent":{"text":"Axis"},"rightId":"r2","rightContent":{"text":"The imaginary line that Earth spins around"}},
+        {"leftId":"l3","leftContent":{"text":"Orbit"},"rightId":"r3","rightContent":{"text":"The curved path one object takes around another in space"}}
+      ],
+      "explanation": {"text":"Rotation and revolution are two different motions: Earth rotates on its axis once a day and revolves in its orbit around the sun once a year."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","vocabulary","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_21e64bdafd595e0d",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these moon phases in order, starting with the new moon."},
+      "items": [
+        {"id":"a","content":{"text":"New moon"},"correctPosition":0},
+        {"id":"b","content":{"text":"Waxing crescent"},"correctPosition":1},
+        {"id":"c","content":{"text":"First quarter"},"correctPosition":2},
+        {"id":"d","content":{"text":"Waxing gibbous"},"correctPosition":3},
+        {"id":"e","content":{"text":"Full moon"},"correctPosition":4}
+      ],
+      "explanation": {"text":"After the new moon, the lit part we can see grows (waxes) night by night until the full moon."},
+      "difficultyTier": "medium",
+      "tags": ["earth-moon-sun","moon-phases","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_231e25dd96d02594",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these moon phases in order, starting with the full moon."},
+      "items": [
+        {"id":"a","content":{"text":"Full moon"},"correctPosition":0},
+        {"id":"b","content":{"text":"Waning gibbous"},"correctPosition":1},
+        {"id":"c","content":{"text":"Third quarter"},"correctPosition":2},
+        {"id":"d","content":{"text":"Waning crescent"},"correctPosition":3}
+      ],
+      "explanation": {"text":"After the full moon, the lit part we can see shrinks (wanes) night by night until the next new moon."},
+      "difficultyTier": "hard",
+      "tags": ["earth-moon-sun","moon-phases","advanced"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

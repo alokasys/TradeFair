@@ -1,0 +1,142 @@
+{
+  "skillId": "ss-7-current-events-media-literacy",
+  "subject": "social_studies",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_8331420e4b175800",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"reliable source\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"A statement that can be proven true"},"isCorrect":false},
+        {"id":"b","content":{"text":"A source with accurate, checked facts"},"isCorrect":true},
+        {"id":"c","content":{"text":"Information slanted toward one side"},"isCorrect":false},
+        {"id":"d","content":{"text":"A belief that cannot be proven"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"reliable source\" means a source that provides accurate, well-researched, and fact-checked information."},
+      "difficultyTier": "easy",
+      "tags": ["media-literacy","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0178b6419d93c576",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"bias\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"A belief that cannot be proven"},"isCorrect":false},
+        {"id":"b","content":{"text":"A source with accurate, checked facts"},"isCorrect":false},
+        {"id":"c","content":{"text":"A statement that can be proven true"},"isCorrect":false},
+        {"id":"d","content":{"text":"Information slanted toward one side"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"bias\" means when information is presented in a way that favors one side or opinion over another."},
+      "difficultyTier": "easy",
+      "tags": ["media-literacy","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_feabf276b4c88d60",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"fact\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"A belief that cannot be proven"},"isCorrect":false},
+        {"id":"b","content":{"text":"Information slanted toward one side"},"isCorrect":false},
+        {"id":"c","content":{"text":"A statement that can be proven true"},"isCorrect":true},
+        {"id":"d","content":{"text":"A source with accurate, checked facts"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"fact\" means a statement that can be proven true with evidence."},
+      "difficultyTier": "easy",
+      "tags": ["media-literacy","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7beddc3c376d3eb5",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The media literacy term for \"a personal belief or judgment that cannot be proven true or false\" is ____."},
+      "answer": {"acceptedValues":["opinion"],"displayAnswer":"opinion"},
+      "explanation": {"text":"\"opinion\" means a personal belief or judgment that cannot be proven true or false."},
+      "difficultyTier": "medium",
+      "tags": ["media-literacy","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2f7f0aec91458ba8",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The media literacy term for \"a firsthand account or original document from the time an event happened\" is ____."},
+      "answer": {"acceptedValues":["primary source"],"displayAnswer":"primary source"},
+      "explanation": {"text":"\"primary source\" means a firsthand account or original document from the time an event happened."},
+      "difficultyTier": "medium",
+      "tags": ["media-literacy","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9098a380a2d546b3",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The media literacy term for \"a source that analyzes or describes information from primary sources, created after the event\" is ____."},
+      "answer": {"acceptedValues":["secondary source"],"displayAnswer":"secondary source"},
+      "explanation": {"text":"\"secondary source\" means a source that analyzes or describes information from primary sources, created after the event."},
+      "difficultyTier": "medium",
+      "tags": ["media-literacy","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_443f04c1eb55330c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The media literacy term for \"false or inaccurate information that is spread, whether or not it was meant to deceive\" is ____."},
+      "answer": {"acceptedValues":["misinformation"],"displayAnswer":"misinformation"},
+      "explanation": {"text":"\"misinformation\" means false or inaccurate information that is spread, whether or not it was meant to deceive."},
+      "difficultyTier": "medium",
+      "tags": ["media-literacy","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5fb9520947d3711e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The media literacy term for \"false information that is deliberately created and spread to deceive people\" is ____."},
+      "answer": {"acceptedValues":["disinformation"],"displayAnswer":"disinformation"},
+      "explanation": {"text":"\"disinformation\" means false information that is deliberately created and spread to deceive people."},
+      "difficultyTier": "medium",
+      "tags": ["media-literacy","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8776a5e5f47596d4",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The media literacy term for \"the process of verifying whether a claim is accurate before trusting or sharing it\" is ____."},
+      "answer": {"acceptedValues":["fact-checking"],"displayAnswer":"fact-checking"},
+      "explanation": {"text":"\"fact-checking\" means the process of verifying whether a claim is accurate before trusting or sharing it."},
+      "difficultyTier": "medium",
+      "tags": ["media-literacy","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fd8d87ed2b7bb441",
+      "questionType": "matching",
+      "prompt": {"text":"Match each media literacy term to its meaning."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"reliable source"},"rightId":"r0","rightContent":{"text":"a source that provides accurate, well-researched, and fact-checked information"}},
+        {"leftId":"l1","leftContent":{"text":"bias"},"rightId":"r1","rightContent":{"text":"when information is presented in a way that favors one side or opinion over another"}},
+        {"leftId":"l2","leftContent":{"text":"fact"},"rightId":"r2","rightContent":{"text":"a statement that can be proven true with evidence"}},
+        {"leftId":"l3","leftContent":{"text":"opinion"},"rightId":"r3","rightContent":{"text":"a personal belief or judgment that cannot be proven true or false"}},
+        {"leftId":"l4","leftContent":{"text":"primary source"},"rightId":"r4","rightContent":{"text":"a firsthand account or original document from the time an event happened"}},
+        {"leftId":"l5","leftContent":{"text":"secondary source"},"rightId":"r5","rightContent":{"text":"a source that analyzes or describes information from primary sources, created after the event"}},
+        {"leftId":"l6","leftContent":{"text":"misinformation"},"rightId":"r6","rightContent":{"text":"false or inaccurate information that is spread, whether or not it was meant to deceive"}},
+        {"leftId":"l7","leftContent":{"text":"disinformation"},"rightId":"r7","rightContent":{"text":"false information that is deliberately created and spread to deceive people"}},
+        {"leftId":"l8","leftContent":{"text":"fact-checking"},"rightId":"r8","rightContent":{"text":"the process of verifying whether a claim is accurate before trusting or sharing it"}}
+      ],
+      "explanation": {"text":"Media literacy skills help you evaluate the reliability and purpose of information sources."},
+      "difficultyTier": "medium",
+      "tags": ["media-literacy","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

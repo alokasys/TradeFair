@@ -1,0 +1,139 @@
+{
+  "skillId": "sci-7-plate-tectonics",
+  "subject": "science",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_e0f1f5ce06bd6643",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"At a convergent boundary, what happens?"},
+      "options": [
+        {"id":"a","content":{"text":"Plates move toward each other and collide"},"isCorrect":true},
+        {"id":"b","content":{"text":"Plates move apart from each other"},"isCorrect":false},
+        {"id":"c","content":{"text":"Plates slide past each other sideways"},"isCorrect":false},
+        {"id":"d","content":{"text":"Plates stay still and do not move"},"isCorrect":false}
+      ],
+      "explanation": {"text":"At a convergent boundary, plates move toward each other and collide. Example: the Himalayan mountains forming where plates pushed together."},
+      "difficultyTier": "easy",
+      "tags": ["plate-tectonics","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a079f23aac44dc30",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"At a divergent boundary, what happens?"},
+      "options": [
+        {"id":"a","content":{"text":"Plates move toward each other and collide"},"isCorrect":false},
+        {"id":"b","content":{"text":"Plates slide past each other sideways"},"isCorrect":false},
+        {"id":"c","content":{"text":"Plates stay still and do not move"},"isCorrect":false},
+        {"id":"d","content":{"text":"Plates move apart from each other"},"isCorrect":true}
+      ],
+      "explanation": {"text":"At a divergent boundary, plates move apart from each other. Example: the Mid-Atlantic Ridge, where new ocean floor is created."},
+      "difficultyTier": "easy",
+      "tags": ["plate-tectonics","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1146e89e34464a6a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"At a transform boundary, what happens?"},
+      "options": [
+        {"id":"a","content":{"text":"Plates move toward each other and collide"},"isCorrect":false},
+        {"id":"b","content":{"text":"Plates move apart from each other"},"isCorrect":false},
+        {"id":"c","content":{"text":"Plates slide past each other horizontally"},"isCorrect":true},
+        {"id":"d","content":{"text":"Plates stay still and do not move"},"isCorrect":false}
+      ],
+      "explanation": {"text":"At a transform boundary, plates slide past each other horizontally. Example: the San Andreas Fault in California."},
+      "difficultyTier": "easy",
+      "tags": ["plate-tectonics","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_abc548e6a8988149",
+      "questionType": "true_false",
+      "prompt": {"text":"This is real evidence that continents have moved over time: The coastlines of South America and Africa fit together like puzzle pieces, suggesting they were once joined."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The coastlines of South America and Africa fit together like puzzle pieces, suggesting they were once joined."},
+      "difficultyTier": "medium",
+      "tags": ["plate-tectonics","evidence","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ada3ad862bfae7e3",
+      "questionType": "true_false",
+      "prompt": {"text":"This is real evidence that continents have moved over time: Matching fossils of the same ancient species have been found on continents that are now far apart."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Matching fossils of the same ancient species have been found on continents that are now far apart."},
+      "difficultyTier": "medium",
+      "tags": ["plate-tectonics","evidence","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b60cdd10e6a32ff6",
+      "questionType": "true_false",
+      "prompt": {"text":"This is real evidence that continents have moved over time: Similar rock layers and mountain ranges line up across continents that are now separated by oceans."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Similar rock layers and mountain ranges line up across continents that are now separated by oceans."},
+      "difficultyTier": "medium",
+      "tags": ["plate-tectonics","evidence","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a4e6b27256be1cd0",
+      "questionType": "true_false",
+      "prompt": {"text":"This is real evidence that continents have moved over time: The seafloor is youngest near mid-ocean ridges and gets older farther away, showing the ocean floor is spreading."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The seafloor is youngest near mid-ocean ridges and gets older farther away, showing the ocean floor is spreading."},
+      "difficultyTier": "medium",
+      "tags": ["plate-tectonics","evidence","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_db05b0c16c36d4bc",
+      "questionType": "true_false",
+      "prompt": {"text":"This is real evidence that continents have moved over time: Earthquakes and volcanoes are concentrated along plate boundaries, showing where plates interact."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earthquakes and volcanoes are concentrated along plate boundaries, showing where plates interact."},
+      "difficultyTier": "medium",
+      "tags": ["plate-tectonics","evidence","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f5aeb2a46bb7761f",
+      "questionType": "true_false",
+      "prompt": {"text":"This is real evidence that continents have moved over time: Glacial evidence (like scratches on rock) has been found on continents that are now far from any ice sheets, suggesting those continents were once positioned differently."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Glacial evidence (like scratches on rock) has been found on continents that are now far from any ice sheets, suggesting those continents were once positioned differently."},
+      "difficultyTier": "medium",
+      "tags": ["plate-tectonics","evidence","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

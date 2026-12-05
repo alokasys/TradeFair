@@ -1,0 +1,55 @@
+{
+  "skillId": "ela-6-summarizing",
+  "subject": "ela",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_fcc226f923707445",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An objective summary should:"},
+      "options": [
+        {"id":"a","content":{"text":"Include the parts the summarizer liked best"},"isCorrect":false},
+        {"id":"b","content":{"text":"Give the main points without personal opinions"},"isCorrect":true},
+        {"id":"c","content":{"text":"Be longer than the original text"},"isCorrect":false},
+        {"id":"d","content":{"text":"Include made-up details not in the text"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An objective summary sticks to the text’s actual main points, leaving out personal opinions or judgments."},
+      "difficultyTier": "medium",
+      "tags": ["summarizing","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c3b0335412710beb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an example of an OBJECTIVE summary sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"\"This boring article explains soil erosion, which nobody cares about.\""},"isCorrect":false},
+        {"id":"b","content":{"text":"\"The article explains three causes of soil erosion.\""},"isCorrect":true},
+        {"id":"c","content":{"text":"\"I think soil erosion is the most interesting topic ever.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"You should read this article because it is amazing.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"An objective summary states facts about the text without inserting personal opinions like \"boring\" or \"amazing.\""},
+      "difficultyTier": "medium",
+      "tags": ["summarizing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4dfc8293b8383a29",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A good summary is generally:"},
+      "options": [
+        {"id":"a","content":{"text":"The title and first sentence of the text"},"isCorrect":false},
+        {"id":"b","content":{"text":"The same length as the original text"},"isCorrect":false},
+        {"id":"c","content":{"text":"Longer than the original, with more details"},"isCorrect":false},
+        {"id":"d","content":{"text":"Much shorter than the original, with the key points"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A summary condenses a text down to its essential points, so it should be noticeably shorter than the original."},
+      "difficultyTier": "easy",
+      "tags": ["summarizing","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

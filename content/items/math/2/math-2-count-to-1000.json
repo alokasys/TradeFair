@@ -1,0 +1,71 @@
+{
+  "skillId": "math-2-count-to-1000",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_ae787ed774ab701d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Skip count by 10s: 120, 130, 140, __"},
+      "options": [
+        {"id":"a","content":{"text":"145"},"isCorrect":false},
+        {"id":"b","content":{"text":"150"},"isCorrect":true},
+        {"id":"c","content":{"text":"160"},"isCorrect":false},
+        {"id":"d","content":{"text":"200"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Skip counting by 10s, the next number after 140 is 150."},
+      "difficultyTier": "easy",
+      "tags": ["counting","skip-counting"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_80cbb8ec6ba4722a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Skip count by 100s: 300, 400, 500, __"},
+      "options": [
+        {"id":"a","content":{"text":"501"},"isCorrect":false},
+        {"id":"b","content":{"text":"510"},"isCorrect":false},
+        {"id":"c","content":{"text":"550"},"isCorrect":false},
+        {"id":"d","content":{"text":"600"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Skip counting by 100s, the next number after 500 is 600."},
+      "difficultyTier": "easy",
+      "tags": ["counting","skip-counting"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8d76874f8db4279b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Skip count by 5s: 215, 220, 225, __"},
+      "options": [
+        {"id":"a","content":{"text":"226"},"isCorrect":false},
+        {"id":"b","content":{"text":"230"},"isCorrect":true},
+        {"id":"c","content":{"text":"235"},"isCorrect":false},
+        {"id":"d","content":{"text":"240"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Skip counting by 5s, the next number after 225 is 230."},
+      "difficultyTier": "medium",
+      "tags": ["counting","skip-counting"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_29e7b6283a19cd8e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What number comes right after 599?"},
+      "options": [
+        {"id":"a","content":{"text":"600"},"isCorrect":true},
+        {"id":"b","content":{"text":"598"},"isCorrect":false},
+        {"id":"c","content":{"text":"5100"},"isCorrect":false},
+        {"id":"d","content":{"text":"700"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Counting on from 599, the next whole number is 600."},
+      "difficultyTier": "medium",
+      "tags": ["counting","sequence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

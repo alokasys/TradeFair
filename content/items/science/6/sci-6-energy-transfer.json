@@ -1,0 +1,181 @@
+{
+  "skillId": "sci-6-energy-transfer",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_e1c05668be50c2e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Kinetic energy is:"},
+      "options": [
+        {"id":"a","content":{"text":"Energy that comes from the sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"Stored energy waiting to be used"},"isCorrect":false},
+        {"id":"c","content":{"text":"The energy of motion"},"isCorrect":true},
+        {"id":"d","content":{"text":"A type of matter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Kinetic energy is the energy an object has because it is moving; the faster it moves, the more it has."},
+      "difficultyTier": "medium",
+      "tags": ["energy","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_324e1d2863977f5d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Potential energy is:"},
+      "options": [
+        {"id":"a","content":{"text":"Energy stored by position or condition"},"isCorrect":true},
+        {"id":"b","content":{"text":"The energy of a moving object"},"isCorrect":false},
+        {"id":"c","content":{"text":"Energy that is used up and gone"},"isCorrect":false},
+        {"id":"d","content":{"text":"Energy found in batteries but nowhere else"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Potential energy is stored. A ball held high or a stretched rubber band has it, ready to turn into motion."},
+      "difficultyTier": "medium",
+      "tags": ["energy","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ce98083be5b2a50f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball held up in the air has mostly:"},
+      "options": [
+        {"id":"a","content":{"text":"Potential energy"},"isCorrect":true},
+        {"id":"b","content":{"text":"Kinetic energy"},"isCorrect":false},
+        {"id":"c","content":{"text":"No energy at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"Chemical energy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Held up high and not moving, the ball has stored (potential) energy from its height and almost no motion energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a8c410527195eb9a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball rolling down a hill is converting potential energy into:"},
+      "options": [
+        {"id":"a","content":{"text":"Light energy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Kinetic energy"},"isCorrect":true},
+        {"id":"c","content":{"text":"Sound energy"},"isCorrect":false},
+        {"id":"d","content":{"text":"No energy at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"As the ball rolls down, it loses height (potential energy) and gains speed (kinetic energy)."},
+      "difficultyTier": "medium",
+      "tags": ["energy","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fea1700f1779aff8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Conduction transfers thermal energy by:"},
+      "options": [
+        {"id":"a","content":{"text":"Light bouncing off a surface"},"isCorrect":false},
+        {"id":"b","content":{"text":"Energy traveling through empty space"},"isCorrect":false},
+        {"id":"c","content":{"text":"Warm fluid rising and cool fluid sinking"},"isCorrect":false},
+        {"id":"d","content":{"text":"Direct contact, like touching a hot pan"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In conduction, fast-moving particles bump into neighboring ones and pass heat along, as when a metal spoon heats up in soup."},
+      "difficultyTier": "medium",
+      "tags": ["energy","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_17d84d7fb07fb53c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Convection transfers thermal energy by:"},
+      "options": [
+        {"id":"a","content":{"text":"Sound waves moving through the air"},"isCorrect":false},
+        {"id":"b","content":{"text":"Direct contact between solid particles"},"isCorrect":false},
+        {"id":"c","content":{"text":"Energy traveling through empty space"},"isCorrect":false},
+        {"id":"d","content":{"text":"Warm liquid or gas rising and cool sinking"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In convection, warm liquid or gas rises and cooler liquid or gas sinks, making a current that carries heat, like in a pot of boiling water."},
+      "difficultyTier": "medium",
+      "tags": ["energy","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c3933193073e6ee5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Radiation transfers thermal energy by:"},
+      "options": [
+        {"id":"a","content":{"text":"Waves that can travel through empty space"},"isCorrect":true},
+        {"id":"b","content":{"text":"Direct contact between two objects"},"isCorrect":false},
+        {"id":"c","content":{"text":"Warm liquids rising in a moving current"},"isCorrect":false},
+        {"id":"d","content":{"text":"Vibrations passed along through solids"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Radiation carries energy as waves that need no matter to travel through. That's how the sun's heat crosses empty space to reach Earth."},
+      "difficultyTier": "medium",
+      "tags": ["energy","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8dac7f711889dd96",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The law of conservation of energy states that energy:"},
+      "options": [
+        {"id":"a","content":{"text":"Slowly disappears as it gets used up"},"isCorrect":false},
+        {"id":"b","content":{"text":"Can be created out of nothing"},"isCorrect":false},
+        {"id":"c","content":{"text":"Can change form but is never lost"},"isCorrect":true},
+        {"id":"d","content":{"text":"Applies to electricity but not heat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Energy changes form, like electrical to light and heat in a bulb, but the total amount stays the same. None is created or destroyed."},
+      "difficultyTier": "medium",
+      "tags": ["energy","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_000c6d9cf6996a08",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pendulum swinging back and forth converts energy between:"},
+      "options": [
+        {"id":"a","content":{"text":"Potential and kinetic energy"},"isCorrect":true},
+        {"id":"b","content":{"text":"Chemical and electrical energy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sound and light energy"},"isCorrect":false},
+        {"id":"d","content":{"text":"No energy changes form"},"isCorrect":false}
+      ],
+      "explanation": {"text":"At the top of each swing the pendulum is high and still (potential energy); at the bottom it moves fastest (kinetic energy)."},
+      "difficultyTier": "medium",
+      "tags": ["energy","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_825ff7dd0cd965b9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Friction generally converts motion (kinetic) energy into:"},
+      "options": [
+        {"id":"a","content":{"text":"Heat (thermal) energy"},"isCorrect":true},
+        {"id":"b","content":{"text":"More kinetic energy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Potential energy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Light energy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rub your hands together and they warm up: friction turns motion energy into heat."},
+      "difficultyTier": "medium",
+      "tags": ["energy","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_23487b9d3f507584",
+      "questionType": "true_false",
+      "prompt": {"text":"Energy can change from one form to another, like potential energy converting to kinetic energy."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — energy transforms between forms, such as a falling object converting potential energy to kinetic energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

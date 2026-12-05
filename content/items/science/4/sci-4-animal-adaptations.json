@@ -1,0 +1,339 @@
+{
+  "skillId": "sci-4-animal-adaptations",
+  "subject": "science",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_5368414c594781c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cactus stores water in its thick stem. This is an example of:"},
+      "options": [
+        {"id":"a","content":{"text":"Camouflage"},"isCorrect":false},
+        {"id":"b","content":{"text":"Adaptation"},"isCorrect":true},
+        {"id":"c","content":{"text":"Migration"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hibernation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An adaptation is a feature that helps an organism survive in its environment. Storing water helps cacti survive in dry deserts."},
+      "difficultyTier": "easy",
+      "tags": ["adaptation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e9f2f97adb815314",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A polar bear has thick white fur. This helps it:"},
+      "options": [
+        {"id":"a","content":{"text":"Attract a mate in spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Camouflage in snow and stay warm"},"isCorrect":true},
+        {"id":"c","content":{"text":"Run faster across the ice"},"isCorrect":false},
+        {"id":"d","content":{"text":"See better in the dark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"White fur provides camouflage in snowy environments, and thick fur insulates against cold temperatures."},
+      "difficultyTier": "medium",
+      "tags": ["adaptation","camouflage"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ee76f997c954982c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A giraffe has a very long neck. What does this adaptation help it do?"},
+      "options": [
+        {"id":"a","content":{"text":"Store water for dry seasons"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hide from predators in tall grass"},"isCorrect":false},
+        {"id":"c","content":{"text":"Stay warm in freezing weather"},"isCorrect":false},
+        {"id":"d","content":{"text":"Reach leaves high up in trees"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A giraffe's long neck lets it reach leaves high in trees that other animals can't reach."},
+      "difficultyTier": "easy",
+      "tags": ["adaptations","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eb978391295b4439",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A camel has a fat-storing hump. What does this adaptation help it do?"},
+      "options": [
+        {"id":"a","content":{"text":"Reach leaves high up in trees"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hide from predators in the sand"},"isCorrect":false},
+        {"id":"c","content":{"text":"Go a long time without food"},"isCorrect":true},
+        {"id":"d","content":{"text":"Store water for long desert trips"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A camel's hump stores fat, not water. Its body can use that fat for energy when food is hard to find in the desert."},
+      "difficultyTier": "easy",
+      "tags": ["adaptations","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a1114be967369285",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A polar bear has thick white fur. What does this adaptation help it do?"},
+      "options": [
+        {"id":"a","content":{"text":"Swim faster in warm ocean water"},"isCorrect":false},
+        {"id":"b","content":{"text":"Cool off on hot summer days"},"isCorrect":false},
+        {"id":"c","content":{"text":"Stay warm and blend in with the snow"},"isCorrect":true},
+        {"id":"d","content":{"text":"Climb tall trees to find food"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Thick fur keeps the polar bear warm, and white fur blends in with snow, helping it sneak up on prey."},
+      "difficultyTier": "easy",
+      "tags": ["adaptations","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_773c4ff6ded8df8e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a chameleon's skin that changes color, is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a chameleon's skin that changes color, is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_378747e1bc09d596",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a woodpecker's a hard, pointed beak, is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a woodpecker's a hard, pointed beak, is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f0e541641524583b",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a bat's echolocation (using sound to sense surroundings), is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a bat's echolocation (using sound to sense surroundings), is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_debee66605727826",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a cactus wren's nesting inside cactus plants, is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a cactus wren's nesting inside cactus plants, is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cfbff1fb04015f89",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a arctic fox's a fur coat that changes color with the seasons, is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a arctic fox's a fur coat that changes color with the seasons, is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_428537c19a254e00",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a elephant's large, flappable ears, is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a elephant's large, flappable ears, is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0b052796c275a23f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a skunk's spraying a strong-smelling liquid, is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a skunk's spraying a strong-smelling liquid, is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5c3ce89cca165ed8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A turtle has a hard protective shell. What does this adaptation help it do?"},
+      "options": [
+        {"id":"a","content":{"text":"Protect its soft body from predators"},"isCorrect":true},
+        {"id":"b","content":{"text":"Swim faster than the fish it hunts"},"isCorrect":false},
+        {"id":"c","content":{"text":"Stay cool in the hot summer sunshine"},"isCorrect":false},
+        {"id":"d","content":{"text":"Breathe while it is underwater"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The hard shell covers the turtle's soft body, so predators have a hard time biting through it."},
+      "difficultyTier": "easy",
+      "tags": ["adaptations","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_74927908529b0184",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Many birds fly south for the winter. What does this behavior help them do?"},
+      "options": [
+        {"id":"a","content":{"text":"Grow thicker feathers for winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Find food and warmth in winter"},"isCorrect":true},
+        {"id":"c","content":{"text":"Hide from predators in the snow"},"isCorrect":false},
+        {"id":"d","content":{"text":"Build nests in cold places"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In winter, food like insects and seeds is hard to find up north, so birds fly to warmer places where there's more food."},
+      "difficultyTier": "easy",
+      "tags": ["adaptations","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_292da01f58672c93",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cactus (plant) has thick, water-storing stems and spines instead of leaves. What does this adaptation help it do?"},
+      "options": [
+        {"id":"a","content":{"text":"Catch insects that land on it"},"isCorrect":false},
+        {"id":"b","content":{"text":"Float on top of pond water"},"isCorrect":false},
+        {"id":"c","content":{"text":"Live where there is very little water"},"isCorrect":true},
+        {"id":"d","content":{"text":"Grow tall to reach the sunlight"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cactus stores water in its thick stems, and its spines lose less water than leaves would, so it can live where little rain falls."},
+      "difficultyTier": "easy",
+      "tags": ["adaptations","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e502f18464309f5d",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a anglerfish's a glowing lure on its head, is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a anglerfish's a glowing lure on its head, is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a89023fbea470eb8",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a porcupine's sharp quills covering its body, is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a porcupine's sharp quills covering its body, is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_99da161bbd89686e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a bald eagle's sharp talons and excellent eyesight, is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a bald eagle's sharp talons and excellent eyesight, is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_01d6a75be5803a6e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a beaver's large, flat, paddle-shaped tail, is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a beaver's large, flat, paddle-shaped tail, is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e001bdd1c00d6196",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a pufferfish's the ability to inflate its body with water or air, is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a pufferfish's the ability to inflate its body with water or air, is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b11f67466484c2ed",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a dolphin's a blowhole on top of its head, is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a dolphin's a blowhole on top of its head, is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0ba8c960e357e6ad",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal's special feature that helps it survive, like a kangaroo's powerful hind legs, is called an ____."},
+      "answer": {"acceptedValues":["adaptation"],"displayAnswer":"adaptation"},
+      "explanation": {"text":"A trait that helps a living thing survive in its environment, like a kangaroo's powerful hind legs, is called an adaptation."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_84d969eabe05c194",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A mole has large, paddle-shaped front claws. What does this adaptation help it do?"},
+      "options": [
+        {"id":"a","content":{"text":"Swim fast through rivers"},"isCorrect":false},
+        {"id":"b","content":{"text":"Climb up tall trees to find food"},"isCorrect":false},
+        {"id":"c","content":{"text":"Catch fish in streams"},"isCorrect":false},
+        {"id":"d","content":{"text":"Dig tunnels through the soil"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Wide, strong claws work like shovels, letting a mole dig tunnels quickly through the soil."},
+      "difficultyTier": "easy",
+      "tags": ["adaptations","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5128088507082ba6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A giant panda has an extra wrist bone that acts like a thumb. What does this adaptation help it do?"},
+      "options": [
+        {"id":"a","content":{"text":"Climb trees to escape from danger"},"isCorrect":false},
+        {"id":"b","content":{"text":"Grip and strip bamboo, its main food"},"isCorrect":true},
+        {"id":"c","content":{"text":"Dig dens in the snow for winter"},"isCorrect":false},
+        {"id":"d","content":{"text":"Catch fish in fast rivers"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The extra wrist bone works like a thumb, so a panda can hold bamboo stalks and strip off the leaves to eat."},
+      "difficultyTier": "easy",
+      "tags": ["adaptations","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f61f0a3dd632ac3",
+      "questionType": "matching",
+      "prompt": {"text":"Match each animal to its adaptation."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"giraffe"},"rightId":"r0","rightContent":{"text":"a very long neck"}},
+        {"leftId":"l1","leftContent":{"text":"chameleon"},"rightId":"r1","rightContent":{"text":"skin that changes color"}},
+        {"leftId":"l2","leftContent":{"text":"arctic fox"},"rightId":"r2","rightContent":{"text":"a fur coat that changes color with the seasons"}},
+        {"leftId":"l3","leftContent":{"text":"migratory bird"},"rightId":"r3","rightContent":{"text":"flying south for the winter (migration)"}},
+        {"leftId":"l4","leftContent":{"text":"porcupine"},"rightId":"r4","rightContent":{"text":"sharp quills covering its body"}},
+        {"leftId":"l5","leftContent":{"text":"dolphin"},"rightId":"r5","rightContent":{"text":"a blowhole on top of its head"}}
+      ],
+      "explanation": {"text":"Each adaptation is a trait that evolved because it helps the animal survive in its specific environment."},
+      "difficultyTier": "medium",
+      "tags": ["adaptations","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,1207 @@
+{
+  "skillId": "sci-1-animal-needs",
+  "subject": "science",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_adf66f642494d3e7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do ALL animals need to survive?"},
+      "options": [
+        {"id":"a","content":{"text":"A warm home"},"isCorrect":false},
+        {"id":"b","content":{"text":"Food, water, and air"},"isCorrect":true},
+        {"id":"c","content":{"text":"Toys and friends"},"isCorrect":false},
+        {"id":"d","content":{"text":"Trees and grass"},"isCorrect":false}
+      ],
+      "explanation": {"text":"All animals need food (for energy), water (for hydration), and air (oxygen) to survive."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","life-science"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a6158f4b7149378c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do animals need food?"},
+      "options": [
+        {"id":"a","content":{"text":"To sleep better"},"isCorrect":false},
+        {"id":"b","content":{"text":"To get energy and grow"},"isCorrect":true},
+        {"id":"c","content":{"text":"To stay clean"},"isCorrect":false},
+        {"id":"d","content":{"text":"To find friends"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Animals eat food to get energy to move, grow, and stay healthy."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_dcbed893f6f78d82",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fish needs water to live. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"It needs water to stay clean"},"isCorrect":false},
+        {"id":"b","content":{"text":"It breathes through gills in the water"},"isCorrect":true},
+        {"id":"c","content":{"text":"It drinks water instead of eating"},"isCorrect":false},
+        {"id":"d","content":{"text":"It needs water to stay warm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fish extract oxygen from water through their gills. Water is essential for them to breathe."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","adaptation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_592aa7686ea1aec1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a rabbit eat?"},
+      "options": [
+        {"id":"a","content":{"text":"mice and other small animals"},"isCorrect":false},
+        {"id":"b","content":{"text":"insects"},"isCorrect":false},
+        {"id":"c","content":{"text":"grass and clover"},"isCorrect":true},
+        {"id":"d","content":{"text":"fish from rivers"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A rabbit eats grass and clover to get the energy it needs."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","food","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0429dbd5072d622e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a deer eat?"},
+      "options": [
+        {"id":"a","content":{"text":"leaves and twigs"},"isCorrect":true},
+        {"id":"b","content":{"text":"insects"},"isCorrect":false},
+        {"id":"c","content":{"text":"mice and other small animals"},"isCorrect":false},
+        {"id":"d","content":{"text":"fish from rivers"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A deer eats leaves and twigs to get the energy it needs."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","food","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_60b512e82b1ecac9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a cow eat?"},
+      "options": [
+        {"id":"a","content":{"text":"insects"},"isCorrect":false},
+        {"id":"b","content":{"text":"fish"},"isCorrect":false},
+        {"id":"c","content":{"text":"mice"},"isCorrect":false},
+        {"id":"d","content":{"text":"grass"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A cow eats grass to get the energy it needs."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","food","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1e9fe3166da09e87",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A elephant eats leaves, grass, and bark. What kind of eater is a elephant?"},
+      "options": [
+        {"id":"a","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"carnivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"herbivore"},"isCorrect":true},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A elephant only eats plants, which makes it a herbivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_892748693871ee1f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A giraffe eats leaves from tall trees. What kind of eater is a giraffe?"},
+      "options": [
+        {"id":"a","content":{"text":"A photosynthesizer"},"isCorrect":false},
+        {"id":"b","content":{"text":"carnivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"herbivore"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A giraffe only eats plants, which makes it a herbivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5740753f27446d72",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A horse eats grass and hay. What kind of eater is a horse?"},
+      "options": [
+        {"id":"a","content":{"text":"A photosynthesizer"},"isCorrect":false},
+        {"id":"b","content":{"text":"carnivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"herbivore"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A horse only eats plants, which makes it a herbivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d218cf4c81982772",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A lion eats other animals, like zebras. What kind of eater is a lion?"},
+      "options": [
+        {"id":"a","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"carnivore"},"isCorrect":true},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A lion only eats other animals, which makes it a carnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_94c8e4848bd5516a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A wolf eats other animals, like deer. What kind of eater is a wolf?"},
+      "options": [
+        {"id":"a","content":{"text":"A photosynthesizer"},"isCorrect":false},
+        {"id":"b","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"carnivore"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A wolf only eats other animals, which makes it a carnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_450e6eacf47a7b40",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A shark eats fish and seals. What kind of eater is a shark?"},
+      "options": [
+        {"id":"a","content":{"text":"carnivore"},"isCorrect":true},
+        {"id":"b","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A shark only eats other animals, which makes it a carnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3d2e7e255f75a2b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A eagle eats small animals like mice and fish. What kind of eater is a eagle?"},
+      "options": [
+        {"id":"a","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"carnivore"},"isCorrect":true},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A eagle only eats other animals, which makes it a carnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9d6c6ae2554c3366",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a frog eat?"},
+      "options": [
+        {"id":"a","content":{"text":"grass"},"isCorrect":false},
+        {"id":"b","content":{"text":"insects"},"isCorrect":true},
+        {"id":"c","content":{"text":"eucalyptus leaves"},"isCorrect":false},
+        {"id":"d","content":{"text":"leaves and twigs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A frog eats insects to get the energy it needs."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","food","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_abb631fa4b856d85",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a owl eat?"},
+      "options": [
+        {"id":"a","content":{"text":"grass and clover from fields"},"isCorrect":false},
+        {"id":"b","content":{"text":"leaves from eucalyptus trees"},"isCorrect":false},
+        {"id":"c","content":{"text":"mice and other small animals"},"isCorrect":true},
+        {"id":"d","content":{"text":"leaves and twigs from bushes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An owl hunts mice and other small animals to get the energy it needs."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","food","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_83a7c2190109045c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a bear eat?"},
+      "options": [
+        {"id":"a","content":{"text":"eucalyptus leaves"},"isCorrect":false},
+        {"id":"b","content":{"text":"nectar from flowers"},"isCorrect":false},
+        {"id":"c","content":{"text":"berries, fish, and plants"},"isCorrect":true},
+        {"id":"d","content":{"text":"plankton from the ocean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A bear eats berries, fish, and plants to get the energy it needs."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","food","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0fa8c4b15a51d4b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pig eats plants, roots, and small animals. What kind of eater is a pig?"},
+      "options": [
+        {"id":"a","content":{"text":"carnivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":true},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A pig eats both plants and animals, which makes it an omnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5b81199bc3038e38",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A raccoon eats fruit, insects, and small animals. What kind of eater is a raccoon?"},
+      "options": [
+        {"id":"a","content":{"text":"carnivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":true},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A raccoon eats both plants and animals, which makes it an omnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_20069d9f6206a596",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A chicken eats seeds, bugs, and plants. What kind of eater is a chicken?"},
+      "options": [
+        {"id":"a","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"omnivore"},"isCorrect":true},
+        {"id":"c","content":{"text":"carnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A chicken eats both plants and animals, which makes it an omnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cfe77df6d0b8e084",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A human eats plants and animal products. What kind of eater is a human?"},
+      "options": [
+        {"id":"a","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"omnivore"},"isCorrect":true},
+        {"id":"c","content":{"text":"carnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A human eats both plants and animals, which makes it an omnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fca0d3e3278bcc86",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A squirrel eats nuts, seeds, and sometimes insects. What kind of eater is a squirrel?"},
+      "options": [
+        {"id":"a","content":{"text":"omnivore"},"isCorrect":true},
+        {"id":"b","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"carnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A squirrel eats both plants and animals, which makes it an omnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_32c85f147d1fcab2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A sheep eats grass. What kind of eater is a sheep?"},
+      "options": [
+        {"id":"a","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"carnivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"herbivore"},"isCorrect":true},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sheep only eats plants, which makes it a herbivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6764e16104e3be3c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A goat eats grass, leaves, and weeds. What kind of eater is a goat?"},
+      "options": [
+        {"id":"a","content":{"text":"carnivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"herbivore"},"isCorrect":true},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A goat only eats plants, which makes it a herbivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_078d796ffe8d7197",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a zebra eat?"},
+      "options": [
+        {"id":"a","content":{"text":"insects"},"isCorrect":false},
+        {"id":"b","content":{"text":"fish"},"isCorrect":false},
+        {"id":"c","content":{"text":"grass"},"isCorrect":true},
+        {"id":"d","content":{"text":"mice"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A zebra eats grass to get the energy it needs."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","food","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a8a3caeaaf919bca",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a koala eat?"},
+      "options": [
+        {"id":"a","content":{"text":"insects and worms"},"isCorrect":false},
+        {"id":"b","content":{"text":"eucalyptus leaves"},"isCorrect":true},
+        {"id":"c","content":{"text":"fish from rivers"},"isCorrect":false},
+        {"id":"d","content":{"text":"mice and frogs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A koala eats eucalyptus leaves to get the energy it needs."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","food","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9908b92597e0fce5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a panda eat?"},
+      "options": [
+        {"id":"a","content":{"text":"mostly fish"},"isCorrect":false},
+        {"id":"b","content":{"text":"mostly insects"},"isCorrect":false},
+        {"id":"c","content":{"text":"mostly bamboo"},"isCorrect":true},
+        {"id":"d","content":{"text":"mostly mice"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A panda eats mostly bamboo to get the energy it needs."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","food","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c3f9e054ad0fd7ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A caterpillar eats leaves. What kind of eater is a caterpillar?"},
+      "options": [
+        {"id":"a","content":{"text":"carnivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"herbivore"},"isCorrect":true},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A caterpillar only eats plants, which makes it a herbivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2cb75047512085db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A tiger eats other animals, like deer and wild pigs. What kind of eater is a tiger?"},
+      "options": [
+        {"id":"a","content":{"text":"A photosynthesizer"},"isCorrect":false},
+        {"id":"b","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"carnivore"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A tiger only eats other animals, which makes it a carnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_03a7aa1be97c3ff0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A crocodile eats fish and other animals. What kind of eater is a crocodile?"},
+      "options": [
+        {"id":"a","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"carnivore"},"isCorrect":true},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A crocodile only eats other animals, which makes it a carnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_83a9c48e3bfe92ea",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A snake eats mice, birds, and other small animals. What kind of eater is a snake?"},
+      "options": [
+        {"id":"a","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"carnivore"},"isCorrect":true},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A snake only eats other animals, which makes it a carnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a4ea003751311e97",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A spider eats insects caught in its web. What kind of eater is a spider?"},
+      "options": [
+        {"id":"a","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"carnivore"},"isCorrect":true},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A spider only eats other animals, which makes it a carnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4f31bac600d8643b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A polar bear eats seals and fish. What kind of eater is a polar bear?"},
+      "options": [
+        {"id":"a","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"carnivore"},"isCorrect":true},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A polar bear only eats other animals, which makes it a carnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6c7e3a0587a091c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hawk eats small animals like mice and rabbits. What kind of eater is a hawk?"},
+      "options": [
+        {"id":"a","content":{"text":"carnivore"},"isCorrect":true},
+        {"id":"b","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A hawk only eats other animals, which makes it a carnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ee1afe5ff4f38db2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a fox eat?"},
+      "options": [
+        {"id":"a","content":{"text":"eucalyptus leaves"},"isCorrect":false},
+        {"id":"b","content":{"text":"mice, insects, and berries"},"isCorrect":true},
+        {"id":"c","content":{"text":"grass, hay, and clover"},"isCorrect":false},
+        {"id":"d","content":{"text":"bamboo shoots and stems"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A fox eats mice, insects, and berries to get the energy it needs."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","food","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f0f3df4ef48e1404",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a skunk eat?"},
+      "options": [
+        {"id":"a","content":{"text":"eucalyptus leaves"},"isCorrect":false},
+        {"id":"b","content":{"text":"bamboo shoots and stems"},"isCorrect":false},
+        {"id":"c","content":{"text":"insects, mice, and plants"},"isCorrect":true},
+        {"id":"d","content":{"text":"plankton from the ocean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A skunk eats insects, mice and other small animals, and plants to get the energy it needs."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","food","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f6e9a9f37e2dc811",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a crow eat?"},
+      "options": [
+        {"id":"a","content":{"text":"insects, seeds, and food scraps"},"isCorrect":true},
+        {"id":"b","content":{"text":"bamboo shoots and stems"},"isCorrect":false},
+        {"id":"c","content":{"text":"plankton that floats in the ocean"},"isCorrect":false},
+        {"id":"d","content":{"text":"grass, hay, and clover"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A crow eats insects, seeds, and scraps of food to get the energy it needs."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","food","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dbff9935ea11f550",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A turtle eats plants, insects, and small fish. What kind of eater is a turtle?"},
+      "options": [
+        {"id":"a","content":{"text":"omnivore"},"isCorrect":true},
+        {"id":"b","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"carnivore"},"isCorrect":false},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A turtle eats both plants and animals, which makes it an omnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_17f87223764e6e96",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A monkey eats fruit, leaves, and insects. What kind of eater is a monkey?"},
+      "options": [
+        {"id":"a","content":{"text":"carnivore"},"isCorrect":false},
+        {"id":"b","content":{"text":"herbivore"},"isCorrect":false},
+        {"id":"c","content":{"text":"omnivore"},"isCorrect":true},
+        {"id":"d","content":{"text":"A photosynthesizer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A monkey eats both plants and animals, which makes it an omnivore."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","diet-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_afa915d4b6ff5b84",
+      "questionType": "true_false",
+      "prompt": {"text":"A fish breathes using lungs."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — a fish actually breathes using gills: gills let a fish take oxygen straight from water."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","breathing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7649519bcb67e49a",
+      "questionType": "true_false",
+      "prompt": {"text":"A dolphin breathes using gills."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — a dolphin actually breathes using lungs: a dolphin is a mammal and must swim to the surface to breathe air."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","breathing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6351e005d2ec9355",
+      "questionType": "true_false",
+      "prompt": {"text":"A whale breathes using gills."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — a whale actually breathes using lungs: a whale is a mammal and breathes air through a blowhole."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","breathing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0cd314f1d65d79ec",
+      "questionType": "true_false",
+      "prompt": {"text":"A dog breathes using gills."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — a dog actually breathes using lungs: a dog breathes air through its nose and lungs."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","breathing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6a08cec9ad8711d1",
+      "questionType": "true_false",
+      "prompt": {"text":"A bird breathes using gills."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — a bird actually breathes using lungs: a bird breathes air through its lungs, even while flying."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","breathing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b5e34e20499ab97d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does a shark breathe?"},
+      "options": [
+        {"id":"a","content":{"text":"By eating air"},"isCorrect":false},
+        {"id":"b","content":{"text":"It does not need to breathe"},"isCorrect":false},
+        {"id":"c","content":{"text":"Through its tail"},"isCorrect":false},
+        {"id":"d","content":{"text":"Using gills"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A shark breathes using gills — a shark uses gills to breathe underwater."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","breathing","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_869c2efc16623724",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does a goldfish breathe?"},
+      "options": [
+        {"id":"a","content":{"text":"It does not need to breathe"},"isCorrect":false},
+        {"id":"b","content":{"text":"Using gills"},"isCorrect":true},
+        {"id":"c","content":{"text":"Through its tail"},"isCorrect":false},
+        {"id":"d","content":{"text":"By eating air"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A goldfish breathes using gills — a goldfish uses gills to get oxygen from its tank water."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","breathing","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_82e850c1a0394a9e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does a cat breathe?"},
+      "options": [
+        {"id":"a","content":{"text":"Through its tail"},"isCorrect":false},
+        {"id":"b","content":{"text":"It does not need to breathe"},"isCorrect":false},
+        {"id":"c","content":{"text":"Using lungs"},"isCorrect":true},
+        {"id":"d","content":{"text":"By eating air"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cat breathes using lungs — a cat breathes air through its lungs, just like a human."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","breathing","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6723018818509db9",
+      "questionType": "true_false",
+      "prompt": {"text":"A turtle breathes using gills."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — a turtle actually breathes using lungs: a turtle breathes air with lungs, even though it can hold its breath underwater."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","breathing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_63a41fa8e6c472c9",
+      "questionType": "true_false",
+      "prompt": {"text":"A frog breathes using gills."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — a frog actually breathes using lungs: an adult frog breathes air through its lungs and also through its skin."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","breathing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2f6685e4c26b5234",
+      "questionType": "true_false",
+      "prompt": {"text":"A tadpole breathes using lungs."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — a tadpole actually breathes using gills: a young tadpole breathes underwater using gills, before it grows into a frog."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","breathing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_274bbb213e83dfd2",
+      "questionType": "true_false",
+      "prompt": {"text":"A trout breathes using lungs."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — a trout actually breathes using gills: a trout uses gills to take oxygen from stream water."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","breathing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7c7beb97d80fba00",
+      "questionType": "true_false",
+      "prompt": {"text":"A horse breathes using gills."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — a horse actually breathes using lungs: a horse breathes air through large lungs."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","breathing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2b89dcdf4b0987fe",
+      "questionType": "true_false",
+      "prompt": {"text":"A eagle breathes using gills."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — a eagle actually breathes using lungs: an eagle breathes air through its lungs, even at high altitudes."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","breathing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a6c56ab087915e19",
+      "questionType": "true_false",
+      "prompt": {"text":"A seal breathes using gills."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not right — a seal actually breathes using lungs: a seal is a mammal and must come up to the surface to breathe air."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","breathing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_acad84ee5516ffab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does a bird usually live?"},
+      "options": [
+        {"id":"a","content":{"text":"In a refrigerator"},"isCorrect":false},
+        {"id":"b","content":{"text":"a nest"},"isCorrect":true},
+        {"id":"c","content":{"text":"In a car"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nowhere — it does not need a home"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A bird usually lives in a nest, which keeps it safe."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","shelter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_60c2e0b9af6fd93a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does a bear usually live?"},
+      "options": [
+        {"id":"a","content":{"text":"In a refrigerator"},"isCorrect":false},
+        {"id":"b","content":{"text":"a den or cave"},"isCorrect":true},
+        {"id":"c","content":{"text":"In a car"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nowhere — it does not need a home"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A bear usually lives in a den or cave, which keeps it safe."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","shelter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d2705064240e132f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does a rabbit usually live?"},
+      "options": [
+        {"id":"a","content":{"text":"Nowhere — it does not need a home"},"isCorrect":false},
+        {"id":"b","content":{"text":"In a refrigerator"},"isCorrect":false},
+        {"id":"c","content":{"text":"In a car"},"isCorrect":false},
+        {"id":"d","content":{"text":"an underground burrow"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A rabbit usually lives in an underground burrow, which keeps it safe."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","shelter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0410db93ec7f7988",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A beaver makes its home in a dam made of sticks and mud. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a beaver, that's a dam made of sticks and mud."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1956d384d0c1b584",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A bee makes its home in a hive. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a bee, that's a hive."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2b976c93b24bc551",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A ant makes its home in an underground colony. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a ant, that's an underground colony."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_08572b7230ba8871",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A fish makes its home in water, like a pond, river, or ocean. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a fish, that's water, like a pond, river, or ocean."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e06cb7d99ddebdfb",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A squirrel makes its home in a tree hole or a nest called a drey. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a squirrel, that's a tree hole or a nest called a drey."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e41896a8edb502c3",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A spider makes its home in a web. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a spider, that's a web."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bc8082a907e9f405",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A turtle makes its home in its own shell, which it carries everywhere. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a turtle, that's its own shell, which it carries everywhere."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8a6c1381e67dd6f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does a wolf usually live?"},
+      "options": [
+        {"id":"a","content":{"text":"In a car"},"isCorrect":false},
+        {"id":"b","content":{"text":"In a refrigerator"},"isCorrect":false},
+        {"id":"c","content":{"text":"a den, shared with its pack"},"isCorrect":true},
+        {"id":"d","content":{"text":"Nowhere — it does not need a home"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A wolf usually lives in a den, shared with its pack, which keeps it safe."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","shelter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_17478bb76f334b1c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does a fox usually live?"},
+      "options": [
+        {"id":"a","content":{"text":"In a car"},"isCorrect":false},
+        {"id":"b","content":{"text":"In a refrigerator"},"isCorrect":false},
+        {"id":"c","content":{"text":"an underground den"},"isCorrect":true},
+        {"id":"d","content":{"text":"Nowhere — it does not need a home"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A fox usually lives in an underground den, which keeps it safe."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","shelter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6eb594dc612f2095",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does a owl usually live?"},
+      "options": [
+        {"id":"a","content":{"text":"Nowhere — it does not need a home"},"isCorrect":false},
+        {"id":"b","content":{"text":"In a refrigerator"},"isCorrect":false},
+        {"id":"c","content":{"text":"In a car"},"isCorrect":false},
+        {"id":"d","content":{"text":"a tree hole or an old nest"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A owl usually lives in a tree hole or an old nest, which keeps it safe."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","shelter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a6938a2125ce30f1",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A prairie dog makes its home in an underground burrow with many tunnels. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a prairie dog, that's an underground burrow with many tunnels."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eba1a7145af5f7bd",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A frog makes its home in in or near water, like a pond. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a frog, that's in or near water, like a pond."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9c649ba463ff4d3a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A snail makes its home in its own shell, which it carries on its back. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a snail, that's its own shell, which it carries on its back."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f6e67a45136ed2a7",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A hermit crab makes its home in a shell it finds, since it does not grow its own. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a hermit crab, that's a shell it finds, since it does not grow its own."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_80f9d1adf1544043",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A bat makes its home in a cave or a hollow tree. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a bat, that's a cave or a hollow tree."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2d1bf115dc87c41f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A wasp makes its home in a paper nest it builds. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a wasp, that's a paper nest it builds."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5dacbd022366154a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A mole makes its home in a tunnel system underground. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a mole, that's a tunnel system underground."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_79e07e9f537427ee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does a beehive hornet usually live?"},
+      "options": [
+        {"id":"a","content":{"text":"In a car"},"isCorrect":false},
+        {"id":"b","content":{"text":"In a refrigerator"},"isCorrect":false},
+        {"id":"c","content":{"text":"a papery nest hanging from a tree branch"},"isCorrect":true},
+        {"id":"d","content":{"text":"Nowhere — it does not need a home"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A beehive hornet usually lives in a papery nest hanging from a tree branch, which keeps it safe."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","shelter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d6cb791a306abfb9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does a otter usually live?"},
+      "options": [
+        {"id":"a","content":{"text":"a riverbank den called a lodge"},"isCorrect":true},
+        {"id":"b","content":{"text":"In a refrigerator"},"isCorrect":false},
+        {"id":"c","content":{"text":"In a car"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nowhere — it does not need a home"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A otter usually lives in a riverbank den called a lodge, which keeps it safe."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","shelter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_033b97fa1e943187",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does a woodpecker usually live?"},
+      "options": [
+        {"id":"a","content":{"text":"In a refrigerator"},"isCorrect":false},
+        {"id":"b","content":{"text":"a hole it pecks into a tree trunk"},"isCorrect":true},
+        {"id":"c","content":{"text":"In a car"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nowhere — it does not need a home"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A woodpecker usually lives in a hole it pecks into a tree trunk, which keeps it safe."},
+      "difficultyTier": "easy",
+      "tags": ["animal-needs","shelter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f9b56db93992faf0",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A deer makes its home in a sheltered spot in tall grass or bushes called a bed. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a deer, that's a sheltered spot in tall grass or bushes called a bed."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4ebd2d7844de5e72",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A raccoon makes its home in a hollow tree, a den, or an attic. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a raccoon, that's a hollow tree, a den, or an attic."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bbc4c2de565eda84",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A penguin makes its home in a shallow nest of pebbles or a burrow in the snow. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a penguin, that's a shallow nest of pebbles or a burrow in the snow."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0774628e92e9d6a4",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A kangaroo rat makes its home in a cool underground burrow in the desert. This kind of home is called its ____."},
+      "answer": {"acceptedValues":["habitat","shelter","home"],"displayAnswer":"habitat"},
+      "explanation": {"text":"The place an animal naturally lives is called its habitat — for a kangaroo rat, that's a cool underground burrow in the desert."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","habitat-vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cedba51017677086",
+      "questionType": "matching",
+      "prompt": {"text":"Match each animal to what it eats."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"rabbit"},"rightId":"r0","rightContent":{"text":"grass and clover"}},
+        {"leftId":"l1","leftContent":{"text":"wolf"},"rightId":"r1","rightContent":{"text":"other animals, like deer"}},
+        {"leftId":"l2","leftContent":{"text":"raccoon"},"rightId":"r2","rightContent":{"text":"fruit, insects, and small animals"}},
+        {"leftId":"l3","leftContent":{"text":"koala"},"rightId":"r3","rightContent":{"text":"eucalyptus leaves"}},
+        {"leftId":"l4","leftContent":{"text":"polar bear"},"rightId":"r4","rightContent":{"text":"seals and fish"}}
+      ],
+      "explanation": {"text":"Different animals eat different things depending on whether they are herbivores, carnivores, or omnivores."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","food","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0e7178b651784eb1",
+      "questionType": "matching",
+      "prompt": {"text":"Match each animal to its home."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"bird"},"rightId":"r0","rightContent":{"text":"a nest"}},
+        {"leftId":"l1","leftContent":{"text":"ant"},"rightId":"r1","rightContent":{"text":"an underground colony"}},
+        {"leftId":"l2","leftContent":{"text":"wolf"},"rightId":"r2","rightContent":{"text":"a den, shared with its pack"}},
+        {"leftId":"l3","leftContent":{"text":"hermit crab"},"rightId":"r3","rightContent":{"text":"a shell it finds, since it does not grow its own"}},
+        {"leftId":"l4","leftContent":{"text":"otter"},"rightId":"r4","rightContent":{"text":"a riverbank den called a lodge"}}
+      ],
+      "explanation": {"text":"Animals build or find different kinds of homes to stay safe and raise their young."},
+      "difficultyTier": "medium",
+      "tags": ["animal-needs","shelter","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

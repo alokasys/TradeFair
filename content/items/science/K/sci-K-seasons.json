@@ -1,0 +1,1215 @@
+{
+  "skillId": "sci-K-seasons",
+  "subject": "science",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_26ef0f700d66d223",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many seasons are there in a year?"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":false},
+        {"id":"c","content":{"text":"4"},"isCorrect":true},
+        {"id":"d","content":{"text":"5"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There are 4 seasons: spring, summer, fall (autumn), and winter."},
+      "difficultyTier": "easy",
+      "tags": ["seasons"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_14bae377ecc246c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season comes after winter?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"c","content":{"text":"Spring"},"isCorrect":true},
+        {"id":"d","content":{"text":"Autumn"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The seasons go: winter → spring → summer → fall → winter again."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","order"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f9ce43d84971ffe0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which season do many trees lose their leaves?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":true},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In fall (autumn), leaves change color and fall from trees."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","trees"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f5bf8ce7ec02289a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the weather usually like in Spring?"},
+      "options": [
+        {"id":"a","content":{"text":"mild weather with some rain, and warmer days than winter"},"isCorrect":true},
+        {"id":"b","content":{"text":"hot and sunny, with the longest days of the year"},"isCorrect":false},
+        {"id":"c","content":{"text":"cool and breezy, getting colder as it goes on"},"isCorrect":false},
+        {"id":"d","content":{"text":"cold, and in many places it snows"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The weather in Spring is usually mild weather with some rain, and warmer days than winter."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fc755a91ed1ad744",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What would you most likely wear in Spring?"},
+      "options": [
+        {"id":"a","content":{"text":"shorts and a t-shirt"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sweater or light jacket"},"isCorrect":false},
+        {"id":"c","content":{"text":"a warm coat, hat, and gloves"},"isCorrect":false},
+        {"id":"d","content":{"text":"a light jacket"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In Spring, you would likely wear a light jacket."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3661d0bfe7fc4ac9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens in nature during Spring?"},
+      "options": [
+        {"id":"a","content":{"text":"trees are full of green leaves"},"isCorrect":false},
+        {"id":"b","content":{"text":"some animals hibernate (sleep) through the cold months"},"isCorrect":false},
+        {"id":"c","content":{"text":"flowers bloom and many baby animals are born"},"isCorrect":true},
+        {"id":"d","content":{"text":"leaves change color and fall off the trees"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In Spring, flowers bloom and many baby animals are born."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a055977cc23f1eec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which activity best fits Spring?"},
+      "options": [
+        {"id":"a","content":{"text":"building a snowman"},"isCorrect":false},
+        {"id":"b","content":{"text":"swimming outside"},"isCorrect":false},
+        {"id":"c","content":{"text":"raking fallen leaves"},"isCorrect":false},
+        {"id":"d","content":{"text":"planting seeds in a garden"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Planting seeds in a garden is a good activity for Spring."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5823e91762d4d755",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season comes right after Spring?"},
+      "options": [
+        {"id":"a","content":{"text":"Winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Summer"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The seasons go in order: Spring, Summer, Fall, Winter, and then back to Spring. After Spring comes Summer."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_98b3a69097038637",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season comes right before Spring?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Winter"},"isCorrect":true},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The seasons go in order: Spring, Summer, Fall, Winter, and then back to Spring. Before Spring comes Winter."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0dc5d89019662a10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the weather usually like in Summer?"},
+      "options": [
+        {"id":"a","content":{"text":"cold, and in many places it snows"},"isCorrect":false},
+        {"id":"b","content":{"text":"hot and sunny, with the longest days of the year"},"isCorrect":true},
+        {"id":"c","content":{"text":"mild weather with some rain, and warmer days than winter"},"isCorrect":false},
+        {"id":"d","content":{"text":"cool and breezy, getting colder as it goes on"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The weather in Summer is usually hot and sunny, with the longest days of the year."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4e4afbfe05d0e4de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What would you most likely wear in Summer?"},
+      "options": [
+        {"id":"a","content":{"text":"shorts and a t-shirt"},"isCorrect":true},
+        {"id":"b","content":{"text":"a light jacket"},"isCorrect":false},
+        {"id":"c","content":{"text":"a sweater or light jacket"},"isCorrect":false},
+        {"id":"d","content":{"text":"a warm coat, hat, and gloves"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In Summer, you would likely wear shorts and a t-shirt."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_66054fa8666291a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens in nature during Summer?"},
+      "options": [
+        {"id":"a","content":{"text":"flowers bloom and many baby animals are born"},"isCorrect":false},
+        {"id":"b","content":{"text":"leaves change color and fall off the trees"},"isCorrect":false},
+        {"id":"c","content":{"text":"some animals hibernate (sleep) through the cold months"},"isCorrect":false},
+        {"id":"d","content":{"text":"trees are full of green leaves"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In Summer, trees are full of green leaves."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5b5dee3cbed15adb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which activity best fits Summer?"},
+      "options": [
+        {"id":"a","content":{"text":"swimming outside"},"isCorrect":true},
+        {"id":"b","content":{"text":"building a snowman"},"isCorrect":false},
+        {"id":"c","content":{"text":"planting seeds in a garden"},"isCorrect":false},
+        {"id":"d","content":{"text":"raking fallen leaves"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Swimming outside is a good activity for Summer."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_922c03bb8ee3049f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season comes right after Summer?"},
+      "options": [
+        {"id":"a","content":{"text":"Winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fall"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The seasons go in order: Spring, Summer, Fall, Winter, and then back to Spring. After Summer comes Fall."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f266961137e31b79",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season comes right before Summer?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":true},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The seasons go in order: Spring, Summer, Fall, Winter, and then back to Spring. Before Summer comes Spring."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d9385c77f0bfe5b7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the weather usually like in Fall?"},
+      "options": [
+        {"id":"a","content":{"text":"hot and sunny, with the longest days of the year"},"isCorrect":false},
+        {"id":"b","content":{"text":"cool and breezy, getting colder as it goes on"},"isCorrect":true},
+        {"id":"c","content":{"text":"cold, and in many places it snows"},"isCorrect":false},
+        {"id":"d","content":{"text":"mild weather with some rain, and warmer days than winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The weather in Fall is usually cool and breezy, getting colder as it goes on."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_352f3099fcdd993a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What would you most likely wear in Fall?"},
+      "options": [
+        {"id":"a","content":{"text":"a sweater or light jacket"},"isCorrect":true},
+        {"id":"b","content":{"text":"a warm coat, hat, and gloves"},"isCorrect":false},
+        {"id":"c","content":{"text":"a light jacket"},"isCorrect":false},
+        {"id":"d","content":{"text":"shorts and a t-shirt"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In Fall, you would likely wear a sweater or light jacket."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_efd21a7784390de0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens in nature during Fall?"},
+      "options": [
+        {"id":"a","content":{"text":"trees are full of green leaves"},"isCorrect":false},
+        {"id":"b","content":{"text":"flowers bloom and many baby animals are born"},"isCorrect":false},
+        {"id":"c","content":{"text":"leaves change color and fall off the trees"},"isCorrect":true},
+        {"id":"d","content":{"text":"some animals hibernate (sleep) through the cold months"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In Fall, leaves change color and fall off the trees."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_340961b00a0f1ffa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which activity best fits Fall?"},
+      "options": [
+        {"id":"a","content":{"text":"raking fallen leaves"},"isCorrect":true},
+        {"id":"b","content":{"text":"swimming outside"},"isCorrect":false},
+        {"id":"c","content":{"text":"building a snowman"},"isCorrect":false},
+        {"id":"d","content":{"text":"planting seeds in a garden"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Raking fallen leaves is a good activity for Fall."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_59b5cc69c5664434",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season comes right after Fall?"},
+      "options": [
+        {"id":"a","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The seasons go in order: Spring, Summer, Fall, Winter, and then back to Spring. After Fall comes Winter."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a007b373a251e892",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season comes right before Fall?"},
+      "options": [
+        {"id":"a","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The seasons go in order: Spring, Summer, Fall, Winter, and then back to Spring. Before Fall comes Summer."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_da139223866f24de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the weather usually like in Winter?"},
+      "options": [
+        {"id":"a","content":{"text":"cold, and in many places it snows"},"isCorrect":true},
+        {"id":"b","content":{"text":"mild weather with some rain, and warmer days than winter"},"isCorrect":false},
+        {"id":"c","content":{"text":"hot and sunny, with the longest days of the year"},"isCorrect":false},
+        {"id":"d","content":{"text":"cool and breezy, getting colder as it goes on"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The weather in Winter is usually cold, and in many places it snows."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_10501cd6a4e008b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What would you most likely wear in Winter?"},
+      "options": [
+        {"id":"a","content":{"text":"shorts and a t-shirt"},"isCorrect":false},
+        {"id":"b","content":{"text":"a warm coat, hat, and gloves"},"isCorrect":true},
+        {"id":"c","content":{"text":"a sweater or light jacket"},"isCorrect":false},
+        {"id":"d","content":{"text":"a light jacket"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In Winter, you would likely wear a warm coat, hat, and gloves."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5e686e23fc09058b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens in nature during Winter?"},
+      "options": [
+        {"id":"a","content":{"text":"leaves change color and fall off the trees"},"isCorrect":false},
+        {"id":"b","content":{"text":"some animals hibernate (sleep) through the cold months"},"isCorrect":true},
+        {"id":"c","content":{"text":"flowers bloom and many baby animals are born"},"isCorrect":false},
+        {"id":"d","content":{"text":"trees are full of green leaves"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In Winter, some animals hibernate (sleep) through the cold months."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eaad68b0656cedab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which activity best fits Winter?"},
+      "options": [
+        {"id":"a","content":{"text":"planting seeds in a garden"},"isCorrect":false},
+        {"id":"b","content":{"text":"building a snowman"},"isCorrect":true},
+        {"id":"c","content":{"text":"swimming outside"},"isCorrect":false},
+        {"id":"d","content":{"text":"raking fallen leaves"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Building a snowman is a good activity for Winter."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d9ae07de6bee959a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season comes right after Winter?"},
+      "options": [
+        {"id":"a","content":{"text":"Winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Spring"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The seasons go in order: Spring, Summer, Fall, Winter, and then back to Spring. After Winter comes Spring."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_31ed1d1934efd8c8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which season comes right before Winter?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Fall"},"isCorrect":true},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The seasons go in order: Spring, Summer, Fall, Winter, and then back to Spring. Before Winter comes Fall."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0eb1f45fb8b7880b",
+      "questionType": "true_false",
+      "prompt": {"text":"There are 4 seasons in a year."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — the 4 seasons are spring, summer, fall, and winter."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c651117fbb257361",
+      "questionType": "true_false",
+      "prompt": {"text":"It usually snows a lot in the summer."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — summer is the hottest season. Snow usually falls in winter."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e13234aa9d528912",
+      "questionType": "true_false",
+      "prompt": {"text":"Leaves on many trees change color and fall off during autumn (fall)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — this is one of the most noticeable signs of fall."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1ff6671a5349099e",
+      "questionType": "true_false",
+      "prompt": {"text":"Winter comes right after spring."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — summer comes after spring. Winter comes after fall."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2dbc82e27542e554",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the seasons in order, starting with winter."},
+      "items": [
+        {"id":"a","content":{"text":"Winter"},"correctPosition":0},
+        {"id":"b","content":{"text":"Spring"},"correctPosition":1},
+        {"id":"c","content":{"text":"Summer"},"correctPosition":2},
+        {"id":"d","content":{"text":"Fall"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Starting from winter, the seasons cycle: Winter → Spring → Summer → Fall, and then back to Winter again."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7a0816b0301d90a5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you see flowers blooming all over the yard. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Spring"},"isCorrect":true},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you see flowers blooming all over the yard, it is most likely spring."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_231a1fbb39c7cad1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine a farmer is planting seeds in the fields. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":true},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When a farmer is planting seeds in the fields, it is most likely spring."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ce4fcaff735300d9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you see baby chicks and lambs on a farm. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Spring"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you see baby chicks and lambs on a farm, it is most likely spring."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_93dd66bdcb75502c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine birds are building nests in the trees. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Spring"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When birds are building nests in the trees, it is most likely spring."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1aa58c93125f7065",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine trees are growing new green leaves. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":true},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When trees are growing new green leaves, it is most likely spring."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_adfd394629283c66",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you see a rainbow after a rain shower. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":true},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you see a rainbow after a rain shower, it is most likely spring."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d98ed39a02460964",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine ducklings are swimming behind their mother. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Spring"},"isCorrect":true},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When ducklings are swimming behind their mother, it is most likely spring."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d6459c8f252ae032",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine bees are buzzing from flower to flower. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":true},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When bees are buzzing from flower to flower, it is most likely spring."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d5e192cd34ed11d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine the snow is melting and the air is getting warmer. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Spring"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When the snow is melting and the air is getting warmer, it is most likely spring."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e9b55d4050525ea9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you see tulips and daffodils blooming. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":true},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you see tulips and daffodils blooming, it is most likely spring."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f82061daed900a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine kids are flying kites on a breezy day. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Spring"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When kids are flying kites on a breezy day, it is most likely spring."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0d53de486802ac11",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine frogs are hopping near a pond after hatching from tadpoles. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Spring"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When frogs are hopping near a pond after hatching from tadpoles, it is most likely spring."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2d2ef006dcbc183a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine the pool is open and kids are swimming. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the pool is open and kids are swimming, it is most likely summer."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e07003f4b7cb4f78",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine it is the hottest, sunniest day of the year. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When it is the hottest, sunniest day of the year, it is most likely summer."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2e3fb70df1cb0f9e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine families are having a picnic at the beach. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When families are having a picnic at the beach, it is most likely summer."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ad9bc450ab0e6b74",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine fireflies are glowing in the yard after dark. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When fireflies are glowing in the yard after dark, it is most likely summer."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_22f413623db853cd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine kids are eating ice cream to cool off. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When kids are eating ice cream to cool off, it is most likely summer."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ebd6a88932d9913d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine there is no school because it is summer vacation. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When there is no school because it is summer vacation, it is most likely summer."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_de8165240fa65500",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine a sprinkler is running on the lawn. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When a sprinkler is running on the lawn, it is most likely summer."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a8d8be4316934950",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine watermelon is ripe and ready to eat. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When watermelon is ripe and ready to eat, it is most likely summer."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4f746e7f589ef66e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine the daylight lasts much longer into the evening. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the daylight lasts much longer into the evening, it is most likely summer."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_669ee6759d3b02bf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine a family is camping and roasting marshmallows. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When a family is camping and roasting marshmallows, it is most likely summer."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f8497fc2e3004709",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine everyone is wearing sunscreen and flip-flops. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Summer"},"isCorrect":true},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When everyone is wearing sunscreen and flip-flops, it is most likely summer."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0061a94a5e2fa4a3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine leaves are turning red, orange, and yellow. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fall"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When leaves are turning red, orange, and yellow, it is most likely fall."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aa732f16ad306c72",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you see piles of raked leaves in the yard. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fall"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you see piles of raked leaves in the yard, it is most likely fall."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6ef787a72ce8ee43",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine farmers are picking pumpkins and apples. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":true},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When farmers are picking pumpkins and apples, it is most likely fall."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0c6795d58e047998",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine geese are flying south in a V-shaped formation. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Fall"},"isCorrect":true},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When geese are flying south in a V-shaped formation, it is most likely fall."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8862bd22a37d571f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine squirrels are gathering acorns to store for winter. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":true},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When squirrels are gathering acorns to store for winter, it is most likely fall."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e792708809cb643a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine kids are going back to school with new backpacks. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":true},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When kids are going back to school with new backpacks, it is most likely fall."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bcf4d8d373ab44ee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine the air feels cool and crisp. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Fall"},"isCorrect":true},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the air feels cool and crisp, it is most likely fall."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0896b8d945600d10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine a family is going on a hayride. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Fall"},"isCorrect":true},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When a family is going on a hayride, it is most likely fall."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_20e045dfd6c6bf38",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine people are carving jack-o-lanterns for Halloween. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Fall"},"isCorrect":true},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When people are carving jack-o-lanterns for Halloween, it is most likely fall."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_91f8abf0d360dec4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine the days are getting noticeably shorter. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fall"},"isCorrect":true},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the days are getting noticeably shorter, it is most likely fall."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c97315befb204268",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine snow is falling and covering the ground. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Winter"},"isCorrect":true},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When snow is falling and covering the ground, it is most likely winter."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3a740bf49540bf60",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine kids are building a snowman in the yard. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When kids are building a snowman in the yard, it is most likely winter."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d8b5a773509b8f37",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine a pond has frozen over for ice skating. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Winter"},"isCorrect":true},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When a pond has frozen over for ice skating, it is most likely winter."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ded92edb8e24f9c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine the trees are bare, with no leaves at all. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Winter"},"isCorrect":true},
+        {"id":"d","content":{"text":"Fall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the trees are bare, with no leaves at all, it is most likely winter."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_458c692a824cd283",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine a family is drinking hot cocoa by the fire. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Winter"},"isCorrect":true},
+        {"id":"d","content":{"text":"Fall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When a family is drinking hot cocoa by the fire, it is most likely winter."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a4c72b455d4556d0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine icicles are hanging from the roof. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When icicles are hanging from the roof, it is most likely winter."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0eb38b62364b2606",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine it is the shortest, darkest day of the year. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Winter"},"isCorrect":true},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When it is the shortest, darkest day of the year, it is most likely winter."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_210b7eb5e471797f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine kids are sledding down a snowy hill. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Winter"},"isCorrect":true},
+        {"id":"d","content":{"text":"Fall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When kids are sledding down a snowy hill, it is most likely winter."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3da726b7fd9801a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you need a heavy coat, hat, and mittens to go outside. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Fall"},"isCorrect":false},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Winter"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you need a heavy coat, hat, and mittens to go outside, it is most likely winter."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d9625cde5f3817f0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine some animals, like bears, are hibernating. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Winter"},"isCorrect":true},
+        {"id":"b","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When some animals, like bears, are hibernating, it is most likely winter."},
+      "difficultyTier": "easy",
+      "tags": ["seasons","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e10803c021ac73ce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine frost is covering the windows in the morning. Which season is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Spring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Winter"},"isCorrect":true},
+        {"id":"c","content":{"text":"Summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When frost is covering the windows in the morning, it is most likely winter."},
+      "difficultyTier": "medium",
+      "tags": ["seasons","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "skillId": "ela-5-theme",
+  "subject": "ela",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_9520e39712d2aa32",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A story shows that a character works hard, fails many times, but finally succeeds. What is the THEME?"},
+      "options": [
+        {"id":"a","content":{"text":"Hard work is a waste of time."},"isCorrect":false},
+        {"id":"b","content":{"text":"Failure is embarrassing."},"isCorrect":false},
+        {"id":"c","content":{"text":"Persistence leads to success."},"isCorrect":true},
+        {"id":"d","content":{"text":"Success is easy."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The theme is the life lesson. The story teaches us that persistence (not giving up) leads to success."},
+      "difficultyTier": "medium",
+      "tags": ["theme","reading-comprehension"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8ff647701c293a6b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the difference between a TOPIC and a THEME?"},
+      "options": [
+        {"id":"a","content":{"text":"They are the same thing, just two names"},"isCorrect":false},
+        {"id":"b","content":{"text":"Topic = what the story is about; theme = the lesson or message"},"isCorrect":true},
+        {"id":"c","content":{"text":"Theme = what the story is about; topic = the lesson or message"},"isCorrect":false},
+        {"id":"d","content":{"text":"Topic is for fiction; theme is for nonfiction"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Topic = the subject (e.g., friendship). Theme = the message or lesson (e.g., true friends support each other)."},
+      "difficultyTier": "hard",
+      "tags": ["theme","vocabulary"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_87687df089c6523f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this summary: \"A tortoise and a hare race. The hare is much faster but stops to nap, confident he will win easily. The slow, steady tortoise keeps moving and crosses the finish line first.\" What is the THEME (the lesson or message) of this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Racing against friends is dangerous and unfair"},"isCorrect":false},
+        {"id":"b","content":{"text":"Hares are faster than tortoises in every race"},"isCorrect":false},
+        {"id":"c","content":{"text":"Slow, steady effort can beat talent and overconfidence"},"isCorrect":true},
+        {"id":"d","content":{"text":"Resting before a big race helps you win"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The fast hare loses because he is overconfident and naps, while the slow tortoise wins by not stopping. The lesson is about steady effort."},
+      "difficultyTier": "medium",
+      "tags": ["theme","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0c6859d07d6507cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this summary: \"A shepherd boy repeatedly tricks villagers by crying \"Wolf!\" when there is no wolf. When a real wolf finally attacks, no one believes his cries for help.\" What is the THEME (the lesson or message) of this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Shepherds should keep dogs to guard sheep"},"isCorrect":false},
+        {"id":"b","content":{"text":"Wolves are dangerous animals to be around"},"isCorrect":false},
+        {"id":"c","content":{"text":"If you lie often, people stop believing you"},"isCorrect":true},
+        {"id":"d","content":{"text":"Villages need more guards at night"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After the boy's many false alarms, no one believes him when the wolf is real. The lesson is that lying costs you people's trust."},
+      "difficultyTier": "medium",
+      "tags": ["theme","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3509886831a62c18",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this summary: \"An ant works hard all summer storing food, while a grasshopper plays and makes fun of the ant. When winter comes, the grasshopper has no food, but the ant is prepared.\" What is the THEME (the lesson or message) of this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Ants are stronger than grasshoppers"},"isCorrect":false},
+        {"id":"b","content":{"text":"Grasshoppers cannot survive winter"},"isCorrect":false},
+        {"id":"c","content":{"text":"It is wise to prepare for the future"},"isCorrect":true},
+        {"id":"d","content":{"text":"Summer is the best season to play"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ant works and stores food, so it is ready for winter; the grasshopper plays and goes hungry. The lesson is to prepare for what's ahead."},
+      "difficultyTier": "medium",
+      "tags": ["theme","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a149fd690e1aad71",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this summary: \"A young girl is kind to an old woman who turns out to be a powerful fairy in disguise. The fairy rewards the girl’s kindness with a wonderful gift.\" What is the THEME (the lesson or message) of this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Be careful when talking to strangers"},"isCorrect":false},
+        {"id":"b","content":{"text":"Old women in stories are often fairies in disguise"},"isCorrect":false},
+        {"id":"c","content":{"text":"Kindness to others, even strangers, is often rewarded"},"isCorrect":true},
+        {"id":"d","content":{"text":"Gifts matter more than being kind"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The girl is kind to a stranger without expecting anything, and her kindness is rewarded. That is the lesson."},
+      "difficultyTier": "medium",
+      "tags": ["theme","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a9eac971637d5c91",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this summary: \"A crow finds a pitcher with a little water at the bottom, too low for his beak to reach. He drops pebbles in one by one until the water rises high enough to drink.\" What is the THEME (the lesson or message) of this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Some problems are too hard to solve"},"isCorrect":false},
+        {"id":"b","content":{"text":"Crows need help from people to get water"},"isCorrect":false},
+        {"id":"c","content":{"text":"Clever thinking can solve a hard problem"},"isCorrect":true},
+        {"id":"d","content":{"text":"Pebbles are more useful than water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The crow can't reach the water, so he thinks of a clever plan, dropping pebbles to raise it. The lesson is that clever thinking solves problems."},
+      "difficultyTier": "medium",
+      "tags": ["theme","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ed900222640a230f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this summary: \"A boy who is afraid of the dark must walk home alone one night. Along the way, he discovers that the \"monster\" shadows were just trees and recognizes that his fear was worse than reality.\" What is the THEME (the lesson or message) of this story?"},
+      "options": [
+        {"id":"a","content":{"text":"Fear can make things seem worse than they are"},"isCorrect":true},
+        {"id":"b","content":{"text":"The dark is full of dangerous things"},"isCorrect":false},
+        {"id":"c","content":{"text":"Trees can turn into monsters at night"},"isCorrect":false},
+        {"id":"d","content":{"text":"Walking alone at night is a safe thing to do"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The boy fears monster shadows that turn out to be trees, so the lesson is that fear can make things seem worse than they are."},
+      "difficultyTier": "medium",
+      "tags": ["theme","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e66f4d1e4d165157",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The THEME of a story is different from its TOPIC because theme is:"},
+      "options": [
+        {"id":"a","content":{"text":"The time and place where the story's events happen"},"isCorrect":false},
+        {"id":"b","content":{"text":"Stated directly in the title of the story"},"isCorrect":false},
+        {"id":"c","content":{"text":"The lesson or message, while topic is what it is about"},"isCorrect":true},
+        {"id":"d","content":{"text":"Found in nonfiction but not in stories"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Topic is what a story is about (e.g., \"a race\"); theme is the deeper lesson or message (e.g., \"persistence pays off\")."},
+      "difficultyTier": "hard",
+      "tags": ["theme","vocabulary","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

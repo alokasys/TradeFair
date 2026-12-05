@@ -1,0 +1,135 @@
+{
+  "id": "buildings-that-bend",
+  "skillId": "ela-4-reading-informational",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "title": "Buildings That Bend",
+  "kind": "informational",
+  "source": {"type":"original","author":"mindmesh-ca","aiAssisted":true},
+  "paragraphs": [
+    "An earthquake happens when huge pieces of rock deep underground suddenly slip and move. The ground above shakes, sometimes hard enough to knock buildings down. Many injuries in earthquakes happen when parts of buildings break and fall. So engineers ask an important question: how can we make buildings that stay standing?",
+    "Stiff, brittle buildings are a problem. A brick wall with nothing inside to hold it together can crack and crumble when the ground shakes back and forth. Engineers have found several ways to solve this problem.",
+    "One way is to let a building bend. Tall buildings can have frames of steel, which bends a little without breaking. Many buildings also have braces shaped like the letter X between their beams. The braces keep the walls from leaning too far one way or the other.",
+    "Another way is to keep the shaking from reaching the building. Some buildings sit on special pads called base isolators, made of layers of rubber and steel. When the ground moves, the pads flex. The ground slides back and forth beneath the building, while the building itself moves much less.",
+    "A third way is to add a weight that swings against the motion. Taipei 101 is a very tall skyscraper in Taiwan. Near its top hangs a giant steel ball that weighs 660 metric tons. When an earthquake or a strong wind makes the building sway, the ball swings the other way and helps steady it.",
+    "Engineers study buildings after big earthquakes to see which ones stood and which ones fell. Then building rules are changed to match what they learn. Places such as California and Japan have strict rules for how new buildings must be built to stand up to earthquakes."
+  ],
+  "items": [
+    {
+      "id": "q_06f74341eca6ab02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What causes an earthquake?"},
+      "options": [
+        {"id":"a","content":{"text":"Strong winds push against tall buildings."},"isCorrect":false},
+        {"id":"b","content":{"text":"Heavy rain soaks deep into the ground."},"isCorrect":false},
+        {"id":"c","content":{"text":"A giant steel ball swings back and forth."},"isCorrect":false},
+        {"id":"d","content":{"text":"Rock deep underground suddenly slips and moves."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Paragraph 1 says an earthquake happens when huge pieces of rock deep underground suddenly slip and move."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.1"],
+      "dok": 1,
+      "hint": {"text":"Read the first sentence."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_63461b267c0250cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How is the text organized?"},
+      "options": [
+        {"id":"a","content":{"text":"It tells the life story of one famous engineer."},"isCorrect":false},
+        {"id":"b","content":{"text":"It compares earthquakes in two different countries."},"isCorrect":false},
+        {"id":"c","content":{"text":"It describes a problem and several ways to solve it."},"isCorrect":true},
+        {"id":"d","content":{"text":"It lists events in the order they happened."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraphs 1 and 2 describe the problem: shaking breaks buildings. Paragraphs 3 to 5 give three ways engineers solve it."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.5"],
+      "dok": 2,
+      "hint": {"text":"Look at the last sentence of paragraph 2."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_73b4c00c654443d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What are base isolators?"},
+      "options": [
+        {"id":"a","content":{"text":"braces shaped like the letter X"},"isCorrect":false},
+        {"id":"b","content":{"text":"frames of steel that bend a little"},"isCorrect":false},
+        {"id":"c","content":{"text":"weights that swing near a building's top"},"isCorrect":false},
+        {"id":"d","content":{"text":"pads that let the ground move under a building"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Paragraph 4 says base isolators are pads of rubber and steel that flex, so the ground slides beneath the building while the building moves less."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.4"],
+      "dok": 2,
+      "hint": {"text":"Read paragraph 4."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e793ae6d541ab401",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are ways engineers help buildings stand up to earthquakes? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"pads of rubber and steel under the building"},"isCorrect":true},
+        {"id":"b","content":{"text":"braces shaped like the letter X"},"isCorrect":true},
+        {"id":"c","content":{"text":"brick walls with nothing inside them"},"isCorrect":false},
+        {"id":"d","content":{"text":"steel frames that bend a little"},"isCorrect":true},
+        {"id":"e","content":{"text":"making buildings stiff so they cannot move"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Paragraphs 3 and 4 describe steel frames, X-shaped braces and base isolators. Paragraph 2 explains that stiff brick walls are the problem, not the solution."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.2"],
+      "dok": 2,
+      "hint": {"text":"Paragraphs 3 and 4 each describe a way."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d417d830a19d8095",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does the steel ball in Taipei 101 help the building?"},
+      "options": [
+        {"id":"a","content":{"text":"It swings the other way and steadies the building."},"isCorrect":true},
+        {"id":"b","content":{"text":"It holds the building down to the ground."},"isCorrect":false},
+        {"id":"c","content":{"text":"It warns people before an earthquake starts."},"isCorrect":false},
+        {"id":"d","content":{"text":"It makes the building too heavy to shake."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 5 says that when the building sways, the ball swings the other way and helps steady it."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.3"],
+      "dok": 2,
+      "hint": {"text":"Read the last sentence of paragraph 5."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c8ba4a0e34dedc1c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which detail does the author use to support the point that stiff buildings are a problem?"},
+      "options": [
+        {"id":"a","content":{"text":"Taipei 101 is a very tall skyscraper."},"isCorrect":false},
+        {"id":"b","content":{"text":"A brick wall can crack and crumble in shaking."},"isCorrect":true},
+        {"id":"c","content":{"text":"California has strict building rules."},"isCorrect":false},
+        {"id":"d","content":{"text":"Steel bends a little without breaking."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 2 makes the point that stiff, brittle buildings are a problem, and supports it with the example of a brick wall that cracks and crumbles."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.8"],
+      "dok": 3,
+      "hint": {"text":"Which detail is in paragraph 2?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

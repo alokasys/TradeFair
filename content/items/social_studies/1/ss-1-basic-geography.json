@@ -1,0 +1,416 @@
+{
+  "skillId": "ss-1-basic-geography",
+  "subject": "social_studies",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_0878092cd86dd370",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A continent is:"},
+      "options": [
+        {"id":"a","content":{"text":"A small island"},"isCorrect":false},
+        {"id":"b","content":{"text":"A very large landmass"},"isCorrect":true},
+        {"id":"c","content":{"text":"A deep part of the ocean"},"isCorrect":false},
+        {"id":"d","content":{"text":"A city"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A continent is a very large area of land. There are 7 continents on Earth."},
+      "difficultyTier": "easy",
+      "tags": ["geography","continents"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ff6e63e4fff5a015",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many continents are there?"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"6"},"isCorrect":false},
+        {"id":"c","content":{"text":"7"},"isCorrect":true},
+        {"id":"d","content":{"text":"8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There are 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America, and South America."},
+      "difficultyTier": "easy",
+      "tags": ["geography","continents"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c7381b52b68b335a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many continents are there on Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"6"},"isCorrect":false},
+        {"id":"c","content":{"text":"8"},"isCorrect":false},
+        {"id":"d","content":{"text":"7"},"isCorrect":true}
+      ],
+      "explanation": {"text":"There are 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America, and South America."},
+      "difficultyTier": "easy",
+      "tags": ["geography","continents","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_05f2df900a47b42b",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these continents in alphabetical order."},
+      "items": [
+        {"id":"a","content":{"text":"Africa"},"correctPosition":0},
+        {"id":"b","content":{"text":"Antarctica"},"correctPosition":1},
+        {"id":"c","content":{"text":"Asia"},"correctPosition":2},
+        {"id":"d","content":{"text":"Australia"},"correctPosition":3},
+        {"id":"e","content":{"text":"Europe"},"correctPosition":4},
+        {"id":"f","content":{"text":"North America"},"correctPosition":5},
+        {"id":"g","content":{"text":"South America"},"correctPosition":6}
+      ],
+      "explanation": {"text":"Putting the 7 continents in alphabetical order: Africa, Antarctica, Asia, Australia, Europe, North America, South America."},
+      "difficultyTier": "medium",
+      "tags": ["geography","continents","sequence","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2d1167ed1a447cb5",
+      "questionType": "true_false",
+      "prompt": {"text":"Africa is one of the 7 continents on Earth."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Africa is one of the 7 continents."},
+      "difficultyTier": "easy",
+      "tags": ["geography","continents","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d4c63c2ad25243fb",
+      "questionType": "true_false",
+      "prompt": {"text":"Antarctica is one of the 7 continents on Earth."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Antarctica is one of the 7 continents."},
+      "difficultyTier": "easy",
+      "tags": ["geography","continents","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9f869d6274f7a712",
+      "questionType": "true_false",
+      "prompt": {"text":"Asia is one of the 7 continents on Earth."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Asia is one of the 7 continents."},
+      "difficultyTier": "easy",
+      "tags": ["geography","continents","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ffba73e90854d662",
+      "questionType": "true_false",
+      "prompt": {"text":"Australia is one of the 7 continents on Earth."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Australia is one of the 7 continents."},
+      "difficultyTier": "medium",
+      "tags": ["geography","continents","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8bed7848e26f0607",
+      "questionType": "true_false",
+      "prompt": {"text":"Europe is one of the 7 continents on Earth."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Europe is one of the 7 continents."},
+      "difficultyTier": "medium",
+      "tags": ["geography","continents","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a24c0effb81a9a48",
+      "questionType": "true_false",
+      "prompt": {"text":"North America is one of the 7 continents on Earth."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"North America is one of the 7 continents."},
+      "difficultyTier": "medium",
+      "tags": ["geography","continents","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9ddbd920deccfbf7",
+      "questionType": "true_false",
+      "prompt": {"text":"South America is one of the 7 continents on Earth."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"South America is one of the 7 continents."},
+      "difficultyTier": "medium",
+      "tags": ["geography","continents","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_71b9985a0e1dc2a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is \"Pacific Ocean\" a real ocean on Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"Pacific Desert"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pacific Ocean"},"isCorrect":true},
+        {"id":"c","content":{"text":"Atlantic Mountain"},"isCorrect":false},
+        {"id":"d","content":{"text":"Indian Forest"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pacific Ocean is one of Earth’s five oceans."},
+      "difficultyTier": "easy",
+      "tags": ["geography","oceans","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fb0b148440c54fa0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is \"Atlantic Ocean\" a real ocean on Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"Atlantic Mountain"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pacific Desert"},"isCorrect":false},
+        {"id":"c","content":{"text":"Atlantic Ocean"},"isCorrect":true},
+        {"id":"d","content":{"text":"Indian Forest"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Atlantic Ocean is one of Earth’s five oceans."},
+      "difficultyTier": "easy",
+      "tags": ["geography","oceans","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e186b5591c759d49",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is \"Indian Ocean\" a real ocean on Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"Indian Forest"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pacific Desert"},"isCorrect":false},
+        {"id":"c","content":{"text":"Atlantic Mountain"},"isCorrect":false},
+        {"id":"d","content":{"text":"Indian Ocean"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Indian Ocean is one of Earth’s five oceans."},
+      "difficultyTier": "easy",
+      "tags": ["geography","oceans","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_31ca3f165fc80631",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which ocean is the smallest and coldest ocean, near the North Pole?"},
+      "options": [
+        {"id":"a","content":{"text":"Arctic Ocean"},"isCorrect":true},
+        {"id":"b","content":{"text":"Pacific Ocean"},"isCorrect":false},
+        {"id":"c","content":{"text":"Atlantic Ocean"},"isCorrect":false},
+        {"id":"d","content":{"text":"Indian Ocean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Arctic Ocean is the smallest and coldest ocean, near the North Pole."},
+      "difficultyTier": "medium",
+      "tags": ["geography","oceans","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b02739e6651d9885",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which ocean is the ocean that surrounds Antarctica?"},
+      "options": [
+        {"id":"a","content":{"text":"Atlantic Ocean"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pacific Ocean"},"isCorrect":false},
+        {"id":"c","content":{"text":"Southern Ocean"},"isCorrect":true},
+        {"id":"d","content":{"text":"Indian Ocean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Southern Ocean is the ocean that surrounds Antarctica."},
+      "difficultyTier": "medium",
+      "tags": ["geography","oceans","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_34c23c6435af4aec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a map?"},
+      "options": [
+        {"id":"a","content":{"text":"A photo of a place taken from the street"},"isCorrect":false},
+        {"id":"b","content":{"text":"A list of the streets in a town"},"isCorrect":false},
+        {"id":"c","content":{"text":"A drawing of a place as seen from above"},"isCorrect":true},
+        {"id":"d","content":{"text":"A book of stories about a place"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A map is a drawing that shows what a place looks like from above."},
+      "difficultyTier": "easy",
+      "tags": ["geography","map-skills","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_faadfa8f12e2d188",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a globe?"},
+      "options": [
+        {"id":"a","content":{"text":"A round model of the Earth"},"isCorrect":true},
+        {"id":"b","content":{"text":"A kind of food"},"isCorrect":false},
+        {"id":"c","content":{"text":"A type of animal"},"isCorrect":false},
+        {"id":"d","content":{"text":"A musical instrument"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A globe is a round model of the Earth."},
+      "difficultyTier": "easy",
+      "tags": ["geography","map-skills","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d43c68ccb69901bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a compass rose?"},
+      "options": [
+        {"id":"a","content":{"text":"A symbol that shows the distance on a map"},"isCorrect":false},
+        {"id":"b","content":{"text":"A box that tells what map symbols mean"},"isCorrect":false},
+        {"id":"c","content":{"text":"A line that shows where a state ends"},"isCorrect":false},
+        {"id":"d","content":{"text":"A symbol that shows the directions on a map"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A compass rose is a symbol on a map that shows north, south, east, and west."},
+      "difficultyTier": "easy",
+      "tags": ["geography","map-skills","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_334f7592b733d11c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The word for the solid, dry part of the Earth’s surface is ____."},
+      "answer": {"acceptedValues":["land"],"displayAnswer":"land"},
+      "explanation": {"text":"Land means the solid, dry part of the Earth’s surface."},
+      "difficultyTier": "medium",
+      "tags": ["geography","map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8e06bebd8d90f04c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The word for the part of Earth’s surface covered by oceans, lakes, and rivers is ____."},
+      "answer": {"acceptedValues":["water"],"displayAnswer":"water"},
+      "explanation": {"text":"Water means the part of Earth’s surface covered by oceans, lakes, and rivers."},
+      "difficultyTier": "medium",
+      "tags": ["geography","map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fdce9c1c6d71d7e3",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The word for a box on a map that explains what each symbol or color means (also called a legend) is ____."},
+      "answer": {"acceptedValues":["map key"],"displayAnswer":"map key"},
+      "explanation": {"text":"Map key means a box on a map that explains what each symbol or color means (also called a legend)."},
+      "difficultyTier": "medium",
+      "tags": ["geography","map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aeee2504f5b6fbeb",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The word for a very tall landform that rises high above the land around it is ____."},
+      "answer": {"acceptedValues":["mountain"],"displayAnswer":"mountain"},
+      "explanation": {"text":"Mountain means a very tall landform that rises high above the land around it."},
+      "difficultyTier": "medium",
+      "tags": ["geography","map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e1051c18ee5a6ebc",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The word for a long, flowing body of water that runs across the land is ____."},
+      "answer": {"acceptedValues":["river"],"displayAnswer":"river"},
+      "explanation": {"text":"River means a long, flowing body of water that runs across the land."},
+      "difficultyTier": "medium",
+      "tags": ["geography","map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a0066481ed6f6da9",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The word for a body of water surrounded by land on all sides is ____."},
+      "answer": {"acceptedValues":["lake"],"displayAnswer":"lake"},
+      "explanation": {"text":"Lake means a body of water surrounded by land on all sides."},
+      "difficultyTier": "medium",
+      "tags": ["geography","map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a991d0b671ef7c4b",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The word for a piece of land completely surrounded by water is ____."},
+      "answer": {"acceptedValues":["island"],"displayAnswer":"island"},
+      "explanation": {"text":"Island means a piece of land completely surrounded by water."},
+      "difficultyTier": "medium",
+      "tags": ["geography","map-skills","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a15ccf2994f4b933",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a border?"},
+      "options": [
+        {"id":"a","content":{"text":"A symbol that shows the directions on a map"},"isCorrect":false},
+        {"id":"b","content":{"text":"A box that tells what map symbols mean"},"isCorrect":false},
+        {"id":"c","content":{"text":"A line where one place ends and another begins"},"isCorrect":true},
+        {"id":"d","content":{"text":"A road that goes through the middle of a town"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A border is a line on a map that shows where one place ends and another begins."},
+      "difficultyTier": "easy",
+      "tags": ["geography","map-skills","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4561007119686877",
+      "questionType": "matching",
+      "prompt": {"text":"Match each map/geography term to its meaning."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"map"},"rightId":"r0","rightContent":{"text":"a drawing that shows what a place looks like from above"}},
+        {"leftId":"l1","leftContent":{"text":"globe"},"rightId":"r1","rightContent":{"text":"a round model of the Earth"}},
+        {"leftId":"l2","leftContent":{"text":"compass rose"},"rightId":"r2","rightContent":{"text":"a symbol on a map that shows north, south, east, and west"}},
+        {"leftId":"l3","leftContent":{"text":"land"},"rightId":"r3","rightContent":{"text":"the solid, dry part of the Earth’s surface"}},
+        {"leftId":"l4","leftContent":{"text":"water"},"rightId":"r4","rightContent":{"text":"the part of Earth’s surface covered by oceans, lakes, and rivers"}},
+        {"leftId":"l5","leftContent":{"text":"map key"},"rightId":"r5","rightContent":{"text":"a box on a map that explains what each symbol or color means (also called a legend)"}},
+        {"leftId":"l6","leftContent":{"text":"mountain"},"rightId":"r6","rightContent":{"text":"a very tall landform that rises high above the land around it"}},
+        {"leftId":"l7","leftContent":{"text":"river"},"rightId":"r7","rightContent":{"text":"a long, flowing body of water that runs across the land"}},
+        {"leftId":"l8","leftContent":{"text":"lake"},"rightId":"r8","rightContent":{"text":"a body of water surrounded by land on all sides"}},
+        {"leftId":"l9","leftContent":{"text":"island"},"rightId":"r9","rightContent":{"text":"a piece of land completely surrounded by water"}},
+        {"leftId":"l10","leftContent":{"text":"border"},"rightId":"r10","rightContent":{"text":"a line on a map that shows where one place ends and another begins"}}
+      ],
+      "explanation": {"text":"Understanding map vocabulary helps you read and use maps and globes."},
+      "difficultyTier": "medium",
+      "tags": ["geography","map-skills","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

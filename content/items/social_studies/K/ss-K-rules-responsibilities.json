@@ -1,0 +1,957 @@
+{
+  "skillId": "ss-K-rules-responsibilities",
+  "subject": "social_studies",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_c680620c191080c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have rules in school?"},
+      "options": [
+        {"id":"a","content":{"text":"To make school harder for us"},"isCorrect":false},
+        {"id":"b","content":{"text":"To keep everyone safe and help us learn"},"isCorrect":true},
+        {"id":"c","content":{"text":"To give teachers more power"},"isCorrect":false},
+        {"id":"d","content":{"text":"Because rules are fun to follow all day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rules help keep everyone safe, treat each other fairly, and create a good environment for learning."},
+      "difficultyTier": "easy",
+      "tags": ["rules","community"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b33126f4e9a4cfaf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What should you do when someone else is talking in class?"},
+      "options": [
+        {"id":"a","content":{"text":"Talk louder so they hear you"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pass notes to a friend"},"isCorrect":false},
+        {"id":"c","content":{"text":"Listen quietly and wait your turn"},"isCorrect":true},
+        {"id":"d","content":{"text":"Get up and leave the room"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Being a good listener means waiting quietly for your turn to speak. This shows respect."},
+      "difficultyTier": "easy",
+      "tags": ["rules","respect"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_aa372785d7c2b5dd",
+      "questionType": "true_false",
+      "prompt": {"text":"A responsibility is something you are supposed to do."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! A responsibility is a duty or task you are expected to do, like putting away your backpack."},
+      "difficultyTier": "easy",
+      "tags": ["responsibilities"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_595e2587a6ff2d82",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Raise your hand before speaking\"?"},
+      "options": [
+        {"id":"a","content":{"text":"so nobody gets hurt by bumping into someone"},"isCorrect":false},
+        {"id":"b","content":{"text":"so everyone gets a turn and the teacher knows who wants to talk"},"isCorrect":true},
+        {"id":"c","content":{"text":"it shows respect and helps you learn what they are saying"},"isCorrect":false},
+        {"id":"d","content":{"text":"it keeps the room safe and ready for the next activity"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We have this rule because so everyone gets a turn and the teacher knows who wants to talk."},
+      "difficultyTier": "medium",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8528df7d5b0da45d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Raise your hand before speaking\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Pushing to the front of the line"},"isCorrect":false},
+        {"id":"b","content":{"text":"Running through the hallway as fast as you can"},"isCorrect":false},
+        {"id":"c","content":{"text":"Taking toys without asking"},"isCorrect":false},
+        {"id":"d","content":{"text":"Raise your hand before speaking"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Raise your hand before speaking\" is a good classroom rule because so everyone gets a turn and the teacher knows who wants to talk."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e791b2940b285a3a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Walk, do not run, in the hallway\"?"},
+      "options": [
+        {"id":"a","content":{"text":"it shows respect and helps you learn what they are saying"},"isCorrect":false},
+        {"id":"b","content":{"text":"so nobody gets hurt by bumping into someone"},"isCorrect":true},
+        {"id":"c","content":{"text":"it keeps the room safe and ready for the next activity"},"isCorrect":false},
+        {"id":"d","content":{"text":"so things stay fair for everyone"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We have this rule because so nobody gets hurt by bumping into someone."},
+      "difficultyTier": "medium",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_934b77eb9e114bdf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Walk, do not run, in the hallway\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Talking whenever you feel like it, even when others are speaking"},"isCorrect":false},
+        {"id":"b","content":{"text":"Taking toys without asking"},"isCorrect":false},
+        {"id":"c","content":{"text":"Pushing to the front of the line"},"isCorrect":false},
+        {"id":"d","content":{"text":"Walk, do not run, in the hallway"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Walk, do not run, in the hallway\" is a good classroom rule because so nobody gets hurt by bumping into someone."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_497fe4a4920b3760",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Listen quietly when someone else is talking\"?"},
+      "options": [
+        {"id":"a","content":{"text":"it keeps the room safe and ready for the next activity"},"isCorrect":false},
+        {"id":"b","content":{"text":"it shows respect and helps you learn what they are saying"},"isCorrect":true},
+        {"id":"c","content":{"text":"so things stay fair for everyone"},"isCorrect":false},
+        {"id":"d","content":{"text":"so you do not hurt another person by accident"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We have this rule because it shows respect and helps you learn what they are saying."},
+      "difficultyTier": "medium",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8f44a927020cf41d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Listen quietly when someone else is talking\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Running through the hallway as fast as you can"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pushing to the front of the line"},"isCorrect":false},
+        {"id":"c","content":{"text":"Talking whenever you feel like it, even when others are speaking"},"isCorrect":false},
+        {"id":"d","content":{"text":"Listen quietly when someone else is talking"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Listen quietly when someone else is talking\" is a good classroom rule because it shows respect and helps you learn what they are saying."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0a5149f0ea89e5fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Clean up your toys and materials after using them\"?"},
+      "options": [
+        {"id":"a","content":{"text":"it keeps the room safe and ready for the next activity"},"isCorrect":true},
+        {"id":"b","content":{"text":"so things stay fair for everyone"},"isCorrect":false},
+        {"id":"c","content":{"text":"so you do not hurt another person by accident"},"isCorrect":false},
+        {"id":"d","content":{"text":"it is a polite and respectful way to talk to others"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We have this rule because it keeps the room safe and ready for the next activity."},
+      "difficultyTier": "medium",
+      "tags": ["rules","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_30b3f7c68e076a83",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Clean up your toys and materials after using them\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Running through the hallway as fast as you can"},"isCorrect":false},
+        {"id":"b","content":{"text":"Talking whenever you feel like it, even when others are speaking"},"isCorrect":false},
+        {"id":"c","content":{"text":"Clean up your toys and materials after using them"},"isCorrect":true},
+        {"id":"d","content":{"text":"Taking toys without asking"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Clean up your toys and materials after using them\" is a good classroom rule because it keeps the room safe and ready for the next activity."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1db50af16dd8d729",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Wait your turn in line\"?"},
+      "options": [
+        {"id":"a","content":{"text":"so things stay fair for everyone"},"isCorrect":true},
+        {"id":"b","content":{"text":"so you do not hurt another person by accident"},"isCorrect":false},
+        {"id":"c","content":{"text":"it is a polite and respectful way to talk to others"},"isCorrect":false},
+        {"id":"d","content":{"text":"it keeps germs away and helps you stay healthy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We have this rule because so things stay fair for everyone."},
+      "difficultyTier": "medium",
+      "tags": ["rules","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0dc9c78b51a9ecf9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Wait your turn in line\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Running through the hallway as fast as you can"},"isCorrect":false},
+        {"id":"b","content":{"text":"Taking toys without asking"},"isCorrect":false},
+        {"id":"c","content":{"text":"Pushing to the front of the line"},"isCorrect":false},
+        {"id":"d","content":{"text":"Wait your turn in line"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Wait your turn in line\" is a good classroom rule because so things stay fair for everyone."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_33f55e27ab27c839",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Keep your hands to yourself\"?"},
+      "options": [
+        {"id":"a","content":{"text":"so the classroom stays calm and everyone can focus on learning"},"isCorrect":false},
+        {"id":"b","content":{"text":"it is a polite and respectful way to talk to others"},"isCorrect":false},
+        {"id":"c","content":{"text":"it keeps germs away and helps you stay healthy"},"isCorrect":false},
+        {"id":"d","content":{"text":"so you do not hurt another person by accident"},"isCorrect":true}
+      ],
+      "explanation": {"text":"We have this rule because so you do not hurt another person by accident."},
+      "difficultyTier": "medium",
+      "tags": ["rules","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e4f972d2a95d5c9c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Keep your hands to yourself\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Keep your hands to yourself"},"isCorrect":true},
+        {"id":"b","content":{"text":"Pushing to the front of the line"},"isCorrect":false},
+        {"id":"c","content":{"text":"Talking whenever you feel like it, even when others are speaking"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taking toys without asking"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Keep your hands to yourself\" is a good classroom rule because so you do not hurt another person by accident."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0e1a54d0cbd74b77",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Say please and thank you\"?"},
+      "options": [
+        {"id":"a","content":{"text":"so the classroom stays calm and everyone can focus on learning"},"isCorrect":false},
+        {"id":"b","content":{"text":"it keeps germs away and helps you stay healthy"},"isCorrect":false},
+        {"id":"c","content":{"text":"it is a polite and respectful way to talk to others"},"isCorrect":true},
+        {"id":"d","content":{"text":"so you do not disturb other people who are working or learning nearby"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We have this rule because it is a polite and respectful way to talk to others."},
+      "difficultyTier": "medium",
+      "tags": ["rules","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0fa0e7be006da957",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Say please and thank you\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Say please and thank you"},"isCorrect":true},
+        {"id":"b","content":{"text":"Talking whenever you feel like it, even when others are speaking"},"isCorrect":false},
+        {"id":"c","content":{"text":"Running through the hallway as fast as you can"},"isCorrect":false},
+        {"id":"d","content":{"text":"Pushing to the front of the line"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Say please and thank you\" is a good classroom rule because it is a polite and respectful way to talk to others."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f4183e55b978ba0f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Wash your hands before eating\"?"},
+      "options": [
+        {"id":"a","content":{"text":"so you do not disturb other people who are working or learning nearby"},"isCorrect":false},
+        {"id":"b","content":{"text":"so the classroom stays calm and everyone can focus on learning"},"isCorrect":false},
+        {"id":"c","content":{"text":"it keeps germs away and helps you stay healthy"},"isCorrect":true},
+        {"id":"d","content":{"text":"it helps the class stay safe and run smoothly"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We have this rule because it keeps germs away and helps you stay healthy."},
+      "difficultyTier": "medium",
+      "tags": ["rules","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_31494ef013cc717c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Wash your hands before eating\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Wash your hands before eating"},"isCorrect":true},
+        {"id":"b","content":{"text":"Running through the hallway as fast as you can"},"isCorrect":false},
+        {"id":"c","content":{"text":"Taking toys without asking"},"isCorrect":false},
+        {"id":"d","content":{"text":"Talking whenever you feel like it, even when others are speaking"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Wash your hands before eating\" is a good classroom rule because it keeps germs away and helps you stay healthy."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b0d556f94b4cd7eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Stay seated during class time\"?"},
+      "options": [
+        {"id":"a","content":{"text":"it helps the class stay safe and run smoothly"},"isCorrect":false},
+        {"id":"b","content":{"text":"so you do not disturb other people who are working or learning nearby"},"isCorrect":false},
+        {"id":"c","content":{"text":"so the classroom stays calm and everyone can focus on learning"},"isCorrect":true},
+        {"id":"d","content":{"text":"so every child gets a fair chance to play"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We have this rule because so the classroom stays calm and everyone can focus on learning."},
+      "difficultyTier": "medium",
+      "tags": ["rules","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f57c1cf3ab8173ca",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Stay seated during class time\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Stay seated during class time"},"isCorrect":true},
+        {"id":"b","content":{"text":"Pushing to the front of the line"},"isCorrect":false},
+        {"id":"c","content":{"text":"Running through the hallway as fast as you can"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taking toys without asking"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Stay seated during class time\" is a good classroom rule because so the classroom stays calm and everyone can focus on learning."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2c94152a70353033",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Use an inside voice indoors\"?"},
+      "options": [
+        {"id":"a","content":{"text":"so everyone gets a turn on the swings"},"isCorrect":false},
+        {"id":"b","content":{"text":"so you don't disturb people nearby"},"isCorrect":true},
+        {"id":"c","content":{"text":"so every child gets a fair chance to play"},"isCorrect":false},
+        {"id":"d","content":{"text":"so nobody trips over it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Loud voices make it hard for others to work and learn, so we use quiet voices inside."},
+      "difficultyTier": "medium",
+      "tags": ["rules","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d6abfe6ce4184eb9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Use an inside voice indoors\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Pushing to the front of the line"},"isCorrect":false},
+        {"id":"b","content":{"text":"Talking whenever you feel like it, even when others are speaking"},"isCorrect":false},
+        {"id":"c","content":{"text":"Taking toys without asking"},"isCorrect":false},
+        {"id":"d","content":{"text":"Use an inside voice indoors"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Use an inside voice indoors\" is a good classroom rule because so you do not disturb other people who are working or learning nearby."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5a545e9e2019c0dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Follow the teacher’s directions\"?"},
+      "options": [
+        {"id":"a","content":{"text":"it helps the class stay safe and run smoothly"},"isCorrect":true},
+        {"id":"b","content":{"text":"so every child gets a fair chance to play"},"isCorrect":false},
+        {"id":"c","content":{"text":"so nobody trips over it"},"isCorrect":false},
+        {"id":"d","content":{"text":"so nobody slips or gets hurt"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We have this rule because it helps the class stay safe and run smoothly."},
+      "difficultyTier": "medium",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4763effaa666b6f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Follow the teacher’s directions\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Running through the hallway as fast as you can"},"isCorrect":false},
+        {"id":"b","content":{"text":"Follow the teacher’s directions"},"isCorrect":true},
+        {"id":"c","content":{"text":"Pushing to the front of the line"},"isCorrect":false},
+        {"id":"d","content":{"text":"Talking whenever you feel like it, even when others are speaking"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Follow the teacher’s directions\" is a good classroom rule because it helps the class stay safe and run smoothly."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d46c6f41fb802ec8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Take turns on the playground equipment\"?"},
+      "options": [
+        {"id":"a","content":{"text":"so every child gets a fair chance to play"},"isCorrect":true},
+        {"id":"b","content":{"text":"so nobody trips over it"},"isCorrect":false},
+        {"id":"c","content":{"text":"so nobody slips or gets hurt"},"isCorrect":false},
+        {"id":"d","content":{"text":"it respects that the item belongs to someone else"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We have this rule because so every child gets a fair chance to play."},
+      "difficultyTier": "medium",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ebbc8ae687e77497",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Take turns on the playground equipment\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Talking whenever you feel like it, even when others are speaking"},"isCorrect":false},
+        {"id":"b","content":{"text":"Taking toys without asking"},"isCorrect":false},
+        {"id":"c","content":{"text":"Take turns on the playground equipment"},"isCorrect":true},
+        {"id":"d","content":{"text":"Running through the hallway as fast as you can"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Take turns on the playground equipment\" is a good classroom rule because so every child gets a fair chance to play."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9687d7a002981a94",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Push in your chair when you stand up\"?"},
+      "options": [
+        {"id":"a","content":{"text":"so nobody trips over it"},"isCorrect":true},
+        {"id":"b","content":{"text":"so nobody slips or gets hurt"},"isCorrect":false},
+        {"id":"c","content":{"text":"it respects that the item belongs to someone else"},"isCorrect":false},
+        {"id":"d","content":{"text":"it helps stop germs from spreading to others"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We have this rule because so nobody trips over it."},
+      "difficultyTier": "medium",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b66046710172c037",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Push in your chair when you stand up\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Running through the hallway as fast as you can"},"isCorrect":false},
+        {"id":"b","content":{"text":"Push in your chair when you stand up"},"isCorrect":true},
+        {"id":"c","content":{"text":"Taking toys without asking"},"isCorrect":false},
+        {"id":"d","content":{"text":"Pushing to the front of the line"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Push in your chair when you stand up\" is a good classroom rule because so nobody trips over it."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aaa58d0bc33e7c22",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Keep the classroom floor free of trash\"?"},
+      "options": [
+        {"id":"a","content":{"text":"it helps stop germs from spreading to others"},"isCorrect":false},
+        {"id":"b","content":{"text":"it respects that the item belongs to someone else"},"isCorrect":false},
+        {"id":"c","content":{"text":"so nobody slips or gets hurt"},"isCorrect":true},
+        {"id":"d","content":{"text":"so the class can move safely and calmly together"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We have this rule because so nobody slips or gets hurt."},
+      "difficultyTier": "medium",
+      "tags": ["rules","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_94e53f47f06b6927",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Keep the classroom floor free of trash\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Taking toys without asking"},"isCorrect":false},
+        {"id":"b","content":{"text":"Keep the classroom floor free of trash"},"isCorrect":true},
+        {"id":"c","content":{"text":"Pushing to the front of the line"},"isCorrect":false},
+        {"id":"d","content":{"text":"Talking whenever you feel like it, even when others are speaking"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Keep the classroom floor free of trash\" is a good classroom rule because so nobody slips or gets hurt."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d587b5eee423fe61",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Ask before borrowing someone else’s things\"?"},
+      "options": [
+        {"id":"a","content":{"text":"so everyone gets a turn and the teacher knows who wants to talk"},"isCorrect":false},
+        {"id":"b","content":{"text":"it helps stop germs from spreading to others"},"isCorrect":false},
+        {"id":"c","content":{"text":"so the class can move safely and calmly together"},"isCorrect":false},
+        {"id":"d","content":{"text":"it respects that the item belongs to someone else"},"isCorrect":true}
+      ],
+      "explanation": {"text":"We have this rule because it respects that the item belongs to someone else."},
+      "difficultyTier": "medium",
+      "tags": ["rules","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4bceb8d2d60a5dbc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Ask before borrowing someone else’s things\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Pushing to the front of the line"},"isCorrect":false},
+        {"id":"b","content":{"text":"Ask before borrowing someone else’s things"},"isCorrect":true},
+        {"id":"c","content":{"text":"Talking whenever you feel like it, even when others are speaking"},"isCorrect":false},
+        {"id":"d","content":{"text":"Running through the hallway as fast as you can"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Ask before borrowing someone else’s things\" is a good classroom rule because it respects that the item belongs to someone else."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a16b5df0888a9924",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Cover your mouth when you cough or sneeze\"?"},
+      "options": [
+        {"id":"a","content":{"text":"so everyone gets a turn and the teacher knows who wants to talk"},"isCorrect":false},
+        {"id":"b","content":{"text":"so the class can move safely and calmly together"},"isCorrect":false},
+        {"id":"c","content":{"text":"it helps stop germs from spreading to others"},"isCorrect":true},
+        {"id":"d","content":{"text":"so nobody gets hurt by bumping into someone"},"isCorrect":false}
+      ],
+      "explanation": {"text":"We have this rule because it helps stop germs from spreading to others."},
+      "difficultyTier": "medium",
+      "tags": ["rules","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c56028d591539fec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Cover your mouth when you cough or sneeze\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Running through the hallway as fast as you can"},"isCorrect":false},
+        {"id":"b","content":{"text":"Talking whenever you feel like it, even when others are speaking"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cover your mouth when you cough or sneeze"},"isCorrect":true},
+        {"id":"d","content":{"text":"Taking toys without asking"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Cover your mouth when you cough or sneeze\" is a good classroom rule because it helps stop germs from spreading to others."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1c9caa2ddf812dfd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do we have the rule \"Line up quietly when it is time to leave the room\"?"},
+      "options": [
+        {"id":"a","content":{"text":"it shows respect and helps you learn what they are saying"},"isCorrect":false},
+        {"id":"b","content":{"text":"so everyone gets a turn and the teacher knows who wants to talk"},"isCorrect":false},
+        {"id":"c","content":{"text":"so nobody gets hurt by bumping into someone"},"isCorrect":false},
+        {"id":"d","content":{"text":"so the class can move safely and calmly together"},"isCorrect":true}
+      ],
+      "explanation": {"text":"We have this rule because so the class can move safely and calmly together."},
+      "difficultyTier": "medium",
+      "tags": ["rules","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_70a29553ce2f52dc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a good classroom rule: \"Line up quietly when it is time to leave the room\" or something else?"},
+      "options": [
+        {"id":"a","content":{"text":"Line up quietly when it is time to leave the room"},"isCorrect":true},
+        {"id":"b","content":{"text":"Taking toys without asking"},"isCorrect":false},
+        {"id":"c","content":{"text":"Pushing to the front of the line"},"isCorrect":false},
+        {"id":"d","content":{"text":"Running through the hallway as fast as you can"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Line up quietly when it is time to leave the room\" is a good classroom rule because so the class can move safely and calmly together."},
+      "difficultyTier": "easy",
+      "tags": ["rules","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eca0678a98afb125",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is \"Putting your backpack away\" a responsibility you can take on?"},
+      "options": [
+        {"id":"a","content":{"text":"it helps your family keep the kitchen tidy"},"isCorrect":false},
+        {"id":"b","content":{"text":"the pet depends on you for food and cannot feed itself"},"isCorrect":false},
+        {"id":"c","content":{"text":"it keeps your teeth and mouth healthy"},"isCorrect":false},
+        {"id":"d","content":{"text":"it keeps your things organized and the classroom tidy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Putting your backpack away is your responsibility because it keeps your things organized and the classroom tidy."},
+      "difficultyTier": "medium",
+      "tags": ["responsibilities","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d333158ad45bae3a",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Putting your backpack away\" is an example of a responsibility."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — putting your backpack away is a responsibility because it keeps your things organized and the classroom tidy."},
+      "difficultyTier": "easy",
+      "tags": ["responsibilities","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_68fa94ef64433494",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is \"Feeding a pet\" a responsibility you can take on?"},
+      "options": [
+        {"id":"a","content":{"text":"the pet depends on you for food and cannot feed itself"},"isCorrect":true},
+        {"id":"b","content":{"text":"it keeps your teeth and mouth healthy"},"isCorrect":false},
+        {"id":"c","content":{"text":"it helps your family keep the kitchen tidy"},"isCorrect":false},
+        {"id":"d","content":{"text":"it keeps your room neat and makes toys easy to find next time"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Feeding a pet is your responsibility because the pet depends on you for food and cannot feed itself."},
+      "difficultyTier": "medium",
+      "tags": ["responsibilities","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d3739ac6161efb41",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Feeding a pet\" is an example of a responsibility."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — feeding a pet is a responsibility because the pet depends on you for food and cannot feed itself."},
+      "difficultyTier": "easy",
+      "tags": ["responsibilities","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c7aa78b0c7f800cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is \"Brushing your teeth\" a responsibility you can take on?"},
+      "options": [
+        {"id":"a","content":{"text":"it helps keep your bedroom tidy"},"isCorrect":false},
+        {"id":"b","content":{"text":"it helps your family keep the kitchen tidy"},"isCorrect":false},
+        {"id":"c","content":{"text":"it keeps your room neat and makes toys easy to find next time"},"isCorrect":false},
+        {"id":"d","content":{"text":"it keeps your teeth and mouth healthy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Brushing your teeth is your responsibility because it keeps your teeth and mouth healthy."},
+      "difficultyTier": "medium",
+      "tags": ["responsibilities","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1dc5da154a824479",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Brushing your teeth\" is an example of a responsibility."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — brushing your teeth is a responsibility because it keeps your teeth and mouth healthy."},
+      "difficultyTier": "easy",
+      "tags": ["responsibilities","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1072450431894bdc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is \"Helping clean up after a meal\" a responsibility you can take on?"},
+      "options": [
+        {"id":"a","content":{"text":"it keeps your room neat and makes toys easy to find next time"},"isCorrect":false},
+        {"id":"b","content":{"text":"it helps your family keep the kitchen tidy"},"isCorrect":true},
+        {"id":"c","content":{"text":"it helps keep your bedroom tidy"},"isCorrect":false},
+        {"id":"d","content":{"text":"the plant depends on you for water to stay alive"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Helping clean up after a meal is your responsibility because it helps your family keep the kitchen tidy."},
+      "difficultyTier": "medium",
+      "tags": ["responsibilities","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a92e81a8affb2822",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Helping clean up after a meal\" is an example of a responsibility."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — helping clean up after a meal is a responsibility because it helps your family keep the kitchen tidy."},
+      "difficultyTier": "easy",
+      "tags": ["responsibilities","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_069a9fa15f1223c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is \"Putting toys back where they belong\" a responsibility you can take on?"},
+      "options": [
+        {"id":"a","content":{"text":"it helps keep your bedroom tidy"},"isCorrect":false},
+        {"id":"b","content":{"text":"it keeps your room neat and makes toys easy to find next time"},"isCorrect":true},
+        {"id":"c","content":{"text":"the plant depends on you for water to stay alive"},"isCorrect":false},
+        {"id":"d","content":{"text":"it helps keep your room clean and ready for laundry day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Putting toys back where they belong is your responsibility because it keeps your room neat and makes toys easy to find next time."},
+      "difficultyTier": "medium",
+      "tags": ["responsibilities","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3eb3c2d039f6dc84",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Putting toys back where they belong\" is an example of a responsibility."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — putting toys back where they belong is a responsibility because it keeps your room neat and makes toys easy to find next time."},
+      "difficultyTier": "easy",
+      "tags": ["responsibilities","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cb068e7bd4f7fc9f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is \"Making your bed in the morning\" a responsibility you can take on?"},
+      "options": [
+        {"id":"a","content":{"text":"it helps keep your room clean and ready for laundry day"},"isCorrect":false},
+        {"id":"b","content":{"text":"the plant depends on you for water to stay alive"},"isCorrect":false},
+        {"id":"c","content":{"text":"it helps keep your bedroom tidy"},"isCorrect":true},
+        {"id":"d","content":{"text":"it helps your family get ready to eat together"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Making your bed in the morning is your responsibility because it helps keep your bedroom tidy."},
+      "difficultyTier": "medium",
+      "tags": ["responsibilities","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5c8d7a26fe63117b",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Making your bed in the morning\" is an example of a responsibility."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — making your bed in the morning is a responsibility because it helps keep your bedroom tidy."},
+      "difficultyTier": "easy",
+      "tags": ["responsibilities","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a684968b683c7435",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is \"Watering a classroom or family plant\" a responsibility you can take on?"},
+      "options": [
+        {"id":"a","content":{"text":"it saves electricity for your family"},"isCorrect":false},
+        {"id":"b","content":{"text":"it helps keep your room clean and ready for laundry day"},"isCorrect":false},
+        {"id":"c","content":{"text":"it helps your family get ready to eat together"},"isCorrect":false},
+        {"id":"d","content":{"text":"the plant depends on you for water to stay alive"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Watering a classroom or family plant is your responsibility because the plant depends on you for water to stay alive."},
+      "difficultyTier": "medium",
+      "tags": ["responsibilities","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eacb8167ba78b8c9",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Watering a classroom or family plant\" is an example of a responsibility."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — watering a classroom or family plant is a responsibility because the plant depends on you for water to stay alive."},
+      "difficultyTier": "easy",
+      "tags": ["responsibilities","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2024dfa42c66ed2d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is \"Putting dirty clothes in the hamper\" a responsibility you can take on?"},
+      "options": [
+        {"id":"a","content":{"text":"it helps your family get ready to eat together"},"isCorrect":false},
+        {"id":"b","content":{"text":"it helps keep your room clean and ready for laundry day"},"isCorrect":true},
+        {"id":"c","content":{"text":"it saves electricity for your family"},"isCorrect":false},
+        {"id":"d","content":{"text":"the dog depends on you for exercise and fresh air"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Putting dirty clothes in the hamper is your responsibility because it helps keep your room clean and ready for laundry day."},
+      "difficultyTier": "medium",
+      "tags": ["responsibilities","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c353e10c4f7b8157",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Putting dirty clothes in the hamper\" is an example of a responsibility."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — putting dirty clothes in the hamper is a responsibility because it helps keep your room clean and ready for laundry day."},
+      "difficultyTier": "easy",
+      "tags": ["responsibilities","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_55ac647a913c5cbb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is \"Helping set the table before a meal\" a responsibility you can take on?"},
+      "options": [
+        {"id":"a","content":{"text":"the dog depends on you for exercise and fresh air"},"isCorrect":false},
+        {"id":"b","content":{"text":"it saves electricity for your family"},"isCorrect":false},
+        {"id":"c","content":{"text":"it helps your family get ready to eat together"},"isCorrect":true},
+        {"id":"d","content":{"text":"it helps keep the kitchen clean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Helping set the table before a meal is your responsibility because it helps your family get ready to eat together."},
+      "difficultyTier": "medium",
+      "tags": ["responsibilities","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c432aa6cca5c4b6a",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Helping set the table before a meal\" is an example of a responsibility."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — helping set the table before a meal is a responsibility because it helps your family get ready to eat together."},
+      "difficultyTier": "easy",
+      "tags": ["responsibilities","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_40ef90403469ca83",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is \"Turning off the lights when you leave a room\" a responsibility you can take on?"},
+      "options": [
+        {"id":"a","content":{"text":"it keeps your things organized and the classroom tidy"},"isCorrect":false},
+        {"id":"b","content":{"text":"the dog depends on you for exercise and fresh air"},"isCorrect":false},
+        {"id":"c","content":{"text":"it helps keep the kitchen clean"},"isCorrect":false},
+        {"id":"d","content":{"text":"it saves electricity for your family"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Turning off the lights when you leave a room is your responsibility because it saves electricity for your family."},
+      "difficultyTier": "medium",
+      "tags": ["responsibilities","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7bf526543d97ca2a",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Turning off the lights when you leave a room\" is an example of a responsibility."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — turning off the lights when you leave a room is a responsibility because it saves electricity for your family."},
+      "difficultyTier": "easy",
+      "tags": ["responsibilities","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4cf42c46b6f07472",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is \"Walking a family dog\" a responsibility you can take on?"},
+      "options": [
+        {"id":"a","content":{"text":"the dog depends on you for exercise and fresh air"},"isCorrect":true},
+        {"id":"b","content":{"text":"it helps keep the kitchen clean"},"isCorrect":false},
+        {"id":"c","content":{"text":"it keeps your things organized and the classroom tidy"},"isCorrect":false},
+        {"id":"d","content":{"text":"the pet depends on you for food and cannot feed itself"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Walking a family dog is your responsibility because the dog depends on you for exercise and fresh air."},
+      "difficultyTier": "medium",
+      "tags": ["responsibilities","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6f9a8aa023c0f74f",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Walking a family dog\" is an example of a responsibility."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — walking a family dog is a responsibility because the dog depends on you for exercise and fresh air."},
+      "difficultyTier": "easy",
+      "tags": ["responsibilities","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c16a4760d241c503",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is \"Putting your dishes in the sink after eating\" a responsibility you can take on?"},
+      "options": [
+        {"id":"a","content":{"text":"it helps keep the kitchen clean"},"isCorrect":true},
+        {"id":"b","content":{"text":"it keeps your things organized and the classroom tidy"},"isCorrect":false},
+        {"id":"c","content":{"text":"the pet depends on you for food and cannot feed itself"},"isCorrect":false},
+        {"id":"d","content":{"text":"it keeps your teeth and mouth healthy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Putting your dishes in the sink after eating is your responsibility because it helps keep the kitchen clean."},
+      "difficultyTier": "medium",
+      "tags": ["responsibilities","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d6ab2402608c3392",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Putting your dishes in the sink after eating\" is an example of a responsibility."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — putting your dishes in the sink after eating is a responsibility because it helps keep the kitchen clean."},
+      "difficultyTier": "easy",
+      "tags": ["responsibilities","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

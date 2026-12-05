@@ -1,0 +1,179 @@
+{
+  "skillId": "ss-2-world-cultures",
+  "subject": "social_studies",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_3e735bbf482706dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The word \"culture\" refers to:"},
+      "options": [
+        {"id":"a","content":{"text":"The weather and land in a place"},"isCorrect":false},
+        {"id":"b","content":{"text":"The shared beliefs and way of life of a group"},"isCorrect":true},
+        {"id":"c","content":{"text":"The borders and size of a country"},"isCorrect":false},
+        {"id":"d","content":{"text":"The money and goods a country buys and sells"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Culture includes a group's shared language, traditions, art, food, religion, and way of life."},
+      "difficultyTier": "medium",
+      "tags": ["culture","diversity"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_fc72b9f2d04b3f23",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is it important to learn about different cultures?"},
+      "options": [
+        {"id":"a","content":{"text":"It isn't important to most people"},"isCorrect":false},
+        {"id":"b","content":{"text":"To understand and respect people unlike us"},"isCorrect":true},
+        {"id":"c","content":{"text":"To copy the way other people live"},"isCorrect":false},
+        {"id":"d","content":{"text":"So you know what to pack for a trip"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Learning about different cultures helps us understand, appreciate, and respect people from around the world."},
+      "difficultyTier": "medium",
+      "tags": ["culture","respect"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_314a1f2b750437ff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The food a family traditionally eats is:"},
+      "options": [
+        {"id":"a","content":{"text":"An example of culture"},"isCorrect":true},
+        {"id":"b","content":{"text":"Not related to culture"},"isCorrect":false},
+        {"id":"c","content":{"text":"A type of government"},"isCorrect":false},
+        {"id":"d","content":{"text":"A landform"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The food a family traditionally eats is part of a group's culture."},
+      "difficultyTier": "medium",
+      "tags": ["culture","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7ed54ec86666609d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The language a community speaks is:"},
+      "options": [
+        {"id":"a","content":{"text":"An example of culture"},"isCorrect":true},
+        {"id":"b","content":{"text":"Not related to culture"},"isCorrect":false},
+        {"id":"c","content":{"text":"A type of weather"},"isCorrect":false},
+        {"id":"d","content":{"text":"A math fact"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The language a community speaks is part of a group's culture."},
+      "difficultyTier": "medium",
+      "tags": ["culture","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_68dca7f86734e2af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Traditional clothing worn during a festival is:"},
+      "options": [
+        {"id":"a","content":{"text":"A sports rule"},"isCorrect":false},
+        {"id":"b","content":{"text":"Not related to culture"},"isCorrect":false},
+        {"id":"c","content":{"text":"A scientific fact"},"isCorrect":false},
+        {"id":"d","content":{"text":"An example of culture"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Traditional clothing worn during a festival is part of a group's culture."},
+      "difficultyTier": "medium",
+      "tags": ["culture","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8bd4553abe84e308",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Music and dances passed down in a community is:"},
+      "options": [
+        {"id":"a","content":{"text":"A landform"},"isCorrect":false},
+        {"id":"b","content":{"text":"Not related to culture"},"isCorrect":false},
+        {"id":"c","content":{"text":"A government branch"},"isCorrect":false},
+        {"id":"d","content":{"text":"An example of culture"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Music and dances passed down in a community is part of a group's culture."},
+      "difficultyTier": "medium",
+      "tags": ["culture","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a7329b3bf7631de7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A holiday celebrated with special foods and family traditions is:"},
+      "options": [
+        {"id":"a","content":{"text":"A branch of government"},"isCorrect":false},
+        {"id":"b","content":{"text":"Not related to culture"},"isCorrect":false},
+        {"id":"c","content":{"text":"An example of culture"},"isCorrect":true},
+        {"id":"d","content":{"text":"A type of weather"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A holiday celebrated with special foods and family traditions is part of a group's culture."},
+      "difficultyTier": "medium",
+      "tags": ["culture","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b66b77d0672b4742",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Stories passed down from grandparents to grandchildren is:"},
+      "options": [
+        {"id":"a","content":{"text":"An example of culture"},"isCorrect":true},
+        {"id":"b","content":{"text":"Not related to culture"},"isCorrect":false},
+        {"id":"c","content":{"text":"A kind of landform"},"isCorrect":false},
+        {"id":"d","content":{"text":"A math operation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Stories passed down from grandparents to grandchildren is part of a group's culture."},
+      "difficultyTier": "medium",
+      "tags": ["culture","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2b229bccb42ba3c2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A game that children in a country traditionally play is:"},
+      "options": [
+        {"id":"a","content":{"text":"A branch of government"},"isCorrect":false},
+        {"id":"b","content":{"text":"Not related to culture"},"isCorrect":false},
+        {"id":"c","content":{"text":"An example of culture"},"isCorrect":true},
+        {"id":"d","content":{"text":"A unit of measurement"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A game that children in a country traditionally play is part of a group's culture."},
+      "difficultyTier": "medium",
+      "tags": ["culture","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0064c64309394cf9",
+      "questionType": "true_false",
+      "prompt": {"text":"People around the world all share the exact same culture."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — different countries and communities have their own unique cultures, languages, and traditions."},
+      "difficultyTier": "easy",
+      "tags": ["culture","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_28f067c041f258b6",
+      "questionType": "true_false",
+      "prompt": {"text":"Learning about other cultures can help us make new friends and understand the world better."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — understanding other cultures builds respect and connection between people."},
+      "difficultyTier": "easy",
+      "tags": ["culture","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "skillId": "ela-4-compare-texts",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_a43fabdd81549939",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Solar power uses energy from the sun to create electricity through solar panels. It is a clean, renewable energy source that does not run out.\" Text B: \"Wind power uses the movement of air to spin turbines and create electricity. Like solar power, it does not run out and produces no pollution while generating energy.\" What do these two texts about renewable energy sources have in common?"},
+      "options": [
+        {"id":"a","content":{"text":"Both use moving air to make electricity"},"isCorrect":false},
+        {"id":"b","content":{"text":"Both use solar panels to make electricity"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both say the energy source will run out someday"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both are clean energy sources that do not run out"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Text A calls solar power clean and renewable, and Text B says wind power, like solar, does not run out and makes no pollution."},
+      "difficultyTier": "medium",
+      "tags": ["compare-texts","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c4df7b14719ff6bc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Solar power uses energy from the sun to create electricity through solar panels. It is a clean, renewable energy source that does not run out.\" Text B: \"Wind power uses the movement of air to spin turbines and create electricity. Like solar power, it does not run out and produces no pollution while generating energy.\" What is a key DIFFERENCE between these two texts?"},
+      "options": [
+        {"id":"a","content":{"text":"Solar power runs out, while wind power does not"},"isCorrect":false},
+        {"id":"b","content":{"text":"Wind power uses sunlight, while solar power uses moving air"},"isCorrect":false},
+        {"id":"c","content":{"text":"Solar power makes pollution, while wind power does not"},"isCorrect":false},
+        {"id":"d","content":{"text":"Solar power uses sunlight, while wind power uses moving air"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Text A says solar power gets its energy from the sun, and Text B says wind power spins turbines with moving air."},
+      "difficultyTier": "medium",
+      "tags": ["compare-texts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f6169b301610cb49",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Sharks are fish that breathe using gills and must keep swimming to stay alive, since many species need water moving over their gills to breathe.\" Text B: \"Dolphins are mammals that breathe air using lungs, so they must regularly swim to the surface to take a breath, unlike fish.\" What do these two texts about ocean animals have in common?"},
+      "options": [
+        {"id":"a","content":{"text":"Both describe animals that breathe with gills"},"isCorrect":false},
+        {"id":"b","content":{"text":"Both explain how an ocean animal breathes"},"isCorrect":true},
+        {"id":"c","content":{"text":"Both describe mammals that breathe air"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both describe fish that live in the ocean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text A tells how sharks breathe with gills, and Text B tells how dolphins breathe air with lungs, so both are about how an ocean animal breathes."},
+      "difficultyTier": "medium",
+      "tags": ["compare-texts","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a6b093ebb7fd8988",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Sharks are fish that breathe using gills and must keep swimming to stay alive, since many species need water moving over their gills to breathe.\" Text B: \"Dolphins are mammals that breathe air using lungs, so they must regularly swim to the surface to take a breath, unlike fish.\" What is a key DIFFERENCE between these two texts?"},
+      "options": [
+        {"id":"a","content":{"text":"Sharks breathe with gills, while dolphins breathe air with lungs"},"isCorrect":true},
+        {"id":"b","content":{"text":"Dolphins breathe with gills, while sharks breathe air with lungs"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sharks are mammals, while dolphins are fish"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sharks swim near the surface, while dolphins stay deep down"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text A says sharks are fish that breathe with gills; Text B says dolphins are mammals that must surface to breathe with lungs."},
+      "difficultyTier": "medium",
+      "tags": ["compare-texts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cd4aa97c6f87159e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Frogs begin life as eggs that hatch into tadpoles living underwater, then slowly grow legs and lungs to become land-and-water-dwelling adults.\" Text B: \"Butterflies begin life as eggs that hatch into caterpillars, which eat leaves and later form a chrysalis before emerging as flying adults.\" What do these two texts about animal life cycles have in common?"},
+      "options": [
+        {"id":"a","content":{"text":"Both animals hatch from eggs and stay the same shape"},"isCorrect":false},
+        {"id":"b","content":{"text":"Both young animals live underwater"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both young animals form a chrysalis"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both animals change form as they grow into adults"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A tadpole grows legs and lungs to become a frog, and a caterpillar forms a chrysalis to become a butterfly. Both change form as they grow."},
+      "difficultyTier": "medium",
+      "tags": ["compare-texts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e12ba2571c6e829f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Frogs begin life as eggs that hatch into tadpoles living underwater, then slowly grow legs and lungs to become land-and-water-dwelling adults.\" Text B: \"Butterflies begin life as eggs that hatch into caterpillars, which eat leaves and later form a chrysalis before emerging as flying adults.\" What is a key DIFFERENCE between these two texts?"},
+      "options": [
+        {"id":"a","content":{"text":"Caterpillars live in water, while tadpoles live on land eating leaves"},"isCorrect":false},
+        {"id":"b","content":{"text":"Tadpoles live in water, while caterpillars live on land eating leaves"},"isCorrect":true},
+        {"id":"c","content":{"text":"Frogs hatch from eggs, while butterflies are born live"},"isCorrect":false},
+        {"id":"d","content":{"text":"Tadpoles form a chrysalis, while caterpillars grow legs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text A says tadpoles live underwater, and Text B says caterpillars eat leaves before forming a chrysalis, so their young stages live in different places."},
+      "difficultyTier": "medium",
+      "tags": ["compare-texts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_97ab4e4603b0bacc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Trains run on fixed tracks and can carry large amounts of cargo or many passengers at once, making them efficient for long-distance travel.\" Text B: \"Airplanes fly through the air and can travel much faster than trains, making them the fastest way to cover very long distances.\" What do these two texts about methods of transportation have in common?"},
+      "options": [
+        {"id":"a","content":{"text":"Both are ways to travel long distances"},"isCorrect":true},
+        {"id":"b","content":{"text":"Both run on fixed tracks"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both fly through the air"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both are the fastest way to travel"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text A says trains are efficient for long-distance travel, and Text B says airplanes are the fastest way to cover very long distances."},
+      "difficultyTier": "medium",
+      "tags": ["compare-texts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b5d13caa759fb700",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Trains run on fixed tracks and can carry large amounts of cargo or many passengers at once, making them efficient for long-distance travel.\" Text B: \"Airplanes fly through the air and can travel much faster than trains, making them the fastest way to cover very long distances.\" What is a key DIFFERENCE between these two texts?"},
+      "options": [
+        {"id":"a","content":{"text":"Airplanes run on tracks, while trains fly through the air"},"isCorrect":false},
+        {"id":"b","content":{"text":"Trains travel faster than airplanes over long distances"},"isCorrect":false},
+        {"id":"c","content":{"text":"Trains run on tracks, while airplanes fly and travel faster"},"isCorrect":true},
+        {"id":"d","content":{"text":"Airplanes carry cargo, while trains carry no cargo"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text A says trains run on fixed tracks, and Text B says airplanes fly through the air and travel much faster than trains."},
+      "difficultyTier": "medium",
+      "tags": ["compare-texts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c380f1eb211fd4ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Hurricanes form over warm ocean water and bring heavy rain and powerful, swirling winds that can last for days.\" Text B: \"Tornadoes form over land, usually during thunderstorms, and bring extremely fast spinning winds but typically last only minutes.\" What do these two texts about severe weather have in common?"},
+      "options": [
+        {"id":"a","content":{"text":"Both are storms with powerful spinning winds"},"isCorrect":true},
+        {"id":"b","content":{"text":"Both form over warm ocean water"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both last for several days"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both form over land during thunderstorms"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text A describes the swirling winds of hurricanes, and Text B describes the fast spinning winds of tornadoes."},
+      "difficultyTier": "medium",
+      "tags": ["compare-texts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_833c1ab6b0d434ee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text A: \"Hurricanes form over warm ocean water and bring heavy rain and powerful, swirling winds that can last for days.\" Text B: \"Tornadoes form over land, usually during thunderstorms, and bring extremely fast spinning winds but typically last only minutes.\" What is a key DIFFERENCE between these two texts?"},
+      "options": [
+        {"id":"a","content":{"text":"Hurricanes form over the ocean, while tornadoes form over land"},"isCorrect":true},
+        {"id":"b","content":{"text":"Tornadoes form over the ocean, while hurricanes form over land"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hurricanes last minutes, while tornadoes last for days"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hurricanes have spinning winds, while tornadoes have none"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Text A says hurricanes form over warm ocean water and last for days; Text B says tornadoes form over land and last only minutes."},
+      "difficultyTier": "medium",
+      "tags": ["compare-texts","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "skillId": "ss-1-neighborhoods",
+  "subject": "social_studies",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_fc43ab2410c7b432",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A neighborhood is:"},
+      "options": [
+        {"id":"a","content":{"text":"A whole country with many states"},"isCorrect":false},
+        {"id":"b","content":{"text":"The area around where you live"},"isCorrect":true},
+        {"id":"c","content":{"text":"The planet we all live on"},"isCorrect":false},
+        {"id":"d","content":{"text":"Just the one house you live in"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A neighborhood is the area around where you live — it includes homes, businesses, schools, and parks."},
+      "difficultyTier": "easy",
+      "tags": ["neighborhoods","community"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_675fba35ad33535c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a way to be a good neighbor?"},
+      "options": [
+        {"id":"a","content":{"text":"Ignore people who need help"},"isCorrect":false},
+        {"id":"b","content":{"text":"Keep your yard messy to look different"},"isCorrect":false},
+        {"id":"c","content":{"text":"Help pick up litter in your area"},"isCorrect":true},
+        {"id":"d","content":{"text":"Play music very loudly at night"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Good neighbors help each other, keep shared spaces clean, and are considerate of others."},
+      "difficultyTier": "easy",
+      "tags": ["neighborhoods","citizenship"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_91e7a214cd21981b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which neighborhood place is a place to play outside, exercise, and spend time with neighbors?"},
+      "options": [
+        {"id":"a","content":{"text":"Park"},"isCorrect":true},
+        {"id":"b","content":{"text":"library"},"isCorrect":false},
+        {"id":"c","content":{"text":"grocery store"},"isCorrect":false},
+        {"id":"d","content":{"text":"school"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The park is a place to play outside, exercise, and spend time with neighbors."},
+      "difficultyTier": "easy",
+      "tags": ["neighborhoods","places","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_66949ad64258ddd6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which neighborhood place is a place to borrow books and learn for free?"},
+      "options": [
+        {"id":"a","content":{"text":"grocery store"},"isCorrect":false},
+        {"id":"b","content":{"text":"park"},"isCorrect":false},
+        {"id":"c","content":{"text":"Library"},"isCorrect":true},
+        {"id":"d","content":{"text":"school"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The library is a place to borrow books and learn for free."},
+      "difficultyTier": "easy",
+      "tags": ["neighborhoods","places","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_567a8c1d3ce8a448",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which neighborhood place is a place where neighbors buy food?"},
+      "options": [
+        {"id":"a","content":{"text":"park"},"isCorrect":false},
+        {"id":"b","content":{"text":"Grocery store"},"isCorrect":true},
+        {"id":"c","content":{"text":"library"},"isCorrect":false},
+        {"id":"d","content":{"text":"school"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The grocery store is a place where neighbors buy food."},
+      "difficultyTier": "easy",
+      "tags": ["neighborhoods","places","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4e24888f93548773",
+      "questionType": "true_false",
+      "prompt": {"text":"A school is a place where children in the neighborhood go to learn."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"That's correct — a school is a place where children in the neighborhood go to learn."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","places","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_104c932e9b97c858",
+      "questionType": "true_false",
+      "prompt": {"text":"A fire station is where firefighters and fire trucks are ready to help in an emergency."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"That's correct — a fire station is where firefighters and fire trucks are ready to help in an emergency."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","places","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_23479691485a7024",
+      "questionType": "true_false",
+      "prompt": {"text":"A post office is where mail is sorted and sent to homes."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"That's correct — a post office is where mail is sorted and sent to homes."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","places","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_23aa4f265b5af6f1",
+      "questionType": "true_false",
+      "prompt": {"text":"A hospital is where doctors and nurses care for sick or injured people."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"That's correct — a hospital is where doctors and nurses care for sick or injured people."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","places","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5d28c7b5bfac2c2e",
+      "questionType": "true_false",
+      "prompt": {"text":"A playground is a place for children to play safely."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"That's correct — a playground is a place for children to play safely."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","places","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_462a0475f24977b6",
+      "questionType": "true_false",
+      "prompt": {"text":"A bank is a place where neighbors keep and manage their money."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"That's correct — a bank is a place where neighbors keep and manage their money."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","places","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_97e19c22cdd86917",
+      "questionType": "true_false",
+      "prompt": {"text":"A restaurant is a place where neighbors go out to eat a meal someone else cooked."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"That's correct — a restaurant is a place where neighbors go out to eat a meal someone else cooked."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","places","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6162b557c2dfd51f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which neighborhood place is a place where neighbors gather for classes, events, and activities?"},
+      "options": [
+        {"id":"a","content":{"text":"park"},"isCorrect":false},
+        {"id":"b","content":{"text":"Community center"},"isCorrect":true},
+        {"id":"c","content":{"text":"library"},"isCorrect":false},
+        {"id":"d","content":{"text":"grocery store"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The community center is a place where neighbors gather for classes, events, and activities."},
+      "difficultyTier": "easy",
+      "tags": ["neighborhoods","places","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8d2846baf819dbeb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which neighborhood place is a place where neighbors fill up their cars with fuel?"},
+      "options": [
+        {"id":"a","content":{"text":"library"},"isCorrect":false},
+        {"id":"b","content":{"text":"park"},"isCorrect":false},
+        {"id":"c","content":{"text":"Gas station"},"isCorrect":true},
+        {"id":"d","content":{"text":"grocery store"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The gas station is a place where neighbors fill up their cars with fuel."},
+      "difficultyTier": "easy",
+      "tags": ["neighborhoods","places","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3f7bbb20ec04e253",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which neighborhood place is a place where neighbors buy fresh-baked bread and treats?"},
+      "options": [
+        {"id":"a","content":{"text":"grocery store"},"isCorrect":false},
+        {"id":"b","content":{"text":"park"},"isCorrect":false},
+        {"id":"c","content":{"text":"library"},"isCorrect":false},
+        {"id":"d","content":{"text":"Bakery"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The bakery is a place where neighbors buy fresh-baked bread and treats."},
+      "difficultyTier": "easy",
+      "tags": ["neighborhoods","places","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_16ac9c725bbfe145",
+      "questionType": "true_false",
+      "prompt": {"text":"A farmers market is a place where local farmers sell fresh fruits and vegetables."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"That's correct — a farmers market is a place where local farmers sell fresh fruits and vegetables."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","places","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_30296d50d342a924",
+      "questionType": "true_false",
+      "prompt": {"text":"An animal shelter is a place that cares for lost or homeless pets until they find a home."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"That's correct — an animal shelter is a place that cares for lost or homeless pets until they find a home."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","places","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1db488d9617325a9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a way to be a good neighbor: to pick up litter you see, or to leave litter on the ground?"},
+      "options": [
+        {"id":"a","content":{"text":"Ignore everyone nearby"},"isCorrect":false},
+        {"id":"b","content":{"text":"Leave litter on the ground"},"isCorrect":false},
+        {"id":"c","content":{"text":"Pick up litter you see"},"isCorrect":true},
+        {"id":"d","content":{"text":"Make the neighborhood messier"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Good neighbors pick up litter you see because a clean neighborhood is safer and nicer for everyone."},
+      "difficultyTier": "easy",
+      "tags": ["neighborhoods","citizenship","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bf44631a21cb2ccb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a way to be a good neighbor: to help a neighbor carry groceries, or to ignore a neighbor who needs help?"},
+      "options": [
+        {"id":"a","content":{"text":"Ignore a neighbor who needs help"},"isCorrect":false},
+        {"id":"b","content":{"text":"Help a neighbor carry groceries"},"isCorrect":true},
+        {"id":"c","content":{"text":"Ignore everyone nearby"},"isCorrect":false},
+        {"id":"d","content":{"text":"Make the neighborhood messier"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Good neighbors help a neighbor carry groceries because good neighbors look out for each other."},
+      "difficultyTier": "easy",
+      "tags": ["neighborhoods","citizenship","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f5e1c4a5c89af525",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a way to be a good neighbor: to keep noise down at night, or to play loud music late at night?"},
+      "options": [
+        {"id":"a","content":{"text":"Play loud music late at night"},"isCorrect":false},
+        {"id":"b","content":{"text":"Keep noise down at night"},"isCorrect":true},
+        {"id":"c","content":{"text":"Ignore everyone nearby"},"isCorrect":false},
+        {"id":"d","content":{"text":"Make the neighborhood messier"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Good neighbors keep noise down at night because neighbors need quiet time to sleep and rest."},
+      "difficultyTier": "easy",
+      "tags": ["neighborhoods","citizenship","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_64df96b224dc6c6e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should a good neighbor follow traffic and crossing signals instead of choosing to cross the street without looking?"},
+      "options": [
+        {"id":"a","content":{"text":"Following safety rules keeps everyone safe"},"isCorrect":true},
+        {"id":"b","content":{"text":"It doesn't matter, since nobody is watching"},"isCorrect":false},
+        {"id":"c","content":{"text":"Because someone might give you a prize for it"},"isCorrect":false},
+        {"id":"d","content":{"text":"Because a teacher said everyone has to"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Good neighbors follow traffic and crossing signals because following safety rules keeps everyone in the neighborhood safe."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","citizenship","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_daf2a818a8ca96a3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should a good neighbor say hello and be friendly to neighbors instead of choosing to ignore everyone around you?"},
+      "options": [
+        {"id":"a","content":{"text":"It doesn't matter, since nobody is watching"},"isCorrect":false},
+        {"id":"b","content":{"text":"Friendly neighbors build a stronger community"},"isCorrect":true},
+        {"id":"c","content":{"text":"Because someone might give you a prize for it"},"isCorrect":false},
+        {"id":"d","content":{"text":"Because a teacher said everyone has to"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Good neighbors say hello and be friendly to neighbors because friendly neighbors build a stronger, safer community."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","citizenship","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0cd971c749aa8c4f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should a good neighbor take care of shared spaces like parks instead of choosing to damage playground equipment?"},
+      "options": [
+        {"id":"a","content":{"text":"Because someone might give you a prize for it"},"isCorrect":false},
+        {"id":"b","content":{"text":"It doesn't matter, since nobody is watching"},"isCorrect":false},
+        {"id":"c","content":{"text":"Parks belong to everyone and should be cared for"},"isCorrect":true},
+        {"id":"d","content":{"text":"Because a teacher said everyone has to"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Good neighbors take care of shared spaces like parks because shared spaces belong to everyone and should be cared for."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","citizenship","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4ad72d359a8c5408",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should a good neighbor wait your turn in line instead of choosing to push past others to go first?"},
+      "options": [
+        {"id":"a","content":{"text":"Taking turns is fair to everyone"},"isCorrect":true},
+        {"id":"b","content":{"text":"It does not matter either way"},"isCorrect":false},
+        {"id":"c","content":{"text":"To get a reward"},"isCorrect":false},
+        {"id":"d","content":{"text":"It is required by a teacher"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Good neighbors wait your turn in line because taking turns is fair to everyone."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","citizenship","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_61b84b11b84dac84",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should a good neighbor walk a lost pet back to its owner instead of choosing to ignore a lost pet wandering alone?"},
+      "options": [
+        {"id":"a","content":{"text":"It doesn't matter, since nobody is watching"},"isCorrect":false},
+        {"id":"b","content":{"text":"Helping a lost pet home shows you care"},"isCorrect":true},
+        {"id":"c","content":{"text":"Because someone might give you a prize for it"},"isCorrect":false},
+        {"id":"d","content":{"text":"Because a teacher said everyone has to"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Good neighbors walk a lost pet back to its owner because helping a lost pet get home shows you care about your neighbors."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","citizenship","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_095149f0f351e410",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should a good neighbor recycle bottles and cans instead of choosing to throw recyclables in with the trash?"},
+      "options": [
+        {"id":"a","content":{"text":"It doesn't matter, since nobody is watching"},"isCorrect":false},
+        {"id":"b","content":{"text":"Recycling keeps the neighborhood and planet clean"},"isCorrect":true},
+        {"id":"c","content":{"text":"Because someone might give you a prize for it"},"isCorrect":false},
+        {"id":"d","content":{"text":"Because a teacher said everyone has to"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Good neighbors recycle bottles and cans because recycling helps keep the neighborhood and the planet clean."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","citizenship","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2d4f346f3680d662",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should a good neighbor thank a community helper for their work instead of choosing to ignore community helpers?"},
+      "options": [
+        {"id":"a","content":{"text":"Thanks encourage people who serve the community"},"isCorrect":true},
+        {"id":"b","content":{"text":"It doesn't matter, since nobody is watching"},"isCorrect":false},
+        {"id":"c","content":{"text":"Because someone might give you a prize for it"},"isCorrect":false},
+        {"id":"d","content":{"text":"Because a teacher said everyone has to"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Good neighbors thank a community helper for their work because showing appreciation encourages people who serve the community."},
+      "difficultyTier": "medium",
+      "tags": ["neighborhoods","citizenship","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

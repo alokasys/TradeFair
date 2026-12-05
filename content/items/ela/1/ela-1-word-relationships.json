@@ -1,0 +1,1171 @@
+{
+  "skillId": "ela-1-word-relationships",
+  "subject": "ela",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_2f5e9558225f0f13",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap all the words that name colors."},
+      "options": [
+        {"id":"a","content":{"text":"round"},"isCorrect":false},
+        {"id":"b","content":{"text":"purple"},"isCorrect":true},
+        {"id":"c","content":{"text":"green"},"isCorrect":true},
+        {"id":"d","content":{"text":"run"},"isCorrect":false},
+        {"id":"e","content":{"text":"red"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Red, green and purple are colors. Round is a shape word and run is an action."},
+      "difficultyTier": "easy",
+      "tags": ["sorting"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.A"],
+      "dok": 2,
+      "hint": {"text":"Which words could finish \"My crayon is ___\"?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a38a687333e0af92",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap all the words that name clothing."},
+      "options": [
+        {"id":"a","content":{"text":"socks"},"isCorrect":true},
+        {"id":"b","content":{"text":"jacket"},"isCorrect":true},
+        {"id":"c","content":{"text":"shirt"},"isCorrect":true},
+        {"id":"d","content":{"text":"spoon"},"isCorrect":false},
+        {"id":"e","content":{"text":"chair"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"A shirt, a jacket and socks are clothes you wear. A spoon is for eating and a chair is for sitting."},
+      "difficultyTier": "easy",
+      "tags": ["sorting"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.A"],
+      "dok": 2,
+      "hint": {"text":"Which ones could you put on?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e36d778b20d6688b",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap all the words that name furniture."},
+      "options": [
+        {"id":"a","content":{"text":"chair"},"isCorrect":true},
+        {"id":"b","content":{"text":"tiger"},"isCorrect":false},
+        {"id":"c","content":{"text":"apple"},"isCorrect":false},
+        {"id":"d","content":{"text":"table"},"isCorrect":true},
+        {"id":"e","content":{"text":"bed"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"A bed, a chair and a table are furniture: big things in a home that you sit, sleep or eat at."},
+      "difficultyTier": "hard",
+      "tags": ["sorting"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.A"],
+      "dok": 2,
+      "hint": {"text":"Which ones would you find in a room of a house?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7bd013e745c4fcee",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap all the words that name body parts."},
+      "options": [
+        {"id":"a","content":{"text":"kite"},"isCorrect":false},
+        {"id":"b","content":{"text":"elbow"},"isCorrect":true},
+        {"id":"c","content":{"text":"chin"},"isCorrect":true},
+        {"id":"d","content":{"text":"cloud"},"isCorrect":false},
+        {"id":"e","content":{"text":"knee"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Your elbow, knee and chin are parts of your body. A kite and a cloud are not."},
+      "difficultyTier": "easy",
+      "tags": ["sorting"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.A"],
+      "dok": 2,
+      "hint": {"text":"Can you point to it on yourself?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0fbfb84726c81ecb",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap all the words that name kinds of weather."},
+      "options": [
+        {"id":"a","content":{"text":"happy"},"isCorrect":false},
+        {"id":"b","content":{"text":"snowy"},"isCorrect":true},
+        {"id":"c","content":{"text":"windy"},"isCorrect":true},
+        {"id":"d","content":{"text":"rainy"},"isCorrect":true},
+        {"id":"e","content":{"text":"purple"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Rainy, snowy and windy tell what the weather is like. Happy is a feeling and purple is a color."},
+      "difficultyTier": "medium",
+      "tags": ["sorting"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.A"],
+      "dok": 2,
+      "hint": {"text":"Which words could finish \"Today it is ___ outside\"?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8ee17f4ddc32d97b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does not belong: apple, banana, carrot, grape?"},
+      "options": [
+        {"id":"a","content":{"text":"apple"},"isCorrect":false},
+        {"id":"b","content":{"text":"banana"},"isCorrect":false},
+        {"id":"c","content":{"text":"carrot"},"isCorrect":true},
+        {"id":"d","content":{"text":"grape"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An apple, a banana and a grape are fruits. A carrot is a vegetable."},
+      "difficultyTier": "medium",
+      "tags": ["sorting"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.A"],
+      "dok": 2,
+      "hint": {"text":"Three of them are fruits."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c842c30684fb4115",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does not belong: hammer, saw, drill, pillow?"},
+      "options": [
+        {"id":"a","content":{"text":"hammer"},"isCorrect":false},
+        {"id":"b","content":{"text":"saw"},"isCorrect":false},
+        {"id":"c","content":{"text":"drill"},"isCorrect":false},
+        {"id":"d","content":{"text":"pillow"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A hammer, a saw and a drill are tools. A pillow is for sleeping."},
+      "difficultyTier": "easy",
+      "tags": ["sorting"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.A"],
+      "dok": 2,
+      "hint": {"text":"Three of them are tools for building."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a43fc064b4d56e7e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does not belong: robin, eagle, owl, bee?"},
+      "options": [
+        {"id":"a","content":{"text":"bee"},"isCorrect":true},
+        {"id":"b","content":{"text":"robin"},"isCorrect":false},
+        {"id":"c","content":{"text":"eagle"},"isCorrect":false},
+        {"id":"d","content":{"text":"owl"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A robin, an eagle and an owl are birds. A bee flies too, but it is an insect, not a bird."},
+      "difficultyTier": "hard",
+      "tags": ["sorting"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.A"],
+      "dok": 2,
+      "hint": {"text":"They can all fly. What kind of animal is each one?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_548bf217dad73313",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does not belong: run, skip, hop, red?"},
+      "options": [
+        {"id":"a","content":{"text":"run"},"isCorrect":false},
+        {"id":"b","content":{"text":"red"},"isCorrect":true},
+        {"id":"c","content":{"text":"skip"},"isCorrect":false},
+        {"id":"d","content":{"text":"hop"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Run, skip and hop are ways to move. Red is a color."},
+      "difficultyTier": "easy",
+      "tags": ["sorting"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.A"],
+      "dok": 2,
+      "hint": {"text":"Three of them are things you can do."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ad4f672abd8ff6d5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which group name fits these words: lion, tiger, bear?"},
+      "options": [
+        {"id":"a","content":{"text":"colors"},"isCorrect":false},
+        {"id":"b","content":{"text":"foods"},"isCorrect":false},
+        {"id":"c","content":{"text":"tools"},"isCorrect":false},
+        {"id":"d","content":{"text":"animals"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A lion, a tiger and a bear are all animals."},
+      "difficultyTier": "easy",
+      "tags": ["sorting"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.A"],
+      "dok": 1,
+      "hint": {"text":"What kind of thing is each one?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0672187b62aa5a27",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which group name fits these words: spring, summer, fall, winter?"},
+      "options": [
+        {"id":"a","content":{"text":"months"},"isCorrect":false},
+        {"id":"b","content":{"text":"days"},"isCorrect":false},
+        {"id":"c","content":{"text":"seasons"},"isCorrect":true},
+        {"id":"d","content":{"text":"weather"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Spring, summer, fall and winter are the four seasons of the year."},
+      "difficultyTier": "medium",
+      "tags": ["sorting"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.A"],
+      "dok": 1,
+      "hint": {"text":"How many of these are there in a year?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4c31f762757457b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which group name fits these words: Monday, Tuesday, Friday?"},
+      "options": [
+        {"id":"a","content":{"text":"days"},"isCorrect":true},
+        {"id":"b","content":{"text":"months"},"isCorrect":false},
+        {"id":"c","content":{"text":"seasons"},"isCorrect":false},
+        {"id":"d","content":{"text":"years"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Monday, Tuesday and Friday are days of the week."},
+      "difficultyTier": "medium",
+      "tags": ["sorting"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.A"],
+      "dok": 1,
+      "hint": {"text":"How many of these are in one week?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e0885015606c7940",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Finish the sentence: \"A duck is a bird that ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"swims"},"isCorrect":true},
+        {"id":"b","content":{"text":"barks"},"isCorrect":false},
+        {"id":"c","content":{"text":"has fur"},"isCorrect":false},
+        {"id":"d","content":{"text":"has eight legs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A duck is a bird, and what makes it different from many birds is that it swims."},
+      "difficultyTier": "easy",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 2,
+      "hint": {"text":"Where do you see ducks?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_32aaad0f00680024",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Finish the sentence: \"A tiger is a big cat that has ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"feathers"},"isCorrect":false},
+        {"id":"b","content":{"text":"a shell"},"isCorrect":false},
+        {"id":"c","content":{"text":"wings"},"isCorrect":false},
+        {"id":"d","content":{"text":"stripes"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A tiger is a big cat with stripes. Feathers and wings are for birds, and a shell is for a turtle."},
+      "difficultyTier": "easy",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 2,
+      "hint": {"text":"Picture a tiger's fur."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1ff7469b963893a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one tells what a cow is?"},
+      "options": [
+        {"id":"a","content":{"text":"an animal that gives milk"},"isCorrect":true},
+        {"id":"b","content":{"text":"an animal that flies"},"isCorrect":false},
+        {"id":"c","content":{"text":"a bird that quacks"},"isCorrect":false},
+        {"id":"d","content":{"text":"a fish with stripes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cow is a farm animal, and it gives milk."},
+      "difficultyTier": "easy",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 2,
+      "hint": {"text":"Where does milk come from?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dba626191eb0a579",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one tells what a spoon is?"},
+      "options": [
+        {"id":"a","content":{"text":"a tool you cut paper with"},"isCorrect":false},
+        {"id":"b","content":{"text":"a toy you throw"},"isCorrect":false},
+        {"id":"c","content":{"text":"a tool you eat soup with"},"isCorrect":true},
+        {"id":"d","content":{"text":"a food you eat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A spoon is a tool, and you use it to eat soup. Scissors cut paper."},
+      "difficultyTier": "easy",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 2,
+      "hint": {"text":"What do you use to eat soup?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f4c80e14df2873f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one tells what a bus is?"},
+      "options": [
+        {"id":"a","content":{"text":"a small car for one person"},"isCorrect":false},
+        {"id":"b","content":{"text":"a boat that floats on water"},"isCorrect":false},
+        {"id":"c","content":{"text":"a big car that carries many people"},"isCorrect":true},
+        {"id":"d","content":{"text":"a plane that flies very high"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A bus is like a big car, and it carries many people at once."},
+      "difficultyTier": "medium",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 2,
+      "hint": {"text":"How many people can ride a bus?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8485e71a4ca02034",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one tells what a penguin is?"},
+      "options": [
+        {"id":"a","content":{"text":"a fish that can fly"},"isCorrect":false},
+        {"id":"b","content":{"text":"a bear that lives on ice"},"isCorrect":false},
+        {"id":"c","content":{"text":"a bird that sings in trees"},"isCorrect":false},
+        {"id":"d","content":{"text":"a bird that swims but can't fly"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A penguin is a bird, but it can't fly. It swims in the cold sea instead."},
+      "difficultyTier": "hard",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 2,
+      "hint": {"text":"Is a penguin a bird? Can it fly?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e7690262f79ee8fa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Finish the sentence: \"A pencil is a tool that you use to ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"write"},"isCorrect":true},
+        {"id":"b","content":{"text":"eat"},"isCorrect":false},
+        {"id":"c","content":{"text":"sleep"},"isCorrect":false},
+        {"id":"d","content":{"text":"swim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A pencil is a tool for writing."},
+      "difficultyTier": "easy",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 2,
+      "hint": {"text":"What do you do with a pencil at school?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fe636a8cebd2047a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Finish the sentence: \"A banana is a fruit that is ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"round and red"},"isCorrect":false},
+        {"id":"b","content":{"text":"small and purple"},"isCorrect":false},
+        {"id":"c","content":{"text":"long and yellow"},"isCorrect":true},
+        {"id":"d","content":{"text":"fuzzy and brown"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A ripe banana is a long, yellow fruit. Round and red sounds like an apple, and small and purple like a grape."},
+      "difficultyTier": "easy",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 2,
+      "hint": {"text":"Picture a banana."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_39e50c0e0383d363",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the group word for a hammer?"},
+      "options": [
+        {"id":"a","content":{"text":"a toy"},"isCorrect":false},
+        {"id":"b","content":{"text":"a food"},"isCorrect":false},
+        {"id":"c","content":{"text":"a tool"},"isCorrect":true},
+        {"id":"d","content":{"text":"an animal"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A hammer is a tool: you use it to build things."},
+      "difficultyTier": "easy",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 1,
+      "hint": {"text":"What do you do with a hammer?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_79de4a5f68fa9744",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the group word for a robin?"},
+      "options": [
+        {"id":"a","content":{"text":"a fish"},"isCorrect":false},
+        {"id":"b","content":{"text":"a bug"},"isCorrect":false},
+        {"id":"c","content":{"text":"a bird"},"isCorrect":true},
+        {"id":"d","content":{"text":"a tree"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A robin is a bird, with feathers and wings."},
+      "difficultyTier": "easy",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 1,
+      "hint": {"text":"Does a robin have feathers or fins?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b8311814eb984265",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Finish the sentence: \"A snake is an animal that ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"has four legs"},"isCorrect":false},
+        {"id":"b","content":{"text":"has no legs"},"isCorrect":true},
+        {"id":"c","content":{"text":"has feathers"},"isCorrect":false},
+        {"id":"d","content":{"text":"can fly"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A snake is an animal with no legs. It slides on its belly."},
+      "difficultyTier": "medium",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 2,
+      "hint": {"text":"How does a snake move?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a1f42ac6c51485d4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one tells how a bee is different from other bugs?"},
+      "options": [
+        {"id":"a","content":{"text":"It has legs."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is small."},"isCorrect":false},
+        {"id":"c","content":{"text":"It makes honey."},"isCorrect":true},
+        {"id":"d","content":{"text":"It is alive."},"isCorrect":false}
+      ],
+      "explanation": {"text":"All bugs have legs, are small and are alive, so those don't make a bee different. Only bees make honey."},
+      "difficultyTier": "hard",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 2,
+      "hint": {"text":"Which one is true of a bee, but not of an ant?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9e4cf2467bd2d98e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one tells how a giraffe is different from other animals?"},
+      "options": [
+        {"id":"a","content":{"text":"It has two eyes and ears."},"isCorrect":false},
+        {"id":"b","content":{"text":"It has a very long neck."},"isCorrect":true},
+        {"id":"c","content":{"text":"It eats food every day."},"isCorrect":false},
+        {"id":"d","content":{"text":"It breathes air to live."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Most animals have eyes and ears, eat and breathe. A giraffe's very long neck is what makes it different."},
+      "difficultyTier": "hard",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 2,
+      "hint": {"text":"Which one is true of a giraffe, but not of a dog?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c9ecb8371a71800e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one tells how an owl is different from most birds?"},
+      "options": [
+        {"id":"a","content":{"text":"It hunts at night."},"isCorrect":true},
+        {"id":"b","content":{"text":"It has feathers."},"isCorrect":false},
+        {"id":"c","content":{"text":"It has wings."},"isCorrect":false},
+        {"id":"d","content":{"text":"It lays eggs."},"isCorrect":false}
+      ],
+      "explanation": {"text":"All birds have feathers and wings and lay eggs. Owls are different because they hunt at night."},
+      "difficultyTier": "hard",
+      "tags": ["defining"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.B"],
+      "dok": 2,
+      "hint": {"text":"Which one is true of an owl, but not of a robin?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_08d5853c40acb6d1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which place at home is cozy?"},
+      "options": [
+        {"id":"a","content":{"text":"a warm bed with blankets"},"isCorrect":true},
+        {"id":"b","content":{"text":"a cold garage floor"},"isCorrect":false},
+        {"id":"c","content":{"text":"a wet bathtub"},"isCorrect":false},
+        {"id":"d","content":{"text":"a hot stove"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cozy means warm and comfortable, like a bed with blankets."},
+      "difficultyTier": "medium",
+      "tags": ["real-life"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.C"],
+      "dok": 2,
+      "hint": {"text":"Where would you like to curl up?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c8377cd597445872",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one is crunchy?"},
+      "options": [
+        {"id":"a","content":{"text":"soup"},"isCorrect":false},
+        {"id":"b","content":{"text":"a carrot"},"isCorrect":true},
+        {"id":"c","content":{"text":"pudding"},"isCorrect":false},
+        {"id":"d","content":{"text":"milk"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A carrot makes a crunch when you bite it. Soup, pudding and milk are soft or runny."},
+      "difficultyTier": "easy",
+      "tags": ["real-life"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.C"],
+      "dok": 1,
+      "hint": {"text":"Which one makes a sound when you bite it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_47e7fbd3edbf9495",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one is fluffy?"},
+      "options": [
+        {"id":"a","content":{"text":"a rock"},"isCorrect":false},
+        {"id":"b","content":{"text":"a pillow"},"isCorrect":true},
+        {"id":"c","content":{"text":"a spoon"},"isCorrect":false},
+        {"id":"d","content":{"text":"a nail"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A pillow is soft and fluffy. A rock, a spoon and a nail are hard."},
+      "difficultyTier": "easy",
+      "tags": ["real-life"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.C"],
+      "dok": 1,
+      "hint": {"text":"Which one is soft and puffy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bd3913ae135fa3e1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where would you hear a lot of noise?"},
+      "options": [
+        {"id":"a","content":{"text":"a library"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sleeping baby's room"},"isCorrect":false},
+        {"id":"c","content":{"text":"a quiet park"},"isCorrect":false},
+        {"id":"d","content":{"text":"a busy playground"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A busy playground is full of children shouting and playing. The others are quiet places."},
+      "difficultyTier": "easy",
+      "tags": ["real-life"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.C"],
+      "dok": 1,
+      "hint": {"text":"Where do lots of children play and shout?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5858dbd2f3e5adb1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one is shiny?"},
+      "options": [
+        {"id":"a","content":{"text":"a paper bag"},"isCorrect":false},
+        {"id":"b","content":{"text":"a wool sock"},"isCorrect":false},
+        {"id":"c","content":{"text":"a clay pot"},"isCorrect":false},
+        {"id":"d","content":{"text":"a new penny"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A new penny is shiny: light bounces off it. Paper, wool and clay are not shiny."},
+      "difficultyTier": "medium",
+      "tags": ["real-life"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.C"],
+      "dok": 1,
+      "hint": {"text":"Which one sparkles in the light?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a845fde3d61d659d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one tastes sour?"},
+      "options": [
+        {"id":"a","content":{"text":"a cookie"},"isCorrect":false},
+        {"id":"b","content":{"text":"a lemon"},"isCorrect":true},
+        {"id":"c","content":{"text":"a banana"},"isCorrect":false},
+        {"id":"d","content":{"text":"bread"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A lemon is sour: it makes your mouth pucker. Cookies and bananas are sweet."},
+      "difficultyTier": "easy",
+      "tags": ["real-life"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.C"],
+      "dok": 1,
+      "hint": {"text":"Which one makes your mouth pucker?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5c0820bf26172e22",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one is prickly?"},
+      "options": [
+        {"id":"a","content":{"text":"a pillow"},"isCorrect":false},
+        {"id":"b","content":{"text":"a kitten"},"isCorrect":false},
+        {"id":"c","content":{"text":"a cactus"},"isCorrect":true},
+        {"id":"d","content":{"text":"a feather"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cactus has sharp spines, so it is prickly. A pillow, a kitten and a feather are soft."},
+      "difficultyTier": "medium",
+      "tags": ["real-life"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.C"],
+      "dok": 1,
+      "hint": {"text":"Which one would poke you?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a498f4c2d941d709",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one feels smooth?"},
+      "options": [
+        {"id":"a","content":{"text":"tree bark"},"isCorrect":false},
+        {"id":"b","content":{"text":"sandpaper"},"isCorrect":false},
+        {"id":"c","content":{"text":"a pinecone"},"isCorrect":false},
+        {"id":"d","content":{"text":"a glass window"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A glass window is smooth. Tree bark, sandpaper and a pinecone are rough or bumpy."},
+      "difficultyTier": "hard",
+      "tags": ["real-life"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.C"],
+      "dok": 2,
+      "hint": {"text":"Which one would your hand slide across easily?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d515080862375b61",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animal is tall?"},
+      "options": [
+        {"id":"a","content":{"text":"a mouse"},"isCorrect":false},
+        {"id":"b","content":{"text":"a giraffe"},"isCorrect":true},
+        {"id":"c","content":{"text":"a frog"},"isCorrect":false},
+        {"id":"d","content":{"text":"a puppy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A giraffe is very tall. A mouse, a frog and a puppy are small and low to the ground."},
+      "difficultyTier": "easy",
+      "tags": ["real-life"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.C"],
+      "dok": 1,
+      "hint": {"text":"Which one can eat leaves from the tops of trees?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d705d6c5577338d7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word tells about ice cream?"},
+      "options": [
+        {"id":"a","content":{"text":"hot"},"isCorrect":false},
+        {"id":"b","content":{"text":"spicy"},"isCorrect":false},
+        {"id":"c","content":{"text":"prickly"},"isCorrect":false},
+        {"id":"d","content":{"text":"cold"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Ice cream is cold: it comes from the freezer."},
+      "difficultyTier": "easy",
+      "tags": ["real-life"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.C"],
+      "dok": 1,
+      "hint": {"text":"Where is ice cream kept?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_53b67618e4f39fec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word tells about a campfire?"},
+      "options": [
+        {"id":"a","content":{"text":"wet"},"isCorrect":false},
+        {"id":"b","content":{"text":"soft"},"isCorrect":false},
+        {"id":"c","content":{"text":"icy"},"isCorrect":false},
+        {"id":"d","content":{"text":"hot"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A campfire is hot, so you keep back from it."},
+      "difficultyTier": "easy",
+      "tags": ["real-life"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.C"],
+      "dok": 1,
+      "hint": {"text":"What do you feel when you sit near a fire?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_83def84591fa065f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which room in a home is best for cooking?"},
+      "options": [
+        {"id":"a","content":{"text":"the kitchen"},"isCorrect":true},
+        {"id":"b","content":{"text":"the bathroom"},"isCorrect":false},
+        {"id":"c","content":{"text":"the bedroom"},"isCorrect":false},
+        {"id":"d","content":{"text":"the garage"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The kitchen has the stove, oven and sink you need to cook."},
+      "difficultyTier": "easy",
+      "tags": ["real-life"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.C"],
+      "dok": 1,
+      "hint": {"text":"Where is the stove?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b4cc80c471439bb6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means to look quickly?"},
+      "options": [
+        {"id":"a","content":{"text":"stare"},"isCorrect":false},
+        {"id":"b","content":{"text":"glance"},"isCorrect":true},
+        {"id":"c","content":{"text":"glare"},"isCorrect":false},
+        {"id":"d","content":{"text":"gaze"},"isCorrect":false}
+      ],
+      "explanation": {"text":"To glance is to look quickly. Stare and gaze are long looks, and glare is an angry look."},
+      "difficultyTier": "medium",
+      "tags": ["shades-verbs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which look is the fastest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_56007c6160adb6e3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means to look at something for a long time?"},
+      "options": [
+        {"id":"a","content":{"text":"glance"},"isCorrect":false},
+        {"id":"b","content":{"text":"peek"},"isCorrect":false},
+        {"id":"c","content":{"text":"blink"},"isCorrect":false},
+        {"id":"d","content":{"text":"stare"},"isCorrect":true}
+      ],
+      "explanation": {"text":"To stare is to look for a long time without looking away. Glance and peek are quick looks."},
+      "difficultyTier": "medium",
+      "tags": ["shades-verbs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which look keeps going and going?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ae3e91d73b54d9f6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means to look at someone in an angry way?"},
+      "options": [
+        {"id":"a","content":{"text":"glance"},"isCorrect":false},
+        {"id":"b","content":{"text":"peek"},"isCorrect":false},
+        {"id":"c","content":{"text":"glare"},"isCorrect":true},
+        {"id":"d","content":{"text":"wink"},"isCorrect":false}
+      ],
+      "explanation": {"text":"To glare is to look at someone angrily. Glance and peek are quick looks, and a wink is friendly."},
+      "difficultyTier": "hard",
+      "tags": ["shades-verbs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which look shows you are mad?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_724a5f78684586ec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means to look secretly from behind something?"},
+      "options": [
+        {"id":"a","content":{"text":"peek"},"isCorrect":true},
+        {"id":"b","content":{"text":"stare"},"isCorrect":false},
+        {"id":"c","content":{"text":"glare"},"isCorrect":false},
+        {"id":"d","content":{"text":"gaze"},"isCorrect":false}
+      ],
+      "explanation": {"text":"To peek is to look quickly and secretly, like from behind a door in hide-and-seek."},
+      "difficultyTier": "medium",
+      "tags": ["shades-verbs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"How do you look out from a hiding spot?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0abe09e39dce9253",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means to frown in an angry or upset way?"},
+      "options": [
+        {"id":"a","content":{"text":"smile"},"isCorrect":false},
+        {"id":"b","content":{"text":"grin"},"isCorrect":false},
+        {"id":"c","content":{"text":"scowl"},"isCorrect":true},
+        {"id":"d","content":{"text":"giggle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"To scowl is to frown because you are angry or upset. Smile, grin and giggle are happy."},
+      "difficultyTier": "hard",
+      "tags": ["shades-verbs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which one is the only unhappy face?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e12f44120177a32d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The cat ___ at the mouse hole for an hour, not moving. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"glanced"},"isCorrect":false},
+        {"id":"b","content":{"text":"peeked"},"isCorrect":false},
+        {"id":"c","content":{"text":"winked"},"isCorrect":false},
+        {"id":"d","content":{"text":"stared"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The cat looked for a whole hour without moving, so it stared. Glanced and peeked are quick looks."},
+      "difficultyTier": "hard",
+      "tags": ["shades-verbs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Was it a quick look or a long one?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_624e6ed965b23a85",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means to run very fast for a short way?"},
+      "options": [
+        {"id":"a","content":{"text":"stroll"},"isCorrect":false},
+        {"id":"b","content":{"text":"tiptoe"},"isCorrect":false},
+        {"id":"c","content":{"text":"crawl"},"isCorrect":false},
+        {"id":"d","content":{"text":"dash"},"isCorrect":true}
+      ],
+      "explanation": {"text":"To dash is to run very fast. Stroll, tiptoe and crawl are slow."},
+      "difficultyTier": "easy",
+      "tags": ["shades-verbs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which one is the fastest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ddeb868cc17370b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means to walk slowly, just for fun?"},
+      "options": [
+        {"id":"a","content":{"text":"dash"},"isCorrect":false},
+        {"id":"b","content":{"text":"stroll"},"isCorrect":true},
+        {"id":"c","content":{"text":"race"},"isCorrect":false},
+        {"id":"d","content":{"text":"stomp"},"isCorrect":false}
+      ],
+      "explanation": {"text":"To stroll is to walk slowly and calmly, just for fun. Dash and race are fast, and stomp is loud."},
+      "difficultyTier": "medium",
+      "tags": ["shades-verbs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which one is calm and slow?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f0eb03d6fb6c93d5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means to drink very fast in big swallows?"},
+      "options": [
+        {"id":"a","content":{"text":"gulp"},"isCorrect":true},
+        {"id":"b","content":{"text":"sip"},"isCorrect":false},
+        {"id":"c","content":{"text":"taste"},"isCorrect":false},
+        {"id":"d","content":{"text":"lick"},"isCorrect":false}
+      ],
+      "explanation": {"text":"To gulp is to drink fast in big swallows. To sip is to drink a little at a time."},
+      "difficultyTier": "medium",
+      "tags": ["shades-verbs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which one uses the biggest swallows?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_94e0279bbd6044cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means to drink a little at a time?"},
+      "options": [
+        {"id":"a","content":{"text":"gulp"},"isCorrect":false},
+        {"id":"b","content":{"text":"sip"},"isCorrect":true},
+        {"id":"c","content":{"text":"slurp"},"isCorrect":false},
+        {"id":"d","content":{"text":"chug"},"isCorrect":false}
+      ],
+      "explanation": {"text":"To sip is to drink a little at a time, like with hot cocoa. Gulp and chug are fast."},
+      "difficultyTier": "easy",
+      "tags": ["shades-verbs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"How do you drink something very hot?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5ee9d34bfad125e9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means to say something too softly to be heard well?"},
+      "options": [
+        {"id":"a","content":{"text":"shout"},"isCorrect":false},
+        {"id":"b","content":{"text":"sing"},"isCorrect":false},
+        {"id":"c","content":{"text":"mumble"},"isCorrect":true},
+        {"id":"d","content":{"text":"call"},"isCorrect":false}
+      ],
+      "explanation": {"text":"To mumble is to speak so softly and unclearly that others can't understand. Shout and call are loud."},
+      "difficultyTier": "hard",
+      "tags": ["shades-verbs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which one is hard to hear?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_100f0bbf382bbe89",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means to cry hard?"},
+      "options": [
+        {"id":"a","content":{"text":"smile"},"isCorrect":false},
+        {"id":"b","content":{"text":"sob"},"isCorrect":true},
+        {"id":"c","content":{"text":"laugh"},"isCorrect":false},
+        {"id":"d","content":{"text":"hum"},"isCorrect":false}
+      ],
+      "explanation": {"text":"To sob is to cry hard, with big breaths. Smile, laugh and hum are happy sounds or faces."},
+      "difficultyTier": "easy",
+      "tags": ["shades-verbs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which one has tears?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5ae8a93b0cf6d2c3",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order from least hot to most hot: boiling, warm, hot."},
+      "items": [
+        {"id":"a","content":{"text":"warm"},"correctPosition":0},
+        {"id":"b","content":{"text":"hot"},"correctPosition":1},
+        {"id":"c","content":{"text":"boiling"},"correctPosition":2}
+      ],
+      "explanation": {"text":"Warm is a little hot, hot is more, and boiling is as hot as water in a pot on the stove."},
+      "difficultyTier": "medium",
+      "tags": ["shades-adjectives"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which one would you want your bath water to be?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ea07ca4715a40c21",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order from big to very, very big: gigantic, big, huge."},
+      "items": [
+        {"id":"a","content":{"text":"big"},"correctPosition":0},
+        {"id":"b","content":{"text":"huge"},"correctPosition":1},
+        {"id":"c","content":{"text":"gigantic"},"correctPosition":2}
+      ],
+      "explanation": {"text":"Big is large, huge is bigger, and gigantic is the biggest of all."},
+      "difficultyTier": "hard",
+      "tags": ["shades-adjectives"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which word sounds the biggest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_aeaa431d81dd7ec2",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order from least cold to most cold: freezing, cool, cold."},
+      "items": [
+        {"id":"a","content":{"text":"cool"},"correctPosition":0},
+        {"id":"b","content":{"text":"cold"},"correctPosition":1},
+        {"id":"c","content":{"text":"freezing"},"correctPosition":2}
+      ],
+      "explanation": {"text":"Cool is a little cold, cold is more, and freezing is cold enough to turn water to ice."},
+      "difficultyTier": "medium",
+      "tags": ["shades-adjectives"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which one is cold enough to make ice?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_619e202a7c819d56",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order from least wet to most wet: soaked, damp, wet."},
+      "items": [
+        {"id":"a","content":{"text":"damp"},"correctPosition":0},
+        {"id":"b","content":{"text":"wet"},"correctPosition":1},
+        {"id":"c","content":{"text":"soaked"},"correctPosition":2}
+      ],
+      "explanation": {"text":"Damp is a little wet, wet is more, and soaked is wet all the way through."},
+      "difficultyTier": "hard",
+      "tags": ["shades-adjectives"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which one would drip?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1045a74e089ef574",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order from slowest to fastest: jog, walk, sprint."},
+      "items": [
+        {"id":"a","content":{"text":"walk"},"correctPosition":0},
+        {"id":"b","content":{"text":"jog"},"correctPosition":1},
+        {"id":"c","content":{"text":"sprint"},"correctPosition":2}
+      ],
+      "explanation": {"text":"Walking is slowest, jogging is faster, and sprinting is running as fast as you can."},
+      "difficultyTier": "medium",
+      "tags": ["shades-adjectives"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which one is running as fast as you can?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_154ee065f5644217",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means very, very big?"},
+      "options": [
+        {"id":"a","content":{"text":"gigantic"},"isCorrect":true},
+        {"id":"b","content":{"text":"large"},"isCorrect":false},
+        {"id":"c","content":{"text":"little"},"isCorrect":false},
+        {"id":"d","content":{"text":"tiny"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gigantic means very, very big, bigger than large. Little and tiny mean small."},
+      "difficultyTier": "hard",
+      "tags": ["shades-adjectives"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which word is the biggest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_844df653ebd355e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means very, very small?"},
+      "options": [
+        {"id":"a","content":{"text":"small"},"isCorrect":false},
+        {"id":"b","content":{"text":"tiny"},"isCorrect":true},
+        {"id":"c","content":{"text":"big"},"isCorrect":false},
+        {"id":"d","content":{"text":"short"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Tiny means very, very small, smaller than small."},
+      "difficultyTier": "medium",
+      "tags": ["shades-adjectives"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which word is smaller than small?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4f275f850db4e083",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means more than \"hungry\"?"},
+      "options": [
+        {"id":"a","content":{"text":"starving"},"isCorrect":true},
+        {"id":"b","content":{"text":"snacking"},"isCorrect":false},
+        {"id":"c","content":{"text":"full"},"isCorrect":false},
+        {"id":"d","content":{"text":"thirsty"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Starving means very, very hungry. Full is the opposite, and thirsty is about drinking."},
+      "difficultyTier": "medium",
+      "tags": ["shades-adjectives"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which word means extra hungry?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_31e7d542385bcae7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means more than \"tired\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sleepy"},"isCorrect":false},
+        {"id":"b","content":{"text":"awake"},"isCorrect":false},
+        {"id":"c","content":{"text":"exhausted"},"isCorrect":true},
+        {"id":"d","content":{"text":"bored"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Exhausted means very, very tired. Sleepy is a little tired, and awake is the opposite."},
+      "difficultyTier": "hard",
+      "tags": ["shades-adjectives"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which word means extra tired?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8f2c05046dc5a9f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means more than \"scared\"?"},
+      "options": [
+        {"id":"a","content":{"text":"terrified"},"isCorrect":true},
+        {"id":"b","content":{"text":"nervous"},"isCorrect":false},
+        {"id":"c","content":{"text":"calm"},"isCorrect":false},
+        {"id":"d","content":{"text":"brave"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Terrified means very, very scared. Nervous is a little scared, and calm and brave are not scared at all."},
+      "difficultyTier": "hard",
+      "tags": ["shades-adjectives"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which word means extra scared?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7c80318a8aa1de92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means more than \"good\"?"},
+      "options": [
+        {"id":"a","content":{"text":"okay"},"isCorrect":false},
+        {"id":"b","content":{"text":"amazing"},"isCorrect":true},
+        {"id":"c","content":{"text":"bad"},"isCorrect":false},
+        {"id":"d","content":{"text":"fine"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Amazing means very, very good. Okay and fine are only a little good, and bad is the opposite."},
+      "difficultyTier": "medium",
+      "tags": ["shades-adjectives"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.1.5.D"],
+      "dok": 2,
+      "hint": {"text":"Which word means extra good?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

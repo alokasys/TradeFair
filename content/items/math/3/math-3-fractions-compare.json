@@ -1,0 +1,55 @@
+{
+  "skillId": "math-3-fractions-compare",
+  "subject": "math",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_77a48f1e9ee14a47",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which fraction is greater: 3/4 or 2/4?"},
+      "options": [
+        {"id":"a","content":{"text":"2/4"},"isCorrect":false},
+        {"id":"b","content":{"text":"3/4"},"isCorrect":true},
+        {"id":"c","content":{"text":"They are equal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cannot tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"3/4 > 2/4. With the same denominator, compare numerators: 3 > 2."},
+      "difficultyTier": "medium",
+      "tags": ["fractions","compare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4d82a41f7e6067d1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is greater: 2/3 or 2/8?"},
+      "options": [
+        {"id":"a","content":{"text":"2/8"},"isCorrect":false},
+        {"id":"b","content":{"text":"2/3"},"isCorrect":true},
+        {"id":"c","content":{"text":"They are equal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cannot tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"2/3 > 2/8. With the same numerator, the fraction with the smaller denominator is larger (fewer, bigger pieces)."},
+      "difficultyTier": "hard",
+      "tags": ["fractions","compare","reasoning"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_cdd30b98b9729fd8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What fraction is equivalent to 2/4?"},
+      "options": [
+        {"id":"a","content":{"text":"1/2"},"isCorrect":true},
+        {"id":"b","content":{"text":"1/4"},"isCorrect":false},
+        {"id":"c","content":{"text":"3/4"},"isCorrect":false},
+        {"id":"d","content":{"text":"2/8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"2/4 = 1/2. Divide both numerator and denominator by 2."},
+      "difficultyTier": "hard",
+      "tags": ["fractions","equivalent"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

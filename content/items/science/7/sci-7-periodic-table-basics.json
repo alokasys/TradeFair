@@ -1,0 +1,171 @@
+{
+  "skillId": "sci-7-periodic-table-basics",
+  "subject": "science",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_c27147c31d7ac593",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is an \"element\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A particle with a positive charge"},"isCorrect":false},
+        {"id":"b","content":{"text":"Two or more atoms bonded together"},"isCorrect":false},
+        {"id":"c","content":{"text":"A mixture of different substances"},"isCorrect":false},
+        {"id":"d","content":{"text":"A substance made of one kind of atom"},"isCorrect":true}
+      ],
+      "explanation": {"text":"An element is a pure substance made of one type of atom, like gold or oxygen."},
+      "difficultyTier": "easy",
+      "tags": ["periodic-table","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ef866020f58b726b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is an \"atom\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A pure substance of one kind of atom"},"isCorrect":false},
+        {"id":"b","content":{"text":"The smallest unit of an element"},"isCorrect":true},
+        {"id":"c","content":{"text":"Two or more atoms bonded together"},"isCorrect":false},
+        {"id":"d","content":{"text":"A particle that orbits the nucleus"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An atom is the smallest unit of an element that still has that element's properties."},
+      "difficultyTier": "easy",
+      "tags": ["periodic-table","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fb98d76041098e05",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"proton\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A negative particle outside the nucleus"},"isCorrect":false},
+        {"id":"b","content":{"text":"A neutral particle in the nucleus"},"isCorrect":false},
+        {"id":"c","content":{"text":"A positive particle in the nucleus"},"isCorrect":true},
+        {"id":"d","content":{"text":"The smallest unit of an element"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A proton is a positively charged particle in an atom's nucleus. Neutrons share the nucleus; electrons move around outside it."},
+      "difficultyTier": "easy",
+      "tags": ["periodic-table","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_592b8c7259f1705a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The term for \"a negatively charged particle that moves around the nucleus of an atom\" is ____."},
+      "answer": {"acceptedValues":["electron"],"displayAnswer":"electron"},
+      "explanation": {"text":"A(n) electron is a negatively charged particle that moves around the nucleus of an atom."},
+      "difficultyTier": "medium",
+      "tags": ["periodic-table","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c954126092677833",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The term for \"a particle with no charge found in the nucleus of an atom\" is ____."},
+      "answer": {"acceptedValues":["neutron"],"displayAnswer":"neutron"},
+      "explanation": {"text":"A(n) neutron is a particle with no charge found in the nucleus of an atom."},
+      "difficultyTier": "medium",
+      "tags": ["periodic-table","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ea9c571b651032d8",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The term for \"the number of protons in an atom, which identifies the element\" is ____."},
+      "answer": {"acceptedValues":["atomic number"],"displayAnswer":"atomic number"},
+      "explanation": {"text":"A(n) atomic number is the number of protons in an atom, which identifies the element."},
+      "difficultyTier": "medium",
+      "tags": ["periodic-table","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f22d4f2394d61cf7",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The term for \"a horizontal row on the periodic table\" is ____."},
+      "answer": {"acceptedValues":["period"],"displayAnswer":"period"},
+      "explanation": {"text":"A(n) period is a horizontal row on the periodic table."},
+      "difficultyTier": "medium",
+      "tags": ["periodic-table","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_40ae1b73219c186a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The term for \"a vertical column on the periodic table, where elements share similar properties\" is ____."},
+      "answer": {"acceptedValues":["group (family)","group","family"],"displayAnswer":"group (family)"},
+      "explanation": {"text":"A(n) group (family) is a vertical column on the periodic table, where elements share similar properties."},
+      "difficultyTier": "medium",
+      "tags": ["periodic-table","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d41ec19fbdd47af0",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The term for \"a version of an element with a different number of neutrons than usual\" is ____."},
+      "answer": {"acceptedValues":["isotope"],"displayAnswer":"isotope"},
+      "explanation": {"text":"A(n) isotope is a version of an element with a different number of neutrons than usual."},
+      "difficultyTier": "medium",
+      "tags": ["periodic-table","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3da11d8be5336e39",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The term for \"an atom that has gained or lost electrons, giving it an electric charge\" is ____."},
+      "answer": {"acceptedValues":["ion"],"displayAnswer":"ion"},
+      "explanation": {"text":"A(n) ion is an atom that has gained or lost electrons, giving it an electric charge."},
+      "difficultyTier": "medium",
+      "tags": ["periodic-table","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5767b9afc99cf40a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"valence electron\"?"},
+      "options": [
+        {"id":"a","content":{"text":"An electron in an atom's outermost shell"},"isCorrect":true},
+        {"id":"b","content":{"text":"A positive particle in the nucleus"},"isCorrect":false},
+        {"id":"c","content":{"text":"An electron closest to the nucleus"},"isCorrect":false},
+        {"id":"d","content":{"text":"A neutral particle in the nucleus"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Valence electrons are in an atom's outermost shell, and they decide how the atom bonds with other atoms."},
+      "difficultyTier": "easy",
+      "tags": ["periodic-table","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cf7c9279d118d2b8",
+      "questionType": "matching",
+      "prompt": {"text":"Match each term to its meaning."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"element"},"rightId":"r0","rightContent":{"text":"a pure substance made of only one type of atom"}},
+        {"leftId":"l1","leftContent":{"text":"atom"},"rightId":"r1","rightContent":{"text":"the smallest unit of an element that still has the properties of that element"}},
+        {"leftId":"l2","leftContent":{"text":"proton"},"rightId":"r2","rightContent":{"text":"a positively charged particle found in the nucleus of an atom"}},
+        {"leftId":"l3","leftContent":{"text":"electron"},"rightId":"r3","rightContent":{"text":"a negatively charged particle that moves around the nucleus of an atom"}},
+        {"leftId":"l4","leftContent":{"text":"neutron"},"rightId":"r4","rightContent":{"text":"a particle with no charge found in the nucleus of an atom"}},
+        {"leftId":"l5","leftContent":{"text":"atomic number"},"rightId":"r5","rightContent":{"text":"the number of protons in an atom, which identifies the element"}},
+        {"leftId":"l6","leftContent":{"text":"period"},"rightId":"r6","rightContent":{"text":"a horizontal row on the periodic table"}},
+        {"leftId":"l7","leftContent":{"text":"group (family)"},"rightId":"r7","rightContent":{"text":"a vertical column on the periodic table, where elements share similar properties"}},
+        {"leftId":"l8","leftContent":{"text":"isotope"},"rightId":"r8","rightContent":{"text":"a version of an element with a different number of neutrons than usual"}},
+        {"leftId":"l9","leftContent":{"text":"ion"},"rightId":"r9","rightContent":{"text":"an atom that has gained or lost electrons, giving it an electric charge"}},
+        {"leftId":"l10","leftContent":{"text":"valence electron"},"rightId":"r10","rightContent":{"text":"an electron in an atom’s outermost shell, which determines how it bonds with other atoms"}}
+      ],
+      "explanation": {"text":"These terms describe the building blocks of matter and how the periodic table is organized."},
+      "difficultyTier": "medium",
+      "tags": ["periodic-table","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+# Reference copy of /opt/mindmesh/docker-compose.prod.yml on the
+# mindmesh-backend VM, with passwords replaced by <placeholders>. The VM's
+# own file holds the real values; never commit them. Keep this copy in
+# sync whenever the VM's file changes.
+#
+# The mongodb service includes the 2026-10-23 memory fix: a 100 MB
+# WiredTiger cache and a TCP healthcheck instead of mongosh. See CLAUDE.md,
+# "Production access".
+version: '3.9'
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: mindmesh-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: cognimesh
+      POSTGRES_PASSWORD: <set on the VM>
+      POSTGRES_DB: cognimesh
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./infra/postgres/init:/docker-entrypoint-initdb.d:ro
+      - ./infra/postgres/migrations:/migrations:ro
+      - ./infra/postgres/seeds:/seeds:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cognimesh -d cognimesh"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    mem_limit: 300m
+  mongodb:
+    image: mongo:7.0
+    # The default cache (≥256 MB) can't fit in the 300 MB limit; the whole
+    # question bank is a few MB.
+    command: ["mongod", "--wiredTigerEngineConfigString", "cache_size=100M"]
+    container_name: mindmesh-mongodb
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: cognimesh
+      MONGO_INITDB_ROOT_PASSWORD: <set on the VM>
+      MONGO_INITDB_DATABASE: cognimesh
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+      - ./infra/mongodb/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      # A mongosh healthcheck is a ~150 MB Node process; every 10s it pushed
+      # the container past its limit and got mongod OOM-killed.
+      test: ["CMD-SHELL", "bash -c 'echo > /dev/tcp/127.0.0.1/27017'"]
+      interval: 30s
+      timeout: 5s
+      retries: 10
+    mem_limit: 300m
+  redis:
+    image: redis:7.2-alpine
+    container_name: mindmesh-redis
+    restart: unless-stopped
+    command: >
+      redis-server
+      --requirepass <set on the VM>
+      --maxmemory 100mb
+      --maxmemory-policy allkeys-lru
+      --save ""
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "${REDIS_PASS}", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    mem_limit: 120m
+volumes:
+  postgres_data:
+  mongodb_data:

@@ -1,0 +1,97 @@
+{
+  "skillId": "math-1-word-problems",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_f911408847b82fcc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Tom has 8 stickers. His friend gives him 5 more. How many stickers does Tom have now?"},
+      "options": [
+        {"id":"a","content":{"text":"12"},"isCorrect":false},
+        {"id":"b","content":{"text":"13"},"isCorrect":true},
+        {"id":"c","content":{"text":"14"},"isCorrect":false},
+        {"id":"d","content":{"text":"15"},"isCorrect":false}
+      ],
+      "explanation": {"text":"8 + 5 = 13 stickers."},
+      "difficultyTier": "easy",
+      "tags": ["word-problem","addition"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_14647b1874b2fab5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"There were 15 birds in a tree. 6 flew away. How many birds are left?"},
+      "options": [
+        {"id":"a","content":{"text":"8"},"isCorrect":false},
+        {"id":"b","content":{"text":"9"},"isCorrect":true},
+        {"id":"c","content":{"text":"10"},"isCorrect":false},
+        {"id":"d","content":{"text":"21"},"isCorrect":false}
+      ],
+      "explanation": {"text":"15 - 6 = 9 birds left."},
+      "difficultyTier": "easy",
+      "tags": ["word-problem","subtraction"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8dc6379783a75818",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mia has some crayons. She gets 4 more and now has 11. How many crayons did she start with?"},
+      "options": [
+        {"id":"a","content":{"text":"6"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":true},
+        {"id":"c","content":{"text":"8"},"isCorrect":false},
+        {"id":"d","content":{"text":"15"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Since starting amount + 4 = 11, the starting amount was 11 - 4 = 7."},
+      "difficultyTier": "hard",
+      "tags": ["word-problem","unknown-start"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_72d3384b95e858ef",
+      "questionType": "fill_blank",
+      "prompt": {"text":"There are 9 red apples and 6 green apples in a basket. How many apples are there in total?"},
+      "answer": {"acceptedValues":["15"],"displayAnswer":"15"},
+      "explanation": {"text":"9 + 6 = 15 apples."},
+      "difficultyTier": "easy",
+      "tags": ["word-problem","addition"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c01f172ba38a6d67",
+      "questionType": "true_false",
+      "prompt": {"text":"If you start with 10 cookies and end with 4 after eating some, you ate 6 cookies."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! 10 - 4 = 6 cookies eaten."},
+      "difficultyTier": "medium",
+      "tags": ["word-problem","subtraction"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a9916420a4461cf4",
+      "questionType": "multi_select",
+      "prompt": {"text":"Lily has 7 marbles. Which of these would give her 12 marbles in total? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"She finds 5 more marbles"},"isCorrect":true},
+        {"id":"b","content":{"text":"She finds 4 more marbles"},"isCorrect":false},
+        {"id":"c","content":{"text":"She gives away 2, then finds 7 more"},"isCorrect":true},
+        {"id":"d","content":{"text":"She finds 6 more marbles"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"7 + 5 = 12. Also, 7 - 2 + 7 = 12. (7 + 4 = 11 and 7 + 6 = 13, not 12.)"},
+      "difficultyTier": "hard",
+      "tags": ["word-problem","addition","subtraction"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

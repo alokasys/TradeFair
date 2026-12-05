@@ -1,0 +1,136 @@
+{
+  "id": "alligator-or-crocodile",
+  "skillId": "ela-4-reading-informational",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "title": "Alligator or Crocodile?",
+  "kind": "informational",
+  "source": {"type":"original","author":"mindmesh-ca","aiAssisted":true},
+  "paragraphs": [
+    "Alligators and crocodiles look so much alike that many people mix them up. Both are large reptiles with long tails, scaly skin and strong jaws full of teeth. Both can lie in the water with only their eyes and nostrils showing. But if you look closely, you can tell them apart.",
+    "Start with the snout. An alligator's snout is wide and rounded, like the letter U. A crocodile's snout is narrower and more pointed, like the letter V.",
+    "Next, look at the teeth when the animal's mouth is closed. An alligator's upper jaw is wider than its lower jaw, so most of its bottom teeth fit inside and stay hidden. A crocodile's jaws are about the same width. Its teeth show along both jaws, and a large fourth tooth on each side of the lower jaw sticks up outside its mouth.",
+    "Color can help, too. Alligators are usually dark gray or almost black. Crocodiles are usually lighter, a grayish green or tan.",
+    "The two animals also choose different homes. Alligators live mostly in fresh water, such as swamps, lakes and rivers. Crocodiles can live in salty water along coasts, because they have special glands that get rid of extra salt.",
+    "In the United States, American alligators live in the Southeast, from North Carolina to Texas. American crocodiles live in the United States only at the southern tip of Florida. That makes South Florida the only place in the country where you might see both in the wild.",
+    "Whichever one you meet, keep your distance. Both are wild animals that can be dangerous."
+  ],
+  "items": [
+    {
+      "id": "q_849311fe754cef5c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What shape is an alligator's snout?"},
+      "options": [
+        {"id":"a","content":{"text":"wide and rounded, like a U"},"isCorrect":true},
+        {"id":"b","content":{"text":"narrow and pointed, like a V"},"isCorrect":false},
+        {"id":"c","content":{"text":"long and flat, like an L"},"isCorrect":false},
+        {"id":"d","content":{"text":"short and square, like an O"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 2 says an alligator's snout is wide and rounded, like the letter U."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.1"],
+      "dok": 1,
+      "hint": {"text":"Read paragraph 2."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2a4f1dae02499efb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How is the text organized?"},
+      "options": [
+        {"id":"a","content":{"text":"It shows how two animals are alike and different."},"isCorrect":true},
+        {"id":"b","content":{"text":"It tells the steps an alligator takes to hunt."},"isCorrect":false},
+        {"id":"c","content":{"text":"It tells a problem and how people solved it."},"isCorrect":false},
+        {"id":"d","content":{"text":"It tells events in the order they happened."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 1 tells how the animals are alike. Paragraphs 2 to 5 each give a way to tell them apart: snout, teeth, color and home."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.5"],
+      "dok": 2,
+      "hint": {"text":"What does each paragraph from 2 to 5 do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2dcbe0700620103b",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are ways alligators and crocodiles are alike? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Both have U-shaped snouts."},"isCorrect":false},
+        {"id":"b","content":{"text":"Both can lie with only their eyes and nostrils showing."},"isCorrect":true},
+        {"id":"c","content":{"text":"Both live in salty water along coasts."},"isCorrect":false},
+        {"id":"d","content":{"text":"Both have long tails and strong jaws."},"isCorrect":true},
+        {"id":"e","content":{"text":"Both are large reptiles."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Paragraph 1 lists what they share. Only alligators have U-shaped snouts (paragraph 2), and mostly crocodiles live in salty water (paragraph 5)."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.1"],
+      "dok": 2,
+      "hint": {"text":"Read paragraph 1, then check the other choices."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_66c95e868c71f1a0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You see a reptile with its mouth closed and a big lower tooth sticking up on each side. Which animal is it most likely to be?"},
+      "options": [
+        {"id":"a","content":{"text":"an alligator"},"isCorrect":false},
+        {"id":"b","content":{"text":"either one"},"isCorrect":false},
+        {"id":"c","content":{"text":"neither one"},"isCorrect":false},
+        {"id":"d","content":{"text":"a crocodile"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Paragraph 3 says a large fourth tooth on each side of a crocodile's lower jaw sticks up outside its closed mouth. An alligator's bottom teeth stay mostly hidden."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.1"],
+      "dok": 2,
+      "hint": {"text":"Read paragraph 3."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7755569db2083a72",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can crocodiles live in salty water along coasts?"},
+      "options": [
+        {"id":"a","content":{"text":"Their snouts are narrow and pointed."},"isCorrect":false},
+        {"id":"b","content":{"text":"Their skin is lighter than an alligator's."},"isCorrect":false},
+        {"id":"c","content":{"text":"They swim faster than alligators do."},"isCorrect":false},
+        {"id":"d","content":{"text":"They have glands that get rid of extra salt."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Paragraph 5 explains the cause: crocodiles have special glands that get rid of extra salt."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.3"],
+      "dok": 2,
+      "hint": {"text":"Read paragraph 5."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e93f7d2511dd4f29",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is South Florida special for these two animals?"},
+      "options": [
+        {"id":"a","content":{"text":"It is the one place in the country with both."},"isCorrect":true},
+        {"id":"b","content":{"text":"It is the one place where alligators live."},"isCorrect":false},
+        {"id":"c","content":{"text":"It has the most crocodiles in the world."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is too salty there for alligators."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 6 says alligators live across the Southeast, but American crocodiles live in the United States only at the southern tip of Florida, so South Florida is the one place to see both."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.1"],
+      "dok": 3,
+      "hint": {"text":"Where does each animal live in the United States?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

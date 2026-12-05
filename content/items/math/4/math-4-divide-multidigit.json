@@ -1,0 +1,99 @@
+{
+  "skillId": "math-4-divide-multidigit",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_3c463fa422662b7a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"84 ÷ 4 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"18"},"isCorrect":false},
+        {"id":"b","content":{"text":"21"},"isCorrect":true},
+        {"id":"c","content":{"text":"24"},"isCorrect":false},
+        {"id":"d","content":{"text":"28"},"isCorrect":false}
+      ],
+      "explanation": {"text":"84 ÷ 4 = 21. 4 × 21 = 84."},
+      "difficultyTier": "medium",
+      "tags": ["division","multi-digit"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_20b9441406b527ff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"96 ÷ 3 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"28"},"isCorrect":false},
+        {"id":"b","content":{"text":"30"},"isCorrect":false},
+        {"id":"c","content":{"text":"32"},"isCorrect":true},
+        {"id":"d","content":{"text":"36"},"isCorrect":false}
+      ],
+      "explanation": {"text":"96 ÷ 3 = 32. 3 × 32 = 96."},
+      "difficultyTier": "medium",
+      "tags": ["division","multi-digit"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_0151b2e1c6648db2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"132 students divided into groups of 4. How many groups?"},
+      "options": [
+        {"id":"a","content":{"text":"28"},"isCorrect":false},
+        {"id":"b","content":{"text":"33"},"isCorrect":true},
+        {"id":"c","content":{"text":"36"},"isCorrect":false},
+        {"id":"d","content":{"text":"44"},"isCorrect":false}
+      ],
+      "explanation": {"text":"132 ÷ 4 = 33 groups."},
+      "difficultyTier": "hard",
+      "tags": ["division","word-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_066ed441e03c0d2b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"144 ÷ 6 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"22"},"isCorrect":false},
+        {"id":"b","content":{"text":"24"},"isCorrect":true},
+        {"id":"c","content":{"text":"26"},"isCorrect":false},
+        {"id":"d","content":{"text":"28"},"isCorrect":false}
+      ],
+      "explanation": {"text":"144 ÷ 6 = 24. 6 × 24 = 144."},
+      "difficultyTier": "medium",
+      "tags": ["division","multi-digit"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_183d013882179d49",
+      "questionType": "fill_blank",
+      "prompt": {"text":"108 ÷ 9 = ___"},
+      "answer": {"acceptedValues":["12"],"displayAnswer":"12"},
+      "explanation": {"text":"108 ÷ 9 = 12. 9 × 12 = 108."},
+      "difficultyTier": "medium",
+      "tags": ["division","multi-digit"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_84c5a3351bc584dc",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these equal 15? Select all that are correct."},
+      "options": [
+        {"id":"a","content":{"text":"60 ÷ 4"},"isCorrect":true},
+        {"id":"b","content":{"text":"84 ÷ 6"},"isCorrect":false},
+        {"id":"c","content":{"text":"90 ÷ 6"},"isCorrect":true},
+        {"id":"d","content":{"text":"77 ÷ 7"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"60 ÷ 4 = 15 and 90 ÷ 6 = 15. (84 ÷ 6 = 14 and 77 ÷ 7 = 11, not 15.)"},
+      "difficultyTier": "hard",
+      "tags": ["division","fact-families"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

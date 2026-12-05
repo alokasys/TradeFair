@@ -1,0 +1,103 @@
+{
+  "skillId": "ss-8-slavery-abolition",
+  "subject": "social_studies",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_8e0dccff4c327d12",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Slavery in the United States was primarily concentrated in:"},
+      "options": [
+        {"id":"a","content":{"text":"Western territories rather than states"},"isCorrect":false},
+        {"id":"b","content":{"text":"The Northern states"},"isCorrect":false},
+        {"id":"c","content":{"text":"Equally everywhere in the country"},"isCorrect":false},
+        {"id":"d","content":{"text":"The Southern states, on plantations"},"isCorrect":true}
+      ],
+      "explanation": {"text":"By the 1800s slavery was concentrated in the South, where plantation crops like cotton depended on enslaved labor."},
+      "difficultyTier": "medium",
+      "tags": ["slavery-abolition","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fa746fed40424570",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The abolition movement sought to:"},
+      "options": [
+        {"id":"a","content":{"text":"Expand slavery to new territories"},"isCorrect":false},
+        {"id":"b","content":{"text":"End slavery throughout the United States"},"isCorrect":true},
+        {"id":"c","content":{"text":"Make slavery permanent by law"},"isCorrect":false},
+        {"id":"d","content":{"text":"Avoid taking a side on slavery"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Abolitionists like Frederick Douglass and William Lloyd Garrison worked to end slavery everywhere in the country."},
+      "difficultyTier": "medium",
+      "tags": ["slavery-abolition","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ef076e20a15185de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Underground Railroad was:"},
+      "options": [
+        {"id":"a","content":{"text":"An actual underground train system"},"isCorrect":false},
+        {"id":"b","content":{"text":"A secret network that helped people escape slavery"},"isCorrect":true},
+        {"id":"c","content":{"text":"A railroad company owned by the government"},"isCorrect":false},
+        {"id":"d","content":{"text":"A railroad that carried cotton to the North"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Underground Railroad wasn't a real railroad: it was a secret network of routes and safe houses leading enslaved people to freedom."},
+      "difficultyTier": "medium",
+      "tags": ["slavery-abolition","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c37574b82327d95b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Frederick Douglass was significant because he:"},
+      "options": [
+        {"id":"a","content":{"text":"Led the Confederate army during the Civil War"},"isCorrect":false},
+        {"id":"b","content":{"text":"Owned a large Southern plantation"},"isCorrect":false},
+        {"id":"c","content":{"text":"Invented the cotton gin in 1793"},"isCorrect":false},
+        {"id":"d","content":{"text":"Escaped slavery and became a famous abolitionist"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After escaping slavery, Douglass wrote and spoke powerfully against it and advised President Lincoln."},
+      "difficultyTier": "medium",
+      "tags": ["slavery-abolition","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a914381660e6474e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Harriet Tubman was significant because she:"},
+      "options": [
+        {"id":"a","content":{"text":"Signed the Emancipation Proclamation in 1863"},"isCorrect":false},
+        {"id":"b","content":{"text":"Was a Northern factory owner"},"isCorrect":false},
+        {"id":"c","content":{"text":"Escaped slavery and led others to freedom"},"isCorrect":true},
+        {"id":"d","content":{"text":"Served as a U.S. President"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After escaping slavery, Tubman returned again and again on the Underground Railroad to lead about 70 people to freedom."},
+      "difficultyTier": "medium",
+      "tags": ["slavery-abolition","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_29d4f501e4889c5c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The invention of the cotton gin in 1793 affected slavery by:"},
+      "options": [
+        {"id":"a","content":{"text":"Making cotton profitable, so slavery grew"},"isCorrect":true},
+        {"id":"b","content":{"text":"Ending the need for enslaved labor immediately"},"isCorrect":false},
+        {"id":"c","content":{"text":"Having no effect on the Southern economy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Making cotton farming illegal"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The cotton gin made cleaning cotton fast and cotton very profitable, so planters grew more and demanded more enslaved labor."},
+      "difficultyTier": "medium",
+      "tags": ["slavery-abolition","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

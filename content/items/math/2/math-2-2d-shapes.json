@@ -1,0 +1,71 @@
+{
+  "skillId": "math-2-2d-shapes",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_be6df8f5a051653f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pentagon has how many sides?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":false},
+        {"id":"c","content":{"text":"5"},"isCorrect":true},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A pentagon has exactly 5 sides."},
+      "difficultyTier": "easy",
+      "tags": ["shapes","2D"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_26791f74007a3f7f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hexagon has how many angles?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"5"},"isCorrect":false},
+        {"id":"c","content":{"text":"6"},"isCorrect":true},
+        {"id":"d","content":{"text":"8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A hexagon has 6 sides and 6 angles."},
+      "difficultyTier": "easy",
+      "tags": ["shapes","2D"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e250ae90b4de3cbb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shape has exactly 4 sides and 4 right angles, but is not always a square?"},
+      "options": [
+        {"id":"a","content":{"text":"Triangle"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rectangle"},"isCorrect":true},
+        {"id":"c","content":{"text":"Pentagon"},"isCorrect":false},
+        {"id":"d","content":{"text":"Circle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A rectangle has 4 sides and 4 right angles; a square is a special kind of rectangle where all sides are equal."},
+      "difficultyTier": "medium",
+      "tags": ["shapes","quadrilaterals"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_138bcb005422696d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shape has no straight sides or angles?"},
+      "options": [
+        {"id":"a","content":{"text":"Square"},"isCorrect":false},
+        {"id":"b","content":{"text":"Triangle"},"isCorrect":false},
+        {"id":"c","content":{"text":"Circle"},"isCorrect":true},
+        {"id":"d","content":{"text":"Hexagon"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A circle is perfectly round with no straight sides or corners."},
+      "difficultyTier": "easy",
+      "tags": ["shapes","2D"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

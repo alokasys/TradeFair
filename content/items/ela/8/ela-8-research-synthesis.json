@@ -1,0 +1,103 @@
+{
+  "skillId": "ela-8-research-synthesis",
+  "subject": "ela",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_6924385ebfa5a872",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Synthesizing information from multiple sources means:"},
+      "options": [
+        {"id":"a","content":{"text":"Choosing the one best source and ignoring the rest"},"isCorrect":false},
+        {"id":"b","content":{"text":"Copying the words of one source exactly"},"isCorrect":false},
+        {"id":"c","content":{"text":"Combining ideas from several sources into one understanding"},"isCorrect":true},
+        {"id":"d","content":{"text":"Making up information not found in any source"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Synthesis means weaving together information from multiple sources to form a fuller, original understanding of a topic."},
+      "difficultyTier": "hard",
+      "tags": ["research-synthesis","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_482c4d483c1a46b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Plagiarism means:"},
+      "options": [
+        {"id":"a","content":{"text":"Presenting someone else’s words or ideas as your own without credit"},"isCorrect":true},
+        {"id":"b","content":{"text":"Citing a source correctly"},"isCorrect":false},
+        {"id":"c","content":{"text":"Summarizing a source in your own words with credit given"},"isCorrect":false},
+        {"id":"d","content":{"text":"Agreeing with a source’s argument"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Plagiarism is using someone else’s work without giving them proper credit, which is why citation matters."},
+      "difficultyTier": "medium",
+      "tags": ["research-synthesis","plagiarism","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_944353dcc38b7168",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When two reliable sources disagree on a fact, a careful researcher should:"},
+      "options": [
+        {"id":"a","content":{"text":"Assume both sources are lying"},"isCorrect":false},
+        {"id":"b","content":{"text":"Automatically believe whichever source was read first"},"isCorrect":false},
+        {"id":"c","content":{"text":"Leave both sources out of the report"},"isCorrect":false},
+        {"id":"d","content":{"text":"Look further and weigh each source's evidence"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Conflicting sources call for deeper investigation into credibility, methodology, and supporting evidence — not a random guess."},
+      "difficultyTier": "hard",
+      "tags": ["research-synthesis","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bcded93128a0de25",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A standard citation for a source typically includes:"},
+      "options": [
+        {"id":"a","content":{"text":"The author, title, publisher, and date"},"isCorrect":true},
+        {"id":"b","content":{"text":"The author’s first name and a page number"},"isCorrect":false},
+        {"id":"c","content":{"text":"The title and a short review of the source"},"isCorrect":false},
+        {"id":"d","content":{"text":"The color and size of the book cover"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Citations give enough detail (author, title, publisher, date) for readers to locate the original source themselves."},
+      "difficultyTier": "medium",
+      "tags": ["research-synthesis","citation","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_055f95b84709a03c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Paraphrasing a source means:"},
+      "options": [
+        {"id":"a","content":{"text":"Copying the exact wording without any changes"},"isCorrect":false},
+        {"id":"b","content":{"text":"Restating its ideas in your own words, with credit"},"isCorrect":true},
+        {"id":"c","content":{"text":"Changing the source's meaning to fit your claim"},"isCorrect":false},
+        {"id":"d","content":{"text":"Translating the source into a different language"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paraphrasing restates someone else’s ideas in your own words — it still requires a citation, since the ideas are not your own."},
+      "difficultyTier": "medium",
+      "tags": ["research-synthesis","paraphrasing","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6d8b994bcc308d37",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An annotated bibliography includes, beyond a normal source list:"},
+      "options": [
+        {"id":"a","content":{"text":"The page numbers of each source"},"isCorrect":false},
+        {"id":"b","content":{"text":"A brief summary and evaluation of each source"},"isCorrect":true},
+        {"id":"c","content":{"text":"Pictures of every book cover"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nothing beyond a plain list of titles"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An annotated bibliography adds a short summary and evaluation of each source’s usefulness, beyond just listing it."},
+      "difficultyTier": "hard",
+      "tags": ["research-synthesis","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

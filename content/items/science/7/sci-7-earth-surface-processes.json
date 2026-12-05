@@ -1,0 +1,947 @@
+{
+  "skillId": "sci-7-earth-surface-processes",
+  "subject": "science",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_44e59ba954ad309a",
+      "questionType": "matching",
+      "prompt": {"text":"Match each process that shapes the land with what it does."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"weathering"},"rightId":"r0","rightContent":{"text":"breaks rock into smaller pieces"}},
+        {"leftId":"l1","leftContent":{"text":"erosion"},"rightId":"r1","rightContent":{"text":"carries broken rock and soil away"}},
+        {"leftId":"l2","leftContent":{"text":"deposition"},"rightId":"r2","rightContent":{"text":"drops sediment in a new place"}}
+      ],
+      "explanation": {"text":"Weathering breaks rock down, erosion moves the pieces, and deposition lays them down somewhere else."},
+      "hint": {"text":"Which one moves material?"},
+      "difficultyTier": "easy",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f93e9db072ed52a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Water seeps into a crack in a rock, freezes and expands, and widens the crack. What is this process called?"},
+      "options": [
+        {"id":"a","content":{"text":"melting by heat from magma"},"isCorrect":false},
+        {"id":"b","content":{"text":"erosion by strong desert wind"},"isCorrect":false},
+        {"id":"c","content":{"text":"deposition by a slow river"},"isCorrect":false},
+        {"id":"d","content":{"text":"frost wedging, a kind of weathering"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Water expands when it freezes, pushing the crack wider. Over many freeze-thaw cycles, the rock splits."},
+      "hint": {"text":"What happens to water when it freezes?"},
+      "difficultyTier": "easy",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9f3e1672eb712baf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Rainwater that is slightly acidic slowly dissolves limestone and forms caves. What kind of process is this?"},
+      "options": [
+        {"id":"a","content":{"text":"deposition"},"isCorrect":false},
+        {"id":"b","content":{"text":"volcanic eruption"},"isCorrect":false},
+        {"id":"c","content":{"text":"chemical weathering"},"isCorrect":true},
+        {"id":"d","content":{"text":"mechanical weathering"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Chemical weathering changes the minerals in rock. Acidic water reacts with limestone and carries it away dissolved."},
+      "hint": {"text":"Is the rock broken or changed into something else?"},
+      "difficultyTier": "medium",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e9a87ccb392a3d30",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A river slows down where it enters the ocean and drops its sand and mud, building a fan of new land. What is this landform called?"},
+      "options": [
+        {"id":"a","content":{"text":"a canyon"},"isCorrect":false},
+        {"id":"b","content":{"text":"a volcano"},"isCorrect":false},
+        {"id":"c","content":{"text":"a glacier"},"isCorrect":false},
+        {"id":"d","content":{"text":"a delta"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When a river slows, it can no longer carry its sediment, so it deposits it, building a delta."},
+      "hint": {"text":"The Mississippi has a large one where it meets the Gulf."},
+      "difficultyTier": "easy",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2c5c169971ca751e",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these are agents of erosion that carry sediment from place to place? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"moonlight"},"isCorrect":false},
+        {"id":"b","content":{"text":"sound"},"isCorrect":false},
+        {"id":"c","content":{"text":"gravity"},"isCorrect":true},
+        {"id":"d","content":{"text":"glaciers"},"isCorrect":true},
+        {"id":"e","content":{"text":"wind"},"isCorrect":true},
+        {"id":"f","content":{"text":"running water"},"isCorrect":true}
+      ],
+      "minCorrect": 4,
+      "explanation": {"text":"Water, wind, ice and gravity all move rock and soil across Earth's surface. Moonlight and sound don't move sediment."},
+      "hint": {"text":"What can pick up and move sand or rock?"},
+      "difficultyTier": "easy",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_709b6bca3560e985",
+      "questionType": "true_false",
+      "prompt": {"text":"Plant roots growing into cracks can break rock apart."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Roots widen cracks as they grow, which is a kind of mechanical weathering."},
+      "hint": {"text":"What do sidewalks near big trees look like?"},
+      "difficultyTier": "easy",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_06011a6a8639216b",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order to show how a mountain's rock can end up on a beach."},
+      "items": [
+        {"id":"a","content":{"text":"Ice and rain break rock on the mountain into pieces."},"correctPosition":0},
+        {"id":"b","content":{"text":"A stream carries the pieces downhill."},"correctPosition":1},
+        {"id":"c","content":{"text":"The river carries them to the coast."},"correctPosition":2},
+        {"id":"d","content":{"text":"Waves sort the grains into beach sand."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Weathering, then erosion by streams and rivers, then deposition and sorting by waves."},
+      "hint": {"text":"Start where the rock breaks."},
+      "difficultyTier": "medium",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_91399505f6f33163",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sand blown by desert winds slowly carves rocks into strange shapes, wearing them away most near the ground. Why near the ground?"},
+      "options": [
+        {"id":"a","content":{"text":"Rock near the ground is softer because it is closer to Earth's core."},"isCorrect":false},
+        {"id":"b","content":{"text":"Wind blows faster near the ground than high up, so the top stays smooth."},"isCorrect":false},
+        {"id":"c","content":{"text":"Animals rub against the rocks near the ground and wear them away."},"isCorrect":false},
+        {"id":"d","content":{"text":"Wind carries the most sand close to the ground, so it wears rock there fastest."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Heavy sand grains bounce along near the surface, so sandblasting is strongest at the base of rocks."},
+      "hint": {"text":"Where is most of the blowing sand?"},
+      "difficultyTier": "hard",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1ae9e01c68ad948d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A glacier melts back and leaves a long ridge of mixed boulders, gravel and sand. What process formed the ridge?"},
+      "options": [
+        {"id":"a","content":{"text":"erosion by wind"},"isCorrect":false},
+        {"id":"b","content":{"text":"deposition by the glacier"},"isCorrect":true},
+        {"id":"c","content":{"text":"weathering by acid rain"},"isCorrect":false},
+        {"id":"d","content":{"text":"uplift by colliding plates"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Glaciers carry rock of all sizes. When the ice melts, it drops the jumbled load as a ridge called a moraine."},
+      "hint": {"text":"What happens to the rock a glacier carries when the ice melts?"},
+      "difficultyTier": "medium",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1f5cd11d43fb10a7",
+      "questionType": "true_false",
+      "prompt": {"text":"Erosion only happens in places with flowing rivers."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Wind, ice, waves and gravity also erode, so erosion happens in deserts, on coasts and on mountains too."},
+      "hint": {"text":"Can wind move sand?"},
+      "difficultyTier": "medium",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fe3374014a75d0a8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is sediment?"},
+      "options": [
+        {"id":"a","content":{"text":"bits of rock, sand and mud moved by water, wind or ice"},"isCorrect":true},
+        {"id":"b","content":{"text":"rainwater that has soaked down into the ground"},"isCorrect":false},
+        {"id":"c","content":{"text":"the hot, hard rock deep in Earth's mantle below"},"isCorrect":false},
+        {"id":"d","content":{"text":"melted rock that flows out of a volcano as lava"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sediment is the broken pieces of rock and soil that erosion carries and deposition drops."},
+      "hint": {"text":"What does a river carry and drop?"},
+      "difficultyTier": "easy",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e7a76aa94db90182",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A road cut shows layers of sedimentary rock tilted steeply instead of lying flat. What is the best explanation?"},
+      "options": [
+        {"id":"a","content":{"text":"The road builders tilted the layers when they cut through the hill."},"isCorrect":false},
+        {"id":"b","content":{"text":"The layers grew at an angle, the way plants grow toward light."},"isCorrect":false},
+        {"id":"c","content":{"text":"The sediment was deposited at a steep angle on purpose by rivers."},"isCorrect":false},
+        {"id":"d","content":{"text":"Forces from moving plates tilted the layers after they were deposited."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Sediment settles in flat layers. Tilted layers show they were pushed or folded later, often by plate motion."},
+      "hint": {"text":"How does sediment settle at first?"},
+      "difficultyTier": "hard",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0a7ca9e8324dba3f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Waves strike a rocky point of land and slowly carve a sea arch through it. Over about how long does this usually happen?"},
+      "options": [
+        {"id":"a","content":{"text":"a single season of high tides"},"isCorrect":false},
+        {"id":"b","content":{"text":"billions of years, like a planet"},"isCorrect":false},
+        {"id":"c","content":{"text":"hundreds to thousands of years"},"isCorrect":true},
+        {"id":"d","content":{"text":"a few hours during one storm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Waves wear away rock little by little, so arches form over centuries to thousands of years, and then eventually collapse."},
+      "hint": {"text":"Is wave erosion of solid rock quick?"},
+      "difficultyTier": "medium",
+      "tags": ["slow-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_64f3603890a36b55",
+      "questionType": "true_false",
+      "prompt": {"text":"Wind can carry fine dust thousands of kilometers, even across an ocean."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dust from the Sahara regularly crosses the Atlantic, an example of erosion and deposition at a huge scale."},
+      "hint": {"text":"How far can tiny particles travel in the air?"},
+      "difficultyTier": "medium",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b85589b0293bc554",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Colorado River carved the Grand Canyon, which is more than a kilometer deep. About how long did this take?"},
+      "options": [
+        {"id":"a","content":{"text":"millions of years"},"isCorrect":true},
+        {"id":"b","content":{"text":"a few weeks"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 100 years"},"isCorrect":false},
+        {"id":"d","content":{"text":"a single flood"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rivers cut down slowly, a little each year. Over millions of years, that adds up to a canyon more than a kilometer deep."},
+      "hint": {"text":"Is river erosion fast or slow?"},
+      "difficultyTier": "easy",
+      "tags": ["slow-changes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bfb2c2c0579aea1f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Tectonic plates move only a few centimeters a year. How can such slow motion build mountain ranges?"},
+      "options": [
+        {"id":"a","content":{"text":"Mountains form in a single day when two plates bump into each other."},"isCorrect":false},
+        {"id":"b","content":{"text":"Over millions of years, a few centimeters a year adds up to hundreds of kilometers."},"isCorrect":true},
+        {"id":"c","content":{"text":"Slow plate motion can't build mountains; volcanoes do that instead."},"isCorrect":false},
+        {"id":"d","content":{"text":"Plates speed up to hundreds of kilometers an hour when mountains are forming."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Small changes over very long times produce huge results. India has moved thousands of kilometers to collide with Asia."},
+      "hint": {"text":"Multiply a few centimeters by millions of years."},
+      "difficultyTier": "hard",
+      "tags": ["slow-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bedf4cfdb55d94ed",
+      "questionType": "true_false",
+      "prompt": {"text":"Tectonic plates move at about the speed that fingernails grow."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Most plates move a few centimeters a year, roughly the rate your fingernails grow."},
+      "hint": {"text":"How fast is a few centimeters a year?"},
+      "difficultyTier": "easy",
+      "tags": ["slow-changes"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_14864cb30d14832c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Rock near the top of Mount Everest contains fossils of sea animals. What does this evidence show?"},
+      "options": [
+        {"id":"a","content":{"text":"The ocean was once deep enough to cover the very top of Mount Everest long ago."},"isCorrect":false},
+        {"id":"b","content":{"text":"Sea animals once climbed all the way to the top of the mountain and died there."},"isCorrect":false},
+        {"id":"c","content":{"text":"The rock formed under a sea and was pushed up by colliding plates over millions of years."},"isCorrect":true},
+        {"id":"d","content":{"text":"Birds carried the sea animals up the mountain and dropped them near the summit."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The limestone at Everest's summit formed on an ancient sea floor. The collision of India and Asia lifted it to the top of the world."},
+      "hint": {"text":"Where do sea animals live, and how could their rock get so high?"},
+      "difficultyTier": "hard",
+      "tags": ["slow-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_188c8bb30c2eb9c2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Appalachian Mountains have low, rounded peaks, while the Rocky Mountains have tall, jagged peaks. What is the best explanation?"},
+      "options": [
+        {"id":"a","content":{"text":"The Appalachians are much older and have been worn down longer."},"isCorrect":true},
+        {"id":"b","content":{"text":"The Appalachians are made of soft sand that couldn't form peaks."},"isCorrect":false},
+        {"id":"c","content":{"text":"The Rocky Mountains get no rain, so they can't be weathered."},"isCorrect":false},
+        {"id":"d","content":{"text":"The Appalachians are much younger and haven't grown tall yet."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mountains are built up and worn down at the same time. Over hundreds of millions of years, weathering and erosion rounded the Appalachians."},
+      "hint": {"text":"Which range has had more time for erosion?"},
+      "difficultyTier": "medium",
+      "tags": ["slow-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_123f8a9adb20aab4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Himalayas are still rising by a few millimeters a year, yet erosion wears them down too. What decides whether they get taller?"},
+      "options": [
+        {"id":"a","content":{"text":"whether more snow falls on the peaks than on the valleys below"},"isCorrect":false},
+        {"id":"b","content":{"text":"whether people climb the mountains more than they used to"},"isCorrect":false},
+        {"id":"c","content":{"text":"whether uplift from the colliding plates is faster than erosion"},"isCorrect":true},
+        {"id":"d","content":{"text":"whether the mountains are older than the nearby rivers there"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mountain's height depends on the balance between uplift and the weathering and erosion that wear it down."},
+      "hint": {"text":"Two processes are working against each other."},
+      "difficultyTier": "hard",
+      "tags": ["slow-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c8338fd9d9b679b9",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which changes to Earth's surface usually take millions of years? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a river carving a deep canyon"},"isCorrect":true},
+        {"id":"b","content":{"text":"an ocean basin widening as plates pull apart"},"isCorrect":true},
+        {"id":"c","content":{"text":"a landslide burying a road"},"isCorrect":false},
+        {"id":"d","content":{"text":"a flash flood washing out a bridge"},"isCorrect":false},
+        {"id":"e","content":{"text":"colliding plates raising a mountain range"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Canyons, mountain ranges and ocean basins change slowly. Landslides and flash floods happen in minutes or hours."},
+      "hint": {"text":"Which ones happen slowly?"},
+      "difficultyTier": "medium",
+      "tags": ["slow-changes"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8fb9f826a4d393e9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is an example of a slow change at a very large scale?"},
+      "options": [
+        {"id":"a","content":{"text":"the Atlantic Ocean getting wider by a few centimeters a year"},"isCorrect":true},
+        {"id":"b","content":{"text":"a sandcastle washed away by one large ocean wave"},"isCorrect":false},
+        {"id":"c","content":{"text":"a rock tumbling down a hill during a small earthquake"},"isCorrect":false},
+        {"id":"d","content":{"text":"a puddle drying up on a sidewalk after a rainstorm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Atlantic widens as the plates on either side spread apart: slow, but ocean-sized."},
+      "hint": {"text":"Look for something big that changes slowly."},
+      "difficultyTier": "medium",
+      "tags": ["slow-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_98713b1bc38eb903",
+      "questionType": "true_false",
+      "prompt": {"text":"The same processes that shape Earth's surface today, like erosion and plate motion, also worked in the distant past."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Geologists explain ancient landforms using processes they can watch today, acting over long times."},
+      "hint": {"text":"Did rivers erode rock a million years ago?"},
+      "difficultyTier": "hard",
+      "tags": ["slow-changes"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bfc91f9592404870",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these changes Earth's surface in just minutes?"},
+      "options": [
+        {"id":"a","content":{"text":"a landslide"},"isCorrect":true},
+        {"id":"b","content":{"text":"a glacier carving a valley"},"isCorrect":false},
+        {"id":"c","content":{"text":"a river carving a canyon"},"isCorrect":false},
+        {"id":"d","content":{"text":"a mountain range rising"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A landslide moves huge amounts of rock and soil downhill in minutes. The others take thousands to millions of years."},
+      "hint": {"text":"Which one happens all at once?"},
+      "difficultyTier": "easy",
+      "tags": ["fast-changes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a125d24eee88804a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When Mount St. Helens erupted in 1980, its peak lost about 400 meters of height in minutes. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Some geologic processes change the surface very quickly."},"isCorrect":true},
+        {"id":"b","content":{"text":"All landforms take millions of years to change."},"isCorrect":false},
+        {"id":"c","content":{"text":"Volcanoes grow taller every time that they erupt."},"isCorrect":false},
+        {"id":"d","content":{"text":"Mountains are worn down by rain in a few minutes."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The eruption blew away the top of the mountain almost instantly, which shows that changes can be fast as well as slow."},
+      "hint": {"text":"How long did it take to lose 400 meters?"},
+      "difficultyTier": "hard",
+      "tags": ["fast-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_80728b0408fb5877",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In 1963, a volcano under the sea near Iceland built a brand-new island, Surtsey, in a few years. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"New land takes millions of years to form."},"isCorrect":false},
+        {"id":"b","content":{"text":"Volcanic eruptions can create new land quickly."},"isCorrect":true},
+        {"id":"c","content":{"text":"Islands form when the ocean freezes solid."},"isCorrect":false},
+        {"id":"d","content":{"text":"Islands can form from sand piled up by birds."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lava piled up from the sea floor until it rose above the waves, adding new land in just a few years."},
+      "hint": {"text":"Where did the island's rock come from?"},
+      "difficultyTier": "medium",
+      "tags": ["fast-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ccdcf5ddfe6a3dd2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A flash flood after a desert storm carves a new gully in a single afternoon. How does this compare with a canyon?"},
+      "options": [
+        {"id":"a","content":{"text":"The gully and canyon formed in exactly the same amount of time."},"isCorrect":false},
+        {"id":"b","content":{"text":"Both are made by running water, but on very different time and size scales."},"isCorrect":true},
+        {"id":"c","content":{"text":"The gully is made by a volcano, but the canyon by ice."},"isCorrect":false},
+        {"id":"d","content":{"text":"The gully is made by wind, but the canyon is made by water."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The same process, erosion by water, works quickly on a small scale and slowly on a huge scale."},
+      "hint": {"text":"What made each one?"},
+      "difficultyTier": "medium",
+      "tags": ["fast-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_368fb532486051ca",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which events can change Earth's surface within hours or days? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a mountain range wearing down"},"isCorrect":false},
+        {"id":"b","content":{"text":"continents drifting apart"},"isCorrect":false},
+        {"id":"c","content":{"text":"a volcanic eruption"},"isCorrect":true},
+        {"id":"d","content":{"text":"a landslide"},"isCorrect":true},
+        {"id":"e","content":{"text":"a hurricane's storm surge eroding a beach"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Eruptions, landslides and storm surges are rapid. Wearing down mountains and drifting continents take millions of years."},
+      "hint": {"text":"Which ones are sudden?"},
+      "difficultyTier": "easy",
+      "tags": ["fast-changes"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d2c6b03563680eb1",
+      "questionType": "true_false",
+      "prompt": {"text":"A single strong earthquake can lift a stretch of coastline several meters in seconds."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Large earthquakes have suddenly raised or dropped coastlines by meters, as in Alaska in 1964."},
+      "hint": {"text":"Can earthquakes move the ground suddenly?"},
+      "difficultyTier": "medium",
+      "tags": ["fast-changes"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_502adcc39844eee7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hillside of loose soil becomes soaked during a week of rain and then slides into a valley. Which two factors worked together?"},
+      "options": [
+        {"id":"a","content":{"text":"plant roots and animals that held the soil firmly"},"isCorrect":false},
+        {"id":"b","content":{"text":"wind and sunlight that dried the soil out until it cracked"},"isCorrect":false},
+        {"id":"c","content":{"text":"gravity and water that made the soil heavy and slippery"},"isCorrect":true},
+        {"id":"d","content":{"text":"magma and heat that melted the hillside from below"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity pulls the slope down. Water adds weight and makes soil slip more easily, so a soaked slope can fail."},
+      "hint": {"text":"What does rain do to soil on a slope?"},
+      "difficultyTier": "hard",
+      "tags": ["fast-changes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_15a098efbc84e19d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Lava from Hawaii's Kilauea volcano flowed into the ocean in 2018 and cooled into new rock. What happened to the island?"},
+      "options": [
+        {"id":"a","content":{"text":"It sank because the lava made it heavier."},"isCorrect":false},
+        {"id":"b","content":{"text":"It shrank because the lava melted the coast."},"isCorrect":false},
+        {"id":"c","content":{"text":"It stayed exactly the same size and shape."},"isCorrect":false},
+        {"id":"d","content":{"text":"It grew larger as new land formed along the coast."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Cooling lava adds new rock, so eruptions can build land in weeks."},
+      "hint": {"text":"What does lava become when it cools?"},
+      "difficultyTier": "medium",
+      "tags": ["fast-changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1552aa879f8e0fd9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A valley has a broad U shape, with scratches on its rock walls running down its length. What process most likely shaped it?"},
+      "options": [
+        {"id":"a","content":{"text":"wind blowing sand through the valley"},"isCorrect":false},
+        {"id":"b","content":{"text":"a glacier that once flowed through the valley"},"isCorrect":true},
+        {"id":"c","content":{"text":"a fast river cutting a narrow channel"},"isCorrect":false},
+        {"id":"d","content":{"text":"a volcano erupting at its upper end"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Glaciers carve U-shaped valleys, and rocks frozen in the ice scratch the bedrock as it moves. Rivers usually carve V shapes."},
+      "hint": {"text":"What carves a U and leaves scratches?"},
+      "difficultyTier": "hard",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e1c13c7cf718c621",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A river valley is V-shaped and narrow, with a fast stream at the bottom. What most likely shaped it?"},
+      "options": [
+        {"id":"a","content":{"text":"wind blowing sand through it"},"isCorrect":false},
+        {"id":"b","content":{"text":"a river cutting down into the rock"},"isCorrect":true},
+        {"id":"c","content":{"text":"a lava flow filling it in"},"isCorrect":false},
+        {"id":"d","content":{"text":"a glacier scraping the valley wide"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rivers cut downward, making steep V-shaped valleys. Glaciers make broader U shapes."},
+      "hint": {"text":"Which shape does running water carve?"},
+      "difficultyTier": "hard",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_676edc2293f330b4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Layers of rock in a cliff show sandstone with ripple marks at the bottom and limestone with shell fossils above. What do these layers record?"},
+      "options": [
+        {"id":"a","content":{"text":"an earthquake that stacked the rocks on top of each other"},"isCorrect":false},
+        {"id":"b","content":{"text":"changes in the environment over long periods of deposition"},"isCorrect":true},
+        {"id":"c","content":{"text":"the order in which people dug out the cliff over the years"},"isCorrect":false},
+        {"id":"d","content":{"text":"a single day of weather when all of the layers formed"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each layer was deposited in a different setting, such as a beach and then a sea, so the stack records change over time."},
+      "hint": {"text":"How do layers of sediment build up?"},
+      "difficultyTier": "medium",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7ed3f58723338bb9",
+      "questionType": "true_false",
+      "prompt": {"text":"In undisturbed layers of sedimentary rock, the oldest layers are usually at the bottom."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sediment piles up over time, so lower layers were deposited first."},
+      "hint": {"text":"Which layer was laid down first?"},
+      "difficultyTier": "easy",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_840e5b053ebd0d8c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A river's loop is cut off when the river finds a shorter path during a flood, leaving a curved lake beside it. What does this show about rivers?"},
+      "options": [
+        {"id":"a","content":{"text":"Rivers shift their channels over time through erosion and deposition."},"isCorrect":true},
+        {"id":"b","content":{"text":"Floods make rivers longer and more curved every time."},"isCorrect":false},
+        {"id":"c","content":{"text":"Rivers stay in exactly the same place for millions of years."},"isCorrect":false},
+        {"id":"d","content":{"text":"Lakes create rivers by pushing water out of their ends."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rivers erode the outside of bends and deposit on the inside. Over years, loops can be cut off as oxbow lakes."},
+      "hint": {"text":"Is a river's path fixed?"},
+      "difficultyTier": "hard",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0a46912ad9833420",
+      "questionType": "matching",
+      "prompt": {"text":"Match each landform with the process that formed it."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a sand dune"},"rightId":"r0","rightContent":{"text":"wind deposition"}},
+        {"leftId":"l1","leftContent":{"text":"a delta"},"rightId":"r1","rightContent":{"text":"river deposition"}},
+        {"leftId":"l2","leftContent":{"text":"a U-shaped valley"},"rightId":"r2","rightContent":{"text":"glacial erosion"}},
+        {"leftId":"l3","leftContent":{"text":"a new volcanic island"},"rightId":"r3","rightContent":{"text":"lava cooling into rock"}}
+      ],
+      "explanation": {"text":"Each landform is the signature of a particular process."},
+      "hint": {"text":"What moved or made each one?"},
+      "difficultyTier": "medium",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cf0d999c81ca8bbe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A beach loses much of its sand in one winter of storms and slowly regains it over the summer. Which time scale does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"millions of years, a very slow change"},"isCorrect":false},
+        {"id":"b","content":{"text":"seconds, an instant change"},"isCorrect":false},
+        {"id":"c","content":{"text":"months, a fairly fast change at a local scale"},"isCorrect":true},
+        {"id":"d","content":{"text":"hundreds of years, a change too slow to see"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Waves move sand on and off beaches with the seasons, a quick, small-scale change."},
+      "hint": {"text":"How long did the change take?"},
+      "difficultyTier": "medium",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c1f784aa51bd47c2",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these surface changes in order from fastest to slowest."},
+      "items": [
+        {"id":"a","content":{"text":"a landslide"},"correctPosition":0},
+        {"id":"b","content":{"text":"a beach losing sand over one stormy winter"},"correctPosition":1},
+        {"id":"c","content":{"text":"a river carving a canyon"},"correctPosition":2},
+        {"id":"d","content":{"text":"continents drifting across an ocean"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Landslides take minutes, beach changes take months, canyons take millions of years and continents drift over hundreds of millions."},
+      "hint": {"text":"Start with the most sudden."},
+      "difficultyTier": "hard",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9ea1f7559d50fa0a",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these features from smallest to largest."},
+      "items": [
+        {"id":"a","content":{"text":"a pothole worn in a riverbed"},"correctPosition":0},
+        {"id":"b","content":{"text":"a gully on a hillside"},"correctPosition":1},
+        {"id":"c","content":{"text":"the Grand Canyon"},"correctPosition":2},
+        {"id":"d","content":{"text":"the Himalaya mountain range"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Surface processes work at every size, from centimeters to thousands of kilometers."},
+      "hint": {"text":"Start with the one you could step over."},
+      "difficultyTier": "medium",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ba8bd72aa899f670",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scientists measure a cliff retreating 30 cm a year from wave erosion. About how far would it retreat in 1,000 years at that rate?"},
+      "options": [
+        {"id":"a","content":{"text":"about 3 kilometers"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 30 meters"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 300 meters"},"isCorrect":true},
+        {"id":"d","content":{"text":"about 3 meters"},"isCorrect":false}
+      ],
+      "explanation": {"text":"30 cm × 1,000 = 30,000 cm, which is 300 meters. Small yearly changes add up over long times."},
+      "hint": {"text":"Multiply, then change centimeters to meters."},
+      "difficultyTier": "hard",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_841d43787d695d48",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A geologist finds rounded river pebbles in a rock layer high on a dry mountain. What is the best explanation?"},
+      "options": [
+        {"id":"a","content":{"text":"The pebbles grew round on the mountain from the strong winds there."},"isCorrect":false},
+        {"id":"b","content":{"text":"People carried the pebbles up the mountain to build a road."},"isCorrect":false},
+        {"id":"c","content":{"text":"The pebbles fell from the sky during a strong rainstorm."},"isCorrect":false},
+        {"id":"d","content":{"text":"A river deposited the pebbles long ago, and the land was later lifted up."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Rounded pebbles show water transport. Finding them high and dry is evidence of uplift after deposition."},
+      "hint": {"text":"What rounds pebbles?"},
+      "difficultyTier": "hard",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a9b73918ed1a3b52",
+      "questionType": "true_false",
+      "prompt": {"text":"Earth's surface is always changing, though some changes are too slow to notice in a lifetime."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Weathering, erosion, deposition and plate motion never stop, but many work over thousands or millions of years."},
+      "hint": {"text":"Can you watch a mountain wear down?"},
+      "difficultyTier": "easy",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e42bb018396c201f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which process breaks rock without moving it anywhere?"},
+      "options": [
+        {"id":"a","content":{"text":"transport"},"isCorrect":false},
+        {"id":"b","content":{"text":"deposition"},"isCorrect":false},
+        {"id":"c","content":{"text":"erosion"},"isCorrect":false},
+        {"id":"d","content":{"text":"weathering"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Weathering breaks or changes rock in place. Erosion and transport move it, and deposition drops it."},
+      "hint": {"text":"Which one leaves the pieces where they are?"},
+      "difficultyTier": "easy",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_068dede482469dfa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Old marble gravestones often have blurry, worn letters, while granite ones from the same time stay sharp. What is the best explanation?"},
+      "options": [
+        {"id":"a","content":{"text":"Granite letters were carved much deeper."},"isCorrect":false},
+        {"id":"b","content":{"text":"Granite gravestones are cleaned more often."},"isCorrect":false},
+        {"id":"c","content":{"text":"Marble weathers faster in rain than granite does."},"isCorrect":true},
+        {"id":"d","content":{"text":"Marble was carved with duller tools long ago."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Marble is made of calcite, which slightly acidic rain slowly dissolves. Granite resists chemical weathering much better."},
+      "hint": {"text":"How does rain affect each kind of stone?"},
+      "difficultyTier": "medium",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_97537093028b3f7e",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which observations are evidence that a region was once covered by glaciers? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"long scratches in bedrock"},"isCorrect":true},
+        {"id":"b","content":{"text":"fresh lava flows"},"isCorrect":false},
+        {"id":"c","content":{"text":"V-shaped river valleys"},"isCorrect":false},
+        {"id":"d","content":{"text":"U-shaped valleys"},"isCorrect":true},
+        {"id":"e","content":{"text":"boulders far from the rock they broke off"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Glaciers carve U shapes, scratch bedrock and carry huge boulders long distances. V-shaped valleys and lava point to other processes."},
+      "hint": {"text":"What would moving ice leave behind?"},
+      "difficultyTier": "hard",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a910005d7855d6dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A scientist says, \"The Grand Canyon formed slowly, but a single landslide can change a hillside in seconds.\" What idea is she explaining?"},
+      "options": [
+        {"id":"a","content":{"text":"Slow changes can't be measured, so they don't really happen."},"isCorrect":false},
+        {"id":"b","content":{"text":"Geologic processes change Earth's surface over very different time scales."},"isCorrect":true},
+        {"id":"c","content":{"text":"Landslides are what carved the Grand Canyon over millions of years."},"isCorrect":false},
+        {"id":"d","content":{"text":"Fast changes are the ones that matter most to Earth's surface."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth is shaped by both slow processes over millions of years and sudden events that happen in seconds."},
+      "hint": {"text":"Compare the two time scales she mentions."},
+      "difficultyTier": "hard",
+      "tags": ["surface-evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c21bf5f26366dd51",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sea cliffs in one place are made of hard granite and in another of soft clay. Which will waves wear back faster?"},
+      "options": [
+        {"id":"a","content":{"text":"both at the same rate"},"isCorrect":false},
+        {"id":"b","content":{"text":"neither, since waves can't erode cliffs"},"isCorrect":false},
+        {"id":"c","content":{"text":"the granite cliffs"},"isCorrect":false},
+        {"id":"d","content":{"text":"the clay cliffs"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Softer rock erodes faster, so the clay cliffs retreat more quickly under the same waves."},
+      "hint": {"text":"Which material is easier to wear away?"},
+      "difficultyTier": "easy",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c93d9ef8ed898c74",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do rivers often drop sand and mud on the inside of a bend?"},
+      "options": [
+        {"id":"a","content":{"text":"The water flows more slowly there, so it can't carry as much sediment."},"isCorrect":true},
+        {"id":"b","content":{"text":"The water flows faster there and throws sediment onto the bank."},"isCorrect":false},
+        {"id":"c","content":{"text":"The inside of a bend is warmer, which makes the sand heavier."},"isCorrect":false},
+        {"id":"d","content":{"text":"Fish push the sand and mud to the inside of each bend."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Slower water deposits sediment, while faster water on the outside of the bend erodes the bank."},
+      "hint": {"text":"Fast water erodes; slow water deposits."},
+      "difficultyTier": "medium",
+      "tags": ["weathering-erosion-deposition"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d2c77d60fa2a2578",
+      "questionType": "true_false",
+      "prompt": {"text":"Big changes to Earth's surface always happen suddenly, in a single event."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Many of the biggest features, like canyons and mountain ranges, form slowly through countless small changes."},
+      "hint": {"text":"How did the Grand Canyon form?"},
+      "difficultyTier": "hard",
+      "tags": ["slow-changes"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

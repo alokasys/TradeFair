@@ -1,0 +1,975 @@
+{
+  "skillId": "sci-4-collisions",
+  "subject": "science",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_f64aa64ed31a6d9e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rolling marble hits a marble that is sitting still. What usually happens? ⚪"},
+      "options": [
+        {"id":"a","content":{"text":"Both marbles stop and stay still."},"isCorrect":false},
+        {"id":"b","content":{"text":"The still marble gets bigger."},"isCorrect":false},
+        {"id":"c","content":{"text":"The still marble starts to move."},"isCorrect":true},
+        {"id":"d","content":{"text":"The rolling marble speeds up."},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the marbles collide, some energy moves from the rolling marble to the still one, so it starts to roll."},
+      "difficultyTier": "easy",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"Where does the energy go in a collision?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_93669702085f0d85",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a moving object have that a still object does not?"},
+      "options": [
+        {"id":"a","content":{"text":"more color"},"isCorrect":false},
+        {"id":"b","content":{"text":"less weight"},"isCorrect":false},
+        {"id":"c","content":{"text":"energy of motion"},"isCorrect":true},
+        {"id":"d","content":{"text":"a bigger size"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Moving objects have energy of motion. The faster they move, the more they have."},
+      "difficultyTier": "easy",
+      "tags": ["speed"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"What changes when something starts moving?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_35c96f7f4538fa8e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bowling ball rolls into pins and they fly in all directions. Where did the pins get their energy? 🎳"},
+      "options": [
+        {"id":"a","content":{"text":"from the moving bowling ball"},"isCorrect":true},
+        {"id":"b","content":{"text":"from the floor under the pins"},"isCorrect":false},
+        {"id":"c","content":{"text":"from the lights in the room"},"isCorrect":false},
+        {"id":"d","content":{"text":"from the people watching"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ball's energy of motion was transferred to the pins in the collision."},
+      "difficultyTier": "easy",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"What hit the pins?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_af048dc93ccf6870",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two toy cars crash. You hear a loud bang. What does the sound show?"},
+      "options": [
+        {"id":"a","content":{"text":"Energy was made from nothing."},"isCorrect":false},
+        {"id":"b","content":{"text":"The cars got more energy."},"isCorrect":false},
+        {"id":"c","content":{"text":"No energy moved anywhere."},"isCorrect":false},
+        {"id":"d","content":{"text":"Some energy changed into sound."},"isCorrect":true}
+      ],
+      "explanation": {"text":"In a collision, some energy of motion changes into sound energy."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Where does the sound come from?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_719e06017a52443e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hammer hits a nail many times. The nail feels warm. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"The nail was heated by the sun first."},"isCorrect":false},
+        {"id":"b","content":{"text":"Some energy from the hits changed into heat."},"isCorrect":true},
+        {"id":"c","content":{"text":"The hammer is made of hot metal."},"isCorrect":false},
+        {"id":"d","content":{"text":"Nails get warm when they get wet."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each collision changes some energy of motion into heat, so the nail warms up."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"What happens to energy in a collision?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_502e6de3da3de905",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball rolls slowly into a block and the block barely moves. If the ball rolls much faster, what will most likely happen?"},
+      "options": [
+        {"id":"a","content":{"text":"The block will not move at all."},"isCorrect":false},
+        {"id":"b","content":{"text":"The block will move less far."},"isCorrect":false},
+        {"id":"c","content":{"text":"The block will move farther."},"isCorrect":true},
+        {"id":"d","content":{"text":"The ball will stop before it."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A faster ball has more energy to transfer, so the block moves farther."},
+      "difficultyTier": "medium",
+      "tags": ["speed"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Which ball has more energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_32f86ad672755177",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which has more energy of motion?"},
+      "options": [
+        {"id":"a","content":{"text":"the same car going slowly"},"isCorrect":false},
+        {"id":"b","content":{"text":"the same car parked"},"isCorrect":false},
+        {"id":"c","content":{"text":"a car going fast"},"isCorrect":true},
+        {"id":"d","content":{"text":"the same car with its doors open"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The faster an object moves, the more energy of motion it has."},
+      "difficultyTier": "easy",
+      "tags": ["speed"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"Compare speeds."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ea2031783f427efe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A soccer ball is kicked into a net. The net stretches and stops the ball. Where did the ball's energy go?"},
+      "options": [
+        {"id":"a","content":{"text":"nowhere; it vanished into thin air"},"isCorrect":false},
+        {"id":"b","content":{"text":"into the net and into sound and heat"},"isCorrect":true},
+        {"id":"c","content":{"text":"back into the kicker's foot"},"isCorrect":false},
+        {"id":"d","content":{"text":"up into the clouds over the field"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Energy is transferred to the net and changed into sound and a little heat; it doesn't disappear."},
+      "difficultyTier": "hard",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Energy changes form but does not vanish."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_997ae54c984bee3b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two bumper cars collide. One was moving and one was still. What happens to the still car? 🚗"},
+      "options": [
+        {"id":"a","content":{"text":"It stays still and does not move."},"isCorrect":false},
+        {"id":"b","content":{"text":"It gets heavier from the hit."},"isCorrect":false},
+        {"id":"c","content":{"text":"It moves before it is hit."},"isCorrect":false},
+        {"id":"d","content":{"text":"It starts moving after being hit."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Energy from the moving car is transferred to the still car, so it moves."},
+      "difficultyTier": "easy",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"What did the moving car give it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c6937871ceed5415",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball is dropped and bounces. Each bounce is lower than the one before. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"Some energy changes to sound and heat each bounce."},"isCorrect":true},
+        {"id":"b","content":{"text":"The ball gets more energy each time it bounces."},"isCorrect":false},
+        {"id":"c","content":{"text":"Gravity stops working after the first bounce."},"isCorrect":false},
+        {"id":"d","content":{"text":"The floor pushes harder each time it bounces."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each bounce loses some energy as sound and heat, so the ball rises less."},
+      "difficultyTier": "hard",
+      "tags": ["energy-forms"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"What do you hear each bounce?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6760fcefd12deff3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question about collisions could you test with a ramp, a ball and a cup?"},
+      "options": [
+        {"id":"a","content":{"text":"Does a ball from higher up push the cup farther?"},"isCorrect":true},
+        {"id":"b","content":{"text":"What is the favorite color of most balls?"},"isCorrect":false},
+        {"id":"c","content":{"text":"How many cups are in the cabinet now?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Who made the ramp in the art room?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Changing the starting height changes the ball's speed, and you can measure how far the cup moves."},
+      "difficultyTier": "medium",
+      "tags": ["questions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Which question can be measured?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0e116e77080204d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball rolls down a ramp and hits a cup. Released from 10 cm, the cup moves 5 cm. Released from 30 cm, the cup moves 15 cm. What pattern is shown?"},
+      "options": [
+        {"id":"a","content":{"text":"Higher start, slower ball, cup moves less."},"isCorrect":false},
+        {"id":"b","content":{"text":"Start height makes no difference at all."},"isCorrect":false},
+        {"id":"c","content":{"text":"Higher start, faster ball, cup moves farther."},"isCorrect":true},
+        {"id":"d","content":{"text":"The cup moves the ball instead each time."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A ball from higher up is faster, so it has more energy to give the cup."},
+      "difficultyTier": "medium",
+      "tags": ["speed"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Compare 10 cm and 30 cm."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0116d85aa87b2336",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a ramp test, a ball released from 10 cm moves a cup 5 cm, and from 30 cm moves it 15 cm. Predict how far the cup moves from a 20 cm start."},
+      "options": [
+        {"id":"a","content":{"text":"about 10 cm"},"isCorrect":true},
+        {"id":"b","content":{"text":"about 2 cm"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 30 cm"},"isCorrect":false},
+        {"id":"d","content":{"text":"about 50 cm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The pattern shows the cup moves about half as far as the start height, so about 10 cm."},
+      "difficultyTier": "hard",
+      "tags": ["questions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 3,
+      "hint": {"text":"20 is halfway between 10 and 30."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8bcfac717d2dfc6e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do cars have bumpers?"},
+      "options": [
+        {"id":"a","content":{"text":"to make the car go much faster on roads"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make crashes much louder and scarier"},"isCorrect":false},
+        {"id":"c","content":{"text":"to take in some of the energy in a crash"},"isCorrect":true},
+        {"id":"d","content":{"text":"to give the car more energy for driving"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bumpers squash and absorb energy, so less goes into the car and people."},
+      "difficultyTier": "medium",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"What do bumpers do when they get hit?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_741cecee0ba56b22",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do bike helmets have foam inside?"},
+      "options": [
+        {"id":"a","content":{"text":"The foam makes the bike go faster down hills."},"isCorrect":false},
+        {"id":"b","content":{"text":"The foam makes the helmet heavier to wear."},"isCorrect":false},
+        {"id":"c","content":{"text":"The foam squashes and takes in energy from a hit."},"isCorrect":true},
+        {"id":"d","content":{"text":"The foam gives the rider more energy to ride."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Foam spreads out and absorbs the energy of a collision, protecting your head."},
+      "difficultyTier": "hard",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"What does soft foam do when hit?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8cd16576b05aeeab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fast baseball hits a glove and the glove makes a loud smack. Which energy changes happen?"},
+      "options": [
+        {"id":"a","content":{"text":"motion energy changes into sound and heat"},"isCorrect":true},
+        {"id":"b","content":{"text":"sound energy changes into motion and light"},"isCorrect":false},
+        {"id":"c","content":{"text":"heat energy changes into a bigger ball"},"isCorrect":false},
+        {"id":"d","content":{"text":"light energy changes into the glove's color"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ball's motion energy turns partly into sound and heat when it hits the glove."},
+      "difficultyTier": "hard",
+      "tags": ["energy-forms"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Start with the moving ball."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_09d35fee468a4651",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two identical balls roll toward each other at the same speed and hit head on. What is most likely to happen?"},
+      "options": [
+        {"id":"a","content":{"text":"They bounce back off each other."},"isCorrect":true},
+        {"id":"b","content":{"text":"They both speed up in the same direction."},"isCorrect":false},
+        {"id":"c","content":{"text":"They pass through each other."},"isCorrect":false},
+        {"id":"d","content":{"text":"One disappears."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The balls push on each other and bounce apart, transferring energy."},
+      "difficultyTier": "hard",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"What happens when two things bump head on?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_27ecaf32eb50feaa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cue ball hits another ball in a game of pool. The cue ball stops and the other ball rolls away. What happened to the cue ball's energy? 🎱"},
+      "options": [
+        {"id":"a","content":{"text":"It was destroyed in the hit."},"isCorrect":false},
+        {"id":"b","content":{"text":"It stayed in the cue ball."},"isCorrect":false},
+        {"id":"c","content":{"text":"It was passed to the other ball."},"isCorrect":true},
+        {"id":"d","content":{"text":"It went into the lights."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The cue ball's motion energy was transferred to the other ball."},
+      "difficultyTier": "medium",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Which ball moved after the hit?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_04522448559e2ceb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which collision would make the loudest sound?"},
+      "options": [
+        {"id":"a","content":{"text":"a feather landing on a bed"},"isCorrect":false},
+        {"id":"b","content":{"text":"a slow ball rolling into a pillow"},"isCorrect":false},
+        {"id":"c","content":{"text":"a leaf touching the grass"},"isCorrect":false},
+        {"id":"d","content":{"text":"a fast car hitting a wall"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A fast, heavy collision has the most energy, and more can change into sound."},
+      "difficultyTier": "easy",
+      "tags": ["energy-forms"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"Which has the most energy of motion?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_79c499acf2a56cb3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mia asks, \"Does a heavier ball knock over more blocks?\" What should she keep the same in her test?"},
+      "options": [
+        {"id":"a","content":{"text":"the weight of each ball she uses"},"isCorrect":false},
+        {"id":"b","content":{"text":"the ball's speed and the blocks"},"isCorrect":true},
+        {"id":"c","content":{"text":"nothing; she should change it all"},"isCorrect":false},
+        {"id":"d","content":{"text":"the color of her shirt each time"},"isCorrect":false}
+      ],
+      "explanation": {"text":"To test weight, she changes only the ball's weight and keeps speed and blocks the same."},
+      "difficultyTier": "hard",
+      "tags": ["questions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 3,
+      "hint": {"text":"What is she testing?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_245d64a0c71b5911",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are signs that energy changed form in a collision? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"the hit object starts moving"},"isCorrect":true},
+        {"id":"b","content":{"text":"the objects change color"},"isCorrect":false},
+        {"id":"c","content":{"text":"a warm spot where they hit"},"isCorrect":true},
+        {"id":"d","content":{"text":"a loud sound"},"isCorrect":true},
+        {"id":"e","content":{"text":"the objects get heavier"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Sound, heat and motion all show energy moving or changing form."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Which ones show energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7c4d2d8b3c42c1f1",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which would give a ball more energy of motion? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"painting it a new color"},"isCorrect":false},
+        {"id":"b","content":{"text":"letting it roll from higher up a ramp"},"isCorrect":true},
+        {"id":"c","content":{"text":"putting it in a box"},"isCorrect":false},
+        {"id":"d","content":{"text":"rolling it faster"},"isCorrect":true},
+        {"id":"e","content":{"text":"holding it still"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Speed gives energy of motion. A higher ramp makes the ball faster."},
+      "difficultyTier": "medium",
+      "tags": ["speed"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"What makes the ball faster?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d86165e5a3794138",
+      "questionType": "matching",
+      "prompt": {"text":"Match each collision with an energy change it shows."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a drum being hit"},"rightId":"r0","rightContent":{"text":"sound"}},
+        {"leftId":"l1","leftContent":{"text":"hands clapping hard"},"rightId":"r1","rightContent":{"text":"heat and sound"}},
+        {"leftId":"l2","leftContent":{"text":"a bat hitting a ball"},"rightId":"r2","rightContent":{"text":"motion passed to the ball"}},
+        {"leftId":"l3","leftContent":{"text":"a car crash"},"rightId":"r3","rightContent":{"text":"sound, heat and bent metal"}}
+      ],
+      "explanation": {"text":"Collisions transfer energy and change it into other forms."},
+      "difficultyTier": "hard",
+      "tags": ["energy-forms"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"What do you hear, feel or see in each?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ee5c6ec5567d7b85",
+      "questionType": "matching",
+      "prompt": {"text":"Match each speed with how far a struck block would likely slide."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"very slow ball"},"rightId":"r0","rightContent":{"text":"barely moves"}},
+        {"leftId":"l1","leftContent":{"text":"slow ball"},"rightId":"r1","rightContent":{"text":"moves a little"}},
+        {"leftId":"l2","leftContent":{"text":"fast ball"},"rightId":"r2","rightContent":{"text":"moves far"}},
+        {"leftId":"l3","leftContent":{"text":"very fast ball"},"rightId":"r3","rightContent":{"text":"moves farthest"}}
+      ],
+      "explanation": {"text":"The faster the ball, the more energy it can give the block."},
+      "difficultyTier": "medium",
+      "tags": ["speed"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"More speed means more energy."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d647c8ce848b0e83",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the events of a collision in order."},
+      "items": [
+        {"id":"a","content":{"text":"A ball rolls toward a block."},"correctPosition":0},
+        {"id":"b","content":{"text":"The ball hits the block."},"correctPosition":1},
+        {"id":"c","content":{"text":"Energy moves to the block."},"correctPosition":2},
+        {"id":"d","content":{"text":"The block slides away."},"correctPosition":3}
+      ],
+      "explanation": {"text":"The ball moves, collides, transfers energy and the block moves."},
+      "difficultyTier": "easy",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"What happens first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_028e8c2f014d9b85",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these balls in order from least energy of motion to most."},
+      "items": [
+        {"id":"a","content":{"text":"a ball sitting still"},"correctPosition":0},
+        {"id":"b","content":{"text":"a ball rolling slowly"},"correctPosition":1},
+        {"id":"c","content":{"text":"a ball rolling fast"},"correctPosition":2},
+        {"id":"d","content":{"text":"a ball rolling very fast"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Energy of motion grows with speed."},
+      "difficultyTier": "medium",
+      "tags": ["speed"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Which one isn't moving?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_52ebb57f571e27af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ben claps his hands hard many times. His palms feel warm. What causes this?"},
+      "options": [
+        {"id":"a","content":{"text":"The air around him is very hot."},"isCorrect":false},
+        {"id":"b","content":{"text":"Energy of the claps changes into heat."},"isCorrect":true},
+        {"id":"c","content":{"text":"His hands make light energy."},"isCorrect":false},
+        {"id":"d","content":{"text":"The sun is shining on his hands."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each clap is a collision, and some motion energy becomes heat."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"What happens to energy in a collision?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_871a2a51dbdaa2f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A car is moving fast and hits a pile of hay. The hay spreads out and the car stops slowly. Why is hay safer than a wall?"},
+      "options": [
+        {"id":"a","content":{"text":"The hay takes in energy over a longer time."},"isCorrect":true},
+        {"id":"b","content":{"text":"The hay gives the car more energy to go."},"isCorrect":false},
+        {"id":"c","content":{"text":"The hay makes the car go much faster."},"isCorrect":false},
+        {"id":"d","content":{"text":"The hay stops the car more suddenly."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Soft hay squashes and spreads the collision out, so less energy hits the car all at once."},
+      "difficultyTier": "hard",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 3,
+      "hint": {"text":"What does soft material do in a crash?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9714cf4671454fce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question asks about energy changes in a collision?"},
+      "options": [
+        {"id":"a","content":{"text":"What is the name of the company that made the ball?"},"isCorrect":false},
+        {"id":"b","content":{"text":"How many balls are in the gym on the shelf today?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Which ball is the whole class's favorite to play with?"},"isCorrect":false},
+        {"id":"d","content":{"text":"What happens to a ball's speed after it hits a wall?"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Asking about speed after a hit asks how energy changed."},
+      "difficultyTier": "medium",
+      "tags": ["questions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Which one is about what happens in the hit?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a0320a566bd314d3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rolling ball hits a wall and stops. Did the ball's energy disappear?"},
+      "options": [
+        {"id":"a","content":{"text":"Yes, it was destroyed."},"isCorrect":false},
+        {"id":"b","content":{"text":"Yes, walls eat energy."},"isCorrect":false},
+        {"id":"c","content":{"text":"No, it changed to sound and heat."},"isCorrect":true},
+        {"id":"d","content":{"text":"No, it stayed in the ball."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Energy is not destroyed. It changed into other forms like sound and a little heat."},
+      "difficultyTier": "hard",
+      "tags": ["energy-forms"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Can energy be destroyed?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cfb834e4b6325183",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two marbles roll at the same speed. One is big and heavy; one is small and light. Which will push a cup farther?"},
+      "options": [
+        {"id":"a","content":{"text":"the small, light marble"},"isCorrect":false},
+        {"id":"b","content":{"text":"the big, heavy marble"},"isCorrect":true},
+        {"id":"c","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither one"},"isCorrect":false}
+      ],
+      "explanation": {"text":"At the same speed, the heavier marble has more energy of motion to give."},
+      "difficultyTier": "hard",
+      "tags": ["speed"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Which marble has more energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3dae3cffd5afc242",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student predicts: \"If I roll the ball faster, the pins will fall more.\" What is this?"},
+      "options": [
+        {"id":"a","content":{"text":"a prediction"},"isCorrect":true},
+        {"id":"b","content":{"text":"a result"},"isCorrect":false},
+        {"id":"c","content":{"text":"a conclusion"},"isCorrect":false},
+        {"id":"d","content":{"text":"a measurement"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A prediction says what you think will happen before you test it."},
+      "difficultyTier": "medium",
+      "tags": ["questions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"It is said before testing."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_914377cbdf8311cf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best way to test whether faster balls move a block farther?"},
+      "options": [
+        {"id":"a","content":{"text":"roll different balls from one height without measuring"},"isCorrect":false},
+        {"id":"b","content":{"text":"roll the ball once and guess the result"},"isCorrect":false},
+        {"id":"c","content":{"text":"paint the block and look at its color"},"isCorrect":false},
+        {"id":"d","content":{"text":"roll the same ball from different heights and measure"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Changing only the starting height and measuring the block's movement is a fair test."},
+      "difficultyTier": "hard",
+      "tags": ["questions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 3,
+      "hint": {"text":"Change one thing and measure."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c2d69f5978d21794",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A tennis racket hits a ball. The ball flies off and the strings hum. Where did the ball's energy come from? 🎾"},
+      "options": [
+        {"id":"a","content":{"text":"the net nearby"},"isCorrect":false},
+        {"id":"b","content":{"text":"the moving racket"},"isCorrect":true},
+        {"id":"c","content":{"text":"the court lines"},"isCorrect":false},
+        {"id":"d","content":{"text":"the ball's color"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The swinging racket transferred energy to the ball in the collision."},
+      "difficultyTier": "easy",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"What hit the ball?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9769dd7efc2307af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do you predict happens when a moving shopping cart bumps into a still one?"},
+      "options": [
+        {"id":"a","content":{"text":"Both carts speed up a lot after the bump."},"isCorrect":false},
+        {"id":"b","content":{"text":"The still cart moves and the moving cart slows."},"isCorrect":true},
+        {"id":"c","content":{"text":"Neither cart moves after the bump."},"isCorrect":false},
+        {"id":"d","content":{"text":"The still cart stays still and the other speeds up."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Energy transfers from the moving cart to the still one: one slows, the other starts moving."},
+      "difficultyTier": "medium",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Where does the energy go?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_574d8b100bd7fdb5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ball is dropped from 1 meter and from 2 meters onto sand. Which makes a deeper dent?"},
+      "options": [
+        {"id":"a","content":{"text":"the drop from 1 meter"},"isCorrect":false},
+        {"id":"b","content":{"text":"the drop from 2 meters"},"isCorrect":true},
+        {"id":"c","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither makes a dent"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Falling farther makes the ball faster, so it has more energy to push into the sand."},
+      "difficultyTier": "medium",
+      "tags": ["speed"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Which ball is moving faster when it lands?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_509f9bff96eaae01",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a car going 60 miles per hour cause more damage in a crash than one going 20?"},
+      "options": [
+        {"id":"a","content":{"text":"It has much less energy of motion."},"isCorrect":false},
+        {"id":"b","content":{"text":"Its color is much brighter."},"isCorrect":false},
+        {"id":"c","content":{"text":"Its tires are much smaller."},"isCorrect":false},
+        {"id":"d","content":{"text":"It has much more energy of motion."},"isCorrect":true}
+      ],
+      "explanation": {"text":"More speed means more energy to transfer in a collision."},
+      "difficultyTier": "medium",
+      "tags": ["speed"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Speed and energy go together."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fb755cd512278443",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Liz rolled a ball into a block 3 times from the same height. The block moved 12, 13 and 12 cm. Why test 3 times?"},
+      "options": [
+        {"id":"a","content":{"text":"to make the ball go faster each time"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make the block heavier each time"},"isCorrect":false},
+        {"id":"c","content":{"text":"to change the variable each time"},"isCorrect":false},
+        {"id":"d","content":{"text":"to make sure the result is reliable"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Repeating a test shows whether results are consistent."},
+      "difficultyTier": "hard",
+      "tags": ["questions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 3,
+      "hint": {"text":"What if one try was unusual?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2dab001b482f08a6",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: When a moving ball hits a still ball, energy is ____ to the still ball."},
+      "answer": {"acceptedValues":["transferred","passed","given"],"displayAnswer":"transferred"},
+      "explanation": {"text":"Energy is transferred, or passed, from one object to another in a collision."},
+      "difficultyTier": "hard",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"It means carried over from one thing to another."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_46856fce2b6830b4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rubber ball and a clay ball are dropped from the same height. The rubber ball bounces high; the clay ball flattens and stays. Where did more of the clay ball's energy go?"},
+      "options": [
+        {"id":"a","content":{"text":"into bouncing back up very high"},"isCorrect":false},
+        {"id":"b","content":{"text":"into making the floor bounce"},"isCorrect":false},
+        {"id":"c","content":{"text":"into making light"},"isCorrect":false},
+        {"id":"d","content":{"text":"into changing its shape and into heat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The clay squashed, which used its energy, and some became heat."},
+      "difficultyTier": "hard",
+      "tags": ["energy-forms"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 3,
+      "hint": {"text":"What happened to the clay ball's shape?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8fbaa3d4ef1ebb76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shows energy moving from one object to another?"},
+      "options": [
+        {"id":"a","content":{"text":"a ball sitting on a shelf"},"isCorrect":false},
+        {"id":"b","content":{"text":"a book lying on a desk"},"isCorrect":false},
+        {"id":"c","content":{"text":"a rock resting on the ground"},"isCorrect":false},
+        {"id":"d","content":{"text":"a foot kicking a ball"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The kick passes energy from the foot to the ball."},
+      "difficultyTier": "easy",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"Which one has a collision?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6cba07369e2aa2c7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do people wear padded gloves in some sports?"},
+      "options": [
+        {"id":"a","content":{"text":"to take in energy when they catch fast balls"},"isCorrect":true},
+        {"id":"b","content":{"text":"to make the balls go much faster when thrown"},"isCorrect":false},
+        {"id":"c","content":{"text":"to make catching louder and much harder"},"isCorrect":false},
+        {"id":"d","content":{"text":"to give the balls more energy as they fly"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Padding absorbs some of the ball's energy so hands don't get hurt."},
+      "difficultyTier": "medium",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"What does padding do in a collision?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_30c299ef96257a4f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which prediction is supported by what you know about collisions?"},
+      "options": [
+        {"id":"a","content":{"text":"A faster marble will move a cup less."},"isCorrect":false},
+        {"id":"b","content":{"text":"A still marble will move a cup far."},"isCorrect":false},
+        {"id":"c","content":{"text":"Marbles cannot move cups at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"A faster marble will move a cup farther."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Faster objects have more energy to transfer."},
+      "difficultyTier": "easy",
+      "tags": ["questions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"Faster means more energy."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fdb21def20305d16",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A toy car hits a block of wood and a block of foam at the same speed. Which block will dent more?"},
+      "options": [
+        {"id":"a","content":{"text":"the wood block"},"isCorrect":false},
+        {"id":"b","content":{"text":"the foam block"},"isCorrect":true},
+        {"id":"c","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither block"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Soft foam changes shape more easily, taking in energy as it dents."},
+      "difficultyTier": "medium",
+      "tags": ["energy-forms"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Which is softer?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f18915c7220b1aab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A swinging wrecking ball hits a wall and knocks bricks loose. Why can it do this?"},
+      "options": [
+        {"id":"a","content":{"text":"It is light and moves very slowly."},"isCorrect":false},
+        {"id":"b","content":{"text":"It makes its own light and heat."},"isCorrect":false},
+        {"id":"c","content":{"text":"It pulls the wall like a magnet."},"isCorrect":false},
+        {"id":"d","content":{"text":"It carries lots of energy from its motion."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A heavy, swinging ball has a lot of energy of motion to transfer to the wall."},
+      "difficultyTier": "medium",
+      "tags": ["speed"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Think about speed and weight."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e2c95178857ab2ec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question could help design a safer bike helmet?"},
+      "options": [
+        {"id":"a","content":{"text":"Which helmet color is the most popular one this year?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Which padding takes in the most energy from a hit?"},"isCorrect":true},
+        {"id":"c","content":{"text":"Which helmet has the coolest sticker on its side?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Which helmet is the cheapest one to buy at the store?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A safer helmet absorbs more energy, so that question helps the design."},
+      "difficultyTier": "hard",
+      "tags": ["questions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 3,
+      "hint": {"text":"Which question is about the collision?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4739f3c87253957c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which collision transfers the least energy?"},
+      "options": [
+        {"id":"a","content":{"text":"a slow-rolling ball gently touching a pillow"},"isCorrect":true},
+        {"id":"b","content":{"text":"a fast baseball hitting a catcher's mitt"},"isCorrect":false},
+        {"id":"c","content":{"text":"a bowling ball crashing into pins"},"isCorrect":false},
+        {"id":"d","content":{"text":"a speeding car hitting a guardrail"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Slow and soft means little energy to transfer."},
+      "difficultyTier": "medium",
+      "tags": ["speed"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Which is slowest and softest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_801fef2f0945f9da",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pendulum ball swings and hits a row of balls. The last ball in the row swings out. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Energy was made by the balls in the middle."},"isCorrect":false},
+        {"id":"b","content":{"text":"Energy moved through the row to the last ball."},"isCorrect":true},
+        {"id":"c","content":{"text":"The first ball pulled the last ball like a magnet."},"isCorrect":false},
+        {"id":"d","content":{"text":"The middle balls stopped all of the energy."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Energy passes from ball to ball and makes the last one swing out."},
+      "difficultyTier": "hard",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 2,
+      "hint": {"text":"Which ball moved at the end?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f964181fb90de5e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does stomping your feet make a louder sound than tiptoeing?"},
+      "options": [
+        {"id":"a","content":{"text":"Tiptoeing is faster and has more energy."},"isCorrect":false},
+        {"id":"b","content":{"text":"Stomping makes less sound energy."},"isCorrect":false},
+        {"id":"c","content":{"text":"Stomping is faster and has more energy."},"isCorrect":true},
+        {"id":"d","content":{"text":"Tiptoeing makes the floor louder."},"isCorrect":false}
+      ],
+      "explanation": {"text":"More energy in the collision means more can change into sound."},
+      "difficultyTier": "easy",
+      "tags": ["energy-forms"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"Which has more energy?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fdf96027f98703b9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A moving ball rolls toward a still ball. Which ball has energy of motion before they hit?"},
+      "options": [
+        {"id":"a","content":{"text":"the still ball"},"isCorrect":false},
+        {"id":"b","content":{"text":"neither ball"},"isCorrect":false},
+        {"id":"c","content":{"text":"the moving ball"},"isCorrect":true},
+        {"id":"d","content":{"text":"both balls the same"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Only the ball that is moving has energy of motion before the collision."},
+      "difficultyTier": "easy",
+      "tags": ["speed"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"Which one is moving?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_117c666cc77f2cc9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a collision?"},
+      "options": [
+        {"id":"a","content":{"text":"when moving objects bump into each other"},"isCorrect":true},
+        {"id":"b","content":{"text":"when an object sits still on a shelf"},"isCorrect":false},
+        {"id":"c","content":{"text":"when an object changes its color"},"isCorrect":false},
+        {"id":"d","content":{"text":"when an object is far from all others"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A collision happens when objects run into each other, and energy can move between them."},
+      "difficultyTier": "easy",
+      "tags": ["energy-transfer"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-PS3-3"],
+      "dok": 1,
+      "hint": {"text":"Think about bumper cars."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

@@ -1,0 +1,954 @@
+{
+  "skillId": "sci-6-design-problems",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_7fd2fe03f2eb25ae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In engineering, what are a design problem's \"criteria\"?"},
+      "options": [
+        {"id":"a","content":{"text":"the limits on money, time and materials"},"isCorrect":false},
+        {"id":"b","content":{"text":"the steps used to build the first model"},"isCorrect":false},
+        {"id":"c","content":{"text":"the mistakes found during the first test"},"isCorrect":false},
+        {"id":"d","content":{"text":"what a solution must do to count as a success"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Criteria describe success: what the solution has to accomplish, such as holding a certain weight."},
+      "hint": {"text":"Criteria answer \"What must it do?\""},
+      "difficultyTier": "easy",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_99f5bc44a203f4c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In engineering, what are a design problem's \"constraints\"?"},
+      "options": [
+        {"id":"a","content":{"text":"the goals a solution must reach in order to succeed"},"isCorrect":false},
+        {"id":"b","content":{"text":"the drawings that show how a finished design looks"},"isCorrect":false},
+        {"id":"c","content":{"text":"limits on a solution, such as cost, time or materials"},"isCorrect":true},
+        {"id":"d","content":{"text":"the test results that prove that a design works"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Constraints are the limits a design must stay within, like a budget, a deadline or the materials available."},
+      "hint": {"text":"A constraint holds you back."},
+      "difficultyTier": "easy",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b9a93b6f9d4528cd",
+      "questionType": "true_false",
+      "prompt": {"text":"Constraints are limits such as cost, time, size and available materials."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Constraints set the boundaries every possible solution must stay inside."},
+      "hint": {"text":"What does \"constrain\" mean?"},
+      "difficultyTier": "easy",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e9026b54343126e3",
+      "questionType": "true_false",
+      "prompt": {"text":"A well-defined design problem lists what the solution must do but leaves out its limits."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A good problem statement includes both criteria and constraints. Without limits, a team could choose a solution that costs too much or takes too long."},
+      "hint": {"text":"What happens if the budget isn't stated?"},
+      "difficultyTier": "medium",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b8b1b4b6b80664ec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team writes: \"The phone case must cost less than $3 to make.\" What is this?"},
+      "options": [
+        {"id":"a","content":{"text":"a constraint, because it limits the cost"},"isCorrect":true},
+        {"id":"b","content":{"text":"a solution, because it describes the final case"},"isCorrect":false},
+        {"id":"c","content":{"text":"a criterion, because it says what the case must do"},"isCorrect":false},
+        {"id":"d","content":{"text":"a test result, because it includes a number"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cost limit is a constraint. Criteria describe how well the case must perform, such as surviving a fall."},
+      "hint": {"text":"Is it about how well it works, or about a limit?"},
+      "difficultyTier": "easy",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8f5c85a1652a3913",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team writes: \"The phone case must protect the phone from a 2-meter drop onto concrete.\" What is this?"},
+      "options": [
+        {"id":"a","content":{"text":"a conclusion, because it states the test's result"},"isCorrect":false},
+        {"id":"b","content":{"text":"a constraint, because it puts a limit on the cost"},"isCorrect":false},
+        {"id":"c","content":{"text":"a material, because it names the concrete floor"},"isCorrect":false},
+        {"id":"d","content":{"text":"a criterion, because it says what the case must do"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Protecting the phone in a drop is the job the case must do, so it is a criterion."},
+      "hint": {"text":"Does it describe success or a limit?"},
+      "difficultyTier": "easy",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a141bf5177da683c",
+      "questionType": "multi_select",
+      "prompt": {"text":"A team is designing a backpack for hikers. Which of these are constraints? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"It must be finished within two weeks."},"isCorrect":true},
+        {"id":"b","content":{"text":"It must keep its contents dry in the rain."},"isCorrect":false},
+        {"id":"c","content":{"text":"It must be made from materials the school has."},"isCorrect":true},
+        {"id":"d","content":{"text":"It must hold at least 9 kilograms of gear."},"isCorrect":false},
+        {"id":"e","content":{"text":"It must cost less than $40 to make."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Cost, time and available materials limit the design, so they are constraints. Holding gear and staying dry describe success, so they are criteria."},
+      "hint": {"text":"Constraints are limits; criteria are goals."},
+      "difficultyTier": "medium",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cb6b2095a6c1627c",
+      "questionType": "multi_select",
+      "prompt": {"text":"A class is designing a water filter from household materials. Which of these are criteria? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"It uses materials found in a kitchen."},"isCorrect":false},
+        {"id":"b","content":{"text":"It filters 1 liter of water in under 5 minutes."},"isCorrect":true},
+        {"id":"c","content":{"text":"It is built during one class period."},"isCorrect":false},
+        {"id":"d","content":{"text":"It costs less than $5 to build."},"isCorrect":false},
+        {"id":"e","content":{"text":"It removes the visible dirt from muddy water."},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Cleaning the water and doing it quickly enough are goals for the filter, so they are criteria. Cost, materials and time are limits."},
+      "hint": {"text":"Which ones describe how well the filter works?"},
+      "difficultyTier": "medium",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_28f6c6ebd2ee10cc",
+      "questionType": "matching",
+      "prompt": {"text":"Match each part of a design problem with an example for a model bridge."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"criterion"},"rightId":"r0","rightContent":{"text":"holds 5 kilograms without breaking"}},
+        {"leftId":"l1","leftContent":{"text":"constraint"},"rightId":"r1","rightContent":{"text":"uses no more than 100 craft sticks"}},
+        {"leftId":"l2","leftContent":{"text":"scientific principle"},"rightId":"r2","rightContent":{"text":"triangles spread a load evenly"}},
+        {"leftId":"l3","leftContent":{"text":"impact on people"},"rightId":"r3","rightContent":{"text":"must be safe for people to walk across"}}
+      ],
+      "explanation": {"text":"A criterion is a goal, a constraint is a limit, a scientific principle guides the design, and an impact on people may limit what designs are acceptable."},
+      "hint": {"text":"Which one is a limit on materials?"},
+      "difficultyTier": "medium",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_46f8f078e2c41bab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team's design meets every criterion, but it costs twice the budget. What should the team conclude?"},
+      "options": [
+        {"id":"a","content":{"text":"The criteria were wrong, because a working design costs too much."},"isCorrect":false},
+        {"id":"b","content":{"text":"The design solves the problem, because meeting criteria is what counts."},"isCorrect":false},
+        {"id":"c","content":{"text":"The design doesn't solve the problem, because it breaks a constraint."},"isCorrect":true},
+        {"id":"d","content":{"text":"The budget should be ignored, since the design works so well."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A solution has to meet the criteria within the constraints. Going over budget means it isn't an acceptable solution yet."},
+      "hint": {"text":"Does a solution have to stay within the limits?"},
+      "difficultyTier": "hard",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_00fa2904c1078d46",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What should an engineering team do before designing a solution?"},
+      "options": [
+        {"id":"a","content":{"text":"test a solution that worked for another problem"},"isCorrect":false},
+        {"id":"b","content":{"text":"build the most expensive model it can afford"},"isCorrect":false},
+        {"id":"c","content":{"text":"define the problem, including its criteria and constraints"},"isCorrect":true},
+        {"id":"d","content":{"text":"choose the solution its members like best"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Engineers start by stating the problem precisely, so they know what success means and which limits apply."},
+      "hint": {"text":"You can't solve a problem you haven't described."},
+      "difficultyTier": "easy",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_36b6826a2e5cc5b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class is designing a school garden. Which of these is a constraint?"},
+      "options": [
+        {"id":"a","content":{"text":"The garden must attract butterflies in the summer."},"isCorrect":false},
+        {"id":"b","content":{"text":"The garden must have flowers that bloom in the spring."},"isCorrect":false},
+        {"id":"c","content":{"text":"The garden must grow enough lettuce for a weekly salad."},"isCorrect":false},
+        {"id":"d","content":{"text":"The garden must fit in a space 5 meters by 5 meters."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The size of the space limits the design, so it is a constraint. The others are goals the garden should meet."},
+      "hint": {"text":"Which one is a limit?"},
+      "difficultyTier": "easy",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fa1d34fde29aa7e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which criterion for a model bridge is precise enough to test?"},
+      "options": [
+        {"id":"a","content":{"text":"It must hold 5 kilograms without sagging more than 1 centimeter."},"isCorrect":true},
+        {"id":"b","content":{"text":"It must be the best bridge that anyone in the class makes."},"isCorrect":false},
+        {"id":"c","content":{"text":"It should look nice and be better than the other bridges."},"isCorrect":false},
+        {"id":"d","content":{"text":"It must be really strong and stay standing for a long time."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A precise criterion gives measurable numbers, so a test can show whether the bridge passed or failed."},
+      "hint": {"text":"Which one could you check with a scale and a ruler?"},
+      "difficultyTier": "easy",
+      "tags": ["precise-criteria"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_89d88182f654322d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team writes the criterion \"The cooler should keep drinks cold.\" Why is this weak?"},
+      "options": [
+        {"id":"a","content":{"text":"It talks about drinks, and coolers can't hold drinks."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is too exact, so no cooler could ever pass the test."},"isCorrect":false},
+        {"id":"c","content":{"text":"It doesn't say how cold or for how long, so it can't be tested."},"isCorrect":true},
+        {"id":"d","content":{"text":"It is a constraint, so it belongs on a different list."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Without numbers, the team can't tell when the cooler succeeds. \"Below 5°C for 6 hours\" could be tested."},
+      "hint": {"text":"How would you know when the cooler passed?"},
+      "difficultyTier": "medium",
+      "tags": ["precise-criteria"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5a916e83e5be1cd4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which rewrite makes the criterion \"The car should go far\" precise?"},
+      "options": [
+        {"id":"a","content":{"text":"The car should go really, really far across the room."},"isCorrect":false},
+        {"id":"b","content":{"text":"The car should go farther than most of the other cars."},"isCorrect":false},
+        {"id":"c","content":{"text":"The car must roll at least 3 meters on a smooth floor."},"isCorrect":true},
+        {"id":"d","content":{"text":"The car should go as far as a good car is able to go."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Giving a distance and a surface makes the criterion measurable and fair to test."},
+      "hint": {"text":"Which one has a number and a test condition?"},
+      "difficultyTier": "hard",
+      "tags": ["precise-criteria"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3ea61a794fc27e1d",
+      "questionType": "true_false",
+      "prompt": {"text":"\"The umbrella must keep a person dry in steady rain for 10 minutes\" is more precise than \"The umbrella must work well.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first statement names a condition and a time, so a test can show whether it is met."},
+      "hint": {"text":"Which one could you test with a stopwatch?"},
+      "difficultyTier": "easy",
+      "tags": ["precise-criteria"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3127665839f4d832",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Students design a container to protect an egg dropped from a balcony. Which set of criteria is the most precise?"},
+      "options": [
+        {"id":"a","content":{"text":"The egg stays safe in the drop, and the container isn't too heavy to carry."},"isCorrect":false},
+        {"id":"b","content":{"text":"The egg mostly survives, and the container is pretty light for its size."},"isCorrect":false},
+        {"id":"c","content":{"text":"The egg doesn't crack in a 3-meter drop, and the container weighs under 200 grams."},"isCorrect":true},
+        {"id":"d","content":{"text":"The egg is protected well, and the container looks good to the judges."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Numbers for the drop height and the weight let the class test every design the same way."},
+      "hint": {"text":"Look for numbers that a test could check."},
+      "difficultyTier": "hard",
+      "tags": ["precise-criteria"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_202831b0a21dd35f",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which criteria are stated precisely enough to test? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"The lamp must be bright enough."},"isCorrect":false},
+        {"id":"b","content":{"text":"The bag must hold 4 kilograms without tearing."},"isCorrect":true},
+        {"id":"c","content":{"text":"The fan must lower the air temperature by 2°C in 10 minutes."},"isCorrect":true},
+        {"id":"d","content":{"text":"The bag must be strong."},"isCorrect":false},
+        {"id":"e","content":{"text":"The fan must feel nice and cool."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"A testable criterion names a measurable amount. \"Nice,\" \"strong\" and \"bright enough\" can't be measured until they're given numbers."},
+      "hint": {"text":"Which ones include a measurement?"},
+      "difficultyTier": "hard",
+      "tags": ["precise-criteria"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0a61e0a547523f09",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team designs a container to keep ice cream from melting on a hot day. Which scientific idea matters most for the design?"},
+      "options": [
+        {"id":"a","content":{"text":"Cold moves from the ice cream out into the air, so the container must stop it."},"isCorrect":false},
+        {"id":"b","content":{"text":"Heat moves from warmer things to cooler ones, so the container must slow it."},"isCorrect":true},
+        {"id":"c","content":{"text":"Ice cream melts faster in the dark, so the container must let light in."},"isCorrect":false},
+        {"id":"d","content":{"text":"Heavier containers are colder, so the container must be made of metal."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Heat flows from the warm air into the cold ice cream. A good container uses insulation to slow that flow."},
+      "hint": {"text":"Which way does heat flow?"},
+      "difficultyTier": "hard",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5119da90cac48cc1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A town plans a new dam to make electricity. Which constraint comes from the dam's possible effects on nature?"},
+      "options": [
+        {"id":"a","content":{"text":"Salmon must still be able to swim upstream to lay their eggs."},"isCorrect":true},
+        {"id":"b","content":{"text":"The dam must be made with concrete from a local plant."},"isCorrect":false},
+        {"id":"c","content":{"text":"The dam must be built and running within five years."},"isCorrect":false},
+        {"id":"d","content":{"text":"The dam must make enough electricity for 10,000 homes."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A dam can block fish. A constraint protecting the salmon limits which dam designs are acceptable."},
+      "hint": {"text":"Which choice is about living things in the river?"},
+      "difficultyTier": "hard",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5c0ccb2f6195c7e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Engineers are choosing a route for a new road. Route 1 is shorter but crosses a wetland. Route 2 is longer and goes around it. The constraint says no wetland may be filled in. Which route meets the constraint?"},
+      "options": [
+        {"id":"a","content":{"text":"Route 2"},"isCorrect":true},
+        {"id":"b","content":{"text":"Route 1"},"isCorrect":false},
+        {"id":"c","content":{"text":"neither route"},"isCorrect":false},
+        {"id":"d","content":{"text":"both routes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Route 1 would fill in part of the wetland, so it breaks the constraint. Route 2 goes around it."},
+      "hint": {"text":"Which route leaves the wetland alone?"},
+      "difficultyTier": "hard",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_657f40694d973654",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should engineers think about effects on people and the environment when defining a problem?"},
+      "options": [
+        {"id":"a","content":{"text":"Thinking about effects makes every design cost much less."},"isCorrect":false},
+        {"id":"b","content":{"text":"Engineers think about effects after a design is built."},"isCorrect":false},
+        {"id":"c","content":{"text":"People and the environment don't change how a design works."},"isCorrect":false},
+        {"id":"d","content":{"text":"A solution to one problem can cause new problems, such as pollution."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Considering possible harm early lets engineers set constraints that rule out solutions with bad side effects."},
+      "hint": {"text":"Can a solution create a new problem?"},
+      "difficultyTier": "medium",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1db6682f2d6a9c72",
+      "questionType": "multi_select",
+      "prompt": {"text":"A city is designing a new airport. Which possible effects should be written into the problem as constraints? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"The terminal must have a gift shop."},"isCorrect":false},
+        {"id":"b","content":{"text":"Nesting areas for endangered birds must be protected."},"isCorrect":true},
+        {"id":"c","content":{"text":"The parking lot must be painted blue."},"isCorrect":false},
+        {"id":"d","content":{"text":"Noise near homes must stay below a set level at night."},"isCorrect":true},
+        {"id":"e","content":{"text":"Runoff from the runways must not pollute the nearby river."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Noise, water pollution and wildlife are impacts on people and nature, so they limit acceptable designs. A gift shop and paint color aren't about impacts."},
+      "hint": {"text":"Which choices protect people or nature?"},
+      "difficultyTier": "hard",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3d88cd68a433d4df",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A school wants a shade structure over its playground. Which consideration about people limits the possible designs?"},
+      "options": [
+        {"id":"a","content":{"text":"It must have no sharp edges or pinch points where children play."},"isCorrect":true},
+        {"id":"b","content":{"text":"It must block at least half of the direct sunlight at noon."},"isCorrect":false},
+        {"id":"c","content":{"text":"It must be made of a fabric that comes in bright colors."},"isCorrect":false},
+        {"id":"d","content":{"text":"It must be finished before the start of the school year."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Safety for the children who use it rules out some designs. The others are a performance goal, a deadline and a preference."},
+      "hint": {"text":"Who uses the playground?"},
+      "difficultyTier": "hard",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7743214e4343a86f",
+      "questionType": "true_false",
+      "prompt": {"text":"Two teams could solve the same problem differently and both succeed, as long as each design meets the criteria within the constraints."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Design problems usually have many acceptable solutions. Criteria and constraints define success, not one single answer."},
+      "hint": {"text":"Is there one right design?"},
+      "difficultyTier": "hard",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cc6eaf4c4a979847",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a decision matrix?"},
+      "options": [
+        {"id":"a","content":{"text":"a table that scores each design against each criterion"},"isCorrect":true},
+        {"id":"b","content":{"text":"a list of materials needed to build a design"},"isCorrect":false},
+        {"id":"c","content":{"text":"a drawing that shows how a design will look"},"isCorrect":false},
+        {"id":"d","content":{"text":"a set of directions for testing a design"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A decision matrix puts the designs in rows and the criteria in columns, so a team can compare them fairly."},
+      "hint": {"text":"It is a table used to choose."},
+      "difficultyTier": "easy",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9ab6da0ffc7fac32",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A decision matrix scores three bridge designs from 1 to 5 on strength, cost and weight. Design A scores 5, 2 and 3. Design B scores 3, 4 and 4. Design C scores 2, 5 and 3. If every criterion counts equally, which design scores best?"},
+      "options": [
+        {"id":"a","content":{"text":"Design A, with a total of 10"},"isCorrect":false},
+        {"id":"b","content":{"text":"Design B, with a total of 11"},"isCorrect":true},
+        {"id":"c","content":{"text":"Design C, with a total of 10"},"isCorrect":false},
+        {"id":"d","content":{"text":"all three tie with a total of 10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Adding the scores gives A = 10, B = 11 and C = 10, so B scores best."},
+      "hint": {"text":"Add each design's three scores."},
+      "difficultyTier": "hard",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cf026959b6870f73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A decision matrix scores three bridge designs from 1 to 5 on strength, cost and weight. Design A scores 5, 2 and 3. Design B scores 3, 4 and 4. Design C scores 2, 5 and 3. The team decides strength should count twice. Which design scores best now?"},
+      "options": [
+        {"id":"a","content":{"text":"Design C, with a total of 12"},"isCorrect":false},
+        {"id":"b","content":{"text":"Design B, with a total of 14"},"isCorrect":false},
+        {"id":"c","content":{"text":"Design B, with a total of 11"},"isCorrect":false},
+        {"id":"d","content":{"text":"Design A, with a total of 15"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Doubling strength gives A = 10 + 2 + 3 = 15, B = 6 + 4 + 4 = 14 and C = 4 + 5 + 3 = 12. Weighting what matters most can change the choice."},
+      "hint": {"text":"Double each strength score before adding."},
+      "difficultyTier": "hard",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 3,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_12273b35191380b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two lunch boxes are tested. Box X keeps food cold for 6 hours and costs $8 to make. Box Y keeps food cold for 4 hours and costs $3. The criterion is cold for at least 4 hours, and the constraint is a cost under $5. Which box should the team choose?"},
+      "options": [
+        {"id":"a","content":{"text":"neither, because Box Y keeps food cold for 4 hours, not 6"},"isCorrect":false},
+        {"id":"b","content":{"text":"both, because each box keeps food cold for at least 4 hours"},"isCorrect":false},
+        {"id":"c","content":{"text":"Box X, because it keeps food cold for longer than Box Y"},"isCorrect":false},
+        {"id":"d","content":{"text":"Box Y, because it meets the criterion and the constraint"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Box X performs better but breaks the cost constraint. Box Y meets both the criterion and the constraint."},
+      "hint": {"text":"Check each box against both requirements."},
+      "difficultyTier": "hard",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8b418e171493ca0e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should competing designs be tested in the same way?"},
+      "options": [
+        {"id":"a","content":{"text":"so the team can skip the decision matrix"},"isCorrect":false},
+        {"id":"b","content":{"text":"so the results can be compared fairly"},"isCorrect":true},
+        {"id":"c","content":{"text":"so every design gets the same score"},"isCorrect":false},
+        {"id":"d","content":{"text":"so the tests take less time overall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"If each design faced a different test, the results couldn't show which design really performs better."},
+      "hint": {"text":"What makes a comparison fair?"},
+      "difficultyTier": "easy",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_50e386036b84cf93",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One design scores best on strength, and another scores best on cost. What might a team do?"},
+      "options": [
+        {"id":"a","content":{"text":"throw out both of the designs and start over again"},"isCorrect":false},
+        {"id":"b","content":{"text":"combine the best features of both into a new design"},"isCorrect":true},
+        {"id":"c","content":{"text":"pick whichever of the two designs was built first"},"isCorrect":false},
+        {"id":"d","content":{"text":"ignore the cost and choose the stronger design"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Engineers often combine features from several designs to meet more of the criteria."},
+      "hint": {"text":"Could parts of each design work together?"},
+      "difficultyTier": "medium",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f7e8fabd6b708e2a",
+      "questionType": "multi_select",
+      "prompt": {"text":"A team compares three designs for a phone stand. Which steps make the comparison systematic? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"testing each design in the same way"},"isCorrect":true},
+        {"id":"b","content":{"text":"scoring each design against each criterion"},"isCorrect":true},
+        {"id":"c","content":{"text":"testing just the design that looks the best"},"isCorrect":false},
+        {"id":"d","content":{"text":"listing the criteria before any testing"},"isCorrect":true},
+        {"id":"e","content":{"text":"choosing the design the team leader likes best"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"A systematic process sets criteria first, tests every design the same way and scores the results. Personal favorites and skipped tests aren't systematic."},
+      "hint": {"text":"Which steps treat every design the same?"},
+      "difficultyTier": "hard",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_677ee33d531c872a",
+      "questionType": "true_false",
+      "prompt": {"text":"The design that looks the coolest is the best solution."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The best solution is the one that best meets the criteria within the constraints, which a team finds by testing."},
+      "hint": {"text":"What decides the best design?"},
+      "difficultyTier": "easy",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a55acf8527abb126",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order to evaluate competing designs."},
+      "items": [
+        {"id":"a","content":{"text":"Define the criteria and constraints."},"correctPosition":0},
+        {"id":"b","content":{"text":"Build a model of each design."},"correctPosition":1},
+        {"id":"c","content":{"text":"Test each model in the same way."},"correctPosition":2},
+        {"id":"d","content":{"text":"Score the results in a decision matrix."},"correctPosition":3},
+        {"id":"e","content":{"text":"Choose a design or combine the best features."},"correctPosition":4}
+      ],
+      "explanation": {"text":"A systematic evaluation starts with clear criteria, then tests and scores each design before choosing."},
+      "hint": {"text":"You need the criteria before you can score anything."},
+      "difficultyTier": "medium",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7829c13ce34ceadf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A design scores highest in the decision matrix, but it fails a safety test. What should the team do?"},
+      "options": [
+        {"id":"a","content":{"text":"choose it anyway, since it scored highest overall"},"isCorrect":false},
+        {"id":"b","content":{"text":"not choose it until the safety problem is fixed"},"isCorrect":true},
+        {"id":"c","content":{"text":"lower the safety standard so the design passes"},"isCorrect":false},
+        {"id":"d","content":{"text":"remove safety from the decision matrix for good"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Safety is a requirement, not a bonus. A design that fails it isn't acceptable, whatever its score."},
+      "hint": {"text":"Can a high score make up for being unsafe?"},
+      "difficultyTier": "hard",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_447acca0387eda5c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class compares three paper-towel brands to choose the most absorbent. Which data would be best?"},
+      "options": [
+        {"id":"a","content":{"text":"the amount of water each towel holds when tested the same way"},"isCorrect":true},
+        {"id":"b","content":{"text":"the color, the softness and the thickness of each towel"},"isCorrect":false},
+        {"id":"c","content":{"text":"the picture that is printed on each towel's package"},"isCorrect":false},
+        {"id":"d","content":{"text":"the brand that each student's family buys at the store"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Absorbency is about how much water a towel holds, so the class should measure that with the same test for each brand."},
+      "hint": {"text":"What does \"absorbent\" mean?"},
+      "difficultyTier": "medium",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d735c98518b22253",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Three solar oven designs are tested on the same sunny afternoon. After 30 minutes, Oven 1 reaches 60°C, Oven 2 reaches 85°C and Oven 3 reaches 70°C. The criterion is at least 75°C. Which ovens meet the criterion?"},
+      "options": [
+        {"id":"a","content":{"text":"none of the three ovens"},"isCorrect":false},
+        {"id":"b","content":{"text":"Ovens 1, 2 and 3"},"isCorrect":false},
+        {"id":"c","content":{"text":"Ovens 2 and 3"},"isCorrect":false},
+        {"id":"d","content":{"text":"Oven 2"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Only Oven 2 reached at least 75°C. Oven 3 came close, but 70°C is below the criterion."},
+      "hint": {"text":"Compare each temperature with 75°C."},
+      "difficultyTier": "hard",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5aba3d3d202758d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two water filters are tested with the same muddy water. Filter P removes 95 percent of the dirt in 8 minutes. Filter Q removes 90 percent in 3 minutes. The criteria are at least 90 percent removed within 5 minutes. Which filter meets the criteria?"},
+      "options": [
+        {"id":"a","content":{"text":"both filters"},"isCorrect":false},
+        {"id":"b","content":{"text":"Filter P"},"isCorrect":false},
+        {"id":"c","content":{"text":"Filter Q"},"isCorrect":true},
+        {"id":"d","content":{"text":"neither filter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Filter P cleans more but takes 8 minutes, over the 5-minute limit. Filter Q meets both the cleaning and the time criteria."},
+      "hint": {"text":"Check both numbers for each filter."},
+      "difficultyTier": "hard",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f9fc5cdc82762ec2",
+      "questionType": "true_false",
+      "prompt": {"text":"Testing a design more than once helps show whether its results are reliable."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Repeated trials show whether a result happens every time or was a fluke."},
+      "hint": {"text":"What if the first test was a lucky one?"},
+      "difficultyTier": "easy",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6958f9090c61b2b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Teams test three helmet designs by dropping each one onto concrete. Team 1 drops theirs from 1 meter, Team 2 from 2 meters and Team 3 from 3 meters. What is wrong with comparing the results?"},
+      "options": [
+        {"id":"a","content":{"text":"The helmets should be dropped on grass, not concrete."},"isCorrect":false},
+        {"id":"b","content":{"text":"The drop heights differ, so the tests aren't fair."},"isCorrect":true},
+        {"id":"c","content":{"text":"Nothing is wrong, since every helmet was dropped."},"isCorrect":false},
+        {"id":"d","content":{"text":"Each team should have built more than one helmet."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A higher drop hits harder, so the helmets faced different tests. All three should be dropped from the same height."},
+      "hint": {"text":"Did each helmet face the same test?"},
+      "difficultyTier": "hard",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_88cca3cbce409b07",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do engineers write down how well each design meets each criterion, instead of picking a favorite?"},
+      "options": [
+        {"id":"a","content":{"text":"Recorded results let the team choose based on evidence."},"isCorrect":true},
+        {"id":"b","content":{"text":"A written list makes the designs cost much less."},"isCorrect":false},
+        {"id":"c","content":{"text":"Favorites are against the rules in every contest."},"isCorrect":false},
+        {"id":"d","content":{"text":"Writing things down makes each design work better."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Recording results keeps the choice based on evidence, not on opinions or first impressions."},
+      "hint": {"text":"What should the choice be based on?"},
+      "difficultyTier": "medium",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_768739b3dd2fe044",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which questions help evaluate a design against its constraints? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Does it cost less than the budget?"},"isCorrect":true},
+        {"id":"b","content":{"text":"Can it be built in the time allowed?"},"isCorrect":true},
+        {"id":"c","content":{"text":"Did the team enjoy building it?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Is it the most colorful design?"},"isCorrect":false},
+        {"id":"e","content":{"text":"Does it use the allowed materials?"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Constraints are limits like budget, time and materials, so those questions check them."},
+      "hint": {"text":"Constraints are limits."},
+      "difficultyTier": "easy",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f5439a7c5238d2bf",
+      "questionType": "matching",
+      "prompt": {"text":"Match each test result with what it shows about a bridge design."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"held 6 kg; criterion 5 kg"},"rightId":"r0","rightContent":{"text":"meets the strength criterion"}},
+        {"leftId":"l1","leftContent":{"text":"used 120 sticks; limit 100"},"rightId":"r1","rightContent":{"text":"breaks the materials constraint"}},
+        {"leftId":"l2","leftContent":{"text":"held 4 kg; criterion 5 kg"},"rightId":"r2","rightContent":{"text":"fails the strength criterion"}},
+        {"leftId":"l3","leftContent":{"text":"cost $2; budget $5"},"rightId":"r3","rightContent":{"text":"meets the cost constraint"}}
+      ],
+      "explanation": {"text":"Compare each result with its requirement: a criterion is met when performance reaches it, and a constraint is met when the design stays within it."},
+      "hint": {"text":"Compare each number with its limit or goal."},
+      "difficultyTier": "hard",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a76438332d2f1e22",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A decision matrix rates two cooler designs. Cooler A scores 4 for keeping cold, 2 for weight and 5 for cost. Cooler B scores 5, 4 and 3. Every criterion counts equally. Which cooler scores higher, and by how much?"},
+      "options": [
+        {"id":"a","content":{"text":"They tie."},"isCorrect":false},
+        {"id":"b","content":{"text":"Cooler B, by 2 points"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cooler B, by 1 point"},"isCorrect":true},
+        {"id":"d","content":{"text":"Cooler A, by 1 point"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cooler A totals 4 + 2 + 5 = 11 and Cooler B totals 5 + 4 + 3 = 12, so B wins by 1 point."},
+      "hint": {"text":"Add each cooler's scores, then compare."},
+      "difficultyTier": "hard",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c87ee713b64c139c",
+      "questionType": "true_false",
+      "prompt": {"text":"In a decision matrix, giving a criterion extra weight can change which design comes out on top."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When one criterion counts more, a design that is strong on it can overtake a design with a higher plain total."},
+      "hint": {"text":"Try doubling one column's scores."},
+      "difficultyTier": "hard",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_55b28dbed836b91c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team tested four kite designs once each on a calm day. What would make their evaluation stronger?"},
+      "options": [
+        {"id":"a","content":{"text":"adding a fifth kite and testing it on a windy day"},"isCorrect":false},
+        {"id":"b","content":{"text":"testing just the kite that flew highest the first time"},"isCorrect":false},
+        {"id":"c","content":{"text":"asking classmates which kite looks most likely to fly"},"isCorrect":false},
+        {"id":"d","content":{"text":"testing each kite several times in the same wind"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Several trials in the same conditions give reliable, comparable results."},
+      "hint": {"text":"How do you know a result wasn't luck?"},
+      "difficultyTier": "medium",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_de614a1e31dde2fe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Students are asked to design a way to keep birds from hitting a school's glass windows. What should they find out first?"},
+      "options": [
+        {"id":"a","content":{"text":"how many birds live in the state where the school is"},"isCorrect":false},
+        {"id":"b","content":{"text":"what the design must do and what limits it must stay within"},"isCorrect":true},
+        {"id":"c","content":{"text":"which student in the class has the best drawings"},"isCorrect":false},
+        {"id":"d","content":{"text":"which color the school painted its walls last year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Defining the criteria (stop bird strikes, let light in) and constraints (cost, safety, appearance) comes before choosing a design."},
+      "hint": {"text":"Start by defining the problem."},
+      "difficultyTier": "medium",
+      "tags": ["criteria-constraints"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d7f79e738087d597",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team must design a ramp so a wheelchair user can enter a library. Which constraint comes from a rule about people's safety?"},
+      "options": [
+        {"id":"a","content":{"text":"The ramp must not rise more than 1 unit for every 12 units of length."},"isCorrect":true},
+        {"id":"b","content":{"text":"The ramp must be built from wood the library already owns."},"isCorrect":false},
+        {"id":"c","content":{"text":"The ramp must be finished before the library's open house."},"isCorrect":false},
+        {"id":"d","content":{"text":"The ramp must match the color of the library's front door."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Building rules limit how steep a ramp may be, so a wheelchair user can go up and down safely."},
+      "hint": {"text":"Which choice protects the person using the ramp?"},
+      "difficultyTier": "hard",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3955dd1a367de3b1",
+      "questionType": "true_false",
+      "prompt": {"text":"Scientific principles, like how heat moves or how forces act, can help engineers decide which solutions are possible."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Knowing the science helps a team rule out designs that couldn't work and focus on ones that can."},
+      "hint": {"text":"Could a design break the laws of science?"},
+      "difficultyTier": "medium",
+      "tags": ["impacts"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_880b6aba652a4643",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Three teams test their boat designs by adding pennies until each boat sinks. Boat 1 holds 42 pennies, Boat 2 holds 57 and Boat 3 holds 38. What can the class conclude?"},
+      "options": [
+        {"id":"a","content":{"text":"All the boats held about the same weight."},"isCorrect":false},
+        {"id":"b","content":{"text":"Boat 2 held the most weight in this test."},"isCorrect":true},
+        {"id":"c","content":{"text":"Boat 3 is the best because it is the lightest."},"isCorrect":false},
+        {"id":"d","content":{"text":"Boat 1 is best because it came in between."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The penny count measures how much weight each boat held before sinking. Boat 2 held the most."},
+      "hint": {"text":"Which boat held the most pennies?"},
+      "difficultyTier": "easy",
+      "tags": ["evaluating-designs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

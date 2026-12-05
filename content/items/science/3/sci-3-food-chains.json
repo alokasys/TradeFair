@@ -1,0 +1,547 @@
+{
+  "skillId": "sci-3-food-chains",
+  "subject": "science",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_03393cc308c6c599",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain: grass → rabbit → fox, the fox is a:"},
+      "options": [
+        {"id":"a","content":{"text":"Producer"},"isCorrect":false},
+        {"id":"b","content":{"text":"Primary consumer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Secondary consumer"},"isCorrect":true},
+        {"id":"d","content":{"text":"Decomposer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Grass is the producer. Rabbit (eats grass) is the primary consumer. Fox (eats rabbit) is the secondary consumer."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","consumers"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_efce0072e56173d7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What would happen if all the rabbits disappeared from the chain: grass → rabbit → fox?"},
+      "options": [
+        {"id":"a","content":{"text":"There would be more foxes than before"},"isCorrect":false},
+        {"id":"b","content":{"text":"The grass would die out"},"isCorrect":false},
+        {"id":"c","content":{"text":"Foxes would have less food and decline"},"isCorrect":true},
+        {"id":"d","content":{"text":"Nothing in the chain would change"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Without rabbits, foxes lose their food source and their population would decline."},
+      "difficultyTier": "hard",
+      "tags": ["food-chains","interdependence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a3ddea65d68a3d69",
+      "questionType": "ordering",
+      "prompt": {"text":"Put this food chain from a meadow in order, starting with the Sun."},
+      "items": [
+        {"id":"a","content":{"text":"Sun"},"correctPosition":0},
+        {"id":"b","content":{"text":"Grass"},"correctPosition":1},
+        {"id":"c","content":{"text":"Rabbit"},"correctPosition":2},
+        {"id":"d","content":{"text":"Fox"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Energy flows: Sun → Grass → Rabbit → Fox. Energy starts with the Sun and passes from each organism to the one that eats it."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","standard"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f22a0294a3bc0b0f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a meadow (Sun → Grass → Rabbit → Fox), what comes right after \"Sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"Grass"},"isCorrect":true},
+        {"id":"c","content":{"text":"Rabbit"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fox"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Sun\" comes \"Grass\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2ec6a03286fe44ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a meadow (Sun → Grass → Rabbit → Fox), what comes right after \"Grass\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Rabbit"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Grass"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fox"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Grass\" comes \"Rabbit\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ca89c0b5aa87b2a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a meadow (Sun → Grass → Rabbit → Fox), what comes right after \"Rabbit\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Rabbit"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Grass"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fox"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After \"Rabbit\" comes \"Fox\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4a7db0fcfd63b4b2",
+      "questionType": "ordering",
+      "prompt": {"text":"Put this food chain from a pond in order, starting with the Sun."},
+      "items": [
+        {"id":"a","content":{"text":"Sun"},"correctPosition":0},
+        {"id":"b","content":{"text":"Algae"},"correctPosition":1},
+        {"id":"c","content":{"text":"Small fish"},"correctPosition":2},
+        {"id":"d","content":{"text":"Heron"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Energy flows: Sun → Algae → Small fish → Heron. Energy starts with the Sun and passes from each organism to the one that eats it."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","standard"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e8878c53383ce76a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a pond (Sun → Algae → Small fish → Heron), what comes right after \"Sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Heron"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Small fish"},"isCorrect":false},
+        {"id":"d","content":{"text":"Algae"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After \"Sun\" comes \"Algae\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3910d897a38f8216",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a pond (Sun → Algae → Small fish → Heron), what comes right after \"Algae\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Small fish"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Algae"},"isCorrect":false},
+        {"id":"d","content":{"text":"Heron"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Algae\" comes \"Small fish\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_87de62be272250ed",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a pond (Sun → Algae → Small fish → Heron), what comes right after \"Small fish\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Heron"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Algae"},"isCorrect":false},
+        {"id":"d","content":{"text":"Small fish"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Small fish\" comes \"Heron\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_83f13d297d5b0775",
+      "questionType": "ordering",
+      "prompt": {"text":"Put this food chain from a forest in order, starting with the Sun."},
+      "items": [
+        {"id":"a","content":{"text":"Sun"},"correctPosition":0},
+        {"id":"b","content":{"text":"Oak tree (acorns)"},"correctPosition":1},
+        {"id":"c","content":{"text":"Squirrel"},"correctPosition":2},
+        {"id":"d","content":{"text":"Hawk"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Energy flows: Sun → Oak tree (acorns) → Squirrel → Hawk. Energy starts with the Sun and passes from each organism to the one that eats it."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","standard"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4fc909aa07334ec0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a forest (Sun → Oak tree (acorns) → Squirrel → Hawk), what comes right after \"Sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Oak tree (acorns)"},"isCorrect":true},
+        {"id":"b","content":{"text":"Hawk (top predator)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Squirrel (eats acorns)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Soil (nutrients)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Sun\" comes \"Oak tree (acorns)\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_28dd975042ab67ce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a forest (Sun → Oak tree (acorns) → Squirrel → Hawk), what comes right after \"Oak tree (acorns)\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Hawk"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Oak tree (acorns)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Squirrel"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After \"Oak tree (acorns)\" comes \"Squirrel\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_079affaed50b4d26",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a forest (Sun → Oak tree (acorns) → Squirrel → Hawk), what comes right after \"Squirrel\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Hawk"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Oak tree (acorns)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Squirrel"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Squirrel\" comes \"Hawk\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4090f48d6d53bea9",
+      "questionType": "ordering",
+      "prompt": {"text":"Put this food chain from the ocean in order, starting with the Sun."},
+      "items": [
+        {"id":"a","content":{"text":"Sun"},"correctPosition":0},
+        {"id":"b","content":{"text":"Plankton"},"correctPosition":1},
+        {"id":"c","content":{"text":"Small fish"},"correctPosition":2},
+        {"id":"d","content":{"text":"Shark"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Energy flows: Sun → Plankton → Small fish → Shark. Energy starts with the Sun and passes from each organism to the one that eats it."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8777eb85222a8149",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for the ocean (Sun → Plankton → Small fish → Shark), what comes right after \"Sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Plankton"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Small fish"},"isCorrect":false},
+        {"id":"d","content":{"text":"Shark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Sun\" comes \"Plankton\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aaa75ff3cd83e249",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for the ocean (Sun → Plankton → Small fish → Shark), what comes right after \"Plankton\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Small fish"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Plankton"},"isCorrect":false},
+        {"id":"d","content":{"text":"Shark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Plankton\" comes \"Small fish\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_375499c7ee19db27",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for the ocean (Sun → Plankton → Small fish → Shark), what comes right after \"Small fish\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Shark"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Plankton"},"isCorrect":false},
+        {"id":"d","content":{"text":"Small fish"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Small fish\" comes \"Shark\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b22c21ccef11dfe3",
+      "questionType": "ordering",
+      "prompt": {"text":"Put this food chain from a desert in order, starting with the Sun."},
+      "items": [
+        {"id":"a","content":{"text":"Sun"},"correctPosition":0},
+        {"id":"b","content":{"text":"Cactus"},"correctPosition":1},
+        {"id":"c","content":{"text":"Kangaroo rat"},"correctPosition":2},
+        {"id":"d","content":{"text":"Rattlesnake"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Energy flows: Sun → Cactus → Kangaroo rat → Rattlesnake. Energy starts with the Sun and passes from each organism to the one that eats it."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3a14845839339ac1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a desert (Sun → Cactus → Kangaroo rat → Rattlesnake), what comes right after \"Sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Kangaroo rat"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cactus"},"isCorrect":true},
+        {"id":"d","content":{"text":"Rattlesnake"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Sun\" comes \"Cactus\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c3666b0758b840a5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a desert (Sun → Cactus → Kangaroo rat → Rattlesnake), what comes right after \"Cactus\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Cactus"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Kangaroo rat"},"isCorrect":true},
+        {"id":"d","content":{"text":"Rattlesnake"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Cactus\" comes \"Kangaroo rat\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_218be0bfe0dc0d95",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a desert (Sun → Cactus → Kangaroo rat → Rattlesnake), what comes right after \"Kangaroo rat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Rattlesnake"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cactus"},"isCorrect":false},
+        {"id":"d","content":{"text":"Kangaroo rat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Kangaroo rat\" comes \"Rattlesnake\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7fea9cc92e33cae9",
+      "questionType": "ordering",
+      "prompt": {"text":"Put this food chain from the Arctic in order, starting with the Sun."},
+      "items": [
+        {"id":"a","content":{"text":"Sun"},"correctPosition":0},
+        {"id":"b","content":{"text":"Algae"},"correctPosition":1},
+        {"id":"c","content":{"text":"Krill"},"correctPosition":2},
+        {"id":"d","content":{"text":"Seal"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Energy flows: Sun → Algae → Krill → Seal. Energy starts with the Sun and passes from each organism to the one that eats it."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_383c2b6343b6361b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for the Arctic (Sun → Algae → Krill → Seal), what comes right after \"Sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Seal"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Krill"},"isCorrect":false},
+        {"id":"d","content":{"text":"Algae"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After \"Sun\" comes \"Algae\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a733006b89e742f2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for the Arctic (Sun → Algae → Krill → Seal), what comes right after \"Algae\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"Krill"},"isCorrect":true},
+        {"id":"c","content":{"text":"Algae"},"isCorrect":false},
+        {"id":"d","content":{"text":"Seal"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Algae\" comes \"Krill\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_026b2ae26ce30bff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for the Arctic (Sun → Algae → Krill → Seal), what comes right after \"Krill\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"Seal"},"isCorrect":true},
+        {"id":"c","content":{"text":"Algae"},"isCorrect":false},
+        {"id":"d","content":{"text":"Krill"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Krill\" comes \"Seal\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2f13758ea3c9b6c6",
+      "questionType": "ordering",
+      "prompt": {"text":"Put this food chain from a grassland in order, starting with the Sun."},
+      "items": [
+        {"id":"a","content":{"text":"Sun"},"correctPosition":0},
+        {"id":"b","content":{"text":"Grass"},"correctPosition":1},
+        {"id":"c","content":{"text":"Grasshopper"},"correctPosition":2},
+        {"id":"d","content":{"text":"Mouse"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Energy flows: Sun → Grass → Grasshopper → Mouse. Energy starts with the Sun and passes from each organism to the one that eats it."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e7bb3bb4d0d8276f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a grassland (Sun → Grass → Grasshopper → Mouse), what comes right after \"Sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Grasshopper"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Grass"},"isCorrect":true},
+        {"id":"d","content":{"text":"Mouse"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Sun\" comes \"Grass\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b77b0c12689e95a5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a grassland (Sun → Grass → Grasshopper → Mouse), what comes right after \"Grass\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Grasshopper"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Grass"},"isCorrect":false},
+        {"id":"d","content":{"text":"Mouse"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Grass\" comes \"Grasshopper\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_183dc3fc617904fd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the food chain for a grassland (Sun → Grass → Grasshopper → Mouse), what comes right after \"Grasshopper\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Grass"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"Mouse"},"isCorrect":true},
+        {"id":"d","content":{"text":"Grasshopper"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Grasshopper\" comes \"Mouse\" — energy flows from one to the next."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_29b2abeabdec8a1e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the original source of energy for almost all food chains on Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"Air"},"isCorrect":false},
+        {"id":"b","content":{"text":"Water"},"isCorrect":false},
+        {"id":"c","content":{"text":"Soil"},"isCorrect":false},
+        {"id":"d","content":{"text":"The Sun"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Almost all food chains begin with energy from the Sun, captured by producers through photosynthesis."},
+      "difficultyTier": "easy",
+      "tags": ["food-chains","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ac47edb242f73b09",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a food chain, an arrow (→) between two organisms shows:"},
+      "options": [
+        {"id":"a","content":{"text":"Which organism is bigger"},"isCorrect":false},
+        {"id":"b","content":{"text":"The direction energy flows"},"isCorrect":true},
+        {"id":"c","content":{"text":"Which organism lived first"},"isCorrect":false},
+        {"id":"d","content":{"text":"Which organism is faster"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Arrows in a food chain point in the direction energy flows, from what is eaten to what eats it."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fe1e62476a0f893d",
+      "questionType": "true_false",
+      "prompt": {"text":"A food chain always starts with a producer (or the Sun)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — producers (plants, algae) capture energy from the Sun and are the starting point of food chains."},
+      "difficultyTier": "medium",
+      "tags": ["food-chains","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d8dd7a60a2cd1e4d",
+      "questionType": "true_false",
+      "prompt": {"text":"If all the producers in an ecosystem disappeared, the rest of the food chain would be unaffected."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — consumers depend on producers (directly or indirectly) for energy, so losing producers would seriously harm the whole food chain."},
+      "difficultyTier": "hard",
+      "tags": ["food-chains","advanced"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

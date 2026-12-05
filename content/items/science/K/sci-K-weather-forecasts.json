@@ -1,0 +1,975 @@
+{
+  "skillId": "sci-K-weather-forecasts",
+  "subject": "science",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_1408a9dbd930fbdf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a weather forecast? 📺"},
+      "options": [
+        {"id":"a","content":{"text":"telling what time it is"},"isCorrect":false},
+        {"id":"b","content":{"text":"telling a story about animals"},"isCorrect":false},
+        {"id":"c","content":{"text":"telling how tall a tree is"},"isCorrect":false},
+        {"id":"d","content":{"text":"telling what the weather will be"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A weather forecast tells what the weather will probably be later today, tomorrow or this week."},
+      "difficultyTier": "easy",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"It is about the weather that is coming."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5bb13986c75cf55d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who tells us the weather forecast?"},
+      "options": [
+        {"id":"a","content":{"text":"a school bus driver"},"isCorrect":false},
+        {"id":"b","content":{"text":"a dentist at the clinic"},"isCorrect":false},
+        {"id":"c","content":{"text":"a weather forecaster"},"isCorrect":true},
+        {"id":"d","content":{"text":"a baker at the bakery"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A weather forecaster studies the sky and weather tools and tells people what weather is coming."},
+      "difficultyTier": "easy",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"This person's job is all about the weather."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_aefcc3ba467cad4a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where can your family find the weather forecast?"},
+      "options": [
+        {"id":"a","content":{"text":"inside a box of breakfast cereal"},"isCorrect":false},
+        {"id":"b","content":{"text":"on TV, the radio or a phone"},"isCorrect":true},
+        {"id":"c","content":{"text":"on the bark of a tree trunk"},"isCorrect":false},
+        {"id":"d","content":{"text":"under a rock in the garden"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Forecasts are shared on TV, the radio, phones and computers."},
+      "difficultyTier": "easy",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Think of places that give people news."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_82c25684ae0cf816",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do people check the weather forecast?"},
+      "options": [
+        {"id":"a","content":{"text":"to find out what to eat"},"isCorrect":false},
+        {"id":"b","content":{"text":"to learn how to read"},"isCorrect":false},
+        {"id":"c","content":{"text":"to pick a new pet"},"isCorrect":false},
+        {"id":"d","content":{"text":"to get ready for the weather"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Knowing the weather ahead helps people plan what to wear and what to do, and stay safe."},
+      "difficultyTier": "easy",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"How does knowing the weather help you plan your day?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9be956192709c700",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The forecast says it will rain all day. What should you take to school? ☔"},
+      "options": [
+        {"id":"a","content":{"text":"sunglasses"},"isCorrect":false},
+        {"id":"b","content":{"text":"an umbrella"},"isCorrect":true},
+        {"id":"c","content":{"text":"a sled"},"isCorrect":false},
+        {"id":"d","content":{"text":"a fan"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An umbrella keeps you dry in the rain."},
+      "difficultyTier": "easy",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"What keeps you dry when water falls from the sky?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_372d4a736ff352de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The forecast says it will snow tonight. What should you wear tomorrow? ❄️"},
+      "options": [
+        {"id":"a","content":{"text":"a warm coat and boots"},"isCorrect":true},
+        {"id":"b","content":{"text":"shorts and sandals"},"isCorrect":false},
+        {"id":"c","content":{"text":"a swimsuit"},"isCorrect":false},
+        {"id":"d","content":{"text":"a thin T-shirt"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Snow means cold weather. A warm coat and boots keep you warm and dry."},
+      "difficultyTier": "easy",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Snow is very cold."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8edc8d6416c69707",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The forecast says it will be very hot and sunny. What should you bring to the park? ☀️"},
+      "options": [
+        {"id":"a","content":{"text":"a water bottle and a hat"},"isCorrect":true},
+        {"id":"b","content":{"text":"a sled and mittens"},"isCorrect":false},
+        {"id":"c","content":{"text":"a scarf and boots"},"isCorrect":false},
+        {"id":"d","content":{"text":"a heavy winter coat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In hot weather you need to drink water and keep the sun off your head."},
+      "difficultyTier": "easy",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"What helps you stay cool and not get thirsty?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e6b7adf21c267a8a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Thunder and lightning are coming. Where is the safest place to be? ⛈️"},
+      "options": [
+        {"id":"a","content":{"text":"inside a building"},"isCorrect":true},
+        {"id":"b","content":{"text":"under a tall tree"},"isCorrect":false},
+        {"id":"c","content":{"text":"in an open field"},"isCorrect":false},
+        {"id":"d","content":{"text":"in a swimming pool"},"isCorrect":false}
+      ],
+      "explanation": {"text":"During a thunderstorm the safest place is inside a building, away from lightning."},
+      "difficultyTier": "easy",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Lightning can hit tall things and open places."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d7a7740b71bb8967",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a tornado? 🌪️"},
+      "options": [
+        {"id":"a","content":{"text":"a big pile of snow"},"isCorrect":false},
+        {"id":"b","content":{"text":"a very sunny day"},"isCorrect":false},
+        {"id":"c","content":{"text":"a spinning wind storm"},"isCorrect":true},
+        {"id":"d","content":{"text":"a soft, light rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A tornado is a funnel of wind that spins very fast. It is dangerous."},
+      "difficultyTier": "medium",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"It looks like a funnel and moves very fast."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4c0f1c2c6f7ea40c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A tornado warning is on. Where should you go? 🌪️"},
+      "options": [
+        {"id":"a","content":{"text":"outside in the yard to watch the sky"},"isCorrect":false},
+        {"id":"b","content":{"text":"to a basement or a room with no windows"},"isCorrect":true},
+        {"id":"c","content":{"text":"into the car parked up on a hill"},"isCorrect":false},
+        {"id":"d","content":{"text":"next to the biggest window in the house"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A basement or an inside room keeps you away from flying glass and wind."},
+      "difficultyTier": "medium",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Stay low and away from windows."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_76aaf9495d4c6d41",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is it helpful to know a big storm is coming a day early?"},
+      "options": [
+        {"id":"a","content":{"text":"People can stop the storm."},"isCorrect":false},
+        {"id":"b","content":{"text":"People can make it sunny."},"isCorrect":false},
+        {"id":"c","content":{"text":"People can move the clouds."},"isCorrect":false},
+        {"id":"d","content":{"text":"People have time to get ready."},"isCorrect":true}
+      ],
+      "explanation": {"text":"People cannot stop a storm, but a forecast gives them time to prepare and stay safe."},
+      "difficultyTier": "medium",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Can people stop a storm? What can they do instead?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1de1b87211f30593",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A blizzard is coming. Which is a good way for a family to get ready? 🌨️"},
+      "options": [
+        {"id":"a","content":{"text":"plan a trip to the beach"},"isCorrect":false},
+        {"id":"b","content":{"text":"buy food and find warm blankets"},"isCorrect":true},
+        {"id":"c","content":{"text":"open all the windows wide"},"isCorrect":false},
+        {"id":"d","content":{"text":"put away all the coats"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A blizzard is a big snowstorm. Families may be stuck at home, so they need food and warmth."},
+      "difficultyTier": "medium",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"In a big snowstorm, you may have to stay home for days."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ea999dc3a1d66fa1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hurricane is coming. Why do people cover windows with boards? 🌀"},
+      "options": [
+        {"id":"a","content":{"text":"so the morning sun cannot get in"},"isCorrect":false},
+        {"id":"b","content":{"text":"so strong winds cannot break them"},"isCorrect":true},
+        {"id":"c","content":{"text":"so the house looks nicer from outside"},"isCorrect":false},
+        {"id":"d","content":{"text":"so birds cannot see into the house"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hurricanes have very strong winds that can break windows. Boards protect them."},
+      "difficultyTier": "medium",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What can very strong wind do to glass?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a7fefe6c599649d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A flood is coming. Where should people go? 🌊"},
+      "options": [
+        {"id":"a","content":{"text":"to the riverbank"},"isCorrect":false},
+        {"id":"b","content":{"text":"to a low basement"},"isCorrect":false},
+        {"id":"c","content":{"text":"to the beach"},"isCorrect":false},
+        {"id":"d","content":{"text":"to higher ground"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Floodwater fills low places first, so people move up to higher ground."},
+      "difficultyTier": "medium",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Where does water go first: up high or down low?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b8bd0f77c6d70f21",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which kind of weather is severe weather?"},
+      "options": [
+        {"id":"a","content":{"text":"a strong thunderstorm"},"isCorrect":true},
+        {"id":"b","content":{"text":"a light breeze"},"isCorrect":false},
+        {"id":"c","content":{"text":"a few clouds"},"isCorrect":false},
+        {"id":"d","content":{"text":"a cool morning"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Severe weather is weather that can be dangerous, like strong storms."},
+      "difficultyTier": "medium",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Severe weather can be dangerous."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e97e7df53e9c2b61",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are kinds of severe weather? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a sunny day"},"isCorrect":false},
+        {"id":"b","content":{"text":"a light drizzle"},"isCorrect":false},
+        {"id":"c","content":{"text":"a blizzard"},"isCorrect":true},
+        {"id":"d","content":{"text":"a hurricane"},"isCorrect":true},
+        {"id":"e","content":{"text":"a tornado"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Tornadoes, hurricanes and blizzards can be dangerous. Sunshine and drizzle are not."},
+      "difficultyTier": "medium",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Which ones can hurt people or homes?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b07925b60261c8e8",
+      "questionType": "matching",
+      "prompt": {"text":"Match each kind of weather to a way to get ready."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"rain"},"rightId":"r0","rightContent":{"text":"umbrella"}},
+        {"leftId":"l1","leftContent":{"text":"snow"},"rightId":"r1","rightContent":{"text":"warm boots"}},
+        {"leftId":"l2","leftContent":{"text":"hot sun"},"rightId":"r2","rightContent":{"text":"sun hat"}},
+        {"leftId":"l3","leftContent":{"text":"thunderstorm"},"rightId":"r3","rightContent":{"text":"go indoors"}}
+      ],
+      "explanation": {"text":"Each kind of weather calls for something different to stay safe and comfortable."},
+      "difficultyTier": "medium",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What helps you in each kind of weather?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_19c22675daf1401e",
+      "questionType": "matching",
+      "prompt": {"text":"Match each storm with what it brings."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"blizzard"},"rightId":"r0","rightContent":{"text":"lots of snow"}},
+        {"leftId":"l1","leftContent":{"text":"hurricane"},"rightId":"r1","rightContent":{"text":"strong winds and rain"}},
+        {"leftId":"l2","leftContent":{"text":"tornado"},"rightId":"r2","rightContent":{"text":"a spinning funnel"}},
+        {"leftId":"l3","leftContent":{"text":"thunderstorm"},"rightId":"r3","rightContent":{"text":"lightning"}}
+      ],
+      "explanation": {"text":"Each storm has its own danger. Knowing which one is coming helps people prepare the right way."},
+      "difficultyTier": "hard",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Think about what you would see or feel in each storm."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a9728a1e7b628134",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The forecast says strong wind tonight. What should a family do with their patio chairs?"},
+      "options": [
+        {"id":"a","content":{"text":"stack them on the roof"},"isCorrect":false},
+        {"id":"b","content":{"text":"leave them out in the yard"},"isCorrect":false},
+        {"id":"c","content":{"text":"tie them to a kite"},"isCorrect":false},
+        {"id":"d","content":{"text":"bring them inside"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Strong wind can blow loose things around and break them or hurt people."},
+      "difficultyTier": "hard",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What can strong wind do to light things?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4ac8b4fd41fa2986",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A forecast says a storm will come in the afternoon. The class picnic is that afternoon. What is the best plan?"},
+      "options": [
+        {"id":"a","content":{"text":"have the picnic outside anyway"},"isCorrect":false},
+        {"id":"b","content":{"text":"ask the storm to wait until later"},"isCorrect":false},
+        {"id":"c","content":{"text":"move the picnic indoors or to another day"},"isCorrect":true},
+        {"id":"d","content":{"text":"go to the picnic without coats"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The forecast lets the class change its plans to stay safe and dry."},
+      "difficultyTier": "hard",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"How can the forecast help the class plan?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d466b274f6ab3fae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do farmers check the forecast before a freeze? 🧑‍🌾"},
+      "options": [
+        {"id":"a","content":{"text":"to know when to sell their cows"},"isCorrect":false},
+        {"id":"b","content":{"text":"to choose a color for their barn"},"isCorrect":false},
+        {"id":"c","content":{"text":"to protect their plants from the cold"},"isCorrect":true},
+        {"id":"d","content":{"text":"to learn the names of their crops"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Freezing cold can kill plants. Farmers can cover them if they know a freeze is coming."},
+      "difficultyTier": "hard",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What can very cold weather do to plants?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_50ad6c1570de2e06",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a weather forecaster use to know what weather is coming?"},
+      "options": [
+        {"id":"a","content":{"text":"weather tools and pictures from space"},"isCorrect":true},
+        {"id":"b","content":{"text":"a crystal ball and a magic wand"},"isCorrect":false},
+        {"id":"c","content":{"text":"a cookbook and a spoon"},"isCorrect":false},
+        {"id":"d","content":{"text":"a map of a toy store"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Forecasters use tools like thermometers and pictures of clouds taken from space."},
+      "difficultyTier": "medium",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Forecasters are scientists."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_994966042ea855d0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ella wants to know if it will rain at recess tomorrow. Which question should she ask?"},
+      "options": [
+        {"id":"a","content":{"text":"What did we have for lunch yesterday at school?"},"isCorrect":false},
+        {"id":"b","content":{"text":"How many swings are on the playground today?"},"isCorrect":false},
+        {"id":"c","content":{"text":"What does the weather forecast say for tomorrow?"},"isCorrect":true},
+        {"id":"d","content":{"text":"Which color is the slide on the playground?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The forecast tells about tomorrow's weather, so it answers her question."},
+      "difficultyTier": "medium",
+      "tags": ["ask-questions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Her question is about weather that has not happened yet."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8494f192cfa9b82e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question could a weather forecast help you answer?"},
+      "options": [
+        {"id":"a","content":{"text":"How old is my teacher?"},"isCorrect":false},
+        {"id":"b","content":{"text":"What is my pet's name?"},"isCorrect":false},
+        {"id":"c","content":{"text":"How tall is the school?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Will it snow this weekend?"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A forecast tells about weather that is coming, like snow this weekend."},
+      "difficultyTier": "easy",
+      "tags": ["ask-questions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Find the question about weather in the future."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_78d2497838ecb526",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Before a big storm, which is the best question to ask a grown-up?"},
+      "options": [
+        {"id":"a","content":{"text":"What color is the storm today?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Can we play outside in the storm?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Where should we go to stay safe?"},"isCorrect":true},
+        {"id":"d","content":{"text":"Will the storm bring us toys?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Asking how to stay safe helps you get ready for severe weather."},
+      "difficultyTier": "medium",
+      "tags": ["ask-questions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"The most important thing in a storm is being safe."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5c546f4e6ddee3bd",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which questions help a family get ready for a snowstorm? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Will the roads be safe?"},"isCorrect":true},
+        {"id":"b","content":{"text":"How much snow will fall?"},"isCorrect":true},
+        {"id":"c","content":{"text":"When will the snow start?"},"isCorrect":true},
+        {"id":"d","content":{"text":"What is the snow's favorite color?"},"isCorrect":false},
+        {"id":"e","content":{"text":"Who invented snowballs?"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Asking when, how much, and whether it is safe helps a family plan."},
+      "difficultyTier": "hard",
+      "tags": ["ask-questions"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Which questions help with planning and safety?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dbd156156425650d",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these in order to show how a forecast keeps people safe."},
+      "items": [
+        {"id":"a","content":{"text":"A forecaster sees a storm coming."},"correctPosition":0},
+        {"id":"b","content":{"text":"The forecast is shared on TV and phones."},"correctPosition":1},
+        {"id":"c","content":{"text":"Families hear the warning."},"correctPosition":2},
+        {"id":"d","content":{"text":"Families go inside before the storm."},"correctPosition":3}
+      ],
+      "explanation": {"text":"First the forecaster finds the storm, then shares it, then people hear it and get ready."},
+      "difficultyTier": "hard",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Someone has to see the storm before anyone can be warned."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bd57f3c060e8501e",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps for getting ready for a big rainstorm in order."},
+      "items": [
+        {"id":"a","content":{"text":"Hear the forecast for heavy rain."},"correctPosition":0},
+        {"id":"b","content":{"text":"Find your raincoat and boots."},"correctPosition":1},
+        {"id":"c","content":{"text":"Put them on before going out."},"correctPosition":2},
+        {"id":"d","content":{"text":"Stay dry while you walk to school."},"correctPosition":3}
+      ],
+      "explanation": {"text":"You hear the forecast first, then get your rain gear, put it on and stay dry."},
+      "difficultyTier": "medium",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What must you know before you get your rain gear?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4429c7255c859737",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do schools sometimes close when a big snowstorm is forecast?"},
+      "options": [
+        {"id":"a","content":{"text":"so kids can have a party"},"isCorrect":false},
+        {"id":"b","content":{"text":"to keep kids safe on icy roads"},"isCorrect":true},
+        {"id":"c","content":{"text":"because snow is too noisy"},"isCorrect":false},
+        {"id":"d","content":{"text":"because teachers like snow"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Snow and ice make roads slippery and dangerous for buses and cars."},
+      "difficultyTier": "medium",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Think about how buses drive on ice."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e30dae955349b6a3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The forecast is for lightning this afternoon. A team has a soccer game. What should they do? ⚽"},
+      "options": [
+        {"id":"a","content":{"text":"keep playing in the open field"},"isCorrect":false},
+        {"id":"b","content":{"text":"hold metal poles up high"},"isCorrect":false},
+        {"id":"c","content":{"text":"go inside until the storm passes"},"isCorrect":true},
+        {"id":"d","content":{"text":"stand under the tallest tree"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lightning is dangerous in open fields. Players should go inside until the storm passes."},
+      "difficultyTier": "hard",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Where is it safe when lightning is near?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fd83b0edadaa1924",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A forecast says the river will rise after three days of rain. Who most needs to hear this?"},
+      "options": [
+        {"id":"a","content":{"text":"people who live on a mountain"},"isCorrect":false},
+        {"id":"b","content":{"text":"families who live near the river"},"isCorrect":true},
+        {"id":"c","content":{"text":"kids who live far from water"},"isCorrect":false},
+        {"id":"d","content":{"text":"stores that sell winter hats"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Families near the river could be flooded, so they need time to prepare or move."},
+      "difficultyTier": "hard",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"Who could get wet if the river rises?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_68346913c3aab144",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A forecast says a heat wave is coming. How can people stay safe? 🥵"},
+      "options": [
+        {"id":"a","content":{"text":"drink water and stay in the shade"},"isCorrect":true},
+        {"id":"b","content":{"text":"run races at noon in the sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"wear a heavy coat outside"},"isCorrect":false},
+        {"id":"d","content":{"text":"skip drinking water all day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In very hot weather, water and shade help keep the body cool."},
+      "difficultyTier": "medium",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Your body needs to stay cool and not get thirsty."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0f6206c09fbbe626",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do pilots check the weather forecast before a flight? ✈️"},
+      "options": [
+        {"id":"a","content":{"text":"to pick the color of the plane"},"isCorrect":false},
+        {"id":"b","content":{"text":"to choose what snacks to serve"},"isCorrect":false},
+        {"id":"c","content":{"text":"to fly safely around storms"},"isCorrect":true},
+        {"id":"d","content":{"text":"to count the seats on the plane"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Storms can make flying bumpy or unsafe, so pilots plan around them."},
+      "difficultyTier": "hard",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What could make a flight unsafe?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_82a1255160157606",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fisher sees a forecast for big waves and wind. What should she do? 🚤"},
+      "options": [
+        {"id":"a","content":{"text":"stay on shore today"},"isCorrect":true},
+        {"id":"b","content":{"text":"sail out far today"},"isCorrect":false},
+        {"id":"c","content":{"text":"swim out to the boat"},"isCorrect":false},
+        {"id":"d","content":{"text":"take a smaller boat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Big waves and strong wind are dangerous for boats, so staying on shore is safest."},
+      "difficultyTier": "medium",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Where are boats safe from big waves?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_70ec8e2ce6cad130",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ben's family heard a forecast for a big storm. They filled jugs with water and found flashlights. Why the flashlights? 🔦"},
+      "options": [
+        {"id":"a","content":{"text":"The sun will get too bright."},"isCorrect":false},
+        {"id":"b","content":{"text":"The storm will be very quiet."},"isCorrect":false},
+        {"id":"c","content":{"text":"The water might turn purple."},"isCorrect":false},
+        {"id":"d","content":{"text":"The power might go out."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Big storms can knock out the power. Flashlights help people see in the dark."},
+      "difficultyTier": "hard",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What could a storm do to the lights?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a1513f039e11ba43",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which tells you what tomorrow's weather might be?"},
+      "options": [
+        {"id":"a","content":{"text":"a calendar"},"isCorrect":false},
+        {"id":"b","content":{"text":"a clock"},"isCorrect":false},
+        {"id":"c","content":{"text":"a forecast"},"isCorrect":true},
+        {"id":"d","content":{"text":"a map of the zoo"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A forecast tells what weather is coming. A calendar tells the date, and a clock tells the time."},
+      "difficultyTier": "easy",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"It is shared by a weather scientist."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_17cfb2e2f4c253a9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a weather warning?"},
+      "options": [
+        {"id":"a","content":{"text":"\"A tornado may form this evening.\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"The library opens at nine.\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"The bus will be red today.\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"Lunch today is pizza.\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"A warning tells people about dangerous weather so they can get ready."},
+      "difficultyTier": "medium",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Which one is about dangerous weather?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c2e3f10789883d7a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Kim says checking the forecast keeps people safe. Which example supports her idea?"},
+      "options": [
+        {"id":"a","content":{"text":"A family ate dinner at six o'clock."},"isCorrect":false},
+        {"id":"b","content":{"text":"A family went inside before a storm hit."},"isCorrect":true},
+        {"id":"c","content":{"text":"A family bought a new blue car."},"isCorrect":false},
+        {"id":"d","content":{"text":"A family read a book together."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The family used the forecast to get inside before the storm. That kept them safe."},
+      "difficultyTier": "hard",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"Which example connects a forecast to staying safe?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c978f828e4282673",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What could happen if people did not know a blizzard was coming?"},
+      "options": [
+        {"id":"a","content":{"text":"They might get stuck without food or heat."},"isCorrect":true},
+        {"id":"b","content":{"text":"They might get a sunburn at the beach."},"isCorrect":false},
+        {"id":"c","content":{"text":"They might see more flowers in spring."},"isCorrect":false},
+        {"id":"d","content":{"text":"They might find the snow is warm."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Without a warning, people might not have food, heat or warm clothes ready."},
+      "difficultyTier": "hard",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Think about what people need when snow keeps them home."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5b7f046aaf016a87",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is it helpful to know what the weather will be before getting dressed?"},
+      "options": [
+        {"id":"a","content":{"text":"You can sleep in later."},"isCorrect":false},
+        {"id":"b","content":{"text":"You can make it stop raining."},"isCorrect":false},
+        {"id":"c","content":{"text":"You can wear the right clothes."},"isCorrect":true},
+        {"id":"d","content":{"text":"You can skip breakfast."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Knowing the weather helps you choose clothes that keep you warm, cool or dry."},
+      "difficultyTier": "easy",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Think about coats on cold days and shorts on hot days."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7748e67c53512833",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The forecast says, \"Sunny and warm all week.\" What can a family plan?"},
+      "options": [
+        {"id":"a","content":{"text":"building a snowman"},"isCorrect":false},
+        {"id":"b","content":{"text":"staying inside all week"},"isCorrect":false},
+        {"id":"c","content":{"text":"boarding up windows"},"isCorrect":false},
+        {"id":"d","content":{"text":"a picnic at the park"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Good weather means outdoor plans are a good idea."},
+      "difficultyTier": "easy",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"What is fun to do on a nice, warm day?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a41eb5c1d366c7a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A forecast said rain, but it stayed sunny all day. What does this tell you?"},
+      "options": [
+        {"id":"a","content":{"text":"Forecasts are made up by people for fun."},"isCorrect":false},
+        {"id":"b","content":{"text":"A forecast is a good guess, not a sure thing."},"isCorrect":true},
+        {"id":"c","content":{"text":"The forecaster made the day turn sunny."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is not going to rain again this year."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Forecasts tell what weather will probably happen. Sometimes the weather changes."},
+      "difficultyTier": "hard",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"Can anyone know the future for sure?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0a522dc66de38cce",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: A weather ____ tells what weather is coming."},
+      "answer": {"acceptedValues":["forecast","forecaster","report"],"displayAnswer":"forecast"},
+      "explanation": {"text":"A weather forecast tells what the weather will probably be."},
+      "difficultyTier": "medium",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"You can hear one on TV or the radio every morning."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8e95b6602d96e9dc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do people put down sandbags when a flood is coming?"},
+      "options": [
+        {"id":"a","content":{"text":"to make a beach in the yard"},"isCorrect":false},
+        {"id":"b","content":{"text":"to keep water out of homes"},"isCorrect":true},
+        {"id":"c","content":{"text":"to keep the sun off the house"},"isCorrect":false},
+        {"id":"d","content":{"text":"to help the grass grow tall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sandbags make a wall that holds back floodwater."},
+      "difficultyTier": "hard",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What could sand stacked in a wall hold back?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6285ed8ad17ce09f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which tool shows a forecaster how hot it is outside? 🌡️"},
+      "options": [
+        {"id":"a","content":{"text":"a thermometer"},"isCorrect":true},
+        {"id":"b","content":{"text":"a ruler"},"isCorrect":false},
+        {"id":"c","content":{"text":"a scale"},"isCorrect":false},
+        {"id":"d","content":{"text":"a spoon"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A thermometer measures temperature: how hot or cold it is."},
+      "difficultyTier": "medium",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Its line goes up when it gets hotter."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4ce0a8fdaf0f84ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do people bring pets inside before a big storm? 🐕"},
+      "options": [
+        {"id":"a","content":{"text":"to give the pets a bath"},"isCorrect":false},
+        {"id":"b","content":{"text":"to teach the pets tricks"},"isCorrect":false},
+        {"id":"c","content":{"text":"to keep the pets safe"},"isCorrect":true},
+        {"id":"d","content":{"text":"to make the storm end"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pets can get hurt or lost in strong storms, so people bring them in."},
+      "difficultyTier": "easy",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"Storms are dangerous for animals too."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7c7f0aed29613e31",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Before a hurricane, a town tells people living by the beach to leave. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"The beach will get too sunny there."},"isCorrect":false},
+        {"id":"b","content":{"text":"The sand there will be too cold."},"isCorrect":false},
+        {"id":"c","content":{"text":"The town wants a party there."},"isCorrect":false},
+        {"id":"d","content":{"text":"Wind and waves there will be strongest."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Hurricanes bring giant waves and wind to the coast, so people move away to stay safe."},
+      "difficultyTier": "hard",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 3,
+      "hint": {"text":"Where does a storm from the ocean hit first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_87f39bc0242fab9e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The forecast says thick fog in the morning. Why should drivers go slowly? 🌫️"},
+      "options": [
+        {"id":"a","content":{"text":"They cannot see far ahead."},"isCorrect":true},
+        {"id":"b","content":{"text":"The road is much too hot."},"isCorrect":false},
+        {"id":"c","content":{"text":"Their cars are brand new."},"isCorrect":false},
+        {"id":"d","content":{"text":"Fog makes the cars faster."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fog is a cloud near the ground. Drivers cannot see far, so they slow down to stay safe."},
+      "difficultyTier": "medium",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"What does fog do to how far you can see?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5e21d5d060885306",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which weather would make a forecaster warn people about icy sidewalks?"},
+      "options": [
+        {"id":"a","content":{"text":"a warm breeze"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sunny spring day"},"isCorrect":false},
+        {"id":"c","content":{"text":"a hot summer night"},"isCorrect":false},
+        {"id":"d","content":{"text":"freezing rain"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Freezing rain turns to ice when it lands, so sidewalks and roads get slippery."},
+      "difficultyTier": "hard",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"Which weather is cold and wet at the same time?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_27cd9f0e558f2c6f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The forecast says it will get cold this afternoon. Why should you pack a jacket?"},
+      "options": [
+        {"id":"a","content":{"text":"to keep the sun out of your eyes"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make your school bag heavier"},"isCorrect":false},
+        {"id":"c","content":{"text":"to give the jacket a ride to school"},"isCorrect":false},
+        {"id":"d","content":{"text":"to stay warm when it cools down"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The forecast tells you it will change, so you can be ready before it gets cold."},
+      "difficultyTier": "medium",
+      "tags": ["prepare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 2,
+      "hint": {"text":"How will the weather change later in the day?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_41428ecef261d3eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Hail is in the forecast. What is hail? 🧊"},
+      "options": [
+        {"id":"a","content":{"text":"warm rain from a bright, sunny sky"},"isCorrect":false},
+        {"id":"b","content":{"text":"balls of ice that fall from clouds"},"isCorrect":true},
+        {"id":"c","content":{"text":"leaves blowing around in the wind"},"isCorrect":false},
+        {"id":"d","content":{"text":"dust blowing off a dry, sandy field"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hail is lumps of ice that fall in some thunderstorms. It can dent cars and hurt plants."},
+      "difficultyTier": "medium",
+      "tags": ["forecast"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-ESS3-2"],
+      "dok": 1,
+      "hint": {"text":"It is frozen and comes down from storm clouds."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

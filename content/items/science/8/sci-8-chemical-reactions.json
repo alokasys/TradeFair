@@ -1,0 +1,149 @@
+{
+  "skillId": "sci-8-chemical-reactions",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_3e7134df61e0c2e6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Law of Conservation of Mass states that in a chemical reaction:"},
+      "options": [
+        {"id":"a","content":{"text":"Mass increases as new products form"},"isCorrect":false},
+        {"id":"b","content":{"text":"Mass can be created out of nothing"},"isCorrect":false},
+        {"id":"c","content":{"text":"Mass decreases because some atoms are destroyed"},"isCorrect":false},
+        {"id":"d","content":{"text":"Atoms are rearranged, so total mass stays the same"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In a reaction, atoms are rearranged into new substances but none are made or destroyed, so the total mass before equals the total after."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-reactions","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0e1b330934002d1c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A sign that a chemical reaction has occurred might include:"},
+      "options": [
+        {"id":"a","content":{"text":"Nothing observable ever happens"},"isCorrect":false},
+        {"id":"b","content":{"text":"The substance looking exactly the same as before"},"isCorrect":false},
+        {"id":"c","content":{"text":"A color change, gas bubbles, or a new smell"},"isCorrect":true},
+        {"id":"d","content":{"text":"The object becoming invisible"},"isCorrect":false}
+      ],
+      "explanation": {"text":"New substances often show themselves through a color change, bubbles of gas, a temperature change, or a new smell."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-reactions","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_24a3ec8d396fa31e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a chemical equation, the substances you START with are called the:"},
+      "options": [
+        {"id":"a","content":{"text":"Reactants"},"isCorrect":true},
+        {"id":"b","content":{"text":"Products"},"isCorrect":false},
+        {"id":"c","content":{"text":"Catalysts"},"isCorrect":false},
+        {"id":"d","content":{"text":"Solutions"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Reactants are the starting substances; the arrow points from them to the products that form."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-reactions","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a581f03afd18a970",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a chemical equation, the substances you END UP with are called the:"},
+      "options": [
+        {"id":"a","content":{"text":"Reactants"},"isCorrect":false},
+        {"id":"b","content":{"text":"Products"},"isCorrect":true},
+        {"id":"c","content":{"text":"Catalysts"},"isCorrect":false},
+        {"id":"d","content":{"text":"Solutions"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Products are the new substances a reaction makes. They're written on the right side of the arrow."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-reactions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b086c917fa8e42c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Balancing a chemical equation means:"},
+      "options": [
+        {"id":"a","content":{"text":"Adding random numbers until it looks right"},"isCorrect":false},
+        {"id":"b","content":{"text":"Making the equation look symmetrical"},"isCorrect":false},
+        {"id":"c","content":{"text":"Having equal numbers of each atom on both sides"},"isCorrect":true},
+        {"id":"d","content":{"text":"Making both sides exactly the same substance"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Atoms aren't created or destroyed, so a balanced equation shows the same number of each kind of atom before and after the reaction."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-reactions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_db5aa5db88033119",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An exothermic reaction is one that:"},
+      "options": [
+        {"id":"a","content":{"text":"Happens at very cold temperatures"},"isCorrect":false},
+        {"id":"b","content":{"text":"Absorbs energy from its surroundings"},"isCorrect":false},
+        {"id":"c","content":{"text":"Involves no change in energy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Releases heat into its surroundings"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Exo- means out: an exothermic reaction gives off energy, often as heat, like a burning campfire."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-reactions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_21785ca3c2a1b69d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An endothermic reaction is one that:"},
+      "options": [
+        {"id":"a","content":{"text":"Absorbs heat from its surroundings"},"isCorrect":true},
+        {"id":"b","content":{"text":"Releases energy into its surroundings"},"isCorrect":false},
+        {"id":"c","content":{"text":"Involves no change in energy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Happens instantly with no input"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Endo- means in: an endothermic reaction takes in energy, so its surroundings get colder, like an instant cold pack."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-reactions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3d80a7918ab7a6cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A catalyst is a substance that:"},
+      "options": [
+        {"id":"a","content":{"text":"Stops a reaction before it can finish"},"isCorrect":false},
+        {"id":"b","content":{"text":"Slows a reaction down to make it safer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Becomes part of the final product"},"isCorrect":false},
+        {"id":"d","content":{"text":"Speeds up a reaction without being used up"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A catalyst speeds up a reaction, and because it isn't used up, it can keep working again and again, like enzymes in your body."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-reactions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_073071ad7f2d99d0",
+      "questionType": "true_false",
+      "prompt": {"text":"In the reaction 2H₂ + O₂ → 2H₂O, the number of hydrogen and oxygen atoms is the same on both sides of the equation."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — this equation is balanced: 4 hydrogen atoms and 2 oxygen atoms appear on both sides."},
+      "difficultyTier": "hard",
+      "tags": ["chemical-reactions","balancing","advanced"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

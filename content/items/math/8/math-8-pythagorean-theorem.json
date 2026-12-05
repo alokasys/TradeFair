@@ -1,0 +1,103 @@
+{
+  "skillId": "math-8-pythagorean-theorem",
+  "subject": "math",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_2c59aec8baf83c04",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the Pythagorean theorem?"},
+      "options": [
+        {"id":"a","content":{"text":"a + b = c"},"isCorrect":false},
+        {"id":"b","content":{"text":"a² + b² = c²"},"isCorrect":true},
+        {"id":"c","content":{"text":"a × b = c"},"isCorrect":false},
+        {"id":"d","content":{"text":"a² - b² = c²"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse."},
+      "difficultyTier": "easy",
+      "tags": ["pythagorean-theorem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5a0b646232ead7ae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A right triangle has legs 3 and 4. What is the hypotenuse?"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":true},
+        {"id":"b","content":{"text":"6"},"isCorrect":false},
+        {"id":"c","content":{"text":"7"},"isCorrect":false},
+        {"id":"d","content":{"text":"12"},"isCorrect":false}
+      ],
+      "explanation": {"text":"3² + 4² = 9 + 16 = 25. √25 = 5."},
+      "difficultyTier": "easy",
+      "tags": ["pythagorean-theorem"],
+      "irt": {"a":1,"b":-0.8,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8e1315edf807217d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A right triangle has legs 6 and 8. What is the hypotenuse?"},
+      "options": [
+        {"id":"a","content":{"text":"10"},"isCorrect":true},
+        {"id":"b","content":{"text":"12"},"isCorrect":false},
+        {"id":"c","content":{"text":"14"},"isCorrect":false},
+        {"id":"d","content":{"text":"48"},"isCorrect":false}
+      ],
+      "explanation": {"text":"6² + 8² = 36 + 64 = 100. √100 = 10."},
+      "difficultyTier": "medium",
+      "tags": ["pythagorean-theorem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_74a05c6a1348ab92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A right triangle has hypotenuse 13 and one leg 5. What is the other leg?"},
+      "options": [
+        {"id":"a","content":{"text":"8"},"isCorrect":false},
+        {"id":"b","content":{"text":"10"},"isCorrect":false},
+        {"id":"c","content":{"text":"12"},"isCorrect":true},
+        {"id":"d","content":{"text":"18"},"isCorrect":false}
+      ],
+      "explanation": {"text":"13² - 5² = 169 - 25 = 144. √144 = 12."},
+      "difficultyTier": "medium",
+      "tags": ["pythagorean-theorem"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ccbab9fc49274604",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ladder leans against a wall, reaching 12 ft up. Its base is 5 ft from the wall. How long is the ladder?"},
+      "options": [
+        {"id":"a","content":{"text":"7"},"isCorrect":false},
+        {"id":"b","content":{"text":"13"},"isCorrect":true},
+        {"id":"c","content":{"text":"17"},"isCorrect":false},
+        {"id":"d","content":{"text":"60"},"isCorrect":false}
+      ],
+      "explanation": {"text":"5² + 12² = 25 + 144 = 169. √169 = 13."},
+      "difficultyTier": "medium",
+      "tags": ["pythagorean-theorem","word-problem"],
+      "irt": {"a":1,"b":0.3,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_84cbfc3eb5e907f6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rectangular field is 30 m by 40 m. What is the length of its diagonal?"},
+      "options": [
+        {"id":"a","content":{"text":"35 m"},"isCorrect":false},
+        {"id":"b","content":{"text":"50 m"},"isCorrect":true},
+        {"id":"c","content":{"text":"60 m"},"isCorrect":false},
+        {"id":"d","content":{"text":"70 m"},"isCorrect":false}
+      ],
+      "explanation": {"text":"30² + 40² = 900 + 1600 = 2500. √2500 = 50 m."},
+      "difficultyTier": "hard",
+      "tags": ["pythagorean-theorem","word-problem"],
+      "irt": {"a":1,"b":1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

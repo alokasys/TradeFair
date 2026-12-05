@@ -1,0 +1,737 @@
+{
+  "skillId": "sci-2-habitats",
+  "subject": "science",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_c650d4ee19ad1667",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A habitat is:"},
+      "options": [
+        {"id":"a","content":{"text":"The food an animal likes to eat"},"isCorrect":false},
+        {"id":"b","content":{"text":"The place where an animal lives"},"isCorrect":true},
+        {"id":"c","content":{"text":"The weather in a certain place"},"isCorrect":false},
+        {"id":"d","content":{"text":"A group of animals of one kind"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A habitat is the natural environment where an organism lives and finds food, water, and shelter."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","ecosystems"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e64a1d2850e536e7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animal is best suited for an arctic (frozen, icy) habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"Camel"},"isCorrect":false},
+        {"id":"b","content":{"text":"Penguin"},"isCorrect":true},
+        {"id":"c","content":{"text":"Elephant"},"isCorrect":false},
+        {"id":"d","content":{"text":"Monkey"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Penguins have thick feathers and fat to stay warm in cold arctic environments."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","adaptation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_801e93405a20ec7d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What makes the rainforest a good habitat for monkeys?"},
+      "options": [
+        {"id":"a","content":{"text":"It is dry and flat with few trees"},"isCorrect":false},
+        {"id":"b","content":{"text":"It has many tall trees, food, and water"},"isCorrect":true},
+        {"id":"c","content":{"text":"It is cold and covered in snow all year"},"isCorrect":false},
+        {"id":"d","content":{"text":"It has no other animals to bother them"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rainforests have many trees for climbing, abundant fruit and insects for food, and fresh water."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","adaptation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_1ed771ba9cb07f82",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a forest habitat like?"},
+      "options": [
+        {"id":"a","content":{"text":"is extremely cold, with snow and ice most of the year"},"isCorrect":false},
+        {"id":"b","content":{"text":"is salty water that covers most of Earth"},"isCorrect":false},
+        {"id":"c","content":{"text":"is very dry and gets very little rain"},"isCorrect":false},
+        {"id":"d","content":{"text":"has many trees and gets a good amount of rain"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A forest habitat has many trees and gets a good amount of rain."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_50474985bcbc78b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animals would you most likely find in a forest habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"polar bears and arctic foxes"},"isCorrect":false},
+        {"id":"b","content":{"text":"fish, whales, octopuses, and sea turtles"},"isCorrect":false},
+        {"id":"c","content":{"text":"camels, lizards, scorpions, and snakes"},"isCorrect":false},
+        {"id":"d","content":{"text":"deer, owls, squirrels, and foxes"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A forest habitat is home to deer, owls, squirrels, and foxes."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","animals","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b1bc3a0861c87576",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which plants grow in a forest habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"seaweed and algae"},"isCorrect":false},
+        {"id":"b","content":{"text":"tall trees, ferns, and mushrooms"},"isCorrect":true},
+        {"id":"c","content":{"text":"cacti and other plants that need little water"},"isCorrect":false},
+        {"id":"d","content":{"text":"mosses and small shrubs, since trees cannot grow there"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A forest habitat typically has tall trees, ferns, and mushrooms."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","plants","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_998b82a402b61d00",
+      "questionType": "true_false",
+      "prompt": {"text":"You would find deer, owls, squirrels, and foxes living in a forest habitat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — deer, owls, squirrels, and foxes are commonly found in a forest habitat."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d926776b60936678",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a ocean habitat like?"},
+      "options": [
+        {"id":"a","content":{"text":"is salty water that covers most of Earth"},"isCorrect":true},
+        {"id":"b","content":{"text":"is very dry and gets very little rain"},"isCorrect":false},
+        {"id":"c","content":{"text":"is extremely cold, with snow and ice most of the year"},"isCorrect":false},
+        {"id":"d","content":{"text":"is a mix of water and land that stays wet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A ocean habitat is salty water that covers most of Earth."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8f5770e9b04759fa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animals would you most likely find in a ocean habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"frogs, ducks, turtles, and dragonflies"},"isCorrect":false},
+        {"id":"b","content":{"text":"camels, lizards, scorpions, and snakes"},"isCorrect":false},
+        {"id":"c","content":{"text":"polar bears and arctic foxes"},"isCorrect":false},
+        {"id":"d","content":{"text":"fish, whales, octopuses, and sea turtles"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A ocean habitat is home to fish, whales, octopuses, and sea turtles."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","animals","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1a1ed662fd5e6fb6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which plants grow in a ocean habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"mosses and small shrubs, since trees cannot grow there"},"isCorrect":false},
+        {"id":"b","content":{"text":"cacti and other plants that need little water"},"isCorrect":false},
+        {"id":"c","content":{"text":"seaweed and algae"},"isCorrect":true},
+        {"id":"d","content":{"text":"cattails and lily pads"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A ocean habitat typically has seaweed and algae."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","plants","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3b3ef6bacdc5c4c2",
+      "questionType": "true_false",
+      "prompt": {"text":"You would find fish, whales, octopuses, and sea turtles living in a ocean habitat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — fish, whales, octopuses, and sea turtles are commonly found in a ocean habitat."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4978af811335e615",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a desert habitat like?"},
+      "options": [
+        {"id":"a","content":{"text":"is covered mostly in grasses, with few trees"},"isCorrect":false},
+        {"id":"b","content":{"text":"is extremely cold, with snow and ice most of the year"},"isCorrect":false},
+        {"id":"c","content":{"text":"is a mix of water and land that stays wet"},"isCorrect":false},
+        {"id":"d","content":{"text":"is very dry and gets very little rain"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A desert habitat is very dry and gets very little rain."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ebffecb5a1f30acf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animals would you most likely find in a desert habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"polar bears and arctic foxes"},"isCorrect":false},
+        {"id":"b","content":{"text":"camels, lizards, scorpions, and snakes"},"isCorrect":true},
+        {"id":"c","content":{"text":"frogs, ducks, turtles, and dragonflies"},"isCorrect":false},
+        {"id":"d","content":{"text":"zebras, lions, bison, and prairie dogs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A desert habitat is home to camels, lizards, scorpions, and snakes."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","animals","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_447d4ce7e6bfc3fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which plants grow in a desert habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"cattails and lily pads"},"isCorrect":false},
+        {"id":"b","content":{"text":"mosses and small shrubs, since trees cannot grow there"},"isCorrect":false},
+        {"id":"c","content":{"text":"cacti and other plants that need little water"},"isCorrect":true},
+        {"id":"d","content":{"text":"tall grasses and wildflowers"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A desert habitat typically has cacti and other plants that need little water."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","plants","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4ed774d81f5d9f34",
+      "questionType": "true_false",
+      "prompt": {"text":"You would find camels, lizards, scorpions, and snakes living in a desert habitat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — camels, lizards, scorpions, and snakes are commonly found in a desert habitat."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_02a55e78ca697827",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a arctic (tundra) habitat like?"},
+      "options": [
+        {"id":"a","content":{"text":"is extremely cold, with snow and ice most of the year"},"isCorrect":true},
+        {"id":"b","content":{"text":"is a mix of water and land that stays wet"},"isCorrect":false},
+        {"id":"c","content":{"text":"is covered mostly in grasses, with few trees"},"isCorrect":false},
+        {"id":"d","content":{"text":"is hot and gets heavy rain almost every day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A arctic (tundra) habitat is extremely cold, with snow and ice most of the year."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_27f26e2a46d71b75",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animals would you most likely find in a arctic (tundra) habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"frogs, ducks, turtles, and dragonflies"},"isCorrect":false},
+        {"id":"b","content":{"text":"polar bears and arctic foxes"},"isCorrect":true},
+        {"id":"c","content":{"text":"zebras, lions, bison, and prairie dogs"},"isCorrect":false},
+        {"id":"d","content":{"text":"monkeys, toucans, jaguars, and poison frogs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A arctic (tundra) habitat is home to polar bears and arctic foxes."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","animals","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3db380e0b04f762d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which plants grow in an arctic (tundra) habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"mosses and low shrubs"},"isCorrect":true},
+        {"id":"b","content":{"text":"cattails and lily pads"},"isCorrect":false},
+        {"id":"c","content":{"text":"tall grasses and wildflowers"},"isCorrect":false},
+        {"id":"d","content":{"text":"tall broad-leaved trees, vines, and orchids"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The tundra is cold and windy with frozen ground, so trees cannot grow there; low plants like mosses and small shrubs can."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","plants","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7715ed907a4c0b8a",
+      "questionType": "true_false",
+      "prompt": {"text":"You would find polar bears and arctic foxes living in a arctic (tundra) habitat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — polar bears and arctic foxes are commonly found in a arctic (tundra) habitat."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_02e85301cd7ad0b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a pond (wetland) habitat like?"},
+      "options": [
+        {"id":"a","content":{"text":"is a mix of water and land that stays wet"},"isCorrect":true},
+        {"id":"b","content":{"text":"is covered mostly in grasses, with few trees"},"isCorrect":false},
+        {"id":"c","content":{"text":"is hot and gets heavy rain almost every day"},"isCorrect":false},
+        {"id":"d","content":{"text":"gets colder and windier the higher up you go"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A pond (wetland) habitat is a mix of water and land that stays wet."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a50786c89be0cc38",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animals would you most likely find in a pond (wetland) habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"zebras, lions, bison, and prairie dogs"},"isCorrect":false},
+        {"id":"b","content":{"text":"frogs, ducks, turtles, and dragonflies"},"isCorrect":true},
+        {"id":"c","content":{"text":"monkeys, toucans, jaguars, and poison frogs"},"isCorrect":false},
+        {"id":"d","content":{"text":"mountain goats, eagles, and snow leopards"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A pond (wetland) habitat is home to frogs, ducks, turtles, and dragonflies."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","animals","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c3b5cb38e4d5b5f0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which plants grow in a pond (wetland) habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"tall broad-leaved trees, vines, and orchids"},"isCorrect":false},
+        {"id":"b","content":{"text":"tall grasses and wildflowers"},"isCorrect":false},
+        {"id":"c","content":{"text":"cattails and lily pads"},"isCorrect":true},
+        {"id":"d","content":{"text":"short, hardy shrubs and trees near the top, taller trees lower down"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A pond (wetland) habitat typically has cattails and lily pads."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","plants","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6c84bcefbb31d6bb",
+      "questionType": "true_false",
+      "prompt": {"text":"You would find frogs, ducks, turtles, and dragonflies living in a pond (wetland) habitat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — frogs, ducks, turtles, and dragonflies are commonly found in a pond (wetland) habitat."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1d50b58d7b1a6396",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a grassland habitat like?"},
+      "options": [
+        {"id":"a","content":{"text":"is covered mostly in grasses, with few trees"},"isCorrect":true},
+        {"id":"b","content":{"text":"is hot and gets heavy rain almost every day"},"isCorrect":false},
+        {"id":"c","content":{"text":"gets colder and windier the higher up you go"},"isCorrect":false},
+        {"id":"d","content":{"text":"is dark, cool, and humid all year round"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A grassland habitat is covered mostly in grasses, with few trees."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_827fb047dc79f96a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animals would you most likely find in a grassland habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"bats, cave crickets, and blind cave fish"},"isCorrect":false},
+        {"id":"b","content":{"text":"monkeys, toucans, jaguars, and poison frogs"},"isCorrect":false},
+        {"id":"c","content":{"text":"mountain goats, eagles, and snow leopards"},"isCorrect":false},
+        {"id":"d","content":{"text":"zebras, lions, bison, and prairie dogs"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A grassland habitat is home to zebras, lions, bison, and prairie dogs."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","animals","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_70f8324a12744de2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which plants grow in a grassland habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"tall grasses and wildflowers"},"isCorrect":true},
+        {"id":"b","content":{"text":"tall broad-leaved trees, vines, and orchids"},"isCorrect":false},
+        {"id":"c","content":{"text":"short, hardy shrubs and trees near the top, taller trees lower down"},"isCorrect":false},
+        {"id":"d","content":{"text":"mosses and fungi near the entrance, since little sunlight reaches inside"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A grassland habitat typically has tall grasses and wildflowers."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","plants","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c702070375074daf",
+      "questionType": "true_false",
+      "prompt": {"text":"You would find zebras, lions, bison, and prairie dogs living in a grassland habitat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — zebras, lions, bison, and prairie dogs are commonly found in a grassland habitat."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cbd8aeb77e2bda5b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a rainforest habitat like?"},
+      "options": [
+        {"id":"a","content":{"text":"is dark, cool, and humid all year round"},"isCorrect":false},
+        {"id":"b","content":{"text":"gets colder and windier the higher up you go"},"isCorrect":false},
+        {"id":"c","content":{"text":"is hot and gets heavy rain almost every day"},"isCorrect":true},
+        {"id":"d","content":{"text":"is warm, shallow, sunlit ocean water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A rainforest habitat is hot and gets heavy rain almost every day."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_df2ba40a30ad9383",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animals would you most likely find in a rainforest habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"mountain goats, eagles, and snow leopards"},"isCorrect":false},
+        {"id":"b","content":{"text":"monkeys, toucans, jaguars, and poison frogs"},"isCorrect":true},
+        {"id":"c","content":{"text":"bats, cave crickets, and blind cave fish"},"isCorrect":false},
+        {"id":"d","content":{"text":"clownfish, sea turtles, starfish, and reef sharks"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A rainforest habitat is home to monkeys, toucans, jaguars, and poison frogs."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","animals","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bd6f3ff3a1c130ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which plants grow in a rainforest habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"tall broad-leaved trees, vines, and orchids"},"isCorrect":true},
+        {"id":"b","content":{"text":"short, hardy shrubs and trees near the top, taller trees lower down"},"isCorrect":false},
+        {"id":"c","content":{"text":"mosses and fungi near the entrance, since little sunlight reaches inside"},"isCorrect":false},
+        {"id":"d","content":{"text":"algae that live inside the coral and give it color"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A rainforest habitat typically has tall broad-leaved trees, vines, and orchids."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","plants","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f2c0f89d45a231e3",
+      "questionType": "true_false",
+      "prompt": {"text":"You would find monkeys, toucans, jaguars, and poison frogs living in a rainforest habitat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — monkeys, toucans, jaguars, and poison frogs are commonly found in a rainforest habitat."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9fe82ac3f778ee2d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a mountain habitat like?"},
+      "options": [
+        {"id":"a","content":{"text":"is dark, cool, and humid all year round"},"isCorrect":false},
+        {"id":"b","content":{"text":"gets colder and windier the higher up you go"},"isCorrect":true},
+        {"id":"c","content":{"text":"is warm, shallow, sunlit ocean water"},"isCorrect":false},
+        {"id":"d","content":{"text":"is warm all year with a long dry season and a short rainy season"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mountain habitat gets colder and windier the higher up you go."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_012ab67df182a91e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animals would you most likely find in a mountain habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"mountain goats, eagles, and snow leopards"},"isCorrect":true},
+        {"id":"b","content":{"text":"bats, cave crickets, and blind cave fish"},"isCorrect":false},
+        {"id":"c","content":{"text":"clownfish, sea turtles, starfish, and reef sharks"},"isCorrect":false},
+        {"id":"d","content":{"text":"giraffes, elephants, zebras, and lions"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mountain habitat is home to mountain goats, eagles, and snow leopards."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","animals","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_10bf436cb5de2fc0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which plants grow in a mountain habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"algae that live inside the coral and give it color"},"isCorrect":false},
+        {"id":"b","content":{"text":"mosses and fungi near the entrance, since little sunlight reaches inside"},"isCorrect":false},
+        {"id":"c","content":{"text":"short, hardy shrubs and trees near the top, taller trees lower down"},"isCorrect":true},
+        {"id":"d","content":{"text":"scattered trees and wide stretches of grass"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mountain habitat typically has short, hardy shrubs and trees near the top, taller trees lower down."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","plants","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_802423a75a706889",
+      "questionType": "true_false",
+      "prompt": {"text":"You would find mountain goats, eagles, and snow leopards living in a mountain habitat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — mountain goats, eagles, and snow leopards are commonly found in a mountain habitat."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_41e370749f8e6e1d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a cave habitat like?"},
+      "options": [
+        {"id":"a","content":{"text":"has many trees and gets a good amount of rain"},"isCorrect":false},
+        {"id":"b","content":{"text":"is warm, shallow, sunlit ocean water"},"isCorrect":false},
+        {"id":"c","content":{"text":"is warm all year with a long dry season and a short rainy season"},"isCorrect":false},
+        {"id":"d","content":{"text":"is dark, cool, and humid all year round"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A cave habitat is dark, cool, and humid all year round."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_266eea5630329bf7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animals would you most likely find in a cave habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"bats, cave crickets, and blind cave fish"},"isCorrect":true},
+        {"id":"b","content":{"text":"clownfish, sea turtles, starfish, and reef sharks"},"isCorrect":false},
+        {"id":"c","content":{"text":"giraffes, elephants, zebras, and lions"},"isCorrect":false},
+        {"id":"d","content":{"text":"deer, owls, squirrels, and foxes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cave habitat is home to bats, cave crickets, and blind cave fish."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","animals","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_63b6f5b023d405ca",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which plants grow in a cave habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"mosses near the entrance, where some light reaches"},"isCorrect":true},
+        {"id":"b","content":{"text":"algae that live inside the coral and give it color"},"isCorrect":false},
+        {"id":"c","content":{"text":"scattered trees and wide stretches of grass"},"isCorrect":false},
+        {"id":"d","content":{"text":"tall trees, ferns, and mushrooms"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Plants need light, and little sunlight gets into a cave, so plants like mosses grow just near the entrance."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","plants","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6825d6053ac26b66",
+      "questionType": "true_false",
+      "prompt": {"text":"You would find bats, cave crickets, and blind cave fish living in a cave habitat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — bats, cave crickets, and blind cave fish are commonly found in a cave habitat."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_91fd1d3a552a43e9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a coral reef habitat like?"},
+      "options": [
+        {"id":"a","content":{"text":"is salty water that covers most of Earth"},"isCorrect":false},
+        {"id":"b","content":{"text":"is warm all year with a long dry season and a short rainy season"},"isCorrect":false},
+        {"id":"c","content":{"text":"has many trees and gets a good amount of rain"},"isCorrect":false},
+        {"id":"d","content":{"text":"is warm, shallow, sunlit ocean water"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A coral reef habitat is warm, shallow, sunlit ocean water."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b4ed24589d4409a3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animals would you most likely find in a coral reef habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"deer, owls, squirrels, and foxes"},"isCorrect":false},
+        {"id":"b","content":{"text":"giraffes, elephants, zebras, and lions"},"isCorrect":false},
+        {"id":"c","content":{"text":"clownfish, sea turtles, starfish, and reef sharks"},"isCorrect":true},
+        {"id":"d","content":{"text":"fish, whales, octopuses, and sea turtles"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A coral reef habitat is home to clownfish, sea turtles, starfish, and reef sharks."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","animals","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4a44fffa9ca50157",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which plants grow in a coral reef habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"seaweed and algae"},"isCorrect":false},
+        {"id":"b","content":{"text":"scattered trees and wide stretches of grass"},"isCorrect":false},
+        {"id":"c","content":{"text":"tall trees, ferns, and mushrooms"},"isCorrect":false},
+        {"id":"d","content":{"text":"algae that live inside the coral and give it color"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A coral reef habitat typically has algae that live inside the coral and give it color."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","plants","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_01b7e88208ae6a6b",
+      "questionType": "true_false",
+      "prompt": {"text":"You would find clownfish, sea turtles, starfish, and reef sharks living in a coral reef habitat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — clownfish, sea turtles, starfish, and reef sharks are commonly found in a coral reef habitat."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b61b16a2cb376e2a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a savanna habitat like?"},
+      "options": [
+        {"id":"a","content":{"text":"is salty water that covers most of Earth"},"isCorrect":false},
+        {"id":"b","content":{"text":"has many trees and gets a good amount of rain"},"isCorrect":false},
+        {"id":"c","content":{"text":"is warm, with a long dry season and a short rainy one"},"isCorrect":true},
+        {"id":"d","content":{"text":"is very dry and gets very little rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A savanna habitat is warm all year with a long dry season and a short rainy season."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_265b216b9f07771e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animals would you most likely find in a savanna habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"fish, whales, octopuses, and sea turtles"},"isCorrect":false},
+        {"id":"b","content":{"text":"deer, owls, squirrels, and foxes"},"isCorrect":false},
+        {"id":"c","content":{"text":"giraffes, elephants, zebras, and lions"},"isCorrect":true},
+        {"id":"d","content":{"text":"camels, lizards, scorpions, and snakes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A savanna habitat is home to giraffes, elephants, zebras, and lions."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","animals","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5a1b2fa915c68064",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which plants grow in a savanna habitat?"},
+      "options": [
+        {"id":"a","content":{"text":"scattered trees and wide stretches of grass"},"isCorrect":true},
+        {"id":"b","content":{"text":"tall trees, ferns, and mushrooms"},"isCorrect":false},
+        {"id":"c","content":{"text":"seaweed and algae"},"isCorrect":false},
+        {"id":"d","content":{"text":"cacti and other plants that need little water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A savanna habitat typically has scattered trees and wide stretches of grass."},
+      "difficultyTier": "medium",
+      "tags": ["habitats","plants","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_44c1f1bb32b7d949",
+      "questionType": "true_false",
+      "prompt": {"text":"You would find giraffes, elephants, zebras, and lions living in a savanna habitat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — giraffes, elephants, zebras, and lions are commonly found in a savanna habitat."},
+      "difficultyTier": "easy",
+      "tags": ["habitats","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

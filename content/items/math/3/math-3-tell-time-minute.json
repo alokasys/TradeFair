@@ -1,0 +1,39 @@
+{
+  "skillId": "math-3-tell-time-minute",
+  "subject": "math",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_493266ca37b61cc6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The minute hand points to 7. How many minutes past the hour is it?"},
+      "options": [
+        {"id":"a","content":{"text":"7"},"isCorrect":false},
+        {"id":"b","content":{"text":"28"},"isCorrect":false},
+        {"id":"c","content":{"text":"35"},"isCorrect":true},
+        {"id":"d","content":{"text":"42"},"isCorrect":false}
+      ],
+      "explanation": {"text":"7 × 5 = 35 minutes past the hour."},
+      "difficultyTier": "medium",
+      "tags": ["time","analog-clock"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a0d3ad1d5508bd11",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A movie starts at 2:15 and lasts 45 minutes. What time does it end?"},
+      "options": [
+        {"id":"a","content":{"text":"2:45"},"isCorrect":false},
+        {"id":"b","content":{"text":"3:00"},"isCorrect":true},
+        {"id":"c","content":{"text":"3:15"},"isCorrect":false},
+        {"id":"d","content":{"text":"3:45"},"isCorrect":false}
+      ],
+      "explanation": {"text":"From 2:15, 45 more minutes uses up the 45 minutes left in the 2 o'clock hour, landing exactly on 3:00."},
+      "difficultyTier": "hard",
+      "tags": ["time","elapsed-time"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

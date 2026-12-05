@@ -1,0 +1,595 @@
+{
+  "skillId": "sci-K-weather-basic",
+  "subject": "science",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_a02465d49785ebd4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does it mean when the weather is sunny?"},
+      "options": [
+        {"id":"a","content":{"text":"water falls from the clouds as rain"},"isCorrect":false},
+        {"id":"b","content":{"text":"clouds cover most or all of the sky, blocking the sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"the sky is clear and the sun is shining brightly"},"isCorrect":true},
+        {"id":"d","content":{"text":"frozen water falls from the clouds as snow, and the ground often turns white"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sunny weather means the sky is clear and the sun is shining brightly."},
+      "difficultyTier": "easy",
+      "tags": ["weather","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_206546c567ed9d9e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What would you most likely wear on a sunny day?"},
+      "options": [
+        {"id":"a","content":{"text":"a raincoat and boots, and carry an umbrella"},"isCorrect":false},
+        {"id":"b","content":{"text":"a light jacket, just in case"},"isCorrect":false},
+        {"id":"c","content":{"text":"sunglasses and maybe a hat"},"isCorrect":true},
+        {"id":"d","content":{"text":"a warm coat, hat, and gloves"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a sunny day, you would likely wear sunglasses and maybe a hat."},
+      "difficultyTier": "easy",
+      "tags": ["weather","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6d38d0e93e1b170c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which activity best fits a sunny day?"},
+      "options": [
+        {"id":"a","content":{"text":"anything — it is not raining yet"},"isCorrect":false},
+        {"id":"b","content":{"text":"playing outside"},"isCorrect":true},
+        {"id":"c","content":{"text":"splashing in puddles with rain boots on"},"isCorrect":false},
+        {"id":"d","content":{"text":"building a snowman"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Playing outside is a good fit for a sunny day."},
+      "difficultyTier": "medium",
+      "tags": ["weather","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aa77cc1e2be2f9e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does it mean when the weather is cloudy?"},
+      "options": [
+        {"id":"a","content":{"text":"water falls from the clouds as rain"},"isCorrect":false},
+        {"id":"b","content":{"text":"clouds cover most or all of the sky, blocking the sun"},"isCorrect":true},
+        {"id":"c","content":{"text":"frozen water falls from the clouds as snow, and the ground often turns white"},"isCorrect":false},
+        {"id":"d","content":{"text":"air is moving quickly, which can make flags wave and leaves blow around"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cloudy weather means clouds cover most or all of the sky, blocking the sun."},
+      "difficultyTier": "easy",
+      "tags": ["weather","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8e8d46202c1d19ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What would you most likely wear on a cloudy day?"},
+      "options": [
+        {"id":"a","content":{"text":"a raincoat and boots, and carry an umbrella"},"isCorrect":false},
+        {"id":"b","content":{"text":"a light jacket, just in case"},"isCorrect":true},
+        {"id":"c","content":{"text":"a warm coat, hat, and gloves"},"isCorrect":false},
+        {"id":"d","content":{"text":"a jacket to block the wind"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a cloudy day, you would likely wear a light jacket, just in case."},
+      "difficultyTier": "easy",
+      "tags": ["weather","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2e199963d43efad5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which activity best fits a cloudy day?"},
+      "options": [
+        {"id":"a","content":{"text":"anything — it is not raining yet"},"isCorrect":true},
+        {"id":"b","content":{"text":"splashing in puddles with rain boots on"},"isCorrect":false},
+        {"id":"c","content":{"text":"building a snowman"},"isCorrect":false},
+        {"id":"d","content":{"text":"flying a kite"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Anything — it is not raining yet is a good fit for a cloudy day."},
+      "difficultyTier": "medium",
+      "tags": ["weather","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ad1f509832329894",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does it mean when the weather is rainy?"},
+      "options": [
+        {"id":"a","content":{"text":"water falls from the clouds as rain"},"isCorrect":true},
+        {"id":"b","content":{"text":"frozen water falls from the clouds as snow, and the ground often turns white"},"isCorrect":false},
+        {"id":"c","content":{"text":"air is moving quickly, which can make flags wave and leaves blow around"},"isCorrect":false},
+        {"id":"d","content":{"text":"the sky is clear and the sun is shining brightly"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rainy weather means water falls from the clouds as rain."},
+      "difficultyTier": "easy",
+      "tags": ["weather","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9b9708e7ca3b2563",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What would you most likely wear on a rainy day?"},
+      "options": [
+        {"id":"a","content":{"text":"a raincoat and rain boots"},"isCorrect":true},
+        {"id":"b","content":{"text":"a warm coat, hat, and gloves"},"isCorrect":false},
+        {"id":"c","content":{"text":"a jacket to block the wind"},"isCorrect":false},
+        {"id":"d","content":{"text":"sunglasses and maybe a hat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a rainy day, you would likely wear a raincoat and boots, and carry an umbrella."},
+      "difficultyTier": "easy",
+      "tags": ["weather","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b19c58a6ec9d0c0d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which activity best fits a rainy day?"},
+      "options": [
+        {"id":"a","content":{"text":"lying in the sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"building a snowman"},"isCorrect":false},
+        {"id":"c","content":{"text":"flying a kite"},"isCorrect":false},
+        {"id":"d","content":{"text":"splashing in puddles"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Splashing in puddles with rain boots on is a good fit for a rainy day."},
+      "difficultyTier": "medium",
+      "tags": ["weather","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_94746736f502d4b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does it mean when the weather is snowy?"},
+      "options": [
+        {"id":"a","content":{"text":"the sky is clear and the sun is shining brightly"},"isCorrect":false},
+        {"id":"b","content":{"text":"air is moving quickly, which can make flags wave and leaves blow around"},"isCorrect":false},
+        {"id":"c","content":{"text":"frozen water falls from the clouds as snow, and the ground often turns white"},"isCorrect":true},
+        {"id":"d","content":{"text":"clouds cover most or all of the sky, blocking the sun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Snowy weather means frozen water falls from the clouds as snow, and the ground often turns white."},
+      "difficultyTier": "easy",
+      "tags": ["weather","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_68bd9a529cee7d5b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What would you most likely wear on a snowy day?"},
+      "options": [
+        {"id":"a","content":{"text":"a light jacket, just in case"},"isCorrect":false},
+        {"id":"b","content":{"text":"a jacket to block the wind"},"isCorrect":false},
+        {"id":"c","content":{"text":"sunglasses and maybe a hat"},"isCorrect":false},
+        {"id":"d","content":{"text":"a warm coat, hat, and gloves"},"isCorrect":true}
+      ],
+      "explanation": {"text":"On a snowy day, you would likely wear a warm coat, hat, and gloves."},
+      "difficultyTier": "easy",
+      "tags": ["weather","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4ab59542fe01a1d5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which activity best fits a snowy day?"},
+      "options": [
+        {"id":"a","content":{"text":"flying a kite"},"isCorrect":false},
+        {"id":"b","content":{"text":"building a snowman"},"isCorrect":true},
+        {"id":"c","content":{"text":"playing outside"},"isCorrect":false},
+        {"id":"d","content":{"text":"anything — it is not raining yet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Building a snowman is a good fit for a snowy day."},
+      "difficultyTier": "medium",
+      "tags": ["weather","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f5b665059ad732c8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does it mean when the weather is windy?"},
+      "options": [
+        {"id":"a","content":{"text":"air is moving fast, making flags wave and leaves blow"},"isCorrect":true},
+        {"id":"b","content":{"text":"the sky is clear and the sun is shining brightly"},"isCorrect":false},
+        {"id":"c","content":{"text":"clouds cover most or all of the sky, blocking the sun"},"isCorrect":false},
+        {"id":"d","content":{"text":"water falls from the clouds as rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Windy weather means air is moving quickly, which can make flags wave and leaves blow around."},
+      "difficultyTier": "easy",
+      "tags": ["weather","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b7f2e6f39c711136",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What would you most likely wear on a windy day?"},
+      "options": [
+        {"id":"a","content":{"text":"a jacket to block the wind"},"isCorrect":true},
+        {"id":"b","content":{"text":"sunglasses and maybe a hat"},"isCorrect":false},
+        {"id":"c","content":{"text":"a light jacket, just in case"},"isCorrect":false},
+        {"id":"d","content":{"text":"a raincoat and boots, and carry an umbrella"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On a windy day, you would likely wear a jacket to block the wind."},
+      "difficultyTier": "easy",
+      "tags": ["weather","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_42edd665eb923442",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which activity best fits a windy day?"},
+      "options": [
+        {"id":"a","content":{"text":"playing outside"},"isCorrect":false},
+        {"id":"b","content":{"text":"flying a kite"},"isCorrect":true},
+        {"id":"c","content":{"text":"anything — it is not raining yet"},"isCorrect":false},
+        {"id":"d","content":{"text":"splashing in puddles with rain boots on"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Flying a kite is a good fit for a windy day."},
+      "difficultyTier": "medium",
+      "tags": ["weather","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bcc9a1d8ea050227",
+      "questionType": "true_false",
+      "prompt": {"text":"Weather can change from day to day."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — weather changes often, which is why people check the weather forecast."},
+      "difficultyTier": "easy",
+      "tags": ["weather","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_26f07aca08e2b800",
+      "questionType": "true_false",
+      "prompt": {"text":"You should wear a swimsuit and sandals on a snowy day."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — on a snowy day you should wear a warm coat, hat, and gloves to stay warm."},
+      "difficultyTier": "easy",
+      "tags": ["weather","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8bdffed8964cdbcc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which tool do people use to check what the weather will be like?"},
+      "options": [
+        {"id":"a","content":{"text":"A dictionary"},"isCorrect":false},
+        {"id":"b","content":{"text":"A cookbook"},"isCorrect":false},
+        {"id":"c","content":{"text":"A map of the moon"},"isCorrect":false},
+        {"id":"d","content":{"text":"A weather forecast"},"isCorrect":true}
+      ],
+      "explanation": {"text":"People check weather forecasts to find out what the weather will be like."},
+      "difficultyTier": "medium",
+      "tags": ["weather","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f2a2a35aa35c19f5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine the sky is bright blue with no clouds at all. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Sunny"},"isCorrect":true},
+        {"id":"b","content":{"text":"Cloudy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Rainy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Snowy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the sky is bright blue with no clouds at all, the weather is most likely sunny."},
+      "difficultyTier": "easy",
+      "tags": ["weather","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8926e3a365b4b1ed",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine kids are wearing sunglasses to block the bright light. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Snowy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rainy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sunny"},"isCorrect":true},
+        {"id":"d","content":{"text":"Windy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When kids are wearing sunglasses to block the bright light, the weather is most likely sunny."},
+      "difficultyTier": "easy",
+      "tags": ["weather","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7a08c00a0f639a02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you can see your shadow clearly on the sidewalk. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Cloudy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Snowy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Windy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sunny"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When you can see your shadow clearly on the sidewalk, the weather is most likely sunny."},
+      "difficultyTier": "easy",
+      "tags": ["weather","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_12f134f2b11886a2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine the playground is warm and bright all afternoon. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Sunny"},"isCorrect":true},
+        {"id":"b","content":{"text":"Windy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cloudy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Rainy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the playground is warm and bright all afternoon, the weather is most likely sunny."},
+      "difficultyTier": "medium",
+      "tags": ["weather","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_40487be09fa0dc53",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine the sky is gray and you cannot see the sun. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Sunny"},"isCorrect":false},
+        {"id":"b","content":{"text":"Cloudy"},"isCorrect":true},
+        {"id":"c","content":{"text":"Rainy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Snowy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the sky is gray and you cannot see the sun, the weather is most likely cloudy."},
+      "difficultyTier": "medium",
+      "tags": ["weather","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_de38ce712a5da83e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine it feels cooler outside because the sun is blocked. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Windy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rainy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Snowy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cloudy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When it feels cooler outside because the sun is blocked, the weather is most likely cloudy."},
+      "difficultyTier": "medium",
+      "tags": ["weather","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9784f22b1193587f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine puffy gray clouds cover the whole sky. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Cloudy"},"isCorrect":true},
+        {"id":"b","content":{"text":"Snowy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Windy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sunny"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When puffy gray clouds cover the whole sky, the weather is most likely cloudy."},
+      "difficultyTier": "medium",
+      "tags": ["weather","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d043bb2760451459",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you hear raindrops tapping on the window. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Rainy"},"isCorrect":true},
+        {"id":"b","content":{"text":"Windy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sunny"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cloudy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you hear raindrops tapping on the window, the weather is most likely rainy."},
+      "difficultyTier": "medium",
+      "tags": ["weather","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fd080c94f53f112b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine kids are splashing in puddles wearing rain boots. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Rainy"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sunny"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cloudy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Snowy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When kids are splashing in puddles wearing rain boots, the weather is most likely rainy."},
+      "difficultyTier": "medium",
+      "tags": ["weather","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8fcafa333b6549fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine people are carrying umbrellas to stay dry. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Cloudy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rainy"},"isCorrect":true},
+        {"id":"c","content":{"text":"Snowy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Windy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When people are carrying umbrellas to stay dry, the weather is most likely rainy."},
+      "difficultyTier": "medium",
+      "tags": ["weather","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b011ff551ce7a7a8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you see a rainbow after the storm passes. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Snowy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rainy"},"isCorrect":true},
+        {"id":"c","content":{"text":"Windy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sunny"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you see a rainbow after the storm passes, the weather is most likely rainy."},
+      "difficultyTier": "easy",
+      "tags": ["weather","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c1d71daecab32b0f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine white flakes are falling and covering the ground. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Cloudy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Windy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sunny"},"isCorrect":false},
+        {"id":"d","content":{"text":"Snowy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When white flakes are falling and covering the ground, the weather is most likely snowy."},
+      "difficultyTier": "easy",
+      "tags": ["weather","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7c5b7fbb657e459e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine kids are building a snowman in the front yard. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Snowy"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sunny"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cloudy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Rainy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When kids are building a snowman in the front yard, the weather is most likely snowy."},
+      "difficultyTier": "easy",
+      "tags": ["weather","scenario","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f7c1033db764e593",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine you can see your breath because it is so cold outside. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Rainy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Cloudy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Snowy"},"isCorrect":true},
+        {"id":"d","content":{"text":"Windy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When you can see your breath because it is so cold outside, the weather is most likely snowy."},
+      "difficultyTier": "medium",
+      "tags": ["weather","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e906a6168f56690d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine the roads are covered in white snow. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Snowy"},"isCorrect":true},
+        {"id":"b","content":{"text":"Rainy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Windy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sunny"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the roads are covered in white snow, the weather is most likely snowy."},
+      "difficultyTier": "medium",
+      "tags": ["weather","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_67fe25dfec09c8e6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine flags are waving and flapping quickly. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Windy"},"isCorrect":true},
+        {"id":"b","content":{"text":"Snowy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sunny"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cloudy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When flags are waving and flapping quickly, the weather is most likely windy."},
+      "difficultyTier": "medium",
+      "tags": ["weather","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0cd74c403e993f0c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine leaves and litter are blowing across the yard. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Rainy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sunny"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cloudy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Windy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When leaves and litter are blowing across the yard, the weather is most likely windy."},
+      "difficultyTier": "medium",
+      "tags": ["weather","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ffbecd5bc6f72bb0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine a kite is soaring high in the sky. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Cloudy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Windy"},"isCorrect":true},
+        {"id":"c","content":{"text":"Rainy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Snowy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When a kite is soaring high in the sky, the weather is most likely windy."},
+      "difficultyTier": "medium",
+      "tags": ["weather","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0904b308c0adfcd4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Imagine tree branches are swaying back and forth. What kind of weather is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"Rainy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Windy"},"isCorrect":true},
+        {"id":"c","content":{"text":"Snowy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sunny"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When tree branches are swaying back and forth, the weather is most likely windy."},
+      "difficultyTier": "medium",
+      "tags": ["weather","scenario","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "skillId": "ss-6-ancient-greece",
+  "subject": "social_studies",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_289fc38a681e9730",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ancient Greece is often credited as the birthplace of:"},
+      "options": [
+        {"id":"a","content":{"text":"Writing itself"},"isCorrect":false},
+        {"id":"b","content":{"text":"The printing press"},"isCorrect":false},
+        {"id":"c","content":{"text":"The wheel"},"isCorrect":false},
+        {"id":"d","content":{"text":"Democracy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Around 500 BCE, Athens developed democracy, where citizens voted on laws themselves."},
+      "difficultyTier": "medium",
+      "tags": ["ancient-greece","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_81ab143bbfb138e1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In ancient Athens, democracy meant:"},
+      "options": [
+        {"id":"a","content":{"text":"Priests made every decision"},"isCorrect":false},
+        {"id":"b","content":{"text":"A king made all the decisions"},"isCorrect":false},
+        {"id":"c","content":{"text":"Citizens voted directly on laws"},"isCorrect":true},
+        {"id":"d","content":{"text":"Nobody had any say in government"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In Athens, citizens met and voted on laws themselves, though women, enslaved people, and foreigners couldn't vote."},
+      "difficultyTier": "medium",
+      "tags": ["ancient-greece","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a240fb701e088021",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ancient Greek philosophers, like Socrates and Plato, are known for:"},
+      "options": [
+        {"id":"a","content":{"text":"Sailing west to reach the Americas"},"isCorrect":false},
+        {"id":"b","content":{"text":"Building the first pyramids in Egypt"},"isCorrect":false},
+        {"id":"c","content":{"text":"Inventing gunpowder and fireworks"},"isCorrect":false},
+        {"id":"d","content":{"text":"Asking deep questions about how to live well"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Socrates, Plato, and Aristotle asked questions about knowledge, justice, and the good life, shaping Western philosophy."},
+      "difficultyTier": "medium",
+      "tags": ["ancient-greece","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ff6523d763227b50",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Greek city-states were called:"},
+      "options": [
+        {"id":"a","content":{"text":"Poleis (singular: polis)"},"isCorrect":true},
+        {"id":"b","content":{"text":"Provinces (singular: province)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Colonies (singular: colony)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Kingdoms (singular: kingdom)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each Greek city-state, like Athens or Sparta, was a polis: a city and the land around it with its own government."},
+      "difficultyTier": "medium",
+      "tags": ["ancient-greece","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_101d054c6ca990f2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The ancient Olympic Games, first held in Greece, were originally held to honor:"},
+      "options": [
+        {"id":"a","content":{"text":"The god Zeus"},"isCorrect":true},
+        {"id":"b","content":{"text":"A famous general"},"isCorrect":false},
+        {"id":"c","content":{"text":"A city mayor"},"isCorrect":false},
+        {"id":"d","content":{"text":"No one in particular"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ancient Olympics were held at Olympia as a religious festival honoring Zeus, king of the Greek gods."},
+      "difficultyTier": "medium",
+      "tags": ["ancient-greece","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6a52ae435a714c03",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sparta was known mainly for its:"},
+      "options": [
+        {"id":"a","content":{"text":"Focus on trade and merchant ships"},"isCorrect":false},
+        {"id":"b","content":{"text":"Strong military training and discipline"},"isCorrect":true},
+        {"id":"c","content":{"text":"Avoidance of all conflict"},"isCorrect":false},
+        {"id":"d","content":{"text":"Being the birthplace of democracy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Spartan boys began military training at age 7, and Sparta's army was the strongest in Greece."},
+      "difficultyTier": "medium",
+      "tags": ["ancient-greece","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b1dbf35abb399dd4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Parthenon, a famous Greek temple, was built to honor:"},
+      "options": [
+        {"id":"a","content":{"text":"A Roman emperor"},"isCorrect":false},
+        {"id":"b","content":{"text":"The goddess Athena"},"isCorrect":true},
+        {"id":"c","content":{"text":"A modern president"},"isCorrect":false},
+        {"id":"d","content":{"text":"A Greek Olympic athlete"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Parthenon, on the Acropolis in Athens, was a temple to Athena, the city's patron goddess."},
+      "difficultyTier": "medium",
+      "tags": ["ancient-greece","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

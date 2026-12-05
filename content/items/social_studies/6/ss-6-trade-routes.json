@@ -1,0 +1,103 @@
+{
+  "skillId": "ss-6-trade-routes",
+  "subject": "social_studies",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_76aa386f8c621a7f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Silk Road mainly connected:"},
+      "options": [
+        {"id":"a","content":{"text":"China with the Middle East and Europe"},"isCorrect":true},
+        {"id":"b","content":{"text":"West Africa with North Africa and the Mediterranean"},"isCorrect":false},
+        {"id":"c","content":{"text":"East Africa, the Middle East, India, and Southeast Asia"},"isCorrect":false},
+        {"id":"d","content":{"text":"North America with South America"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Silk Road connected China with the Middle East and Europe, trading goods like silk, spices, and ideas."},
+      "difficultyTier": "medium",
+      "tags": ["trade-routes","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8d8279a1e970451d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The trans-Saharan trade routes mainly connected:"},
+      "options": [
+        {"id":"a","content":{"text":"North America with South America"},"isCorrect":false},
+        {"id":"b","content":{"text":"East Africa, the Middle East, India, and Southeast Asia"},"isCorrect":false},
+        {"id":"c","content":{"text":"China with the Middle East and Europe"},"isCorrect":false},
+        {"id":"d","content":{"text":"West Africa with North Africa and the Mediterranean"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The trans-Saharan trade routes connected West Africa with North Africa and the Mediterranean, trading goods like gold, salt, and enslaved people."},
+      "difficultyTier": "medium",
+      "tags": ["trade-routes","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_73efc13d28bca41f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Indian Ocean trade network mainly connected:"},
+      "options": [
+        {"id":"a","content":{"text":"China with the Middle East and Europe"},"isCorrect":false},
+        {"id":"b","content":{"text":"East Africa, the Middle East, India, and Southeast Asia"},"isCorrect":true},
+        {"id":"c","content":{"text":"West Africa with North Africa and the Mediterranean"},"isCorrect":false},
+        {"id":"d","content":{"text":"North America with South America"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Indian Ocean trade network connected East Africa, the Middle East, India, and Southeast Asia, trading goods like spices, textiles, and precious metals."},
+      "difficultyTier": "medium",
+      "tags": ["trade-routes","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_66ad03a72b467890",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Trade routes like the Silk Road were important because they spread:"},
+      "options": [
+        {"id":"a","content":{"text":"Goods, ideas, religions, and diseases"},"isCorrect":true},
+        {"id":"b","content":{"text":"Food, but nothing else"},"isCorrect":false},
+        {"id":"c","content":{"text":"Nothing of lasting importance to anyone"},"isCorrect":false},
+        {"id":"d","content":{"text":"Military weapons for armies"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Trade routes carried far more than goods — they spread religions, technologies, ideas, and unfortunately diseases too."},
+      "difficultyTier": "medium",
+      "tags": ["trade-routes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6dc977281116fd0f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Merchants traveling the Silk Road faced dangers like:"},
+      "options": [
+        {"id":"a","content":{"text":"Mild weather and no obstacles at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"Harsh deserts, mountains, and bandits"},"isCorrect":true},
+        {"id":"c","content":{"text":"Modern traffic jams"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nothing; the journey was safe"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Silk Road crossed difficult terrain and carried real risks, including robbery and extreme climates."},
+      "difficultyTier": "medium",
+      "tags": ["trade-routes","silk-road","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3d2f281da176aeea",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A caravanserai, found along routes like the Silk Road, was:"},
+      "options": [
+        {"id":"a","content":{"text":"A covered market inside a city"},"isCorrect":false},
+        {"id":"b","content":{"text":"A ship that carried goods by sea"},"isCorrect":false},
+        {"id":"c","content":{"text":"A palace where a ruler lived"},"isCorrect":false},
+        {"id":"d","content":{"text":"A roadside inn for traveling merchants"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Caravanserais were inns built along trade routes to shelter merchants, their animals, and their goods."},
+      "difficultyTier": "hard",
+      "tags": ["trade-routes","silk-road","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

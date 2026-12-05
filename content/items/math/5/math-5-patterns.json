@@ -1,0 +1,87 @@
+{
+  "skillId": "math-5-patterns",
+  "subject": "math",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_862b9fcf5bcd8e46",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Start at 0 and apply the rule \"add 3\" five times. What number do you reach?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"9"},"isCorrect":false},
+        {"id":"c","content":{"text":"12"},"isCorrect":false},
+        {"id":"d","content":{"text":"15"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Each time, add 3: 0 → 3 → 6 → 9 → 12 → 15. After five times, you reach 15."},
+      "difficultyTier": "easy",
+      "tags": ["patterns","rules"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_59e97564e70ce980",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Pattern A starts at 0 and uses the rule \"add 2\": 0, 2, 4, 6... Pattern B starts at 0 and uses the rule \"add 4\": 0, 4, 8, 12... What is true about corresponding terms?"},
+      "options": [
+        {"id":"a","content":{"text":"Pattern B is always half of Pattern A"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pattern B is always double Pattern A"},"isCorrect":true},
+        {"id":"c","content":{"text":"The patterns are always equal"},"isCorrect":false},
+        {"id":"d","content":{"text":"There is no relationship"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Since 4 is double 2, every term in Pattern B ends up exactly double the matching term in Pattern A."},
+      "difficultyTier": "medium",
+      "tags": ["patterns","relationships"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c16bbf71fdec3df6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Pattern X: 0, 5, 10, 15 (rule: add 5). Pattern Y: 0, 15, 30, 45 (rule: add 15). What ordered pair matches the 3rd terms of each pattern?"},
+      "options": [
+        {"id":"a","content":{"text":"(5, 15)"},"isCorrect":false},
+        {"id":"b","content":{"text":"(10, 30)"},"isCorrect":true},
+        {"id":"c","content":{"text":"(15, 30)"},"isCorrect":false},
+        {"id":"d","content":{"text":"(10, 45)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The 3rd term of Pattern X is 10, and the 3rd term of Pattern Y is 30, giving the ordered pair (10, 30)."},
+      "difficultyTier": "hard",
+      "tags": ["patterns","ordered-pairs","coordinate-plane"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3c9f007ca7083ea7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A sequence follows the rule \"subtract 4,\" starting at 40. What are the first four terms?"},
+      "options": [
+        {"id":"a","content":{"text":"40, 36, 32, 28"},"isCorrect":true},
+        {"id":"b","content":{"text":"40, 44, 48, 52"},"isCorrect":false},
+        {"id":"c","content":{"text":"40, 4, 0, -4"},"isCorrect":false},
+        {"id":"d","content":{"text":"40, 36, 30, 24"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Subtracting 4 each time from 40 gives 40, 36, 32, 28."},
+      "difficultyTier": "medium",
+      "tags": ["patterns","rules"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a80cc435245b37ce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Pattern A: 3, 6, 9, 12 (rule: add 3). Pattern B: 1, 4, 7, 10 (rule: add 3). Which statement is true?"},
+      "options": [
+        {"id":"a","content":{"text":"Pattern B is always 2 less than Pattern A"},"isCorrect":true},
+        {"id":"b","content":{"text":"Pattern B is always 3 less than Pattern A"},"isCorrect":false},
+        {"id":"c","content":{"text":"The two patterns are equal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Pattern B is always greater"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Comparing terms: 3-1=2, 6-4=2, 9-7=2, 12-10=2 — Pattern B is always 2 less than Pattern A."},
+      "difficultyTier": "hard",
+      "tags": ["patterns","relationships"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

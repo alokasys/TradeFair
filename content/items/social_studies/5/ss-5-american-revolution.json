@@ -1,0 +1,199 @@
+{
+  "skillId": "ss-5-american-revolution",
+  "subject": "social_studies",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_77fd9d1a821dd953",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What document stated that \"all men are created equal\" and listed colonial grievances?"},
+      "options": [
+        {"id":"a","content":{"text":"The U.S. Constitution of 1787"},"isCorrect":false},
+        {"id":"b","content":{"text":"The Mayflower Compact"},"isCorrect":false},
+        {"id":"c","content":{"text":"The Declaration of Independence"},"isCorrect":true},
+        {"id":"d","content":{"text":"The Bill of Rights of 1791"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Declaration of Independence (1776) declared equality and listed grievances against King George III."},
+      "difficultyTier": "easy",
+      "tags": ["american-revolution","documents"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_958a2fe4e4d586f2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who was the main author of the Declaration of Independence?"},
+      "options": [
+        {"id":"a","content":{"text":"George Washington"},"isCorrect":false},
+        {"id":"b","content":{"text":"John Adams"},"isCorrect":false},
+        {"id":"c","content":{"text":"Benjamin Franklin"},"isCorrect":false},
+        {"id":"d","content":{"text":"Thomas Jefferson"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Thomas Jefferson was the primary author of the Declaration of Independence, drafted in June 1776."},
+      "difficultyTier": "medium",
+      "tags": ["american-revolution","founding-fathers"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_0b9e495514051d23",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What was the result of the American Revolution?"},
+      "options": [
+        {"id":"a","content":{"text":"Britain gained more colonies"},"isCorrect":false},
+        {"id":"b","content":{"text":"The U.S. became independent from Britain"},"isCorrect":true},
+        {"id":"c","content":{"text":"France took control of the colonies"},"isCorrect":false},
+        {"id":"d","content":{"text":"The colonies merged with Canada"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The American Revolutionary War ended with the Treaty of Paris (1783), establishing the United States as an independent nation."},
+      "difficultyTier": "medium",
+      "tags": ["american-revolution","outcome"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_56f13aa72495adf8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A major cause of the American Revolution was:"},
+      "options": [
+        {"id":"a","content":{"text":"The colonists wanted a king of their own"},"isCorrect":false},
+        {"id":"b","content":{"text":"Being taxed by a Parliament they had no vote in"},"isCorrect":true},
+        {"id":"c","content":{"text":"Britain gave the colonists too much freedom"},"isCorrect":false},
+        {"id":"d","content":{"text":"France invaded the colonies"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Colonists objected to taxes like the Stamp Act because they had no representatives in Parliament: no taxation without representation."},
+      "difficultyTier": "medium",
+      "tags": ["american-revolution","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6398da40f34a41e9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Boston Tea Party was a protest against:"},
+      "options": [
+        {"id":"a","content":{"text":"A British ban on drinking tea"},"isCorrect":false},
+        {"id":"b","content":{"text":"A tax on bread and flour"},"isCorrect":false},
+        {"id":"c","content":{"text":"A tax on tea imposed by Britain"},"isCorrect":true},
+        {"id":"d","content":{"text":"A new British holiday"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In 1773, colonists dumped British tea into Boston Harbor to protest the tax on tea."},
+      "difficultyTier": "medium",
+      "tags": ["american-revolution","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c1131b16cd0e08d8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Paul Revere is famous for:"},
+      "options": [
+        {"id":"a","content":{"text":"Leading the Continental Army"},"isCorrect":false},
+        {"id":"b","content":{"text":"Writing the Declaration of Independence"},"isCorrect":false},
+        {"id":"c","content":{"text":"His midnight ride to warn of British troops"},"isCorrect":true},
+        {"id":"d","content":{"text":"Signing the U.S. Constitution"},"isCorrect":false}
+      ],
+      "explanation": {"text":"On April 18, 1775, Paul Revere rode at night to warn colonists that British troops were marching toward Lexington and Concord."},
+      "difficultyTier": "medium",
+      "tags": ["american-revolution","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_454ccb78b3d78e47",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"George Washington’s role in the Revolution was:"},
+      "options": [
+        {"id":"a","content":{"text":"A British general"},"isCorrect":false},
+        {"id":"b","content":{"text":"King of the colonies"},"isCorrect":false},
+        {"id":"c","content":{"text":"Commander of the Continental Army"},"isCorrect":true},
+        {"id":"d","content":{"text":"The first Supreme Court justice"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Washington commanded the Continental Army throughout the war and later became the first President."},
+      "difficultyTier": "medium",
+      "tags": ["american-revolution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_79ecfb1dcb6abba4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The war camp at Valley Forge is remembered for:"},
+      "options": [
+        {"id":"a","content":{"text":"The signing of the Constitution"},"isCorrect":false},
+        {"id":"b","content":{"text":"A major British victory"},"isCorrect":false},
+        {"id":"c","content":{"text":"The harsh winter the army survived"},"isCorrect":true},
+        {"id":"d","content":{"text":"The first battle of the war"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In the winter of 1777–78 at Valley Forge, Washington's army suffered cold, hunger, and disease but held together and trained."},
+      "difficultyTier": "medium",
+      "tags": ["american-revolution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1608b08ffaa196a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Revolutionary War ended with:"},
+      "options": [
+        {"id":"a","content":{"text":"France taking over the colonies"},"isCorrect":false},
+        {"id":"b","content":{"text":"The colonies rejoining Britain"},"isCorrect":false},
+        {"id":"c","content":{"text":"The Treaty of Paris in 1783"},"isCorrect":true},
+        {"id":"d","content":{"text":"A truce with no treaty signed"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The 1783 Treaty of Paris ended the war, and Britain recognized the United States as an independent nation."},
+      "difficultyTier": "medium",
+      "tags": ["american-revolution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f0f47da67f4708e3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Declaration of Independence, adopted in 1776, mainly:"},
+      "options": [
+        {"id":"a","content":{"text":"Explained why the colonies were breaking away"},"isCorrect":true},
+        {"id":"b","content":{"text":"Set up the rules for a new American king"},"isCorrect":false},
+        {"id":"c","content":{"text":"Ended the war with Britain immediately"},"isCorrect":false},
+        {"id":"d","content":{"text":"Created the U.S. Constitution"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Declaration explained why the colonies were breaking away from British rule and listed their complaints against the king."},
+      "difficultyTier": "medium",
+      "tags": ["american-revolution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ea519b7a334c9f02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"France helped the colonists during the Revolution mainly by:"},
+      "options": [
+        {"id":"a","content":{"text":"Sending food but nothing else"},"isCorrect":false},
+        {"id":"b","content":{"text":"Refusing to take any side"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fighting on Britain’s side against them"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sending money, soldiers, and warships"},"isCorrect":true}
+      ],
+      "explanation": {"text":"France sent money, troops, and a navy. French ships helped trap the British army at Yorktown in 1781."},
+      "difficultyTier": "medium",
+      "tags": ["american-revolution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2b6c7ff19116c4c2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Continental Congress served as:"},
+      "options": [
+        {"id":"a","content":{"text":"A council that advised the British king"},"isCorrect":false},
+        {"id":"b","content":{"text":"The British Parliament in London"},"isCorrect":false},
+        {"id":"c","content":{"text":"A meeting of delegates from the colonies"},"isCorrect":true},
+        {"id":"d","content":{"text":"The first U.S. Supreme Court"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Delegates from the colonies met as the Continental Congress to make wartime decisions, like adopting the Declaration of Independence."},
+      "difficultyTier": "medium",
+      "tags": ["american-revolution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

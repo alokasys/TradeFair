@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# This repo's commit messages are plain sentences about why a change was made,
+# not Conventional Commits (see git log).
+set -euo pipefail
+
+subject=$(head -n1 "$1")
+if grep -qE '^(feat|fix|test|tests|refactor|chore|docs|ci|build|perf|style)(\([^)]*\))?!?: ' <<<"$subject"; then
+  echo "commit-msg: drop the \"${subject%%:*}:\" prefix and write a plain sentence on why the change was made." >&2
+  exit 1
+fi

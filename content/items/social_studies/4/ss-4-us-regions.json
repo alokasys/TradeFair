@@ -1,0 +1,153 @@
+{
+  "skillId": "ss-4-us-regions",
+  "subject": "social_studies",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_b818b65fbb260e4c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The 50 states of the U.S. are often grouped into how many major regions?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":false},
+        {"id":"c","content":{"text":"5"},"isCorrect":true},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The U.S. is commonly divided into 5 regions: Northeast, Southeast, Midwest, Southwest, and West."},
+      "difficultyTier": "medium",
+      "tags": ["us-regions","geography"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4b45878830881ae6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which region of the U.S. is known for corn farming and the Great Lakes?"},
+      "options": [
+        {"id":"a","content":{"text":"Southwest"},"isCorrect":false},
+        {"id":"b","content":{"text":"West"},"isCorrect":false},
+        {"id":"c","content":{"text":"Midwest"},"isCorrect":true},
+        {"id":"d","content":{"text":"Southeast"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Midwest (also called the \"Heartland\") is known for its flat plains, corn and wheat farms, and the Great Lakes."},
+      "difficultyTier": "medium",
+      "tags": ["us-regions","geography"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_82e8a295e86977bf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which U.S. region includes states like New York, Massachusetts, and Pennsylvania?"},
+      "options": [
+        {"id":"a","content":{"text":"Midwest"},"isCorrect":false},
+        {"id":"b","content":{"text":"Southeast"},"isCorrect":false},
+        {"id":"c","content":{"text":"Northeast"},"isCorrect":true},
+        {"id":"d","content":{"text":"Southwest"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Northeast region includes states like New York, Massachusetts, and Pennsylvania."},
+      "difficultyTier": "easy",
+      "tags": ["us-regions","geography","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8f533bd819aabb05",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which U.S. region includes states like Florida, Georgia, and Alabama?"},
+      "options": [
+        {"id":"a","content":{"text":"Midwest"},"isCorrect":false},
+        {"id":"b","content":{"text":"Northeast"},"isCorrect":false},
+        {"id":"c","content":{"text":"Southeast"},"isCorrect":true},
+        {"id":"d","content":{"text":"Southwest"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Southeast region includes states like Florida, Georgia, and Alabama."},
+      "difficultyTier": "easy",
+      "tags": ["us-regions","geography","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9c6fae83cba3a307",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which U.S. region includes states like Ohio, Iowa, and Illinois?"},
+      "options": [
+        {"id":"a","content":{"text":"Northeast"},"isCorrect":false},
+        {"id":"b","content":{"text":"Midwest"},"isCorrect":true},
+        {"id":"c","content":{"text":"Southeast"},"isCorrect":false},
+        {"id":"d","content":{"text":"Southwest"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Midwest region includes states like Ohio, Iowa, and Illinois."},
+      "difficultyTier": "easy",
+      "tags": ["us-regions","geography","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_23288153cd7330cf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Southwest region of the U.S. has a hot, dry climate with deserts and a strong Hispanic and Native American cultural history. Which region is this describing?"},
+      "options": [
+        {"id":"a","content":{"text":"Northeast"},"isCorrect":false},
+        {"id":"b","content":{"text":"Southwest"},"isCorrect":true},
+        {"id":"c","content":{"text":"Southeast"},"isCorrect":false},
+        {"id":"d","content":{"text":"Midwest"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This describes the Southwest region: it has a hot, dry climate with deserts and a strong Hispanic and Native American cultural history."},
+      "difficultyTier": "medium",
+      "tags": ["us-regions","geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2d07e45a20c88dc1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The West region of the U.S. has mountains, the Pacific coastline, and a wide variety of climates. Which region is this describing?"},
+      "options": [
+        {"id":"a","content":{"text":"Midwest"},"isCorrect":false},
+        {"id":"b","content":{"text":"Northeast"},"isCorrect":false},
+        {"id":"c","content":{"text":"Southeast"},"isCorrect":false},
+        {"id":"d","content":{"text":"West"},"isCorrect":true}
+      ],
+      "explanation": {"text":"This describes the West region: it has mountains, the Pacific coastline, and a wide variety of climates."},
+      "difficultyTier": "medium",
+      "tags": ["us-regions","geography","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_29f09dda9eb1279e",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these U.S. regions in alphabetical order."},
+      "items": [
+        {"id":"a","content":{"text":"Midwest"},"correctPosition":0},
+        {"id":"b","content":{"text":"Northeast"},"correctPosition":1},
+        {"id":"c","content":{"text":"Southeast"},"correctPosition":2},
+        {"id":"d","content":{"text":"Southwest"},"correctPosition":3},
+        {"id":"e","content":{"text":"West"},"correctPosition":4}
+      ],
+      "explanation": {"text":"In alphabetical order: Midwest, Northeast, Southeast, Southwest, West."},
+      "difficultyTier": "medium",
+      "tags": ["us-regions","sequence","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0855845e1016d341",
+      "questionType": "matching",
+      "prompt": {"text":"Match each U.S. region to one of its defining characteristics."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Northeast"},"rightId":"r0","rightContent":{"text":"has big cities, universities, and a history tied to the original 13 colonies"}},
+        {"leftId":"l1","leftContent":{"text":"Southeast"},"rightId":"r1","rightContent":{"text":"has a warm, humid climate and a long coastline along the Atlantic and Gulf of Mexico"}},
+        {"leftId":"l2","leftContent":{"text":"Midwest"},"rightId":"r2","rightContent":{"text":"is known for flat plains, corn and wheat farms, and the Great Lakes"}},
+        {"leftId":"l3","leftContent":{"text":"Southwest"},"rightId":"r3","rightContent":{"text":"has a hot, dry climate with deserts and a strong Hispanic and Native American cultural history"}},
+        {"leftId":"l4","leftContent":{"text":"West"},"rightId":"r4","rightContent":{"text":"has mountains, the Pacific coastline, and a wide variety of climates"}}
+      ],
+      "explanation": {"text":"Each U.S. region has its own climate, geography, and history that shapes life there."},
+      "difficultyTier": "medium",
+      "tags": ["us-regions","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

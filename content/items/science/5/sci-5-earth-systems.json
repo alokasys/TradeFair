@@ -1,0 +1,1250 @@
+{
+  "skillId": "sci-5-earth-systems",
+  "subject": "science",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_88e3fed0322dfad2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of Earth's systems is made of all the air that surrounds the planet?"},
+      "options": [
+        {"id":"a","content":{"text":"the atmosphere"},"isCorrect":true},
+        {"id":"b","content":{"text":"the hydrosphere"},"isCorrect":false},
+        {"id":"c","content":{"text":"the geosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the biosphere"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The atmosphere is the layer of gases, mostly nitrogen and oxygen, that surrounds Earth."},
+      "hint": {"text":"Which system would a bird fly through?"},
+      "difficultyTier": "easy",
+      "tags": ["earth-spheres"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bd5320ec7df5586e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of Earth's systems includes rocks, soil, sand and the melted rock deep underground?"},
+      "options": [
+        {"id":"a","content":{"text":"the hydrosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the biosphere"},"isCorrect":false},
+        {"id":"c","content":{"text":"the atmosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the geosphere"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The geosphere is Earth's solid and melted rock, plus the soil and sediment made from it. \"Geo\" means earth."},
+      "hint": {"text":"Think of the ground beneath your feet, all the way down."},
+      "difficultyTier": "easy",
+      "tags": ["earth-spheres"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_00d81ad4d15ab83e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of Earth's systems includes oceans, rivers, lakes, groundwater and ice?"},
+      "options": [
+        {"id":"a","content":{"text":"the biosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the hydrosphere"},"isCorrect":true},
+        {"id":"c","content":{"text":"the geosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the atmosphere"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The hydrosphere is all of Earth's water: liquid, frozen and underground. \"Hydro\" means water."},
+      "hint": {"text":"What do all the things in the list have in common?"},
+      "difficultyTier": "easy",
+      "tags": ["earth-spheres"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b053c5d801375330",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of Earth's systems includes every living thing, from bacteria to whales to people?"},
+      "options": [
+        {"id":"a","content":{"text":"the hydrosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the geosphere"},"isCorrect":false},
+        {"id":"c","content":{"text":"the biosphere"},"isCorrect":true},
+        {"id":"d","content":{"text":"the atmosphere"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The biosphere is all life on Earth. \"Bio\" means life."},
+      "hint": {"text":"Which word part means \"life\"?"},
+      "difficultyTier": "easy",
+      "tags": ["earth-spheres"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4424c03c85b27c4b",
+      "questionType": "matching",
+      "prompt": {"text":"Match each part of Earth with the system it belongs to."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a glacier"},"rightId":"r0","rightContent":{"text":"hydrosphere"}},
+        {"leftId":"l1","leftContent":{"text":"a mushroom"},"rightId":"r1","rightContent":{"text":"biosphere"}},
+        {"leftId":"l2","leftContent":{"text":"a sand dune"},"rightId":"r2","rightContent":{"text":"geosphere"}},
+        {"leftId":"l3","leftContent":{"text":"the oxygen we breathe"},"rightId":"r3","rightContent":{"text":"atmosphere"}}
+      ],
+      "explanation": {"text":"A glacier is frozen water, a mushroom is alive, a sand dune is made of broken rock, and oxygen is a gas in the air."},
+      "hint": {"text":"Ask: is it water, alive, rock, or air?"},
+      "difficultyTier": "easy",
+      "tags": ["earth-spheres"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fe53285b460d252f",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these are part of the geosphere? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a strong breeze"},"isCorrect":false},
+        {"id":"b","content":{"text":"a school of fish"},"isCorrect":false},
+        {"id":"c","content":{"text":"a frozen pond"},"isCorrect":false},
+        {"id":"d","content":{"text":"a mountain made of granite"},"isCorrect":true},
+        {"id":"e","content":{"text":"sand on a beach"},"isCorrect":true},
+        {"id":"f","content":{"text":"lava flowing from a volcano"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Granite, sand and lava are all rock, whether solid, broken into grains or melted. Fish are part of the biosphere, a breeze is the atmosphere, and ice is the hydrosphere."},
+      "hint": {"text":"Look for rock in any form: solid, in grains or melted."},
+      "difficultyTier": "medium",
+      "tags": ["earth-spheres"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8c26e0d88761adf2",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these are part of the biosphere? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a person riding a bike"},"isCorrect":true},
+        {"id":"b","content":{"text":"a boulder on a hill"},"isCorrect":false},
+        {"id":"c","content":{"text":"a puddle after rain"},"isCorrect":false},
+        {"id":"d","content":{"text":"bacteria living in soil"},"isCorrect":true},
+        {"id":"e","content":{"text":"a cloud of dust"},"isCorrect":false},
+        {"id":"f","content":{"text":"an oak tree"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Living things, even tiny bacteria and people, belong to the biosphere. A puddle is water, a boulder is rock and dust is bits of rock."},
+      "hint": {"text":"Which ones are alive?"},
+      "difficultyTier": "medium",
+      "tags": ["earth-spheres"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_27da0e4966ef403c",
+      "questionType": "true_false",
+      "prompt": {"text":"People are part of the biosphere."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The biosphere includes every living thing on Earth, and people are living things."},
+      "hint": {"text":"Are people alive?"},
+      "difficultyTier": "easy",
+      "tags": ["earth-spheres"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_75ba3735d827d716",
+      "questionType": "true_false",
+      "prompt": {"text":"Groundwater, the water stored in spaces in soil and rock underground, is part of the hydrosphere."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"All of Earth's water belongs to the hydrosphere, including water hidden underground."},
+      "hint": {"text":"Does it matter where the water is?"},
+      "difficultyTier": "medium",
+      "tags": ["earth-spheres"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e399f06ae752c539",
+      "questionType": "true_false",
+      "prompt": {"text":"The ice in a glacier belongs to the geosphere because it is a solid."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Ice is frozen water, so it belongs to the hydrosphere. Being solid doesn't make something rock."},
+      "hint": {"text":"What is ice made of?"},
+      "difficultyTier": "medium",
+      "tags": ["earth-spheres"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8bb04d2358ef6eaa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is NOT part of the hydrosphere?"},
+      "options": [
+        {"id":"a","content":{"text":"a glacier on a mountain"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sand dune in a desert"},"isCorrect":true},
+        {"id":"c","content":{"text":"groundwater under a farm"},"isCorrect":false},
+        {"id":"d","content":{"text":"a river flowing to the sea"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sand dune is made of grains of rock, so it belongs to the geosphere. The other three are water."},
+      "hint": {"text":"Which one has no water in its name or in what it's made of?"},
+      "difficultyTier": "easy",
+      "tags": ["earth-spheres"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ce763026c545df50",
+      "questionType": "true_false",
+      "prompt": {"text":"Soil is made partly from broken-down rock and partly from the remains of living things, so it connects the geosphere and the biosphere."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Soil forms when rock breaks into tiny pieces and mixes with decaying plants and animals."},
+      "hint": {"text":"What two kinds of material are mixed in soil?"},
+      "difficultyTier": "hard",
+      "tags": ["earth-spheres"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ee6ab0aa72221c7e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ocean waves crash against a rocky cliff for thousands of years, and the cliff slowly wears away. Which two systems are interacting?"},
+      "options": [
+        {"id":"a","content":{"text":"the atmosphere and the geosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the biosphere and the atmosphere"},"isCorrect":false},
+        {"id":"c","content":{"text":"the hydrosphere and the geosphere"},"isCorrect":true},
+        {"id":"d","content":{"text":"the biosphere and the hydrosphere"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The waves are water (hydrosphere) and the cliff is rock (geosphere). Water wears rock away over time."},
+      "hint": {"text":"What is a wave made of? What is a cliff made of?"},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_455ba1f6bee7fc35",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Tree roots grow into a crack in a rock and slowly split it apart. Which two systems are interacting?"},
+      "options": [
+        {"id":"a","content":{"text":"the biosphere and the atmosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the biosphere and the geosphere"},"isCorrect":true},
+        {"id":"c","content":{"text":"the hydrosphere and the geosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the hydrosphere and the atmosphere"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The roots are part of a living tree (biosphere), and the rock is part of the geosphere."},
+      "hint": {"text":"Which part is alive, and which part is rock?"},
+      "difficultyTier": "easy",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1f18bf9490949562",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Wind blows sand across a desert and piles it into dunes. Which two systems are interacting?"},
+      "options": [
+        {"id":"a","content":{"text":"the hydrosphere and the geosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the biosphere and the hydrosphere"},"isCorrect":false},
+        {"id":"c","content":{"text":"the biosphere and the atmosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the atmosphere and the geosphere"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Wind is moving air (atmosphere), and sand is tiny grains of rock (geosphere)."},
+      "hint": {"text":"What is wind? What is sand?"},
+      "difficultyTier": "easy",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_52da80dc5cd24966",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Plants take in carbon dioxide from the air and give off oxygen. Which two systems are interacting?"},
+      "options": [
+        {"id":"a","content":{"text":"the biosphere and the hydrosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the hydrosphere and the geosphere"},"isCorrect":false},
+        {"id":"c","content":{"text":"the atmosphere and the geosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the biosphere and the atmosphere"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Plants are living (biosphere), and carbon dioxide and oxygen are gases in the air (atmosphere)."},
+      "hint": {"text":"Where do the gases come from and go to?"},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_853c5b92a7230960",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Water from the ocean evaporates and becomes water vapor in the air. Which two systems are interacting?"},
+      "options": [
+        {"id":"a","content":{"text":"the hydrosphere and the atmosphere"},"isCorrect":true},
+        {"id":"b","content":{"text":"the biosphere and the hydrosphere"},"isCorrect":false},
+        {"id":"c","content":{"text":"the atmosphere and the geosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the biosphere and the geosphere"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ocean water (hydrosphere) moves into the air (atmosphere) as water vapor."},
+      "hint": {"text":"Where does the water start, and where does it go?"},
+      "difficultyTier": "easy",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_79f8dbc62fb95cba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A volcano erupts and sends a huge cloud of ash high into the sky. Which two systems are interacting?"},
+      "options": [
+        {"id":"a","content":{"text":"the biosphere and the geosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the atmosphere and the geosphere"},"isCorrect":true},
+        {"id":"c","content":{"text":"the biosphere and the hydrosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the hydrosphere and the atmosphere"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ash is tiny bits of rock from the geosphere, and it is thrown into the air of the atmosphere."},
+      "hint": {"text":"What is volcanic ash made of, and where does it go?"},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ccd8b3b68cf306f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Earthworms tunnel through the ground and mix dead leaves into the soil. Which two systems are interacting?"},
+      "options": [
+        {"id":"a","content":{"text":"the hydrosphere and the geosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the biosphere and the geosphere"},"isCorrect":true},
+        {"id":"c","content":{"text":"the hydrosphere and the atmosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the biosphere and the atmosphere"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earthworms and leaves are part of the biosphere, and soil is part of the geosphere."},
+      "hint": {"text":"Which things are alive, or were alive?"},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_aacf8228057e1d07",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fish take in oxygen that is dissolved in lake water. Which two systems are interacting?"},
+      "options": [
+        {"id":"a","content":{"text":"the biosphere and the geosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the hydrosphere and the geosphere"},"isCorrect":false},
+        {"id":"c","content":{"text":"the atmosphere and the geosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the biosphere and the hydrosphere"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Fish are living (biosphere) and get their oxygen from the water (hydrosphere)."},
+      "hint": {"text":"Where do the fish live, and what are they?"},
+      "difficultyTier": "easy",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a3fcbe61d168ab80",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Beavers build a dam across a stream, and a pond forms behind it. Which two systems are interacting?"},
+      "options": [
+        {"id":"a","content":{"text":"the hydrosphere and the atmosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the biosphere and the geosphere"},"isCorrect":false},
+        {"id":"c","content":{"text":"the atmosphere and the geosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the biosphere and the hydrosphere"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The beavers are part of the biosphere, and they change where the stream's water (hydrosphere) collects."},
+      "hint": {"text":"What did the beavers change?"},
+      "difficultyTier": "easy",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a9a03d7f55450067",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Over many winters, water seeps into cracks in a rock, freezes, expands and breaks the rock apart. Which two systems are interacting?"},
+      "options": [
+        {"id":"a","content":{"text":"the biosphere and the hydrosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the atmosphere and the geosphere"},"isCorrect":false},
+        {"id":"c","content":{"text":"the biosphere and the atmosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the hydrosphere and the geosphere"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Water and ice are part of the hydrosphere, and the rock is part of the geosphere."},
+      "hint": {"text":"What gets into the crack, and what does it break?"},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_25c1d48867903e6f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hurricane forms over warm ocean water and gets its energy from that water. Which two systems are interacting?"},
+      "options": [
+        {"id":"a","content":{"text":"the atmosphere and the geosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the biosphere and the geosphere"},"isCorrect":false},
+        {"id":"c","content":{"text":"the hydrosphere and the atmosphere"},"isCorrect":true},
+        {"id":"d","content":{"text":"the biosphere and the hydrosphere"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A hurricane is a storm in the air (atmosphere) powered by warm ocean water (hydrosphere)."},
+      "hint": {"text":"Where does the storm form, and what feeds it?"},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d25963b47fd74e1b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A glacier slowly slides down a mountain valley, scraping and carrying rocks and carving the valley into a U shape. Which two systems are interacting?"},
+      "options": [
+        {"id":"a","content":{"text":"the biosphere and the geosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the atmosphere and the geosphere"},"isCorrect":false},
+        {"id":"c","content":{"text":"the hydrosphere and the atmosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the hydrosphere and the geosphere"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A glacier is frozen water, so it is part of the hydrosphere. It reshapes the rock of the geosphere."},
+      "hint": {"text":"Which system does a glacier belong to? It's made of ice."},
+      "difficultyTier": "hard",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_eead3836b3c41aff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Lichens grow on a bare rock and slowly break down its surface, helping start new soil. Which two systems are interacting?"},
+      "options": [
+        {"id":"a","content":{"text":"the hydrosphere and the geosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"the biosphere and the geosphere"},"isCorrect":true},
+        {"id":"c","content":{"text":"the hydrosphere and the atmosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the atmosphere and the geosphere"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lichens are living things (biosphere) that wear down rock (geosphere) into the start of soil."},
+      "hint": {"text":"Is a lichen living or not?"},
+      "difficultyTier": "hard",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_728c14b0dc60f797",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which example shows the atmosphere affecting the biosphere?"},
+      "options": [
+        {"id":"a","content":{"text":"A river carves a deep canyon through layers of rock."},"isCorrect":false},
+        {"id":"b","content":{"text":"An earthquake shifts layers of rock deep underground."},"isCorrect":false},
+        {"id":"c","content":{"text":"Ocean water near the North Pole freezes into sea ice."},"isCorrect":false},
+        {"id":"d","content":{"text":"Weeks without rain make the crops in a field dry up."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Rain, or the lack of it, comes from the atmosphere, and crops are living things in the biosphere."},
+      "hint": {"text":"Look for weather changing something alive."},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2c426b9c2f6f9a47",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which example shows the biosphere affecting the atmosphere?"},
+      "options": [
+        {"id":"a","content":{"text":"Wind wears away the sides of a tall rock tower."},"isCorrect":false},
+        {"id":"b","content":{"text":"Lava from a volcano cools and hardens into new rock."},"isCorrect":false},
+        {"id":"c","content":{"text":"Trees give off water vapor from their leaves into the air."},"isCorrect":true},
+        {"id":"d","content":{"text":"Heavy rain fills a lake higher than it was before."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The trees are living things (biosphere), and the water vapor they release goes into the air (atmosphere)."},
+      "hint": {"text":"Look for something alive changing the air."},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_97044f0c70f5f18f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which example shows the geosphere affecting the hydrosphere?"},
+      "options": [
+        {"id":"a","content":{"text":"A landslide blocks a river, and a new lake forms behind it."},"isCorrect":true},
+        {"id":"b","content":{"text":"Wind carries the smell of flowers across a field."},"isCorrect":false},
+        {"id":"c","content":{"text":"Birds carry seeds to an island, and new plants grow."},"isCorrect":false},
+        {"id":"d","content":{"text":"Sunlight warms the air above a parking lot."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The landslide is rock and soil (geosphere), and it changes where the river's water (hydrosphere) goes."},
+      "hint": {"text":"Look for rock or soil changing water."},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_685aa43e60ae7b7b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which example shows the hydrosphere affecting the biosphere?"},
+      "options": [
+        {"id":"a","content":{"text":"Wind piles the falling snow into deep drifts against a fence."},"isCorrect":false},
+        {"id":"b","content":{"text":"Dust from a dry desert blows high up into the sky above it."},"isCorrect":false},
+        {"id":"c","content":{"text":"A flood covers a low meadow for weeks, and the grass there dies."},"isCorrect":true},
+        {"id":"d","content":{"text":"A volcano adds new layers of rock to the side of an island."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The floodwater is part of the hydrosphere, and the grass is part of the biosphere."},
+      "hint": {"text":"Look for water changing something alive."},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_155425aef1d128d0",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these show the atmosphere and the geosphere interacting? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Wind blows dust from a dry field high into the sky."},"isCorrect":true},
+        {"id":"b","content":{"text":"A volcano releases gases into the air."},"isCorrect":true},
+        {"id":"c","content":{"text":"A deer drinks from a cold mountain stream."},"isCorrect":false},
+        {"id":"d","content":{"text":"A robin pulls a worm out of the lawn."},"isCorrect":false},
+        {"id":"e","content":{"text":"Snow on a mountain melts and runs into a river."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Dust is bits of rock moved by wind, and volcanic gases come from melted rock and go into the air. The others involve water or living things instead."},
+      "hint": {"text":"Each correct choice needs air and rock or soil."},
+      "difficultyTier": "hard",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_13a4aa260e652528",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these show living things changing the land? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Prairie dogs dig long tunnels under a grassland."},"isCorrect":true},
+        {"id":"b","content":{"text":"A thunderstorm drops hail on a field."},"isCorrect":false},
+        {"id":"c","content":{"text":"Tree roots hold soil in place on a riverbank."},"isCorrect":true},
+        {"id":"d","content":{"text":"Moss grows into the cracks of a stone wall and widens them."},"isCorrect":true},
+        {"id":"e","content":{"text":"Ocean water evaporates on a hot day."},"isCorrect":false},
+        {"id":"f","content":{"text":"Lightning flashes across the sky."},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Digging animals, roots and moss are all living things changing the geosphere. Hail, evaporation and lightning don't involve living things."},
+      "hint": {"text":"Is something alive doing the changing?"},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ec5aa57de04b84ef",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Air over a warm ocean picks up moisture, then drops it as rain over the land nearby. What does this show about the ocean and the atmosphere?"},
+      "options": [
+        {"id":"a","content":{"text":"The ocean stops winds from blowing toward the land."},"isCorrect":false},
+        {"id":"b","content":{"text":"The ocean adds water vapor to the air, which can later fall as rain."},"isCorrect":true},
+        {"id":"c","content":{"text":"The ocean makes the air above it colder and much drier."},"isCorrect":false},
+        {"id":"d","content":{"text":"The ocean pulls clouds down out of the air and holds them."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Water evaporates from the ocean into the air. When that moist air cools, the water falls as rain, sometimes far from the ocean."},
+      "hint": {"text":"Where did the water in the rain come from?"},
+      "difficultyTier": "hard",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c26d81e4fe55fed5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A city on the coast and a city far inland are the same distance from the equator. The coastal city has milder winters and cooler summers. What best explains this?"},
+      "options": [
+        {"id":"a","content":{"text":"Ocean water warms and cools slowly, which keeps the air near it from getting very hot or cold."},"isCorrect":true},
+        {"id":"b","content":{"text":"The coastal city has taller buildings that block much of the sunlight in summer."},"isCorrect":false},
+        {"id":"c","content":{"text":"Ocean air has less oxygen in it, so it can't hold as much heat as air over land."},"isCorrect":false},
+        {"id":"d","content":{"text":"The inland city is closer to the Sun, so it gets a lot hotter during the summer."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Water takes a long time to heat up and cool down, so the ocean keeps the nearby air milder all year."},
+      "hint": {"text":"Think about how fast a lake warms up compared with the sand beside it."},
+      "difficultyTier": "hard",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_dfed71dbd69a7f5b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Moist air blowing from the ocean rises up one side of a tall mountain range. It cools, forms clouds and drops rain. What is the land on the far side of the mountains likely to be like?"},
+      "options": [
+        {"id":"a","content":{"text":"drier, because the air lost much of its water on the near side"},"isCorrect":true},
+        {"id":"b","content":{"text":"icy, because the mountains block the sunlight from it"},"isCorrect":false},
+        {"id":"c","content":{"text":"just the same, because mountains don't change the weather"},"isCorrect":false},
+        {"id":"d","content":{"text":"wetter, because the mountains squeeze more rain from the air"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The air drops most of its moisture as it rises up the first side, so the land beyond the mountains gets much less rain. This dry area is called a rain shadow."},
+      "hint": {"text":"How much water is left in the air after it rains on the first side?"},
+      "difficultyTier": "hard",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5f3e05efbecbd48c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A forest on a steep hillside is cut down. During the next heavy rains, much more soil washes into the river below. What is the best explanation?"},
+      "options": [
+        {"id":"a","content":{"text":"The river water rises up the hill to collect the loose soil from the slope."},"isCorrect":false},
+        {"id":"b","content":{"text":"Without tree roots holding it, the soil is easily carried away by running water."},"isCorrect":true},
+        {"id":"c","content":{"text":"Cutting down the trees makes the rain fall much harder than it did before."},"isCorrect":false},
+        {"id":"d","content":{"text":"The tree roots used to push the soil down the hill and into the river."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Roots (biosphere) hold soil (geosphere) in place. When the trees are gone, rain running downhill carries the loose soil into the river."},
+      "hint": {"text":"What were the roots doing for the soil?"},
+      "difficultyTier": "hard",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_27b2249c90dadd76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Coral reefs grow in warm, shallow ocean water. If the water around a reef stays much warmer than usual for a long time, what is most likely to happen?"},
+      "options": [
+        {"id":"a","content":{"text":"The salt water around the reef turns into fresh water."},"isCorrect":false},
+        {"id":"b","content":{"text":"The reef turns into a sandy beach within a few days."},"isCorrect":false},
+        {"id":"c","content":{"text":"The corals become stressed, lose their color and may die."},"isCorrect":true},
+        {"id":"d","content":{"text":"The corals grow faster and the reef doubles in size."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Corals live within a narrow range of temperatures. Water that stays too warm stresses them, and they can bleach and die. The hydrosphere affects the biosphere."},
+      "hint": {"text":"Corals are living things that need certain conditions."},
+      "difficultyTier": "hard",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f4cab056f609acb2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student draws a model of Earth's systems with four boxes and arrows between them. Which arrow correctly shows the atmosphere affecting the hydrosphere?"},
+      "options": [
+        {"id":"a","content":{"text":"A rabbit eats the grass in a meadow."},"isCorrect":false},
+        {"id":"b","content":{"text":"Lava flows down a slope into the sea."},"isCorrect":false},
+        {"id":"c","content":{"text":"Rain falls from clouds into a lake."},"isCorrect":true},
+        {"id":"d","content":{"text":"A river wears away the rock along its banks."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rain comes from clouds in the atmosphere and adds water to the hydrosphere. Lava into the sea starts in the geosphere instead."},
+      "hint": {"text":"The arrow must start in the air and end in water."},
+      "difficultyTier": "hard",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8e441c36b115b3a9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a model of Earth's systems, which arrow correctly shows the geosphere affecting the biosphere?"},
+      "options": [
+        {"id":"a","content":{"text":"Ocean currents carry warm water from the equator toward the poles."},"isCorrect":false},
+        {"id":"b","content":{"text":"Minerals from broken-down rock become nutrients that plants take in."},"isCorrect":true},
+        {"id":"c","content":{"text":"Wind pushes on the surface of the ocean and makes tall waves."},"isCorrect":false},
+        {"id":"d","content":{"text":"Clouds block the sunlight, and the air below them cools down."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Weathered rock adds minerals to soil, and plants take them in through their roots. Rock helps living things grow."},
+      "hint": {"text":"The arrow must start in rock and end in something alive."},
+      "difficultyTier": "hard",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4c1b2d0e45130155",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these events in order to show how a river builds new land where it meets the sea."},
+      "items": [
+        {"id":"a","content":{"text":"Fast water upstream picks up sand and bits of soil."},"correctPosition":0},
+        {"id":"b","content":{"text":"The river carries the sand and soil downstream."},"correctPosition":1},
+        {"id":"c","content":{"text":"The river slows down where it flows into the sea."},"correctPosition":2},
+        {"id":"d","content":{"text":"The sand and soil settle and build up a delta."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Moving water (hydrosphere) picks up and carries sediment (geosphere), then drops it where it slows, building new land."},
+      "hint": {"text":"Fast water carries more than slow water."},
+      "difficultyTier": "hard",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_52e92ed00dc5332d",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order to show how fallen leaves become part of the soil."},
+      "items": [
+        {"id":"a","content":{"text":"A tree's leaves fall to the forest floor."},"correctPosition":0},
+        {"id":"b","content":{"text":"Fungi and bacteria break the leaves down."},"correctPosition":1},
+        {"id":"c","content":{"text":"The broken-down material mixes into the soil."},"correctPosition":2},
+        {"id":"d","content":{"text":"New plants take in the nutrients from that soil."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Decomposers break down dead leaves, which adds nutrients to the soil (geosphere) that new plants (biosphere) use."},
+      "hint": {"text":"What has to happen before leaves can mix into soil?"},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_301418849226b4a5",
+      "questionType": "true_false",
+      "prompt": {"text":"A mountain range can change where clouds form and where rain falls."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Air rising over mountains cools and forms clouds, so the near side is often rainy and the far side dry."},
+      "hint": {"text":"What happens to air as it rises up a mountain?"},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2d122b4cc9baae97",
+      "questionType": "true_false",
+      "prompt": {"text":"Earth's four systems work separately, so a change in one system can't affect another."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Earth's systems interact all the time. Wind (atmosphere) moves sand (geosphere), and rain (atmosphere) fills lakes (hydrosphere)."},
+      "hint": {"text":"Think of rain falling on the ground."},
+      "difficultyTier": "medium",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7472e91bd51d9219",
+      "questionType": "true_false",
+      "prompt": {"text":"When a volcano erupts, it can affect the atmosphere as well as the land around it."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Volcanoes add ash and gases to the air. Big eruptions have even cooled weather around the world for a year or more."},
+      "hint": {"text":"Where does volcanic ash go?"},
+      "difficultyTier": "hard",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4851a3ed170c5d6c",
+      "questionType": "true_false",
+      "prompt": {"text":"Ocean water can shape the land by wearing away rock and moving sand along a beach."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Waves and currents erode cliffs and carry sand from place to place along the shore."},
+      "hint": {"text":"What do waves do to a sandcastle?"},
+      "difficultyTier": "easy",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_143363b3abe28ef9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sea turtles bury their eggs in the warm sand of a beach. Which two systems does this connect?"},
+      "options": [
+        {"id":"a","content":{"text":"the biosphere and the geosphere"},"isCorrect":true},
+        {"id":"b","content":{"text":"the hydrosphere and the atmosphere"},"isCorrect":false},
+        {"id":"c","content":{"text":"the biosphere and the hydrosphere"},"isCorrect":false},
+        {"id":"d","content":{"text":"the atmosphere and the geosphere"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The turtles and eggs are part of the biosphere, and the sand is part of the geosphere."},
+      "hint": {"text":"What are the turtles, and what is the sand?"},
+      "difficultyTier": "easy",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_768d8bd4a8fb59a7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A dust storm in Africa carries tiny bits of mineral-rich soil across the Atlantic Ocean, where they fall on the Amazon rain forest. How does this help the forest?"},
+      "options": [
+        {"id":"a","content":{"text":"The dust turns into rain clouds over the forest canopy."},"isCorrect":false},
+        {"id":"b","content":{"text":"The dust fills in rivers so the forest floor stays dry."},"isCorrect":false},
+        {"id":"c","content":{"text":"The dust adds minerals to the soil that the plants use to grow."},"isCorrect":true},
+        {"id":"d","content":{"text":"The dust blocks sunlight so the forest stays cool and dark."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The minerals in the dust (geosphere) become nutrients for the forest's plants (biosphere), after the wind carries them across the ocean."},
+      "hint": {"text":"What do plants need from soil?"},
+      "difficultyTier": "hard",
+      "tags": ["sphere-interactions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a4eb4a09d882cd18",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"About how much of Earth's water is salt water in the oceans?"},
+      "options": [
+        {"id":"a","content":{"text":"about 3 percent"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 97 percent"},"isCorrect":true},
+        {"id":"c","content":{"text":"about 75 percent"},"isCorrect":false},
+        {"id":"d","content":{"text":"about 50 percent"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Almost all of Earth's water, about 97 percent, is salty ocean water."},
+      "hint": {"text":"Think about how much of Earth is covered by oceans."},
+      "difficultyTier": "easy",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_dc442001a489eecf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"About how much of Earth's water is fresh water?"},
+      "options": [
+        {"id":"a","content":{"text":"about 50 percent"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 30 percent"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 97 percent"},"isCorrect":false},
+        {"id":"d","content":{"text":"about 3 percent"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Only about 3 percent of Earth's water is fresh. The rest is salty ocean water."},
+      "hint": {"text":"Most of Earth's water is in the oceans."},
+      "difficultyTier": "easy",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3f004a5779b5a59d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where is most of Earth's fresh water found?"},
+      "options": [
+        {"id":"a","content":{"text":"frozen in glaciers and ice caps"},"isCorrect":true},
+        {"id":"b","content":{"text":"floating in the air as water vapor"},"isCorrect":false},
+        {"id":"c","content":{"text":"flowing in rivers and streams"},"isCorrect":false},
+        {"id":"d","content":{"text":"held in lakes and ponds"},"isCorrect":false}
+      ],
+      "explanation": {"text":"About two thirds of Earth's fresh water is frozen in glaciers and the ice caps near the poles."},
+      "hint": {"text":"Think of Antarctica and Greenland."},
+      "difficultyTier": "medium",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_38a47267ebd9b70b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"After glaciers and ice caps, where is most of the rest of Earth's fresh water stored?"},
+      "options": [
+        {"id":"a","content":{"text":"in lakes and ponds"},"isCorrect":false},
+        {"id":"b","content":{"text":"underground, as groundwater"},"isCorrect":true},
+        {"id":"c","content":{"text":"in rivers and streams"},"isCorrect":false},
+        {"id":"d","content":{"text":"in clouds and rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"About 30 percent of fresh water is groundwater, stored in spaces in soil and rock. That is far more than all the lakes and rivers hold."},
+      "hint": {"text":"Wells reach this water."},
+      "difficultyTier": "hard",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8c446263966ca0ee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"About how much of Earth's fresh water is in lakes and rivers?"},
+      "options": [
+        {"id":"a","content":{"text":"less than 1 percent"},"isCorrect":true},
+        {"id":"b","content":{"text":"about 50 percent"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 70 percent"},"isCorrect":false},
+        {"id":"d","content":{"text":"about 25 percent"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lakes and rivers are where we see fresh water most, but they hold only a tiny part of it. Most is frozen or underground."},
+      "hint": {"text":"Most fresh water is frozen or underground."},
+      "difficultyTier": "hard",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_73eddee3667f3191",
+      "questionType": "true_false",
+      "prompt": {"text":"Most of the water on Earth is safe for people to drink without treatment."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"About 97 percent of Earth's water is salty, and most fresh water is frozen or underground."},
+      "hint": {"text":"Is ocean water safe to drink?"},
+      "difficultyTier": "easy",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e9fe21749a287411",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class models all of Earth's water with 100 cups. About how many cups stand for fresh water?"},
+      "options": [
+        {"id":"a","content":{"text":"30 cups"},"isCorrect":false},
+        {"id":"b","content":{"text":"50 cups"},"isCorrect":false},
+        {"id":"c","content":{"text":"3 cups"},"isCorrect":true},
+        {"id":"d","content":{"text":"97 cups"},"isCorrect":false}
+      ],
+      "explanation": {"text":"About 3 percent of Earth's water is fresh, so about 3 of the 100 cups."},
+      "hint": {"text":"What percent of Earth's water is fresh?"},
+      "difficultyTier": "hard",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_20bec9bebc23b1d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class uses 3 cups to stand for all of Earth's fresh water. About how many of those 3 cups stand for fresh water frozen as ice?"},
+      "options": [
+        {"id":"a","content":{"text":"about 2 cups"},"isCorrect":true},
+        {"id":"b","content":{"text":"about half a cup"},"isCorrect":false},
+        {"id":"c","content":{"text":"none of the cups"},"isCorrect":false},
+        {"id":"d","content":{"text":"all 3 cups"},"isCorrect":false}
+      ],
+      "explanation": {"text":"About two thirds of fresh water is frozen in glaciers and ice caps, and two thirds of 3 cups is 2 cups."},
+      "hint": {"text":"What fraction of fresh water is frozen?"},
+      "difficultyTier": "hard",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1935ff98f3335e58",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A circle graph shows where Earth's water is. One slice is labeled 97 percent. What does that slice most likely stand for?"},
+      "options": [
+        {"id":"a","content":{"text":"the oceans"},"isCorrect":true},
+        {"id":"b","content":{"text":"lakes and rivers"},"isCorrect":false},
+        {"id":"c","content":{"text":"glaciers and ice caps"},"isCorrect":false},
+        {"id":"d","content":{"text":"groundwater"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The oceans hold about 97 percent of Earth's water, so they take up almost the whole circle."},
+      "hint": {"text":"Where is almost all of Earth's water?"},
+      "difficultyTier": "medium",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0a0dd4e905d0ad21",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bar graph of Earth's fresh water has three bars: ice and glaciers, groundwater, and lakes and rivers. Which bar is tallest?"},
+      "options": [
+        {"id":"a","content":{"text":"All three bars are equal."},"isCorrect":false},
+        {"id":"b","content":{"text":"groundwater"},"isCorrect":false},
+        {"id":"c","content":{"text":"ice and glaciers"},"isCorrect":true},
+        {"id":"d","content":{"text":"lakes and rivers"},"isCorrect":false}
+      ],
+      "explanation": {"text":"About two thirds of fresh water is ice, about 30 percent is groundwater and less than 1 percent is in lakes and rivers."},
+      "hint": {"text":"Where is most fresh water stored?"},
+      "difficultyTier": "medium",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d3c40b6329e7f457",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Earth is mostly covered by water. Why is it still important to protect fresh water?"},
+      "options": [
+        {"id":"a","content":{"text":"Most fresh water is floating in the air as clouds."},"isCorrect":false},
+        {"id":"b","content":{"text":"The oceans are slowly drying up and will soon be empty."},"isCorrect":false},
+        {"id":"c","content":{"text":"Fresh water is gone for good once someone drinks it."},"isCorrect":false},
+        {"id":"d","content":{"text":"Most water is salty, and most fresh water is frozen or underground."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Very little of Earth's water is fresh and easy to reach in lakes, rivers and shallow ground, so people need to keep it clean."},
+      "hint": {"text":"How much of Earth's water can people easily use?"},
+      "difficultyTier": "hard",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6b4647e2cfd022cd",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these hold fresh water? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"the Gulf of Mexico"},"isCorrect":false},
+        {"id":"b","content":{"text":"a glacier in Alaska"},"isCorrect":true},
+        {"id":"c","content":{"text":"the Great Salt Lake in Utah"},"isCorrect":false},
+        {"id":"d","content":{"text":"the Mississippi River"},"isCorrect":true},
+        {"id":"e","content":{"text":"the Pacific Ocean"},"isCorrect":false},
+        {"id":"f","content":{"text":"an aquifer under a farm"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Glaciers, aquifers (underground water) and most rivers hold fresh water. Oceans, gulfs and the Great Salt Lake are salty."},
+      "hint": {"text":"Watch out: one lake is salty."},
+      "difficultyTier": "medium",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8602af3829e0f203",
+      "questionType": "true_false",
+      "prompt": {"text":"There is more fresh water in the ground than in all of Earth's lakes and rivers put together."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Groundwater is about 30 percent of fresh water, while lakes and rivers hold less than 1 percent."},
+      "hint": {"text":"Compare groundwater with lakes and rivers."},
+      "difficultyTier": "medium",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_25744d6028e552a7",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these places in order from the most fresh water to the least."},
+      "items": [
+        {"id":"a","content":{"text":"glaciers and ice caps"},"correctPosition":0},
+        {"id":"b","content":{"text":"groundwater"},"correctPosition":1},
+        {"id":"c","content":{"text":"lakes"},"correctPosition":2},
+        {"id":"d","content":{"text":"rivers"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Ice holds about two thirds of fresh water and groundwater about 30 percent. Lakes hold far less, and rivers hold the least."},
+      "hint": {"text":"Start with frozen water."},
+      "difficultyTier": "hard",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4062616f10a50076",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How much of Earth's water is in the atmosphere as water vapor and clouds at any one time?"},
+      "options": [
+        {"id":"a","content":{"text":"more than all the oceans hold"},"isCorrect":false},
+        {"id":"b","content":{"text":"about half of all the water"},"isCorrect":false},
+        {"id":"c","content":{"text":"a tiny part, much less than 1 percent"},"isCorrect":true},
+        {"id":"d","content":{"text":"about a quarter of all the water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Even though clouds can look huge, the air holds only a tiny fraction of Earth's water at any moment."},
+      "hint": {"text":"Compare the sky's clouds with all the oceans."},
+      "difficultyTier": "medium",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e63aa18be90918d2",
+      "questionType": "fill_blank",
+      "prompt": {"text":"About 97 percent of Earth's water is found in the ____."},
+      "answer": {"acceptedValues":["oceans","ocean","sea","seas"],"displayAnswer":"oceans"},
+      "explanation": {"text":"Almost all of Earth's water is salty ocean water."},
+      "hint": {"text":"It's salty and covers most of Earth."},
+      "difficultyTier": "easy",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c3fd79fc25898d61",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A town gets its drinking water from wells. Where does that water come from?"},
+      "options": [
+        {"id":"a","content":{"text":"ocean water piped in from the coast"},"isCorrect":false},
+        {"id":"b","content":{"text":"water vapor pulled out of the clouds"},"isCorrect":false},
+        {"id":"c","content":{"text":"ice carried down from the North Pole"},"isCorrect":false},
+        {"id":"d","content":{"text":"groundwater stored in soil and rock"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Wells are dug down to reach groundwater, the water filling spaces in soil and rock underground."},
+      "hint": {"text":"Where does a well go?"},
+      "difficultyTier": "easy",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3e7346be4b151ad1",
+      "questionType": "true_false",
+      "prompt": {"text":"If all of Earth's water fit in a gallon jug, the fresh water in lakes and rivers would be less than a spoonful."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lakes and rivers hold a tiny share, about one hundredth of 1 percent of all water, which is less than a teaspoon from a gallon."},
+      "hint": {"text":"Most water is salty, and most fresh water is frozen or underground."},
+      "difficultyTier": "hard",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fceee15c1bb1e32f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Antarctica is covered by a sheet of ice. What does that ice mean for Earth's water?"},
+      "options": [
+        {"id":"a","content":{"text":"It holds most of Earth's fresh water, frozen."},"isCorrect":true},
+        {"id":"b","content":{"text":"It holds most of Earth's salt water, frozen."},"isCorrect":false},
+        {"id":"c","content":{"text":"It holds water that is part of the geosphere."},"isCorrect":false},
+        {"id":"d","content":{"text":"It holds very little water compared with lakes."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Antarctic ice sheet is frozen fresh water, and it holds most of the fresh water on Earth."},
+      "hint": {"text":"Is glacier ice salty or fresh?"},
+      "difficultyTier": "hard",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3ff6d016785deb34",
+      "questionType": "multi_select",
+      "prompt": {"text":"A student says, \"We can't run out of usable fresh water, because Earth has so much water.\" Which facts show the student is mistaken? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Most fresh water is frozen in ice."},"isCorrect":true},
+        {"id":"b","content":{"text":"Groundwater is part of the atmosphere."},"isCorrect":false},
+        {"id":"c","content":{"text":"Lakes and rivers hold a tiny part of fresh water."},"isCorrect":true},
+        {"id":"d","content":{"text":"About 97 percent of Earth's water is salty."},"isCorrect":true},
+        {"id":"e","content":{"text":"Ocean water is fresh once it is cold."},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Most water is salty, and most fresh water is locked in ice or underground, so the water people can easily use is limited."},
+      "hint": {"text":"Which facts are true, and which show fresh water is limited?"},
+      "difficultyTier": "hard",
+      "tags": ["water-distribution"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.5-ESS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

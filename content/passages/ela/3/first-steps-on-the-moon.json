@@ -1,0 +1,134 @@
+{
+  "id": "first-steps-on-the-moon",
+  "skillId": "ela-3-reading-informational",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "title": "The First Steps on the Moon",
+  "kind": "informational",
+  "source": {"type":"original","author":"mindmesh-ca","aiAssisted":true},
+  "paragraphs": [
+    "For thousands of years, people looked up at the Moon and wondered what it would be like to walk there. On July 20, 1969, two people finally did.",
+    "The trip began on July 16. A giant rocket lifted off from Florida carrying three astronauts: Neil Armstrong, Buzz Aldrin and Michael Collins. Their trip was called Apollo 11. It took them about three days to reach the Moon.",
+    "When they got there, Armstrong and Aldrin climbed into a small lander named the Eagle. They flew it down to the Moon's surface. Collins stayed behind, flying around the Moon in the main spacecraft, called Columbia.",
+    "Armstrong stepped out first. As his boot touched the dusty ground, he said it was one small step for a man, but one giant leap for mankind. Millions of people around the world watched on television.",
+    "Armstrong and Aldrin spent about two and a half hours walking on the Moon. They collected rocks and dust for scientists to study. They also set up an American flag and left behind a sign. It says that people from Earth came \"in peace for all mankind.\"",
+    "The Moon has no wind or rain, so the astronauts' footprints may still be there today. On July 24, all three astronauts splashed down safely in the Pacific Ocean. They were home from a place about 239,000 miles away."
+  ],
+  "items": [
+    {
+      "id": "q_0d1edc66ccb07504",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who stayed in Columbia while the other two astronauts landed?"},
+      "options": [
+        {"id":"a","content":{"text":"Michael Collins"},"isCorrect":true},
+        {"id":"b","content":{"text":"Neil Armstrong"},"isCorrect":false},
+        {"id":"c","content":{"text":"Buzz Aldrin"},"isCorrect":false},
+        {"id":"d","content":{"text":"No one stayed behind."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 3 says Collins stayed behind, flying around the Moon in the main spacecraft, called Columbia."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.1"],
+      "dok": 1,
+      "hint": {"text":"Look at paragraph 3."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5d6c92a94bcfa9cd",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these events in the order they happened."},
+      "items": [
+        {"id":"a","content":{"text":"A rocket lifts off from Florida."},"correctPosition":0},
+        {"id":"b","content":{"text":"Armstrong and Aldrin fly the Eagle down to the Moon."},"correctPosition":1},
+        {"id":"c","content":{"text":"Armstrong steps onto the Moon first."},"correctPosition":2},
+        {"id":"d","content":{"text":"The astronauts collect rocks and dust."},"correctPosition":3},
+        {"id":"e","content":{"text":"The astronauts splash down in the Pacific Ocean."},"correctPosition":4}
+      ],
+      "explanation": {"text":"The liftoff is on July 16 (paragraph 2), then the landing (paragraph 3), the first step (paragraph 4), collecting rocks (paragraph 5) and the splashdown on July 24 (paragraph 6)."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.3"],
+      "dok": 2,
+      "hint": {"text":"Use the dates and the order of the paragraphs."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2657b2d9b4176822",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why might the astronauts' footprints still be on the Moon?"},
+      "options": [
+        {"id":"a","content":{"text":"The astronauts covered them with a flag."},"isCorrect":false},
+        {"id":"b","content":{"text":"Scientists visit the Moon to keep them safe."},"isCorrect":false},
+        {"id":"c","content":{"text":"The Moon's dust is too hard to move."},"isCorrect":false},
+        {"id":"d","content":{"text":"The Moon has no wind or rain to wipe them away."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Paragraph 6 links a cause and an effect: the Moon has no wind or rain, so the footprints may still be there."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.8"],
+      "dok": 2,
+      "hint": {"text":"Read the first sentence of paragraph 6."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cf7790a5333e6dfa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In paragraph 3, the Eagle is called a \"lander.\" What is a lander?"},
+      "options": [
+        {"id":"a","content":{"text":"a person who explores the Moon's land"},"isCorrect":false},
+        {"id":"b","content":{"text":"a rocket that keeps circling the Moon"},"isCorrect":false},
+        {"id":"c","content":{"text":"a craft built to set down on a surface"},"isCorrect":true},
+        {"id":"d","content":{"text":"a map that shows the Moon's land"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Armstrong and Aldrin flew the Eagle down to the Moon's surface, while Columbia kept flying around the Moon. A lander sets down on a surface."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.4"],
+      "dok": 2,
+      "hint": {"text":"What did Armstrong and Aldrin do with the Eagle?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0bb0cc0c12558b3b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main idea of the passage?"},
+      "options": [
+        {"id":"a","content":{"text":"In 1969, astronauts made the first trip to walk on the Moon."},"isCorrect":true},
+        {"id":"b","content":{"text":"The Moon is about 239,000 miles from Earth."},"isCorrect":false},
+        {"id":"c","content":{"text":"Michael Collins flew around the Moon in Columbia."},"isCorrect":false},
+        {"id":"d","content":{"text":"Millions of people watched television in 1969."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every paragraph tells part of the Apollo 11 trip, the first time people walked on the Moon. The other choices are details."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.2"],
+      "dok": 2,
+      "hint": {"text":"Which choice is about the whole passage?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_98f2a960b62f0ace",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Paragraph 1 says people \"wondered what it would be like to walk there.\" Why does the author begin this way?"},
+      "options": [
+        {"id":"a","content":{"text":"to explain how rockets are built"},"isCorrect":false},
+        {"id":"b","content":{"text":"to show it was a very old dream"},"isCorrect":true},
+        {"id":"c","content":{"text":"to tell the date the rocket landed"},"isCorrect":false},
+        {"id":"d","content":{"text":"to describe what the Moon is made of"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Starting with thousands of years of wondering shows how big it was when two people finally walked there in 1969."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.8"],
+      "dok": 3,
+      "hint": {"text":"How long had people wondered?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

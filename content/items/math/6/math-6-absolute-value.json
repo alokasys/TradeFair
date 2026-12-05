@@ -1,0 +1,103 @@
+{
+  "skillId": "math-6-absolute-value",
+  "subject": "math",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_f14bbf05f9c806b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"|-7| = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-7"},"isCorrect":false},
+        {"id":"b","content":{"text":"0"},"isCorrect":false},
+        {"id":"c","content":{"text":"7"},"isCorrect":true},
+        {"id":"d","content":{"text":"14"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Absolute value is the distance from zero, always non-negative: |-7| = 7."},
+      "difficultyTier": "easy",
+      "tags": ["absolute-value"],
+      "irt": {"a":1,"b":-1.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_037a2e4c40db8a12",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"|5| = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-5"},"isCorrect":false},
+        {"id":"b","content":{"text":"0"},"isCorrect":false},
+        {"id":"c","content":{"text":"5"},"isCorrect":true},
+        {"id":"d","content":{"text":"10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The absolute value of a positive number is itself: |5| = 5."},
+      "difficultyTier": "easy",
+      "tags": ["absolute-value"],
+      "irt": {"a":1,"b":-1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_abc6789393991b08",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which number has the greatest absolute value?"},
+      "options": [
+        {"id":"a","content":{"text":"-8"},"isCorrect":true},
+        {"id":"b","content":{"text":"3"},"isCorrect":false},
+        {"id":"c","content":{"text":"-5"},"isCorrect":false},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"|-8| = 8, which is larger than |3|=3, |-5|=5, and |6|=6."},
+      "difficultyTier": "medium",
+      "tags": ["absolute-value","comparing"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6c6679a6eb5bd5e6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"|-3| + |4| = ?"},
+      "options": [
+        {"id":"a","content":{"text":"1"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":true},
+        {"id":"c","content":{"text":"-1"},"isCorrect":false},
+        {"id":"d","content":{"text":"-7"},"isCorrect":false}
+      ],
+      "explanation": {"text":"|-3| = 3 and |4| = 4, so 3 + 4 = 7."},
+      "difficultyTier": "medium",
+      "tags": ["absolute-value"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5f58d0704a4287d5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which number(s) are 6 units from 0 on the number line?"},
+      "options": [
+        {"id":"a","content":{"text":"6, but not -6"},"isCorrect":false},
+        {"id":"b","content":{"text":"-6, but not 6"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both 6 and -6"},"isCorrect":true},
+        {"id":"d","content":{"text":"0"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Both 6 and -6 are exactly 6 units from zero, in opposite directions."},
+      "difficultyTier": "medium",
+      "tags": ["absolute-value","number-line"],
+      "irt": {"a":1,"b":0.3,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_dc608f9f984ec0f3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Order these by absolute value, least to greatest: -2, 5, -6, 1"},
+      "options": [
+        {"id":"a","content":{"text":"1, -2, 5, -6"},"isCorrect":true},
+        {"id":"b","content":{"text":"-6, 5, -2, 1"},"isCorrect":false},
+        {"id":"c","content":{"text":"1, -2, -6, 5"},"isCorrect":false},
+        {"id":"d","content":{"text":"-2, 1, 5, -6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Absolute values are 2, 5, 6, 1. Ordered least to greatest: 1(|1|), -2(|2|), 5(|5|), -6(|6|)."},
+      "difficultyTier": "hard",
+      "tags": ["absolute-value","ordering"],
+      "irt": {"a":1,"b":1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

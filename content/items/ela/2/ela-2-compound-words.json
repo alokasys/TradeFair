@@ -1,0 +1,1057 @@
+{
+  "skillId": "ela-2-compound-words",
+  "subject": "ela",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_c4581427e980fdb9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What two words make up \"sunshine\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sun + she"},"isCorrect":false},
+        {"id":"b","content":{"text":"sun + shine"},"isCorrect":true},
+        {"id":"c","content":{"text":"son + shine"},"isCorrect":false},
+        {"id":"d","content":{"text":"sun + line"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Sunshine\" = sun + shine. A compound word is made of two smaller words joined together."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","vocabulary"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7f2de96e92dd8d33",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a compound word?"},
+      "options": [
+        {"id":"a","content":{"text":"happy"},"isCorrect":false},
+        {"id":"b","content":{"text":"running"},"isCorrect":false},
+        {"id":"c","content":{"text":"butterfly"},"isCorrect":true},
+        {"id":"d","content":{"text":"playing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Butterfly\" = butter + fly. It is a compound word made from two smaller words."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_57b7fe42dcd9bfa9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What compound word means \"a book where you write your thoughts\"?"},
+      "options": [
+        {"id":"a","content":{"text":"notebook"},"isCorrect":true},
+        {"id":"b","content":{"text":"bookcase"},"isCorrect":false},
+        {"id":"c","content":{"text":"textbook"},"isCorrect":false},
+        {"id":"d","content":{"text":"bookmark"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Notebook\" = note + book."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","vocabulary"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_daec94359ae72170",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"sunflower\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sun + flower"},"isCorrect":true},
+        {"id":"b","content":{"text":"rain + coat"},"isCorrect":false},
+        {"id":"c","content":{"text":"foot + ball"},"isCorrect":false},
+        {"id":"d","content":{"text":"birth + day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"sunflower\" is made from \"sun\" and \"flower\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b93b253149722f8f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"sunflower\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a flying insect with colorful wings"},"isCorrect":false},
+        {"id":"b","content":{"text":"a game played by kicking a ball"},"isCorrect":false},
+        {"id":"c","content":{"text":"the day someone was born, celebrated every year"},"isCorrect":false},
+        {"id":"d","content":{"text":"a tall flower that often turns to face the sun"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"sunflower\" means a tall flower that often turns to face the sun."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b83682782c698ca1",
+      "questionType": "true_false",
+      "prompt": {"text":"\"sunflower\" is made from the words \"sun\" and \"flower\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"sun\" + \"flower\" = \"sunflower\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8c18fb1469e69ceb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"raincoat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"birth + day"},"isCorrect":false},
+        {"id":"b","content":{"text":"foot + ball"},"isCorrect":false},
+        {"id":"c","content":{"text":"rain + coat"},"isCorrect":true},
+        {"id":"d","content":{"text":"butter + fly"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"raincoat\" is made from \"rain\" and \"coat\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_360997f636b4195b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"raincoat\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a flying insect with colorful wings"},"isCorrect":false},
+        {"id":"b","content":{"text":"the day someone was born, celebrated every year"},"isCorrect":false},
+        {"id":"c","content":{"text":"a coat worn to stay dry in the rain"},"isCorrect":true},
+        {"id":"d","content":{"text":"a brush used to clean your teeth"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"raincoat\" means a coat worn to stay dry in the rain."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_116ead392b970e47",
+      "questionType": "true_false",
+      "prompt": {"text":"\"raincoat\" is made from the words \"rain\" and \"coat\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"rain\" + \"coat\" = \"raincoat\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aebc83a15cda36e7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"football\"?"},
+      "options": [
+        {"id":"a","content":{"text":"butter + fly"},"isCorrect":false},
+        {"id":"b","content":{"text":"birth + day"},"isCorrect":false},
+        {"id":"c","content":{"text":"foot + ball"},"isCorrect":true},
+        {"id":"d","content":{"text":"tooth + brush"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"football\" is made from \"foot\" and \"ball\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5b0d8b87882a5e06",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"football\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a flying insect with colorful wings"},"isCorrect":false},
+        {"id":"b","content":{"text":"a game played by kicking a ball"},"isCorrect":true},
+        {"id":"c","content":{"text":"a brush used to clean your teeth"},"isCorrect":false},
+        {"id":"d","content":{"text":"a bag carried on your back"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"football\" means a game played by kicking a ball."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f9e948389d8bf8c",
+      "questionType": "true_false",
+      "prompt": {"text":"\"football\" is made from the words \"foot\" and \"ball\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"foot\" + \"ball\" = \"football\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_beb20df95b45e582",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"birthday\"?"},
+      "options": [
+        {"id":"a","content":{"text":"birth + day"},"isCorrect":true},
+        {"id":"b","content":{"text":"butter + fly"},"isCorrect":false},
+        {"id":"c","content":{"text":"tooth + brush"},"isCorrect":false},
+        {"id":"d","content":{"text":"back + pack"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"birthday\" is made from \"birth\" and \"day\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e2a2eacdc16f0dbe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"birthday\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a bag carried on your back"},"isCorrect":false},
+        {"id":"b","content":{"text":"a brush used to clean your teeth"},"isCorrect":false},
+        {"id":"c","content":{"text":"the day someone was born, celebrated every year"},"isCorrect":true},
+        {"id":"d","content":{"text":"a figure made of packed snow, shaped like a person"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"birthday\" means the day someone was born, celebrated every year."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c30c18b758431c92",
+      "questionType": "true_false",
+      "prompt": {"text":"\"birthday\" is made from the words \"birth\" and \"day\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"birth\" + \"day\" = \"birthday\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6b9726ea7ed25c99",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"butterfly\"?"},
+      "options": [
+        {"id":"a","content":{"text":"back + pack"},"isCorrect":false},
+        {"id":"b","content":{"text":"tooth + brush"},"isCorrect":false},
+        {"id":"c","content":{"text":"butter + fly"},"isCorrect":true},
+        {"id":"d","content":{"text":"snow + man"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"butterfly\" is made from \"butter\" and \"fly\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_56ca980aafc3900a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"butterfly\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a figure made of packed snow, shaped like a person"},"isCorrect":false},
+        {"id":"b","content":{"text":"a bag carried on your back"},"isCorrect":false},
+        {"id":"c","content":{"text":"a flying insect with colorful wings"},"isCorrect":true},
+        {"id":"d","content":{"text":"a boat that uses a sail and wind to move"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"butterfly\" means a flying insect with colorful wings."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e8e12d51db45f5c4",
+      "questionType": "true_false",
+      "prompt": {"text":"\"butterfly\" is made from the words \"butter\" and \"fly\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"butter\" + \"fly\" = \"butterfly\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_502329d76649b475",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"toothbrush\"?"},
+      "options": [
+        {"id":"a","content":{"text":"back + pack"},"isCorrect":false},
+        {"id":"b","content":{"text":"tooth + brush"},"isCorrect":true},
+        {"id":"c","content":{"text":"snow + man"},"isCorrect":false},
+        {"id":"d","content":{"text":"sail + boat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"toothbrush\" is made from \"tooth\" and \"brush\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3f5be718d0314163",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"toothbrush\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a room where a bed is kept for sleeping"},"isCorrect":false},
+        {"id":"b","content":{"text":"a figure made of packed snow, shaped like a person"},"isCorrect":false},
+        {"id":"c","content":{"text":"a boat that uses a sail and wind to move"},"isCorrect":false},
+        {"id":"d","content":{"text":"a brush used to clean your teeth"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"toothbrush\" means a brush used to clean your teeth."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_44d50688ce22e2eb",
+      "questionType": "true_false",
+      "prompt": {"text":"\"toothbrush\" is made from the words \"tooth\" and \"brush\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"tooth\" + \"brush\" = \"toothbrush\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ef412dcd98716788",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"backpack\"?"},
+      "options": [
+        {"id":"a","content":{"text":"snow + man"},"isCorrect":false},
+        {"id":"b","content":{"text":"back + pack"},"isCorrect":true},
+        {"id":"c","content":{"text":"sail + boat"},"isCorrect":false},
+        {"id":"d","content":{"text":"bed + room"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"backpack\" is made from \"back\" and \"pack\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8955ab616f83aeb7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"backpack\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a small house built for a dog"},"isCorrect":false},
+        {"id":"b","content":{"text":"a boat that uses a sail and wind to move"},"isCorrect":false},
+        {"id":"c","content":{"text":"a room where a bed is kept for sleeping"},"isCorrect":false},
+        {"id":"d","content":{"text":"a bag carried on your back"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"backpack\" means a bag carried on your back."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_552a3515d3068549",
+      "questionType": "true_false",
+      "prompt": {"text":"\"backpack\" is made from the words \"back\" and \"pack\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"back\" + \"pack\" = \"backpack\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a3a3f5afc1e21fe8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"snowman\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sail + boat"},"isCorrect":false},
+        {"id":"b","content":{"text":"snow + man"},"isCorrect":true},
+        {"id":"c","content":{"text":"bed + room"},"isCorrect":false},
+        {"id":"d","content":{"text":"dog + house"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"snowman\" is made from \"snow\" and \"man\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e3132b29eabcaeaf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"snowman\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"an arc of colors that appears in the sky after rain"},"isCorrect":false},
+        {"id":"b","content":{"text":"a room where a bed is kept for sleeping"},"isCorrect":false},
+        {"id":"c","content":{"text":"a small house built for a dog"},"isCorrect":false},
+        {"id":"d","content":{"text":"a figure made of packed snow, shaped like a person"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"snowman\" means a figure made of packed snow, shaped like a person."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b8542ff2f2bf1c80",
+      "questionType": "true_false",
+      "prompt": {"text":"\"snowman\" is made from the words \"snow\" and \"man\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"snow\" + \"man\" = \"snowman\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4dee3e2df9f65cb0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"sailboat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bed + room"},"isCorrect":false},
+        {"id":"b","content":{"text":"sail + boat"},"isCorrect":true},
+        {"id":"c","content":{"text":"dog + house"},"isCorrect":false},
+        {"id":"d","content":{"text":"rain + bow"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"sailboat\" is made from \"sail\" and \"boat\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bcf9e044f99a08c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"sailboat\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a boat that uses a sail and wind to move"},"isCorrect":true},
+        {"id":"b","content":{"text":"a small house built for a dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"an arc of colors that appears in the sky after rain"},"isCorrect":false},
+        {"id":"d","content":{"text":"a star-shaped sea animal that lives on the ocean floor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"sailboat\" means a boat that uses a sail and wind to move."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e6176867fe8f73b9",
+      "questionType": "true_false",
+      "prompt": {"text":"\"sailboat\" is made from the words \"sail\" and \"boat\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"sail\" + \"boat\" = \"sailboat\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3aaf9b5b62eea560",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"bedroom\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dog + house"},"isCorrect":false},
+        {"id":"b","content":{"text":"bed + room"},"isCorrect":true},
+        {"id":"c","content":{"text":"rain + bow"},"isCorrect":false},
+        {"id":"d","content":{"text":"star + fish"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bedroom\" is made from \"bed\" and \"room\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0141bbef92587e37",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"bedroom\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a small, individual cake baked in a cup-shaped holder"},"isCorrect":false},
+        {"id":"b","content":{"text":"an arc of colors that appears in the sky after rain"},"isCorrect":false},
+        {"id":"c","content":{"text":"a star-shaped sea animal that lives on the ocean floor"},"isCorrect":false},
+        {"id":"d","content":{"text":"a room where a bed is kept for sleeping"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"bedroom\" means a room where a bed is kept for sleeping."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_06ea1fe3537c293c",
+      "questionType": "true_false",
+      "prompt": {"text":"\"bedroom\" is made from the words \"bed\" and \"room\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"bed\" + \"room\" = \"bedroom\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dd982edf19277403",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"doghouse\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cup + cake"},"isCorrect":false},
+        {"id":"b","content":{"text":"rain + bow"},"isCorrect":false},
+        {"id":"c","content":{"text":"star + fish"},"isCorrect":false},
+        {"id":"d","content":{"text":"dog + house"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"doghouse\" is made from \"dog\" and \"house\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e4478d2f1c63e7bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"doghouse\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"corn kernels that puff up into a fluffy snack when heated"},"isCorrect":false},
+        {"id":"b","content":{"text":"a star-shaped sea animal that lives on the ocean floor"},"isCorrect":false},
+        {"id":"c","content":{"text":"a small, individual cake baked in a cup-shaped holder"},"isCorrect":false},
+        {"id":"d","content":{"text":"a small house built for a dog"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"doghouse\" means a small house built for a dog."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b237c4224438714e",
+      "questionType": "true_false",
+      "prompt": {"text":"\"doghouse\" is made from the words \"dog\" and \"house\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"dog\" + \"house\" = \"doghouse\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8f9c35ce7249dea2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"rainbow\"?"},
+      "options": [
+        {"id":"a","content":{"text":"rain + bow"},"isCorrect":true},
+        {"id":"b","content":{"text":"star + fish"},"isCorrect":false},
+        {"id":"c","content":{"text":"cup + cake"},"isCorrect":false},
+        {"id":"d","content":{"text":"pop + corn"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"rainbow\" is made from \"rain\" and \"bow\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6f4d71a13c65cbd1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"rainbow\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a person's mother's or father's mother"},"isCorrect":false},
+        {"id":"b","content":{"text":"a small, individual cake baked in a cup-shaped holder"},"isCorrect":false},
+        {"id":"c","content":{"text":"corn kernels that puff up into a fluffy snack when heated"},"isCorrect":false},
+        {"id":"d","content":{"text":"an arc of colors that appears in the sky after rain"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"rainbow\" means an arc of colors that appears in the sky after rain."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_728fa094fe61fe0b",
+      "questionType": "true_false",
+      "prompt": {"text":"\"rainbow\" is made from the words \"rain\" and \"bow\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"rain\" + \"bow\" = \"rainbow\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5ce44363349e385e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"starfish\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cup + cake"},"isCorrect":false},
+        {"id":"b","content":{"text":"star + fish"},"isCorrect":true},
+        {"id":"c","content":{"text":"pop + corn"},"isCorrect":false},
+        {"id":"d","content":{"text":"grand + mother"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"starfish\" is made from \"star\" and \"fish\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_09ab2a15e6669342",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"starfish\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a star-shaped sea animal that lives on the ocean floor"},"isCorrect":true},
+        {"id":"b","content":{"text":"corn kernels that puff up into a fluffy snack when heated"},"isCorrect":false},
+        {"id":"c","content":{"text":"a person's mother's or father's mother"},"isCorrect":false},
+        {"id":"d","content":{"text":"a book of blank pages used for writing notes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"starfish\" means a star-shaped sea animal that lives on the ocean floor."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4a858dd0aaabe92d",
+      "questionType": "true_false",
+      "prompt": {"text":"\"starfish\" is made from the words \"star\" and \"fish\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"star\" + \"fish\" = \"starfish\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3c507b6befeccb6a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"cupcake\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pop + corn"},"isCorrect":false},
+        {"id":"b","content":{"text":"cup + cake"},"isCorrect":true},
+        {"id":"c","content":{"text":"grand + mother"},"isCorrect":false},
+        {"id":"d","content":{"text":"note + book"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cupcake\" is made from \"cup\" and \"cake\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_61c5649e83a54f72",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"cupcake\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a person's mother's or father's mother"},"isCorrect":false},
+        {"id":"b","content":{"text":"a small, individual cake baked in a cup-shaped holder"},"isCorrect":true},
+        {"id":"c","content":{"text":"a book of blank pages used for writing notes"},"isCorrect":false},
+        {"id":"d","content":{"text":"the light that comes from the moon at night"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cupcake\" means a small, individual cake baked in a cup-shaped holder."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9507d9f26d7d4311",
+      "questionType": "true_false",
+      "prompt": {"text":"\"cupcake\" is made from the words \"cup\" and \"cake\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"cup\" + \"cake\" = \"cupcake\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_65e7f6bcd86168b6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"popcorn\"?"},
+      "options": [
+        {"id":"a","content":{"text":"grand + mother"},"isCorrect":false},
+        {"id":"b","content":{"text":"pop + corn"},"isCorrect":true},
+        {"id":"c","content":{"text":"note + book"},"isCorrect":false},
+        {"id":"d","content":{"text":"moon + light"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"popcorn\" is made from \"pop\" and \"corn\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bbed19d9fe4b7f26",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"popcorn\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"the light that comes from the moon at night"},"isCorrect":false},
+        {"id":"b","content":{"text":"a book of blank pages used for writing notes"},"isCorrect":false},
+        {"id":"c","content":{"text":"corn kernels that puff up into a fluffy snack when heated"},"isCorrect":true},
+        {"id":"d","content":{"text":"a sudden shaking of the ground caused by moving rock deep underground"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"popcorn\" means corn kernels that puff up into a fluffy snack when heated."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d689d75fb9ce89e1",
+      "questionType": "true_false",
+      "prompt": {"text":"\"popcorn\" is made from the words \"pop\" and \"corn\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"pop\" + \"corn\" = \"popcorn\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_98c6a24bef87e84f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"grandmother\"?"},
+      "options": [
+        {"id":"a","content":{"text":"grand + mother"},"isCorrect":true},
+        {"id":"b","content":{"text":"note + book"},"isCorrect":false},
+        {"id":"c","content":{"text":"moon + light"},"isCorrect":false},
+        {"id":"d","content":{"text":"earth + quake"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"grandmother\" is made from \"grand\" and \"mother\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b841fac94637146e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"grandmother\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a sudden shaking of the ground caused by moving rock deep underground"},"isCorrect":false},
+        {"id":"b","content":{"text":"the light that comes from the moon at night"},"isCorrect":false},
+        {"id":"c","content":{"text":"a person's mother's or father's mother"},"isCorrect":true},
+        {"id":"d","content":{"text":"a game where players try to throw a ball through a hoop"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"grandmother\" means a person's mother's or father's mother."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5dabd3a1143a7239",
+      "questionType": "true_false",
+      "prompt": {"text":"\"grandmother\" is made from the words \"grand\" and \"mother\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"grand\" + \"mother\" = \"grandmother\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eedba6aef1dc8816",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"notebook\"?"},
+      "options": [
+        {"id":"a","content":{"text":"note + book"},"isCorrect":true},
+        {"id":"b","content":{"text":"moon + light"},"isCorrect":false},
+        {"id":"c","content":{"text":"earth + quake"},"isCorrect":false},
+        {"id":"d","content":{"text":"basket + ball"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"notebook\" is made from \"note\" and \"book\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_07b93927040c7a9e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"notebook\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a book of blank pages used for writing notes"},"isCorrect":true},
+        {"id":"b","content":{"text":"a sudden shaking of the ground caused by moving rock deep underground"},"isCorrect":false},
+        {"id":"c","content":{"text":"a game where players try to throw a ball through a hoop"},"isCorrect":false},
+        {"id":"d","content":{"text":"a tall flower that often turns to face the sun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"notebook\" means a book of blank pages used for writing notes."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3ff58e65febc8282",
+      "questionType": "true_false",
+      "prompt": {"text":"\"notebook\" is made from the words \"note\" and \"book\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"note\" + \"book\" = \"notebook\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_857c4ca4aa37bf88",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"moonlight\"?"},
+      "options": [
+        {"id":"a","content":{"text":"earth + quake"},"isCorrect":false},
+        {"id":"b","content":{"text":"moon + light"},"isCorrect":true},
+        {"id":"c","content":{"text":"basket + ball"},"isCorrect":false},
+        {"id":"d","content":{"text":"sun + flower"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"moonlight\" is made from \"moon\" and \"light\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e0176247feea46ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"moonlight\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a game where players try to throw a ball through a hoop"},"isCorrect":false},
+        {"id":"b","content":{"text":"the light that comes from the moon at night"},"isCorrect":true},
+        {"id":"c","content":{"text":"a tall flower that often turns to face the sun"},"isCorrect":false},
+        {"id":"d","content":{"text":"a coat worn to stay dry in the rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"moonlight\" means the light that comes from the moon at night."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3227a32772a1e986",
+      "questionType": "true_false",
+      "prompt": {"text":"\"moonlight\" is made from the words \"moon\" and \"light\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"moon\" + \"light\" = \"moonlight\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_abe154a271e8d854",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"earthquake\"?"},
+      "options": [
+        {"id":"a","content":{"text":"rain + coat"},"isCorrect":false},
+        {"id":"b","content":{"text":"basket + ball"},"isCorrect":false},
+        {"id":"c","content":{"text":"sun + flower"},"isCorrect":false},
+        {"id":"d","content":{"text":"earth + quake"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"earthquake\" is made from \"earth\" and \"quake\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a18cb58e7cb0d90e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"earthquake\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a tall flower that turns to face the sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sudden shaking of the ground"},"isCorrect":true},
+        {"id":"c","content":{"text":"a coat worn to stay dry in the rain"},"isCorrect":false},
+        {"id":"d","content":{"text":"a game played by kicking a ball"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earthquake joins earth and quake, which means to shake. So an earthquake is a shaking of the earth, or ground."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dc11f81e9ed6207a",
+      "questionType": "true_false",
+      "prompt": {"text":"\"earthquake\" is made from the words \"earth\" and \"quake\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"earth\" + \"quake\" = \"earthquake\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4812ed92ec1bb01f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two smaller words make up the compound word \"basketball\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sun + flower"},"isCorrect":false},
+        {"id":"b","content":{"text":"basket + ball"},"isCorrect":true},
+        {"id":"c","content":{"text":"rain + coat"},"isCorrect":false},
+        {"id":"d","content":{"text":"foot + ball"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"basketball\" is made from \"basket\" and \"ball\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e83d9f7963b1c4ba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the compound word \"basketball\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a coat worn to stay dry in the rain"},"isCorrect":false},
+        {"id":"b","content":{"text":"a game where players try to throw a ball through a hoop"},"isCorrect":true},
+        {"id":"c","content":{"text":"a game played by kicking a ball"},"isCorrect":false},
+        {"id":"d","content":{"text":"the day someone was born, celebrated every year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"basketball\" means a game where players try to throw a ball through a hoop."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7d416a8104c337b0",
+      "questionType": "true_false",
+      "prompt": {"text":"\"basketball\" is made from the words \"basket\" and \"ball\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"basket\" + \"ball\" = \"basketball\"."},
+      "difficultyTier": "easy",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cfe447c45cae6698",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Combine \"sun\" and \"flower\" to make one compound word: ____"},
+      "answer": {"acceptedValues":["sunflower"],"displayAnswer":"sunflower"},
+      "explanation": {"text":"\"sun\" + \"flower\" = \"sunflower\"."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a8101bb6e3aa94dd",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Combine \"birth\" and \"day\" to make one compound word: ____"},
+      "answer": {"acceptedValues":["birthday"],"displayAnswer":"birthday"},
+      "explanation": {"text":"\"birth\" + \"day\" = \"birthday\"."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9048c583d52001ca",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Combine \"back\" and \"pack\" to make one compound word: ____"},
+      "answer": {"acceptedValues":["backpack"],"displayAnswer":"backpack"},
+      "explanation": {"text":"\"back\" + \"pack\" = \"backpack\"."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e1992676c2edd5ac",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Combine \"dog\" and \"house\" to make one compound word: ____"},
+      "answer": {"acceptedValues":["doghouse"],"displayAnswer":"doghouse"},
+      "explanation": {"text":"\"dog\" + \"house\" = \"doghouse\"."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_700a703d25ffecf7",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Combine \"cup\" and \"cake\" to make one compound word: ____"},
+      "answer": {"acceptedValues":["cupcake"],"displayAnswer":"cupcake"},
+      "explanation": {"text":"\"cup\" + \"cake\" = \"cupcake\"."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2fac2ce1380a14b6",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Combine \"note\" and \"book\" to make one compound word: ____"},
+      "answer": {"acceptedValues":["notebook"],"displayAnswer":"notebook"},
+      "explanation": {"text":"\"note\" + \"book\" = \"notebook\"."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3b4dbbc6f6b27c0f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A compound word is:"},
+      "options": [
+        {"id":"a","content":{"text":"A word that rhymes with another word"},"isCorrect":false},
+        {"id":"b","content":{"text":"A word with a silent letter, like knee or lamb"},"isCorrect":false},
+        {"id":"c","content":{"text":"Two smaller words joined together to make a new word"},"isCorrect":true},
+        {"id":"d","content":{"text":"A word borrowed from another language, like taco"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A compound word combines two smaller words into one new word with its own meaning."},
+      "difficultyTier": "medium",
+      "tags": ["compound-words","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

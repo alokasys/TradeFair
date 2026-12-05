@@ -1,0 +1,134 @@
+{
+  "id": "from-egg-to-frog",
+  "skillId": "ela-3-reading-informational",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "title": "From Egg to Frog",
+  "kind": "informational",
+  "source": {"type":"original","author":"mindmesh-ca","aiAssisted":true},
+  "paragraphs": [
+    "A frog does not look like a frog when it begins its life. Its body changes again and again as it grows. This kind of big change in body shape is called metamorphosis.",
+    "A mother frog lays her eggs in a pond. Many frogs lay hundreds or even thousands of eggs at one time. Each tiny egg is wrapped in clear jelly. The jelly keeps the egg wet and makes it hard for other animals to grab.",
+    "After a week or two, a tadpole wiggles out of each egg. A tadpole has a long tail for swimming. It breathes underwater with gills, just like a fish. It spends its days eating tiny plants called algae.",
+    "Soon, the tadpole begins to change. First, two back legs grow. Next, two front legs pop out. Lungs form inside its body, so it can breathe air. The tadpole swims to the top of the water to take gulps of air.",
+    "Then the tail starts to shrink. The young frog's body uses the tail as food while it changes. At this stage, the young frog is called a froglet. It looks like a small frog with a stubby tail.",
+    "Finally, the tail is gone. The adult frog can hop onto land and catch insects with its long, sticky tongue. For many kinds of frogs, the change from egg to frog takes about three or four months. One day, a female frog may lay eggs of her own, and the cycle begins again."
+  ],
+  "items": [
+    {
+      "id": "q_0ba0732c0ec29a50",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the clear jelly around a frog egg do?"},
+      "options": [
+        {"id":"a","content":{"text":"keeps the egg wet and safe"},"isCorrect":true},
+        {"id":"b","content":{"text":"feeds the tadpole after it hatches"},"isCorrect":false},
+        {"id":"c","content":{"text":"helps the egg float to the top"},"isCorrect":false},
+        {"id":"d","content":{"text":"keeps the egg warm in winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 2 says the jelly keeps the egg wet and makes it hard for other animals to grab."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.1"],
+      "dok": 1,
+      "hint": {"text":"Look at paragraph 2."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9ca710c6eea00b3e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Paragraph 1 says a frog goes through metamorphosis. What does metamorphosis mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a kind of pond plant"},"isCorrect":false},
+        {"id":"b","content":{"text":"the way frogs catch food"},"isCorrect":false},
+        {"id":"c","content":{"text":"a big change in body shape"},"isCorrect":true},
+        {"id":"d","content":{"text":"a long swim to a new pond"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 1 gives the meaning: a big change in body shape as an animal grows is called metamorphosis."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.4"],
+      "dok": 1,
+      "hint": {"text":"Read the last sentence of paragraph 1."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_08cf6aa165266114",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the stages of a frog's life in order."},
+      "items": [
+        {"id":"a","content":{"text":"an egg wrapped in jelly"},"correctPosition":0},
+        {"id":"b","content":{"text":"a tadpole with a tail and gills"},"correctPosition":1},
+        {"id":"c","content":{"text":"a tadpole with back legs"},"correctPosition":2},
+        {"id":"d","content":{"text":"a froglet with a stubby tail"},"correctPosition":3},
+        {"id":"e","content":{"text":"an adult frog on land"},"correctPosition":4}
+      ],
+      "explanation": {"text":"Paragraphs 2 to 6 follow the order: egg, tadpole, back legs and then front legs, froglet, and adult frog."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.3"],
+      "dok": 2,
+      "hint": {"text":"Use the words First, Next, Then and Finally."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3e11362f891d975c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which words does the author use to show the order of the changes in paragraph 4?"},
+      "options": [
+        {"id":"a","content":{"text":"But and Or"},"isCorrect":false},
+        {"id":"b","content":{"text":"Because and If"},"isCorrect":false},
+        {"id":"c","content":{"text":"Like and As"},"isCorrect":false},
+        {"id":"d","content":{"text":"First and Next"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In paragraph 4, \"First\" and \"Next\" tell the order: the back legs grow first, then the front legs."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.8"],
+      "dok": 2,
+      "hint": {"text":"Look for words that tell what comes before and after."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f484755ba44af766",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can the tadpole take gulps of air in paragraph 4?"},
+      "options": [
+        {"id":"a","content":{"text":"Its tail has grown longer."},"isCorrect":false},
+        {"id":"b","content":{"text":"Its body has grown lungs."},"isCorrect":true},
+        {"id":"c","content":{"text":"It has stopped eating algae."},"isCorrect":false},
+        {"id":"d","content":{"text":"Its jelly has washed away."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 4 says lungs form inside its body, so it can breathe air. That is why it gulps air at the top of the water."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.8"],
+      "dok": 2,
+      "hint": {"text":"What forms inside its body?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f68da21edfb2f091",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence BEST tells the main idea of the passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Frogs catch insects with long, sticky tongues."},"isCorrect":false},
+        {"id":"b","content":{"text":"Tadpoles breathe underwater with gills like fish."},"isCorrect":false},
+        {"id":"c","content":{"text":"Mother frogs lay their eggs in ponds."},"isCorrect":false},
+        {"id":"d","content":{"text":"A frog changes in several stages from egg to adult."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Each paragraph describes one stage of the frog's change. The other choices are details from single paragraphs."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.2"],
+      "dok": 3,
+      "hint": {"text":"Which choice is true of the whole passage, not just one paragraph?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

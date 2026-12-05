@@ -1,0 +1,103 @@
+{
+  "skillId": "ss-8-constitutional-convention",
+  "subject": "social_studies",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_d70fb651d9578e69",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Constitutional Convention of 1787 was held to:"},
+      "options": [
+        {"id":"a","content":{"text":"End the Civil War"},"isCorrect":false},
+        {"id":"b","content":{"text":"Declare independence from Britain"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fix or replace the Articles of Confederation"},"isCorrect":true},
+        {"id":"d","content":{"text":"Elect the first President by popular vote"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Articles of Confederation left the national government too weak, so delegates met in 1787 and wrote a new Constitution."},
+      "difficultyTier": "hard",
+      "tags": ["constitutional-convention","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5e6be51d0046985a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Federalists at the Convention generally supported:"},
+      "options": [
+        {"id":"a","content":{"text":"State governments, with no federal power"},"isCorrect":false},
+        {"id":"b","content":{"text":"No government at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"A strong national (federal) government"},"isCorrect":true},
+        {"id":"d","content":{"text":"Returning to British rule"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Federalists like Hamilton and Madison wanted a strong national government that could tax, keep order, and hold the states together."},
+      "difficultyTier": "hard",
+      "tags": ["constitutional-convention","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5d18dcf396f4c6c1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Anti-Federalists worried that a strong national government would:"},
+      "options": [
+        {"id":"a","content":{"text":"Threaten liberties and states’ rights"},"isCorrect":true},
+        {"id":"b","content":{"text":"Be too weak to run the country"},"isCorrect":false},
+        {"id":"c","content":{"text":"Have no effect on daily life"},"isCorrect":false},
+        {"id":"d","content":{"text":"Immediately dissolve itself"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Anti-Federalists feared a powerful central government would trample individual rights, which is why they pushed for a Bill of Rights."},
+      "difficultyTier": "hard",
+      "tags": ["constitutional-convention","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f8599a9dcae9e0e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A major compromise at the Convention, balancing representation for large and small states, was the:"},
+      "options": [
+        {"id":"a","content":{"text":"Gettysburg Address"},"isCorrect":false},
+        {"id":"b","content":{"text":"Missouri Compromise"},"isCorrect":false},
+        {"id":"c","content":{"text":"Compromise of 1850"},"isCorrect":false},
+        {"id":"d","content":{"text":"Great Compromise"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Great Compromise created a two-house Congress: the House, based on population, and the Senate, with two members per state."},
+      "difficultyTier": "hard",
+      "tags": ["constitutional-convention","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b172cc1b40d1ce04",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Three-Fifths Compromise at the Convention dealt with:"},
+      "options": [
+        {"id":"a","content":{"text":"How enslaved people would be counted for seats"},"isCorrect":true},
+        {"id":"b","content":{"text":"How many states could join the Union"},"isCorrect":false},
+        {"id":"c","content":{"text":"How presidents would be elected"},"isCorrect":false},
+        {"id":"d","content":{"text":"How the Supreme Court would be organized"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Delegates agreed to count three-fifths of the enslaved population when deciding a state's seats in the House and its taxes."},
+      "difficultyTier": "hard",
+      "tags": ["constitutional-convention","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fe07696662c0a2a0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The ratification process for the Constitution required:"},
+      "options": [
+        {"id":"a","content":{"text":"Approval by at least 9 of the 13 states"},"isCorrect":true},
+        {"id":"b","content":{"text":"A unanimous vote from every single citizen"},"isCorrect":false},
+        {"id":"c","content":{"text":"The President's signature"},"isCorrect":false},
+        {"id":"d","content":{"text":"No approval process at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Constitution would take effect once 9 of the 13 states ratified it; New Hampshire became the ninth in 1788."},
+      "difficultyTier": "hard",
+      "tags": ["constitutional-convention","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "how-do-we-see",
+  "skillId": "ela-4-reading-informational",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "title": "How Do We See?",
+  "kind": "informational",
+  "source": {"type":"original","author":"mindmesh-ca","aiAssisted":true},
+  "paragraphs": [
+    "Look around the room. You can see a chair, a book and maybe a window. But have you ever wondered how your eyes manage to do it? The answer is light.",
+    "Light comes from a source, such as the sun, a lamp or a flame. It travels outward from its source in straight lines, and it travels incredibly fast, faster than anything else in the universe.",
+    "Most objects around you do not produce their own light. A book, for example, gives off no light at all. You can see it because light from a source strikes the book and bounces off it. When light bounces off a surface, scientists say it reflects. Some of that reflected light travels into your eyes.",
+    "Light enters your eye through the pupil, the small black circle in the middle of your eye. Behind the pupil is a clear, curved lens. The lens bends the light so that it forms a tiny picture on the back of your eye, which is covered with millions of special cells that sense light. From there, nerves carry signals to your brain, and your brain makes sense of the signals so that you recognize the book.",
+    "In a completely dark room, you cannot see the book at all, even with your eyes wide open, because there is no light to reflect off it and travel into your eyes. That is why you need a flashlight to find your way in the dark.",
+    "Your pupils help you see in dim places and in bright ones. In dim light, they grow larger to let more light in, and in bright light, they become smaller. You can watch this happen for yourself. Look in a mirror in a dim room, then switch on a light and watch your pupils shrink.",
+    "A mirror is a special case. Its extremely smooth surface reflects light neatly, so the light keeps its pattern and you see a clear picture of yourself. Rougher surfaces, like paper, scatter the light in many different directions."
+  ],
+  "items": [
+    {
+      "id": "q_f7a34f36f0da22c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a source of light?"},
+      "options": [
+        {"id":"a","content":{"text":"a book"},"isCorrect":false},
+        {"id":"b","content":{"text":"a mirror"},"isCorrect":false},
+        {"id":"c","content":{"text":"a lamp"},"isCorrect":true},
+        {"id":"d","content":{"text":"a chair"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 2 names the sun, a lamp and a flame as sources of light. A book, a mirror and a chair only reflect light."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.1"],
+      "dok": 1,
+      "hint": {"text":"Read paragraph 2."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_14311ead1db536d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In paragraph 3, what does \"reflects\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"bounces off"},"isCorrect":true},
+        {"id":"b","content":{"text":"soaks in"},"isCorrect":false},
+        {"id":"c","content":{"text":"speeds up"},"isCorrect":false},
+        {"id":"d","content":{"text":"gives off"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 3 says that when light bounces off a surface, scientists say it reflects."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.4"],
+      "dok": 1,
+      "hint": {"text":"Read the sentence that uses \"reflects.\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_39b351eb5e2b3fb9",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of seeing a book in order."},
+      "items": [
+        {"id":"a","content":{"text":"A lamp gives off light."},"correctPosition":0},
+        {"id":"b","content":{"text":"The light hits the book and bounces off."},"correctPosition":1},
+        {"id":"c","content":{"text":"Reflected light enters the eye through the pupil."},"correctPosition":2},
+        {"id":"d","content":{"text":"The lens forms a tiny picture on the back of the eye."},"correctPosition":3},
+        {"id":"e","content":{"text":"Nerves send signals to the brain."},"correctPosition":4}
+      ],
+      "explanation": {"text":"Paragraphs 2 to 4 follow the light from its source, off the book, into the eye and on to the brain."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.3"],
+      "dok": 2,
+      "hint": {"text":"Where does the light start?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d1fd4ec7f3c687d1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main idea of the text?"},
+      "options": [
+        {"id":"a","content":{"text":"Mirrors are the best way to see a picture of ourselves."},"isCorrect":false},
+        {"id":"b","content":{"text":"Pupils get smaller whenever we turn on a bright light."},"isCorrect":false},
+        {"id":"c","content":{"text":"We see things when light reflects off them into our eyes."},"isCorrect":true},
+        {"id":"d","content":{"text":"A flashlight is needed whenever we read a book."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every paragraph explains part of how seeing works: light comes from a source, reflects off things, and enters the eye."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.2"],
+      "dok": 2,
+      "hint": {"text":"What does the first paragraph say the answer is?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5610eadc3e469667",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can't you see a book in a completely dark room?"},
+      "options": [
+        {"id":"a","content":{"text":"Your pupils close up tight in the dark."},"isCorrect":false},
+        {"id":"b","content":{"text":"No light is reflecting off it into your eyes."},"isCorrect":true},
+        {"id":"c","content":{"text":"Books are harder to see than other things."},"isCorrect":false},
+        {"id":"d","content":{"text":"Your brain stops sending signals at night."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 5 explains that in the dark there is no light to reflect off the book and into your eyes."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.3"],
+      "dok": 2,
+      "hint": {"text":"What does seeing need, according to paragraph 3?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2abd820a1b1bd6cf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does paragraph 5 connect to paragraphs 3 and 4?"},
+      "options": [
+        {"id":"a","content":{"text":"It shows that without light to reflect, we cannot see."},"isCorrect":true},
+        {"id":"b","content":{"text":"It explains how the lens of the eye bends light."},"isCorrect":false},
+        {"id":"c","content":{"text":"It compares eyes with flashlights and lamps."},"isCorrect":false},
+        {"id":"d","content":{"text":"It tells the history of the flashlight."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraphs 3 and 4 explain that we see by reflected light. Paragraph 5 shows the effect when that light is missing."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.4.5"],
+      "dok": 3,
+      "hint": {"text":"What is missing in a dark room?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

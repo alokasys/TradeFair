@@ -1,0 +1,87 @@
+{
+  "skillId": "math-5-fractions-divide",
+  "subject": "math",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_6bd14cbcb1c9505f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"1/3 ÷ 4 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"4/3"},"isCorrect":false},
+        {"id":"b","content":{"text":"1/12"},"isCorrect":true},
+        {"id":"c","content":{"text":"1/7"},"isCorrect":false},
+        {"id":"d","content":{"text":"3/4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dividing a unit fraction by a whole number: multiply the denominator by that number. 1/3 ÷ 4 = 1/(3×4) = 1/12."},
+      "difficultyTier": "medium",
+      "tags": ["fractions","division"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a7474bcb9c0fdd4a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"5 ÷ 1/2 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"2.5"},"isCorrect":false},
+        {"id":"b","content":{"text":"5/2"},"isCorrect":false},
+        {"id":"c","content":{"text":"10"},"isCorrect":true},
+        {"id":"d","content":{"text":"1/10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dividing by a unit fraction means asking how many of that piece fit in the whole number. There are 10 halves in 5."},
+      "difficultyTier": "medium",
+      "tags": ["fractions","division"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_bd7f0840fbce9e1d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"1/5 ÷ 3 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"1/15"},"isCorrect":true},
+        {"id":"b","content":{"text":"3/5"},"isCorrect":false},
+        {"id":"c","content":{"text":"1/8"},"isCorrect":false},
+        {"id":"d","content":{"text":"5/3"},"isCorrect":false}
+      ],
+      "explanation": {"text":"1/5 ÷ 3 = 1/(5×3) = 1/15."},
+      "difficultyTier": "medium",
+      "tags": ["fractions","division"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c29d328cad9067ca",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"3 friends split 1/2 of a pizza evenly. What fraction of the whole pizza does each friend get?"},
+      "options": [
+        {"id":"a","content":{"text":"1/2"},"isCorrect":false},
+        {"id":"b","content":{"text":"1/5"},"isCorrect":false},
+        {"id":"c","content":{"text":"1/6"},"isCorrect":true},
+        {"id":"d","content":{"text":"3/2"},"isCorrect":false}
+      ],
+      "explanation": {"text":"1/2 ÷ 3 = 1/(2×3) = 1/6 of the whole pizza each."},
+      "difficultyTier": "hard",
+      "tags": ["fractions","word-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d0d9959194463495",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many 1/4-cup scoops are needed to measure out 6 cups of flour?"},
+      "options": [
+        {"id":"a","content":{"text":"6/4"},"isCorrect":false},
+        {"id":"b","content":{"text":"1.5"},"isCorrect":false},
+        {"id":"c","content":{"text":"10"},"isCorrect":false},
+        {"id":"d","content":{"text":"24"},"isCorrect":true}
+      ],
+      "explanation": {"text":"6 ÷ 1/4 = 6 × 4 = 24 scoops."},
+      "difficultyTier": "hard",
+      "tags": ["fractions","division","word-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

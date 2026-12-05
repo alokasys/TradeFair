@@ -1,0 +1,970 @@
+{
+  "skillId": "sci-8-fossil-embryo-patterns",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_ca690effa5b06af6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In undisturbed rock layers, where are the oldest fossils usually found?"},
+      "options": [
+        {"id":"a","content":{"text":"in the top layers"},"isCorrect":false},
+        {"id":"b","content":{"text":"in the middle layers"},"isCorrect":false},
+        {"id":"c","content":{"text":"in the bottom layers"},"isCorrect":true},
+        {"id":"d","content":{"text":"spread evenly through all layers"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sediment settles on top of older sediment, so the deepest layers formed first and hold the oldest fossils."},
+      "difficultyTier": "easy",
+      "tags": ["layers"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Which layers were laid down first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a965e16197661d41",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cliff has four layers. The bottom layer holds fossils of simple single-celled life. The next holds jellyfish-like animals, the next fish, and the top layer fish, amphibians and reptiles. What pattern does the cliff show?"},
+      "options": [
+        {"id":"a","content":{"text":"Life became simpler and less varied over time."},"isCorrect":false},
+        {"id":"b","content":{"text":"All kinds of life appeared at the same time."},"isCorrect":false},
+        {"id":"c","content":{"text":"Life became more varied and complex over time."},"isCorrect":true},
+        {"id":"d","content":{"text":"The oldest layer holds the most complex life."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Moving up through younger layers, the fossils get more complex and more varied."},
+      "difficultyTier": "medium",
+      "tags": ["complexity"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Read the layers from bottom (oldest) to top (youngest)."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a760eeb531c3da21",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils of one kind of sea animal appear in layers 2 through 6 of a cliff, counting up from the bottom, but in no layer above 6. What is the best explanation?"},
+      "options": [
+        {"id":"a","content":{"text":"The animal went extinct after layer 6 formed."},"isCorrect":true},
+        {"id":"b","content":{"text":"The animal first appeared after layer 6 formed."},"isCorrect":false},
+        {"id":"c","content":{"text":"Layers above 6 are older than layer 2."},"isCorrect":false},
+        {"id":"d","content":{"text":"The animal turned into rock after layer 6."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The animal's fossils stop at layer 6, and the layers above are younger, so it disappeared, most likely by going extinct."},
+      "difficultyTier": "medium",
+      "tags": ["extinction"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which layers are younger than layer 6?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3a3d76626771849c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils of 40 kinds of animals are found in one layer. Only 8 of those kinds appear in the layer just above it. What event do these data suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"a mass extinction"},"isCorrect":true},
+        {"id":"b","content":{"text":"a sudden rise in diversity"},"isCorrect":false},
+        {"id":"c","content":{"text":"a long time with no change"},"isCorrect":false},
+        {"id":"d","content":{"text":"layers that were flipped over"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Losing 32 of 40 kinds between one layer and the next means most kinds died out at about the same time."},
+      "difficultyTier": "hard",
+      "tags": ["extinction"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"How many kinds disappeared?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_48225a5a762d06ad",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scientists assume that rock layers long ago formed the same way they form today, with new sediment settling on top. Why does this matter for reading the fossil record?"},
+      "options": [
+        {"id":"a","content":{"text":"It means fossils in every layer are the same age."},"isCorrect":false},
+        {"id":"b","content":{"text":"It shows rock layers can't change over time."},"isCorrect":false},
+        {"id":"c","content":{"text":"It proves no kind of animal ever went extinct."},"isCorrect":false},
+        {"id":"d","content":{"text":"It lets them say deeper layers are older."},"isCorrect":true}
+      ],
+      "explanation": {"text":"If natural laws worked the same in the past, each layer settled on top of an older one, so depth tells relative age."},
+      "difficultyTier": "hard",
+      "tags": ["layers"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"How does sediment pile up today?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9507b90b5c7c2877",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fossil has fish scales and fins, but its fins hold sturdy bones like a limb's, and it has a neck. It lies in rock between layers with only fish and layers with early four-legged animals. What does it suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"Fish came from four-legged ancestors on land."},"isCorrect":false},
+        {"id":"b","content":{"text":"Four-legged animals came from fish-like ancestors."},"isCorrect":true},
+        {"id":"c","content":{"text":"Fish and four-legged animals appeared together."},"isCorrect":false},
+        {"id":"d","content":{"text":"The fossil is a fish crushed out of its shape."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A fossil with features of both groups, in rock of in-between age, fits a gradual change from fish-like animals to four-legged ones."},
+      "difficultyTier": "hard",
+      "tags": ["transitions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"Which group appears first in the layers?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_55c5681cdaf6ea26",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils of whale relatives form a series: the oldest have four legs for walking, younger ones have shorter back legs, and the youngest have tiny back-leg bones and flippers. What does the series show?"},
+      "options": [
+        {"id":"a","content":{"text":"Whale ancestors changed bit by bit from land to sea."},"isCorrect":true},
+        {"id":"b","content":{"text":"Whales gave rise to four-legged land animals."},"isCorrect":false},
+        {"id":"c","content":{"text":"Whale relatives grew longer legs as time went on."},"isCorrect":false},
+        {"id":"d","content":{"text":"The fossils are of unrelated animals of one age."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Older fossils have legs and younger ones have smaller legs and flippers, a gradual change from land to water."},
+      "difficultyTier": "medium",
+      "tags": ["transitions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Line the fossils up from oldest to youngest."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_50987cd769017f28",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Horse-ancestor fossils in older layers are about the size of a dog and have several toes on each foot. Fossils in younger layers are larger and have fewer toes. Which pattern is shown?"},
+      "options": [
+        {"id":"a","content":{"text":"Body size and foot structure changed over time."},"isCorrect":true},
+        {"id":"b","content":{"text":"Horses have not changed at all through time."},"isCorrect":false},
+        {"id":"c","content":{"text":"Older horse ancestors were larger than younger ones."},"isCorrect":false},
+        {"id":"d","content":{"text":"Horses with one toe came before those with several."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Moving from older to younger layers, the animals get bigger and their toes fewer."},
+      "difficultyTier": "medium",
+      "tags": ["complexity"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Compare the oldest and youngest fossils."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_eff5a279b8ac61f7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are fossils of jellyfish and worms much rarer than fossils of clams and snails?"},
+      "options": [
+        {"id":"a","content":{"text":"Soft bodies rarely fossilize, but shells do."},"isCorrect":true},
+        {"id":"b","content":{"text":"Jellyfish and worms lived on Earth for less time."},"isCorrect":false},
+        {"id":"c","content":{"text":"Scientists don't search rocks for soft animals."},"isCorrect":false},
+        {"id":"d","content":{"text":"Jellyfish and worms first lived just recently."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hard parts like shells and bones last long enough to be buried and preserved. Soft bodies usually decay first."},
+      "difficultyTier": "medium",
+      "tags": ["layers"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which parts of an animal last longest after it dies?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bf3f083c92c7f192",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which statements describe patterns in the fossil record? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Some fossils show features between older and newer groups."},"isCorrect":true},
+        {"id":"b","content":{"text":"Life forms have stayed the same since Earth formed."},"isCorrect":false},
+        {"id":"c","content":{"text":"Every species alive today appears in the oldest rocks."},"isCorrect":false},
+        {"id":"d","content":{"text":"Many kinds of organisms that once lived are now extinct."},"isCorrect":true},
+        {"id":"e","content":{"text":"Simple life forms appear in older rock than complex ones."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"The record shows extinction, increasing complexity and in-between forms. Today's species don't appear in the oldest rocks."},
+      "difficultyTier": "medium",
+      "tags": ["complexity"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Think about what changes as you move up through the layers."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2b6e62b30adeb63c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Layer A, at the bottom, has 3 kinds of plant fossils, all ferns. Layer B has 5 kinds: ferns and cone-bearing plants. Layer C, on top, has 12 kinds, including flowering plants. Which claim do the data support?"},
+      "options": [
+        {"id":"a","content":{"text":"Flowering plants appeared earlier than ferns."},"isCorrect":false},
+        {"id":"b","content":{"text":"Plant diversity went down over time."},"isCorrect":false},
+        {"id":"c","content":{"text":"Flowering plants appeared later than ferns."},"isCorrect":true},
+        {"id":"d","content":{"text":"Ferns died out before flowering plants arose."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ferns show up in the oldest layer, and flowering plants only in the youngest, while the number of kinds grows from 3 to 12."},
+      "difficultyTier": "medium",
+      "tags": ["complexity"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which layer is youngest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b6cace83d1d8c645",
+      "questionType": "ordering",
+      "prompt": {"text":"In a thick set of rock layers, fossils of fish first appear 500 m down, amphibians 400 m down, mammals 200 m down and reptiles 300 m down. Put the groups in the order they first appeared, oldest first."},
+      "items": [
+        {"id":"a","content":{"text":"fish"},"correctPosition":0},
+        {"id":"b","content":{"text":"amphibians"},"correctPosition":1},
+        {"id":"c","content":{"text":"reptiles"},"correctPosition":2},
+        {"id":"d","content":{"text":"mammals"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Deeper layers are older, so the deepest first appearance (fish, 500 m) came first and the shallowest (mammals, 200 m) last."},
+      "difficultyTier": "easy",
+      "tags": ["layers"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Deeper means older."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f617227038ceb5d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A graph of the number of animal families over time rises, drops sharply five times, and rises again after each drop. What do the sharp drops represent?"},
+      "options": [
+        {"id":"a","content":{"text":"times when families formed quickly"},"isCorrect":false},
+        {"id":"b","content":{"text":"mass extinctions"},"isCorrect":true},
+        {"id":"c","content":{"text":"times when fossils were dug up"},"isCorrect":false},
+        {"id":"d","content":{"text":"times when rock layers were missing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sudden loss of many families at once is a mass extinction. Diversity recovered after each one."},
+      "difficultyTier": "medium",
+      "tags": ["extinction"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What makes many families vanish at once?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ac94d838d9716b68",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"After a mass extinction, many new kinds of animals appear in the layers above. Which explanation fits best?"},
+      "options": [
+        {"id":"a","content":{"text":"The extinct animals came back to life later on."},"isCorrect":false},
+        {"id":"b","content":{"text":"Survivors spread into empty habitats and changed over time."},"isCorrect":true},
+        {"id":"c","content":{"text":"New kinds of animals fell to Earth from space."},"isCorrect":false},
+        {"id":"d","content":{"text":"The rock layers above are older than those below."},"isCorrect":false}
+      ],
+      "explanation": {"text":"With many competitors gone, surviving groups spread out and, over many generations, gave rise to new kinds."},
+      "difficultyTier": "medium",
+      "tags": ["extinction"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Who was left after the extinction?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_543b2c5338e78595",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a series of layers, small mammal fossils appear alongside large reptile fossils. Above one layer, the large reptiles disappear, and mammal fossils become larger and more varied. What is a reasonable inference?"},
+      "options": [
+        {"id":"a","content":{"text":"Mammals caused the reptiles to first appear."},"isCorrect":false},
+        {"id":"b","content":{"text":"Reptiles turned into mammals in one generation."},"isCorrect":false},
+        {"id":"c","content":{"text":"Mammals disappeared when the reptiles did."},"isCorrect":false},
+        {"id":"d","content":{"text":"Mammals spread into roles the reptiles left open."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Once the large reptiles were gone, mammals had room to diversify into larger and more varied forms."},
+      "difficultyTier": "hard",
+      "tags": ["extinction"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"What changed for the mammals once the reptiles were gone?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b7a0511c1ff918d9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Across a series of layers, fossil eyes range from simple light-sensing spots in older rock to complex eyes with lenses in younger rock. What does this pattern show?"},
+      "options": [
+        {"id":"a","content":{"text":"Complex eyes came before the simple ones."},"isCorrect":false},
+        {"id":"b","content":{"text":"Eyes have not changed at all over time."},"isCorrect":false},
+        {"id":"c","content":{"text":"Eye structures became more complex over time."},"isCorrect":true},
+        {"id":"d","content":{"text":"Older animals had no way of sensing light."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Simple eyespots come first and complex eyes later, a pattern of increasing complexity."},
+      "difficultyTier": "medium",
+      "tags": ["complexity"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which kind of eye is in the older rock?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d04c6fdfa8478911",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A fossil lies in a layer below one that is 200 million years old and above one that is 250 million years old. What can scientists say about the fossil's age?"},
+      "options": [
+        {"id":"a","content":{"text":"younger than 200 million years"},"isCorrect":false},
+        {"id":"b","content":{"text":"older than 250 million years"},"isCorrect":false},
+        {"id":"c","content":{"text":"exactly 225 million years old"},"isCorrect":false},
+        {"id":"d","content":{"text":"between 200 and 250 million years old"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The fossil's layer formed after the 250-million-year layer below it and before the 200-million-year layer above it."},
+      "difficultyTier": "medium",
+      "tags": ["layers"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"It is younger than the layer below and older than the one above."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5caf356a0db79e02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils of a group of sea animals with spiral shells appear in many layers, then vanish at the same layer as many other groups. No living members have ever been found. What happened to the group?"},
+      "options": [
+        {"id":"a","content":{"text":"It is still common in today's oceans."},"isCorrect":false},
+        {"id":"b","content":{"text":"It turned into rock before it could die."},"isCorrect":false},
+        {"id":"c","content":{"text":"It moved down into deeper rock layers."},"isCorrect":false},
+        {"id":"d","content":{"text":"It went extinct along with many other groups."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The group disappears at the same level as many others, and none are alive today: it died out in a mass extinction."},
+      "difficultyTier": "medium",
+      "tags": ["extinction"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Are any still alive?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_345442327e72475c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can scientists use today's rates of sediment buildup to estimate how long an ancient layer took to form?"},
+      "options": [
+        {"id":"a","content":{"text":"They assume natural processes worked the same in the past."},"isCorrect":true},
+        {"id":"b","content":{"text":"They assume sediment built up instantly in the past."},"isCorrect":false},
+        {"id":"c","content":{"text":"Rates today are faster than any rate in the past."},"isCorrect":false},
+        {"id":"d","content":{"text":"Sediment stopped building up a long time ago."},"isCorrect":false}
+      ],
+      "explanation": {"text":"If rivers, seas and wind deposited sediment then as they do now, today's rates can be used to estimate past ones."},
+      "difficultyTier": "hard",
+      "tags": ["layers"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What do they assume about the past?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_765cc94ca04fc3a1",
+      "questionType": "fill_blank",
+      "prompt": {"text":"In a cliff, the bottom layer holds 4 kinds of fossils, the middle layer 9 kinds and the top layer 15 kinds. How many more kinds are in the top layer than the bottom one?"},
+      "answer": {"acceptedValues":["11","eleven"],"displayAnswer":"11"},
+      "explanation": {"text":"15 − 4 = 11 more kinds, showing diversity increasing over time."},
+      "difficultyTier": "easy",
+      "tags": ["complexity"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Subtract the bottom count from the top count."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d8bf83f3b20658fe",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fossils of 50 kinds of animals are found in one layer. 35 of those kinds are missing from the layer just above. What percent of the kinds disappeared?"},
+      "answer": {"acceptedValues":["70","70%","70 percent"],"displayAnswer":"70"},
+      "explanation": {"text":"35 ÷ 50 = 0.70, or 70 percent."},
+      "difficultyTier": "medium",
+      "tags": ["extinction"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Divide the number missing by the total."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b2ecae96881ba683",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rock layer has no fossils, though the layers above and below it have many. Which is a possible reason?"},
+      "options": [
+        {"id":"a","content":{"text":"No living things existed anywhere on Earth then."},"isCorrect":false},
+        {"id":"b","content":{"text":"The layer is younger than all the other layers."},"isCorrect":false},
+        {"id":"c","content":{"text":"Fossils in the layer melted into the ones nearby."},"isCorrect":false},
+        {"id":"d","content":{"text":"Conditions there weren't right for fossils to form."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Fossils form only under special conditions, such as quick burial. A layer can lack fossils even when life was plentiful."},
+      "difficultyTier": "medium",
+      "tags": ["layers"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"What does it take for a fossil to form?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_626219698c911b05",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Some fossils show animals with feathers, teeth, clawed fingers on their wings and long bony tails. They appear in layers older than the first modern-looking birds. What do these fossils suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"Modern birds lived before the feathered reptiles."},"isCorrect":false},
+        {"id":"b","content":{"text":"Feathers first appeared on early mammals."},"isCorrect":false},
+        {"id":"c","content":{"text":"Teeth and feathers can't be on one animal."},"isCorrect":false},
+        {"id":"d","content":{"text":"Birds descended from ancestors with reptile features."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Animals mixing reptile traits (teeth, tails, claws) with feathers come before modern birds, linking the two groups."},
+      "difficultyTier": "hard",
+      "tags": ["transitions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"Which features are reptile-like, and which are bird-like?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d441b5a13a462877",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils of one kind of clam span 5 million years of layers. In older layers the shells are smooth; in younger layers they have more and more ridges. What does this pattern document?"},
+      "options": [
+        {"id":"a","content":{"text":"a sudden mass extinction of the clams"},"isCorrect":false},
+        {"id":"b","content":{"text":"no change in the group over time"},"isCorrect":false},
+        {"id":"c","content":{"text":"gradual change in one group over time"},"isCorrect":true},
+        {"id":"d","content":{"text":"the clams moving into older layers"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ridges increase step by step through younger layers: a group changing gradually."},
+      "difficultyTier": "medium",
+      "tags": ["complexity"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Compare the oldest and youngest shells."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8d2f93f42218e4df",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do scientists say the fossil record is incomplete?"},
+      "options": [
+        {"id":"a","content":{"text":"Every organism that lived left behind a fossil."},"isCorrect":false},
+        {"id":"b","content":{"text":"Most organisms decayed without becoming fossils."},"isCorrect":true},
+        {"id":"c","content":{"text":"All fossils are found in one place on Earth."},"isCorrect":false},
+        {"id":"d","content":{"text":"Scientists have already found every fossil."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fossils need special conditions, so only a tiny fraction of living things were ever preserved."},
+      "difficultyTier": "easy",
+      "tags": ["layers"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Does every dead plant or animal become a fossil?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e6b891bcd1aa2db0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Early embryos of a fish, a chicken and a human all have a tail and a series of folds in the neck. What do these shared features suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"The three grow into adults that look alike."},"isCorrect":false},
+        {"id":"b","content":{"text":"Humans grow up to have working gills."},"isCorrect":false},
+        {"id":"c","content":{"text":"The three groups share a common ancestor."},"isCorrect":true},
+        {"id":"d","content":{"text":"The three embryos belong to one species."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Shared early features point to inheritance from a shared ancestor, even though the adults look very different."},
+      "difficultyTier": "medium",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 2,
+      "hint": {"text":"What could explain features that very different animals share early on?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_999a1f70cf6810e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a fish embryo, the folds in the neck develop into gills. In a human embryo, the same folds develop into parts of the jaw, ear and throat. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Human embryos breathe with gills before birth."},"isCorrect":false},
+        {"id":"b","content":{"text":"Fish embryos grow ears in place of gills."},"isCorrect":false},
+        {"id":"c","content":{"text":"The folds do the same job in every adult."},"isCorrect":false},
+        {"id":"d","content":{"text":"Similar early parts can become different adult parts."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The same starting structure develops differently in different animals, a sign of shared ancestry."},
+      "difficultyTier": "medium",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 2,
+      "hint": {"text":"Compare where the folds start and where they end up."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fc626a3c4b09a008",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"At which point in development do the embryos of different vertebrates look most alike?"},
+      "options": [
+        {"id":"a","content":{"text":"just before birth or hatching, when nearly grown"},"isCorrect":false},
+        {"id":"b","content":{"text":"as adults, after they have finished growing"},"isCorrect":false},
+        {"id":"c","content":{"text":"the same amount at every stage of growth"},"isCorrect":false},
+        {"id":"d","content":{"text":"an early stage, when the tail and neck folds form"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Vertebrate embryos look most alike at an early stage, when the tail and neck folds form. After that they grow more and more different."},
+      "difficultyTier": "easy",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 1,
+      "hint": {"text":"When do the differences show up?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e326b26e96b8666c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A human embryo has a tail at about four weeks. By birth, it is gone except for a few small bones at the base of the spine. What does this suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"Humans share ancestors with tailed animals."},"isCorrect":true},
+        {"id":"b","content":{"text":"Humans will grow tails in the future."},"isCorrect":false},
+        {"id":"c","content":{"text":"Human embryos are fish for a few weeks."},"isCorrect":false},
+        {"id":"d","content":{"text":"The tail falls off before birth."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The early tail, which mostly disappears, is inherited from distant ancestors that had tails."},
+      "difficultyTier": "medium",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 2,
+      "hint": {"text":"Why would an embryo grow a part it mostly loses?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_672c2338c6706d0c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Dolphin embryos grow small back-limb buds that disappear before birth. Adult dolphins have no back legs. What do the buds suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"Dolphins descended from four-legged ancestors."},"isCorrect":true},
+        {"id":"b","content":{"text":"Dolphins will grow back legs as adults."},"isCorrect":false},
+        {"id":"c","content":{"text":"Dolphins are closely related to fish."},"isCorrect":false},
+        {"id":"d","content":{"text":"Dolphin embryos are injured before birth."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Limb buds that start and then vanish point back to ancestors that had four legs."},
+      "difficultyTier": "easy",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 2,
+      "hint": {"text":"Why would an embryo start a body part it won't keep?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c03276490470f7be",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Baleen whales have no teeth as adults; they strain food through baleen plates. Yet their embryos grow tooth buds that disappear before birth. Which inference fits best?"},
+      "options": [
+        {"id":"a","content":{"text":"Baleen whales grow their teeth back when old."},"isCorrect":false},
+        {"id":"b","content":{"text":"Baleen whales descended from ancestors with teeth."},"isCorrect":true},
+        {"id":"c","content":{"text":"The tooth buds turn into the baleen plates."},"isCorrect":false},
+        {"id":"d","content":{"text":"Baleen whales are closely related to sharks."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The short-lived tooth buds are a trace of toothed ancestors. Baleen forms from different tissue."},
+      "difficultyTier": "hard",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 3,
+      "hint": {"text":"What could the embryo be inheriting?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f1db777b667c7897",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Python embryos briefly grow tiny hind-limb buds. What relationship does this reveal?"},
+      "options": [
+        {"id":"a","content":{"text":"Snakes are closely related to worms."},"isCorrect":false},
+        {"id":"b","content":{"text":"Snakes are about to evolve legs again."},"isCorrect":false},
+        {"id":"c","content":{"text":"Snakes descended from ancestors with legs."},"isCorrect":true},
+        {"id":"d","content":{"text":"Python embryos are lizards for a time."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Limb buds in snake embryos are a trace of legged ancestors."},
+      "difficultyTier": "medium",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 2,
+      "hint": {"text":"What do limb buds normally grow into?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_900d101ae8569aaa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Adult barnacles stay glued to rocks inside hard shells, much like clams. But their young larvae look and swim like tiny shrimp larvae. What did scientists conclude?"},
+      "options": [
+        {"id":"a","content":{"text":"Barnacles are a kind of clam with legs."},"isCorrect":false},
+        {"id":"b","content":{"text":"Barnacles turn into shrimp as they age."},"isCorrect":false},
+        {"id":"c","content":{"text":"Shrimp are just young barnacles."},"isCorrect":false},
+        {"id":"d","content":{"text":"Barnacles are related to shrimp and crabs."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The young stages revealed a relationship that the adult shells hide: barnacles are crustaceans, like shrimp and crabs."},
+      "difficultyTier": "hard",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 3,
+      "hint": {"text":"Which stage looks like shrimp?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_102d2ad438666712",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Adult sea squirts sit attached to rocks and look like simple sacs. Their larvae swim and have a stiff rod along the back, like early fish embryos. What do the larvae suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"Sea squirts are related to animals with backbones."},"isCorrect":true},
+        {"id":"b","content":{"text":"Sea squirts are a kind of plant on the rocks."},"isCorrect":false},
+        {"id":"c","content":{"text":"Sea squirts grow up to become fish as adults."},"isCorrect":false},
+        {"id":"d","content":{"text":"The larvae and adults are different species."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The rod along the back in young sea squirts is shared with vertebrate embryos, a relationship the adults don't show."},
+      "difficultyTier": "hard",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 3,
+      "hint": {"text":"Which stage looks like a vertebrate embryo?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d332964d02fb232e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do scientists compare embryos, not just adults, to work out how animals are related?"},
+      "options": [
+        {"id":"a","content":{"text":"Adults of different animals can't be compared."},"isCorrect":false},
+        {"id":"b","content":{"text":"Embryos of all animals are identical to each other."},"isCorrect":false},
+        {"id":"c","content":{"text":"Some shared features show up in embryos but not adults."},"isCorrect":true},
+        {"id":"d","content":{"text":"Embryos are easier to find in the wild than adults."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Features like tails, neck folds and limb buds can appear early and vanish later, revealing relationships hidden in adults."},
+      "difficultyTier": "medium",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 2,
+      "hint": {"text":"What can an embryo show that an adult has lost?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3fb906a39742603b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Embryos of species W, X and Y are compared. W and X share 9 of 10 features at an early stage; W and Y share 4 of 10. Which conclusion is best supported?"},
+      "options": [
+        {"id":"a","content":{"text":"W is more closely related to Y than to X."},"isCorrect":false},
+        {"id":"b","content":{"text":"W, X and Y are all equally related."},"isCorrect":false},
+        {"id":"c","content":{"text":"W is more closely related to X than to Y."},"isCorrect":true},
+        {"id":"d","content":{"text":"W and Y must be the same species."},"isCorrect":false}
+      ],
+      "explanation": {"text":"More shared embryo features suggest a closer relationship, and W shares more with X."},
+      "difficultyTier": "hard",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which pair shares more features?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0eae4b239d3d5582",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student says, \"Human embryos pass through a fish stage and then a reptile stage.\" Which statement is more accurate?"},
+      "options": [
+        {"id":"a","content":{"text":"They are fish, then reptiles, then humans as they grow."},"isCorrect":false},
+        {"id":"b","content":{"text":"They share early features with other vertebrate embryos."},"isCorrect":true},
+        {"id":"c","content":{"text":"They look just like small adult fish in the first weeks."},"isCorrect":false},
+        {"id":"d","content":{"text":"They share no features at all with any fish embryos."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Embryos don't replay adult ancestors. Instead, vertebrate embryos share early features, which shows common ancestry."},
+      "difficultyTier": "hard",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 3,
+      "hint": {"text":"Are the shared features adult features or embryo features?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d3848b9181629511",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which embryo observations suggest common ancestry? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Adult birds and adult bats both have wings."},"isCorrect":false},
+        {"id":"b","content":{"text":"Fish, bird and mammal embryos all have tails early on."},"isCorrect":true},
+        {"id":"c","content":{"text":"Embryos of different animals grow at different speeds."},"isCorrect":false},
+        {"id":"d","content":{"text":"Neck folds appear in embryos of many vertebrates."},"isCorrect":true},
+        {"id":"e","content":{"text":"Dolphin embryos grow limb buds that later vanish."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Shared early structures and short-lived limb buds point to common ancestry. Adult wings aren't an embryo observation."},
+      "difficultyTier": "medium",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which ones are about embryos sharing features?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b93375b1130babe3",
+      "questionType": "matching",
+      "prompt": {"text":"Match each embryo observation with what it suggests about ancestors."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"tooth buds in baleen whale embryos"},"rightId":"r0","rightContent":{"text":"ancestors with teeth"}},
+        {"leftId":"l1","leftContent":{"text":"limb buds in dolphin embryos"},"rightId":"r1","rightContent":{"text":"ancestors with four legs"}},
+        {"leftId":"l2","leftContent":{"text":"neck folds in human embryos"},"rightId":"r2","rightContent":{"text":"ancestry shared with fish"}},
+        {"leftId":"l3","leftContent":{"text":"a tail in early human embryos"},"rightId":"r3","rightContent":{"text":"ancestors with tails"}}
+      ],
+      "explanation": {"text":"Each short-lived embryo feature is a trace of what ancestors had."},
+      "difficultyTier": "medium",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 2,
+      "hint": {"text":"Think about what each feature grows into in other animals."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e7ef4ad828966ca7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Embryos of a cat and a dog look nearly identical early on and stay alike until late in development. Embryos of a cat and a fish differ much earlier. What does this suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"Cats are more closely related to dogs than to fish."},"isCorrect":true},
+        {"id":"b","content":{"text":"Cats are more closely related to fish than to dogs."},"isCorrect":false},
+        {"id":"c","content":{"text":"Cats, dogs and fish are all equally related."},"isCorrect":false},
+        {"id":"d","content":{"text":"Fish are mammals, just like cats and dogs."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Embryos that stay alike longer suggest a closer relationship."},
+      "difficultyTier": "easy",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 2,
+      "hint": {"text":"Which pair stays alike longer?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bce5baba7e9488c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Adult whales and adult sharks both have streamlined bodies and fins. Whale embryos, though, show hair follicles and back-limb buds. What do the embryos reveal?"},
+      "options": [
+        {"id":"a","content":{"text":"Whales are a kind of shark without gills."},"isCorrect":false},
+        {"id":"b","content":{"text":"Sharks are mammals that lost their hair."},"isCorrect":false},
+        {"id":"c","content":{"text":"Whales and sharks share a recent ancestor."},"isCorrect":false},
+        {"id":"d","content":{"text":"Whales are mammals with land-living ancestors."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Hair and leg buds are mammal and land-animal traits. The streamlined shape is a similarity both evolved for swimming."},
+      "difficultyTier": "hard",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 3,
+      "hint": {"text":"Are hair and legs fish features or mammal features?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_56a176815fc4e1dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"At what stage of life is an organism called an embryo?"},
+      "options": [
+        {"id":"a","content":{"text":"fully grown, as an adult"},"isCorrect":false},
+        {"id":"b","content":{"text":"very old, near the end of life"},"isCorrect":false},
+        {"id":"c","content":{"text":"after it has died and become a fossil"},"isCorrect":false},
+        {"id":"d","content":{"text":"early, before birth or hatching"},"isCorrect":true}
+      ],
+      "explanation": {"text":"An embryo is the earliest stage of development, before an animal is born or hatches."},
+      "difficultyTier": "easy",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 1,
+      "hint": {"text":"Think about the start of life."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_acfc8db41aa8f98a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which feature appears early in the embryos of fish, frogs, birds and humans?"},
+      "options": [
+        {"id":"a","content":{"text":"feathers"},"isCorrect":false},
+        {"id":"b","content":{"text":"a tail"},"isCorrect":true},
+        {"id":"c","content":{"text":"hooves"},"isCorrect":false},
+        {"id":"d","content":{"text":"a beak"},"isCorrect":false}
+      ],
+      "explanation": {"text":"All vertebrate embryos have a tail early in development, even those whose adults have none."},
+      "difficultyTier": "easy",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 1,
+      "hint": {"text":"Which feature could all four groups share?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a22e33724f54a9ea",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Early chicken embryos have neck folds like those in fish embryos. What happens to those folds in a chicken as it develops?"},
+      "options": [
+        {"id":"a","content":{"text":"They become working gills for breathing."},"isCorrect":false},
+        {"id":"b","content":{"text":"They become parts of the head and neck."},"isCorrect":true},
+        {"id":"c","content":{"text":"They stay open as slits in the neck."},"isCorrect":false},
+        {"id":"d","content":{"text":"They grow into the first neck feathers."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In birds, as in mammals, the neck folds form parts of the jaw, ear and throat. In fish they become gills."},
+      "difficultyTier": "medium",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 2,
+      "hint": {"text":"Chickens breathe air."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3978a36b13cc6364",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two adult animals look very different, but their embryos are nearly identical for most of development. What is the best inference?"},
+      "options": [
+        {"id":"a","content":{"text":"They are likely closely related."},"isCorrect":true},
+        {"id":"b","content":{"text":"They are likely unrelated."},"isCorrect":false},
+        {"id":"c","content":{"text":"They live in the same habitat."},"isCorrect":false},
+        {"id":"d","content":{"text":"They are the same age."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Long-lasting similarity in development is evidence of a close relationship, even when the adults look different."},
+      "difficultyTier": "easy",
+      "tags": ["embryos"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-3"],
+      "dok": 2,
+      "hint": {"text":"What do similar embryos suggest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3f5e65fea89d9cdf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the bottom layers of a cliff, all the fossils are of sea creatures. Higher up, fossils of land plants and land animals appear. What does this pattern suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"Life lived on land before it lived in the sea."},"isCorrect":false},
+        {"id":"b","content":{"text":"Life lived in the sea before it lived on land."},"isCorrect":true},
+        {"id":"c","content":{"text":"Sea creatures and land life appeared together."},"isCorrect":false},
+        {"id":"d","content":{"text":"Land life left the land to live in the sea."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sea fossils come first in the oldest layers, and land fossils appear in younger layers above them."},
+      "difficultyTier": "easy",
+      "tags": ["complexity"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Which fossils are in the oldest layers?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_93e4174da7b5ea10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A kind of sea animal is found in rock layers spanning 300 million years, and its fossils look much like its living relatives today. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Some groups change little over long periods."},"isCorrect":true},
+        {"id":"b","content":{"text":"Every group changes quickly over time."},"isCorrect":false},
+        {"id":"c","content":{"text":"The rock layers must all be the same age."},"isCorrect":false},
+        {"id":"d","content":{"text":"The animal must have gone extinct long ago."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The fossil record shows that some groups stay much the same for very long times while others change a lot."},
+      "difficultyTier": "medium",
+      "tags": ["complexity"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 2,
+      "hint": {"text":"Do the old fossils look different from the living animals?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_18e3346d895fd230",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which fossil would be expected in the oldest rock of a long sequence of layers?"},
+      "options": [
+        {"id":"a","content":{"text":"a large flowering plant with seeds"},"isCorrect":false},
+        {"id":"b","content":{"text":"a simple single-celled organism"},"isCorrect":true},
+        {"id":"c","content":{"text":"a mammal with fur and teeth"},"isCorrect":false},
+        {"id":"d","content":{"text":"a bird with feathers and wings"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The oldest fossils in the record are of simple, single-celled life. Complex plants and animals appear later."},
+      "difficultyTier": "easy",
+      "tags": ["complexity"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Simple or complex comes first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c93d3bb227ca81e9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossil teeth of an animal group change from small and pointed in older layers to large and flat in younger layers, while fossil plants nearby change from soft leaves to tough grasses. What is a reasonable inference?"},
+      "options": [
+        {"id":"a","content":{"text":"The animals changed the grasses into leaves."},"isCorrect":false},
+        {"id":"b","content":{"text":"Teeth and plants changed at random, unlinked."},"isCorrect":false},
+        {"id":"c","content":{"text":"The teeth changed as the animals' food changed."},"isCorrect":true},
+        {"id":"d","content":{"text":"Older animals ate the tougher grasses."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Flat grinding teeth suit tough grasses, and both changes appear together in the layers."},
+      "difficultyTier": "hard",
+      "tags": ["complexity"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 3,
+      "hint": {"text":"Which kind of teeth suits tough grasses?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c1f4e013c6d1a3e6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is most likely to become a fossil?"},
+      "options": [
+        {"id":"a","content":{"text":"a jellyfish left out on a beach"},"isCorrect":false},
+        {"id":"b","content":{"text":"a clam shell buried quickly in mud"},"isCorrect":true},
+        {"id":"c","content":{"text":"a leaf blowing about in the wind"},"isCorrect":false},
+        {"id":"d","content":{"text":"a worm drying out on a sidewalk"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hard parts buried quickly are protected from decay, which gives a fossil time to form."},
+      "difficultyTier": "easy",
+      "tags": ["layers"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"Hard parts and quick burial help."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_74d1c463db4d0eb2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fossils of a kind of animal appear in older rock layers but in no younger layers, and none are alive today. Which word describes this animal?"},
+      "options": [
+        {"id":"a","content":{"text":"endangered"},"isCorrect":false},
+        {"id":"b","content":{"text":"adapted"},"isCorrect":false},
+        {"id":"c","content":{"text":"extinct"},"isCorrect":true},
+        {"id":"d","content":{"text":"migrated"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A kind of organism that no longer lives anywhere has died out."},
+      "difficultyTier": "easy",
+      "tags": ["extinction"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS4-1"],
+      "dok": 1,
+      "hint": {"text":"It no longer lives anywhere on Earth."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

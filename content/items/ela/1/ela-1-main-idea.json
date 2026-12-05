@@ -1,0 +1,343 @@
+{
+  "skillId": "ela-1-main-idea",
+  "subject": "ela",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_815e439c11e4fc9f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A book is all about different types of dogs. What is the MAIN IDEA?"},
+      "options": [
+        {"id":"a","content":{"text":"Dogs can run fast."},"isCorrect":false},
+        {"id":"b","content":{"text":"There are many kinds of dogs."},"isCorrect":true},
+        {"id":"c","content":{"text":"Dogs need food and water."},"isCorrect":false},
+        {"id":"d","content":{"text":"My dog is named Rex."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The main idea is what the whole book is mostly about: different types of dogs."},
+      "difficultyTier": "medium",
+      "tags": ["reading-comprehension","main-idea"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d56df08e814ede3a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A story talks about snow, rain, wind, and sunshine. What is the main idea?"},
+      "options": [
+        {"id":"a","content":{"text":"Sunshine is warm."},"isCorrect":false},
+        {"id":"b","content":{"text":"Different types of weather"},"isCorrect":true},
+        {"id":"c","content":{"text":"It is cold outside."},"isCorrect":false},
+        {"id":"d","content":{"text":"Wind can be strong."},"isCorrect":false}
+      ],
+      "explanation": {"text":"All the details (snow, rain, wind, sunshine) are about weather, so the main idea is different types of weather."},
+      "difficultyTier": "medium",
+      "tags": ["reading-comprehension","main-idea"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_423559078f03dd21",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Maria has a garden in her backyard. She grows tomatoes, carrots, and peppers. Every morning, she waters her plants and pulls out weeds.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Maria does not like vegetables"},"isCorrect":false},
+        {"id":"b","content":{"text":"Maria takes care of her backyard garden"},"isCorrect":true},
+        {"id":"c","content":{"text":"Maria’s garden is in the front yard"},"isCorrect":false},
+        {"id":"d","content":{"text":"Maria grows peppers in her garden"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every sentence tells how Maria cares for her garden: what she grows, and how she waters and weeds it. Peppers are just one detail."},
+      "difficultyTier": "easy",
+      "tags": ["main-idea","reading-comprehension","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_179ac91b5d579247",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"The school bus arrives at 7:30 every morning. Students line up quietly and wait their turn. The driver greets each student with a smile.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Students have a routine for getting on the school bus"},"isCorrect":true},
+        {"id":"b","content":{"text":"The bus driver takes a new route each day"},"isCorrect":false},
+        {"id":"c","content":{"text":"Students are not allowed to talk on the bus"},"isCorrect":false},
+        {"id":"d","content":{"text":"The driver is grumpy when students get on"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each sentence tells part of the morning bus routine: when the bus comes, how students line up, and how the driver greets them."},
+      "difficultyTier": "easy",
+      "tags": ["main-idea","reading-comprehension","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b8bc119a5bed030c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Bears sleep through most of the winter in a den. This long sleep is called hibernation. Before winter, bears eat a lot of food to store fat for energy.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Bears live in the ocean"},"isCorrect":false},
+        {"id":"b","content":{"text":"Bears are awake all winter"},"isCorrect":false},
+        {"id":"c","content":{"text":"Bears do not eat before winter"},"isCorrect":false},
+        {"id":"d","content":{"text":"Bears hibernate through the winter"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passage is mostly about: Bears hibernate through the winter."},
+      "difficultyTier": "easy",
+      "tags": ["main-idea","reading-comprehension","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_85f3efd56ca35cae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Jake wanted to learn how to swim. His dad took him to the pool every Saturday. After many weeks of practice, Jake could finally swim across the whole pool.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Jake went to the beach instead"},"isCorrect":false},
+        {"id":"b","content":{"text":"Jake was afraid of water"},"isCorrect":false},
+        {"id":"c","content":{"text":"Jake already knew how to swim"},"isCorrect":false},
+        {"id":"d","content":{"text":"Jake practiced and learned to swim"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passage is mostly about: Jake practiced and learned to swim."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","reading-comprehension","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_74266a835aa81178",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"The library has thousands of books for people to borrow. You need a library card to take books home. If you return books late, you cannot borrow new ones until they are returned.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"The library keeps a small number of books"},"isCorrect":false},
+        {"id":"b","content":{"text":"The library lets people borrow books with a library card"},"isCorrect":true},
+        {"id":"c","content":{"text":"You can take books home without a library card"},"isCorrect":false},
+        {"id":"d","content":{"text":"The library sells books to people in town"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage explains how the library works: it has many books to borrow, you need a card, and late books must come back first."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","reading-comprehension","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c019b7d85985d4b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"In fall, leaves on many trees change from green to orange, red, and yellow. Eventually, the leaves fall to the ground. This happens because the trees are getting ready for winter.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Leaves change color and fall off trees in autumn"},"isCorrect":true},
+        {"id":"b","content":{"text":"Leaves change color in the summer heat"},"isCorrect":false},
+        {"id":"c","content":{"text":"Trees grow new green leaves in the fall"},"isCorrect":false},
+        {"id":"d","content":{"text":"Leaves stay green on trees all year long"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage tells how leaves turn orange, red, and yellow in fall and then drop as trees get ready for winter."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","reading-comprehension","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fa60f33415c583fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Sam’s dog, Biscuit, loves to play fetch. Sam throws the ball across the yard, and Biscuit runs to bring it back. They play together every afternoon after school.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Sam plays with Biscuit before school"},"isCorrect":false},
+        {"id":"b","content":{"text":"Biscuit does not like to play"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sam plays fetch alone"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sam and his dog Biscuit play fetch together"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passage tells how Sam throws the ball and Biscuit brings it back, every afternoon after school."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","reading-comprehension","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0e56968d3bd6d74c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Ants are very strong for their size. A single ant can carry objects many times heavier than its own body. Ants also work together as a team to carry large pieces of food back to their colony.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Ants are strong and work together to carry food"},"isCorrect":true},
+        {"id":"b","content":{"text":"Ants cannot carry anything at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"Ants work alone to find food"},"isCorrect":false},
+        {"id":"d","content":{"text":"Ants are the biggest insects in the world"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage gives two facts about ants: they carry things much heavier than themselves, and they work as a team."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","reading-comprehension","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_10dad9c6de37524f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Every spring, Mr. Diaz plants a vegetable garden behind his house. He plants carrots, peas, and lettuce in neat rows. By summer, his family enjoys fresh vegetables from the garden almost every night.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Mr. Diaz plants his garden in winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"Mr. Diaz grows flowers in his garden"},"isCorrect":false},
+        {"id":"c","content":{"text":"Mr. Diaz grows vegetables for his family to eat"},"isCorrect":true},
+        {"id":"d","content":{"text":"Mr. Diaz buys all his vegetables from a store"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage tells what Mr. Diaz plants each spring and how his family eats the vegetables all summer."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","reading-comprehension","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_25e41b9008867fee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Before you ride a bike, it is important to put on a helmet. A helmet protects your head if you ever fall. Many bike riders also wear knee pads and elbow pads for extra safety.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Helmets are just for bike races"},"isCorrect":false},
+        {"id":"b","content":{"text":"Wearing safety gear protects bike riders"},"isCorrect":true},
+        {"id":"c","content":{"text":"Bike riders do not need any safety gear"},"isCorrect":false},
+        {"id":"d","content":{"text":"Knee pads are more important than helmets"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage names safety gear (a helmet, knee pads, and elbow pads) and says it protects riders."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","reading-comprehension","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8ed31ca293b673c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Penguins cannot fly, but they are excellent swimmers. Their wings act like flippers to push them through the water. Penguins use their strong swimming skills to catch fish for food.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Penguins stay out of the water to stay safe"},"isCorrect":false},
+        {"id":"b","content":{"text":"Penguins fly better than they swim"},"isCorrect":false},
+        {"id":"c","content":{"text":"Penguins use their swimming skills instead of flying"},"isCorrect":true},
+        {"id":"d","content":{"text":"Penguins eat plants that grow on the ice"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage says penguins can't fly, but their flipper-like wings make them strong swimmers that catch fish."},
+      "difficultyTier": "easy",
+      "tags": ["main-idea","reading-comprehension","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d12a7c38d0c5342b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Every Tuesday, Mia visits her grandmother after school. They bake cookies together and Mia helps her grandmother water the houseplants. Mia always looks forward to these special visits.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Mia and her grandmother argue often"},"isCorrect":false},
+        {"id":"b","content":{"text":"Mia's grandmother visits Mia at school"},"isCorrect":false},
+        {"id":"c","content":{"text":"Mia enjoys visiting her grandmother every week"},"isCorrect":true},
+        {"id":"d","content":{"text":"Mia visits her grandmother once a year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every Tuesday Mia bakes and helps with plants at her grandmother's house, and she looks forward to it."},
+      "difficultyTier": "easy",
+      "tags": ["main-idea","reading-comprehension","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d257888446573c21",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Recycling helps keep our planet clean. When people recycle paper, plastic, and glass, these materials can be used again instead of being thrown away. This means less trash ends up in landfills.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Recycling creates more trash"},"isCorrect":false},
+        {"id":"b","content":{"text":"Recycling reduces trash by reusing materials"},"isCorrect":true},
+        {"id":"c","content":{"text":"Paper and glass cannot be used again"},"isCorrect":false},
+        {"id":"d","content":{"text":"Recycling makes landfills fill up faster"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage explains that recycled paper, plastic, and glass get used again, so less trash goes to landfills."},
+      "difficultyTier": "easy",
+      "tags": ["main-idea","reading-comprehension","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_39322a99e8163a60",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Before bedtime, Noah always brushes his teeth, puts on his pajamas, and reads one short story with his mom. This same routine helps Noah feel calm and ready to fall asleep.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Noah stays up all night playing"},"isCorrect":false},
+        {"id":"b","content":{"text":"Noah skips brushing his teeth"},"isCorrect":false},
+        {"id":"c","content":{"text":"Noah follows a calming bedtime routine every night"},"isCorrect":true},
+        {"id":"d","content":{"text":"Noah does something different every single night"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage lists the same steps Noah follows each night and says the routine helps him feel calm."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","reading-comprehension","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f3628a0267a011cf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Honeybees travel from flower to flower collecting a sweet liquid called nectar. Back at the hive, the bees turn the nectar into honey. Bees also help plants by spreading pollen as they fly between flowers.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Bees eat honey made by other animals"},"isCorrect":false},
+        {"id":"b","content":{"text":"Bees collect nectar to make honey and help plants"},"isCorrect":true},
+        {"id":"c","content":{"text":"Bees stay away from flowers"},"isCorrect":false},
+        {"id":"d","content":{"text":"Bees hurt plants every time they land on them"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage tells how bees gather nectar to make honey and spread pollen that helps plants."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","reading-comprehension","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5f0c1cc5fd72f567",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Firefighters train very hard before they ever fight a real fire. They practice climbing ladders, using hoses, and rescuing people from smoke-filled rooms. This training keeps both firefighters and the people they save safe.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Firefighters are scared of fire trucks"},"isCorrect":false},
+        {"id":"b","content":{"text":"Firefighters learn everything at their first fire"},"isCorrect":false},
+        {"id":"c","content":{"text":"Firefighters spend their days answering phones"},"isCorrect":false},
+        {"id":"d","content":{"text":"Firefighters train hard to stay safe and help others"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passage describes what firefighters practice (ladders, hoses, rescues) and why the training keeps everyone safe."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","reading-comprehension","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d56c3435499e9b52",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"In the ocean, clownfish and sea anemones help each other. The anemone's stinging tentacles protect the clownfish from predators, and the clownfish chases away fish that might try to eat the anemone.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Anemones eat clownfish for food"},"isCorrect":false},
+        {"id":"b","content":{"text":"Clownfish and anemones fight over the same food"},"isCorrect":false},
+        {"id":"c","content":{"text":"Clownfish and sea anemones help protect each other"},"isCorrect":true},
+        {"id":"d","content":{"text":"Clownfish hide from anemones to stay safe"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The anemone's tentacles protect the clownfish, and the clownfish chases away fish that would eat the anemone, so each helps the other."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","reading-comprehension","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cdc932e1245ba608",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"When Ava lost her favorite stuffed rabbit at the playground, she felt very sad. Her older brother helped her retrace their steps, and they finally found the rabbit under a bench near the swings.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Ava and her brother worked together to find her lost toy"},"isCorrect":true},
+        {"id":"b","content":{"text":"Ava lost her rabbit and bought a new one at the store"},"isCorrect":false},
+        {"id":"c","content":{"text":"Ava's brother refused to help her look for the rabbit"},"isCorrect":false},
+        {"id":"d","content":{"text":"Ava played on the swings with her older brother"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage tells a short story: Ava loses her rabbit, her brother helps her retrace their steps, and they find it."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","reading-comprehension","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f1179e508361bf06",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Volcanoes form when melted rock, called magma, pushes up from deep inside the Earth. When a volcano erupts, the magma flows out as lava. Over many years, layers of cooled lava can build up into a mountain.\" What is this passage mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"Volcanoes form when ice melts deep under the ground"},"isCorrect":false},
+        {"id":"b","content":{"text":"Volcanoes are made of ice"},"isCorrect":false},
+        {"id":"c","content":{"text":"Volcanoes are built by layers of cooled lava from eruptions"},"isCorrect":true},
+        {"id":"d","content":{"text":"Lava is cold when it first flows out of a volcano"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage explains how magma pushes up, flows out as lava, and builds up in layers over many years into a mountain."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","reading-comprehension","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

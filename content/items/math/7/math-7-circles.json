@@ -1,0 +1,103 @@
+{
+  "skillId": "math-7-circles",
+  "subject": "math",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_778d8dd93dc05dda",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formula for the circumference of a circle?"},
+      "options": [
+        {"id":"a","content":{"text":"πr²"},"isCorrect":false},
+        {"id":"b","content":{"text":"2πr"},"isCorrect":true},
+        {"id":"c","content":{"text":"πd²"},"isCorrect":false},
+        {"id":"d","content":{"text":"2πd"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Circumference = 2πr (or equivalently πd)."},
+      "difficultyTier": "easy",
+      "tags": ["circles","formulas"],
+      "irt": {"a":1,"b":-1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f21d0206d09533d4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the formula for the area of a circle?"},
+      "options": [
+        {"id":"a","content":{"text":"2πr"},"isCorrect":false},
+        {"id":"b","content":{"text":"πd"},"isCorrect":false},
+        {"id":"c","content":{"text":"πr²"},"isCorrect":true},
+        {"id":"d","content":{"text":"2πr²"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Area of a circle = πr²."},
+      "difficultyTier": "easy",
+      "tags": ["circles","formulas"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_07005f412ad13180",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A circle has radius 5 cm. What is its circumference? (use π ≈ 3.14)"},
+      "options": [
+        {"id":"a","content":{"text":"15.7 cm"},"isCorrect":false},
+        {"id":"b","content":{"text":"31.4 cm"},"isCorrect":true},
+        {"id":"c","content":{"text":"78.5 cm"},"isCorrect":false},
+        {"id":"d","content":{"text":"157 cm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Circumference = 2 × 3.14 × 5 = 31.4 cm."},
+      "difficultyTier": "medium",
+      "tags": ["circles","circumference"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9096ec0af26e8c1e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A circle has radius 4 in. What is its area? (use π ≈ 3.14)"},
+      "options": [
+        {"id":"a","content":{"text":"12.56 in²"},"isCorrect":false},
+        {"id":"b","content":{"text":"25.12 in²"},"isCorrect":false},
+        {"id":"c","content":{"text":"50.24 in²"},"isCorrect":true},
+        {"id":"d","content":{"text":"100.48 in²"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Area = 3.14 × 4² = 3.14 × 16 = 50.24 in²."},
+      "difficultyTier": "medium",
+      "tags": ["circles","area"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e2fe541f49ec69ad",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A circle has a diameter of 10 cm. What is its radius?"},
+      "options": [
+        {"id":"a","content":{"text":"2.5 cm"},"isCorrect":false},
+        {"id":"b","content":{"text":"5 cm"},"isCorrect":true},
+        {"id":"c","content":{"text":"10 cm"},"isCorrect":false},
+        {"id":"d","content":{"text":"20 cm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Radius is half the diameter: 10 ÷ 2 = 5 cm."},
+      "difficultyTier": "medium",
+      "tags": ["circles","radius-diameter"],
+      "irt": {"a":1,"b":-0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_bbeec41f65e801e7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A circular garden has a radius of 3 m. Approximately how much fencing (circumference) is needed? (use π ≈ 3.14)"},
+      "options": [
+        {"id":"a","content":{"text":"9.42 m"},"isCorrect":false},
+        {"id":"b","content":{"text":"18.84 m"},"isCorrect":true},
+        {"id":"c","content":{"text":"28.26 m"},"isCorrect":false},
+        {"id":"d","content":{"text":"37.68 m"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Circumference = 2 × 3.14 × 3 = 18.84 m."},
+      "difficultyTier": "hard",
+      "tags": ["circles","word-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

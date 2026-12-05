@@ -1,0 +1,199 @@
+{
+  "skillId": "ela-5-author-purpose",
+  "subject": "ela",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_aa421594213bca19",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A text teaches you how to make a sandwich. The author's purpose is to:"},
+      "options": [
+        {"id":"a","content":{"text":"Entertain"},"isCorrect":false},
+        {"id":"b","content":{"text":"Persuade"},"isCorrect":false},
+        {"id":"c","content":{"text":"Inform"},"isCorrect":true},
+        {"id":"d","content":{"text":"Express feelings"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Informing (explaining how to do something or teaching facts) is one of the three main author purposes: inform, persuade, entertain."},
+      "difficultyTier": "easy",
+      "tags": ["author-purpose"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_460895e68a5572f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An author writes \"You should vote for this candidate because...\" The author's purpose is to:"},
+      "options": [
+        {"id":"a","content":{"text":"Entertain"},"isCorrect":false},
+        {"id":"b","content":{"text":"Persuade"},"isCorrect":true},
+        {"id":"c","content":{"text":"Inform"},"isCorrect":false},
+        {"id":"d","content":{"text":"Describe"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Persuasive writing tries to convince the reader to think or do something."},
+      "difficultyTier": "medium",
+      "tags": ["author-purpose","persuasion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_05d8ead540f66270",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"You should recycle every day! Our planet depends on it, and every small action helps protect the environment for future generations.\" What is the AUTHOR'S PURPOSE for writing this?"},
+      "options": [
+        {"id":"a","content":{"text":"To inform (teach the reader facts)"},"isCorrect":false},
+        {"id":"b","content":{"text":"To persuade (convince the reader)"},"isCorrect":true},
+        {"id":"c","content":{"text":"To entertain (tell a fun story)"},"isCorrect":false},
+        {"id":"d","content":{"text":"To confuse the reader on purpose"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The author says readers should recycle every day and gives reasons, which is trying to convince them: to persuade."},
+      "difficultyTier": "medium",
+      "tags": ["author-purpose","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e83e06fb5b42ac52",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The water cycle has four main stages: evaporation, condensation, precipitation, and collection. Each stage moves water through Earth’s systems.\" What is the AUTHOR'S PURPOSE for writing this?"},
+      "options": [
+        {"id":"a","content":{"text":"To confuse the reader on purpose"},"isCorrect":false},
+        {"id":"b","content":{"text":"To persuade (convince the reader to think or do something)"},"isCorrect":false},
+        {"id":"c","content":{"text":"To entertain (tell an enjoyable story)"},"isCorrect":false},
+        {"id":"d","content":{"text":"To inform (teach the reader facts)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The author's purpose here is to inform (teach the reader facts)."},
+      "difficultyTier": "medium",
+      "tags": ["author-purpose","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5d76a9026cc34037",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Once upon a time, a dragon who was afraid of fire lived in a cave made entirely of ice, which made the other dragons laugh.\" What is the AUTHOR'S PURPOSE for writing this?"},
+      "options": [
+        {"id":"a","content":{"text":"To confuse the reader on purpose"},"isCorrect":false},
+        {"id":"b","content":{"text":"To persuade (convince the reader to think or do something)"},"isCorrect":false},
+        {"id":"c","content":{"text":"To inform (teach the reader facts)"},"isCorrect":false},
+        {"id":"d","content":{"text":"To entertain (tell an enjoyable story)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The author's purpose here is to entertain (tell an enjoyable story)."},
+      "difficultyTier": "medium",
+      "tags": ["author-purpose","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_13613e9be1b37aa2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Vote for Maria for class president! She has great ideas and will make our school a better place for everyone.\" What is the AUTHOR'S PURPOSE for writing this?"},
+      "options": [
+        {"id":"a","content":{"text":"To entertain (tell a fun story)"},"isCorrect":false},
+        {"id":"b","content":{"text":"To inform (teach the reader facts)"},"isCorrect":false},
+        {"id":"c","content":{"text":"To persuade (convince the reader)"},"isCorrect":true},
+        {"id":"d","content":{"text":"To confuse the reader on purpose"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The text asks readers to vote for Maria and gives reasons to, so its purpose is to persuade."},
+      "difficultyTier": "medium",
+      "tags": ["author-purpose","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c54285da1f810a88",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Volcanoes form when magma from deep inside the Earth rises to the surface through cracks in the crust.\" What is the AUTHOR'S PURPOSE for writing this?"},
+      "options": [
+        {"id":"a","content":{"text":"To confuse the reader on purpose"},"isCorrect":false},
+        {"id":"b","content":{"text":"To persuade (convince the reader to think or do something)"},"isCorrect":false},
+        {"id":"c","content":{"text":"To entertain (tell an enjoyable story)"},"isCorrect":false},
+        {"id":"d","content":{"text":"To inform (teach the reader facts)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The author's purpose here is to inform (teach the reader facts)."},
+      "difficultyTier": "medium",
+      "tags": ["author-purpose","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_31d3d8896273e2de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The silly cat chased its own tail in circles for ten minutes before finally getting dizzy and falling over.\" What is the AUTHOR'S PURPOSE for writing this?"},
+      "options": [
+        {"id":"a","content":{"text":"To inform (teach the reader facts)"},"isCorrect":false},
+        {"id":"b","content":{"text":"To persuade (convince the reader to think or do something)"},"isCorrect":false},
+        {"id":"c","content":{"text":"To entertain (tell an enjoyable story)"},"isCorrect":true},
+        {"id":"d","content":{"text":"To confuse the reader on purpose"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The author's purpose here is to entertain (tell an enjoyable story)."},
+      "difficultyTier": "medium",
+      "tags": ["author-purpose","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4a95f4e370b38d11",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Please support our school fundraiser! Every dollar raised goes toward new library books that all students can enjoy.\" What is the AUTHOR'S PURPOSE for writing this?"},
+      "options": [
+        {"id":"a","content":{"text":"To inform (teach the reader facts)"},"isCorrect":false},
+        {"id":"b","content":{"text":"To persuade (convince the reader)"},"isCorrect":true},
+        {"id":"c","content":{"text":"To entertain (tell a fun story)"},"isCorrect":false},
+        {"id":"d","content":{"text":"To confuse the reader on purpose"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The text asks readers to support the fundraiser and says why it matters, so its purpose is to persuade."},
+      "difficultyTier": "medium",
+      "tags": ["author-purpose","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2e1aeaf723aaabe4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Photosynthesis is the process plants use to convert sunlight, water, and carbon dioxide into energy and oxygen.\" What is the AUTHOR'S PURPOSE for writing this?"},
+      "options": [
+        {"id":"a","content":{"text":"To confuse the reader on purpose"},"isCorrect":false},
+        {"id":"b","content":{"text":"To persuade (convince the reader to think or do something)"},"isCorrect":false},
+        {"id":"c","content":{"text":"To entertain (tell an enjoyable story)"},"isCorrect":false},
+        {"id":"d","content":{"text":"To inform (teach the reader facts)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The author's purpose here is to inform (teach the reader facts)."},
+      "difficultyTier": "medium",
+      "tags": ["author-purpose","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d28285c819428717",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The grumpy old wizard sneezed so hard that his spell turned his cat purple instead of invisible.\" What is the AUTHOR'S PURPOSE for writing this?"},
+      "options": [
+        {"id":"a","content":{"text":"To confuse the reader on purpose"},"isCorrect":false},
+        {"id":"b","content":{"text":"To persuade (convince the reader to think or do something)"},"isCorrect":false},
+        {"id":"c","content":{"text":"To inform (teach the reader facts)"},"isCorrect":false},
+        {"id":"d","content":{"text":"To entertain (tell an enjoyable story)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The author's purpose here is to entertain (tell an enjoyable story)."},
+      "difficultyTier": "medium",
+      "tags": ["author-purpose","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e77b0c16bb8569ba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The three main author’s purposes are often remembered as PIE, which stands for:"},
+      "options": [
+        {"id":"a","content":{"text":"Picture, Illustrate, Explain"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pretend, Imagine, Explain"},"isCorrect":false},
+        {"id":"c","content":{"text":"Persuade, Inform, Entertain"},"isCorrect":true},
+        {"id":"d","content":{"text":"Plan, Investigate, Edit"},"isCorrect":false}
+      ],
+      "explanation": {"text":"PIE stands for Persuade, Inform, and Entertain — the three most common reasons authors write."},
+      "difficultyTier": "medium",
+      "tags": ["author-purpose","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

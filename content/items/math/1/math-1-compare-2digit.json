@@ -1,0 +1,100 @@
+{
+  "skillId": "math-1-compare-2digit",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_db9fe8472e1d3d64",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is greater: 45 or 54?"},
+      "options": [
+        {"id":"a","content":{"text":"45"},"isCorrect":false},
+        {"id":"b","content":{"text":"54"},"isCorrect":true},
+        {"id":"c","content":{"text":"They are equal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cannot tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"54 > 45. Compare the tens digits: 5 > 4."},
+      "difficultyTier": "easy",
+      "tags": ["compare","2-digit"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_dc0f4a12c7ac4956",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which symbol makes this true? 38 __ 83"},
+      "options": [
+        {"id":"a","content":{"text":"<"},"isCorrect":true},
+        {"id":"b","content":{"text":">"},"isCorrect":false},
+        {"id":"c","content":{"text":"="},"isCorrect":false},
+        {"id":"d","content":{"text":"≠"},"isCorrect":false}
+      ],
+      "explanation": {"text":"38 < 83. The tens digit 3 is less than 8."},
+      "difficultyTier": "medium",
+      "tags": ["compare","inequality"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_cc612344596f243d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Put in order from least to greatest: 72, 27, 52"},
+      "options": [
+        {"id":"a","content":{"text":"27, 52, 72"},"isCorrect":true},
+        {"id":"b","content":{"text":"52, 27, 72"},"isCorrect":false},
+        {"id":"c","content":{"text":"72, 52, 27"},"isCorrect":false},
+        {"id":"d","content":{"text":"27, 72, 52"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Compare tens digits: 2 < 5 < 7, so the order is 27, 52, 72."},
+      "difficultyTier": "medium",
+      "tags": ["compare","ordering"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_edf5f7995ce30099",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is less: 61 or 16?"},
+      "options": [
+        {"id":"a","content":{"text":"61"},"isCorrect":false},
+        {"id":"b","content":{"text":"16"},"isCorrect":true},
+        {"id":"c","content":{"text":"They are equal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cannot tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"16 < 61. Compare tens digits: 1 < 6."},
+      "difficultyTier": "easy",
+      "tags": ["compare","2-digit"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4a1a8865afa92332",
+      "questionType": "true_false",
+      "prompt": {"text":"48 is greater than 84."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No! 84 is greater than 48. Compare tens digits: 8 > 4."},
+      "difficultyTier": "easy",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_dcf1f8b81ec879cd",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these two-digit numbers in order from least to greatest."},
+      "items": [
+        {"id":"a","content":{"text":"19"},"correctPosition":0},
+        {"id":"b","content":{"text":"43"},"correctPosition":1},
+        {"id":"c","content":{"text":"67"},"correctPosition":2}
+      ],
+      "explanation": {"text":"Compare tens digits: 1 < 4 < 6, so the order is 19, 43, 67."},
+      "difficultyTier": "medium",
+      "tags": ["compare","ordering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

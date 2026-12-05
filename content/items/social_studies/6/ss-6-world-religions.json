@@ -1,0 +1,135 @@
+{
+  "skillId": "ss-6-world-religions",
+  "subject": "social_studies",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_ab43cf2bc7a96754",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where did Hinduism originate?"},
+      "options": [
+        {"id":"a","content":{"text":"originating with the ancient Israelites in the Middle East"},"isCorrect":false},
+        {"id":"b","content":{"text":"one of the oldest religions, originating in ancient India"},"isCorrect":true},
+        {"id":"c","content":{"text":"founded by Siddhartha Gautama (the Buddha) in ancient India"},"isCorrect":false},
+        {"id":"d","content":{"text":"originating from the teachings of Jesus in the Middle East"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hinduism is one of the oldest religions, originating in ancient India."},
+      "difficultyTier": "medium",
+      "tags": ["world-religions","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ecd7e77aa336246a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where did Judaism originate?"},
+      "options": [
+        {"id":"a","content":{"text":"founded by Siddhartha Gautama (the Buddha) in ancient India"},"isCorrect":false},
+        {"id":"b","content":{"text":"originating with the ancient Israelites in the Middle East"},"isCorrect":true},
+        {"id":"c","content":{"text":"originating from the teachings of Jesus in the Middle East"},"isCorrect":false},
+        {"id":"d","content":{"text":"founded by the Prophet Muhammad in the Arabian Peninsula"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Judaism is originating with the ancient Israelites in the Middle East."},
+      "difficultyTier": "medium",
+      "tags": ["world-religions","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f9384f942fb003df",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where did Buddhism originate?"},
+      "options": [
+        {"id":"a","content":{"text":"founded by the Prophet Muhammad in the Arabian Peninsula"},"isCorrect":false},
+        {"id":"b","content":{"text":"originating from the teachings of Jesus in the Middle East"},"isCorrect":false},
+        {"id":"c","content":{"text":"founded by Siddhartha Gautama (the Buddha) in ancient India"},"isCorrect":true},
+        {"id":"d","content":{"text":"one of the oldest religions, originating in ancient India"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Buddhism is founded by Siddhartha Gautama (the Buddha) in ancient India."},
+      "difficultyTier": "medium",
+      "tags": ["world-religions","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_79646e1b9700ba2d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where did Christianity originate?"},
+      "options": [
+        {"id":"a","content":{"text":"founded by the Prophet Muhammad in the Arabian Peninsula"},"isCorrect":false},
+        {"id":"b","content":{"text":"originating from the teachings of Jesus in the Middle East"},"isCorrect":true},
+        {"id":"c","content":{"text":"one of the oldest religions, originating in ancient India"},"isCorrect":false},
+        {"id":"d","content":{"text":"originating with the ancient Israelites in the Middle East"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Christianity is originating from the teachings of Jesus in the Middle East."},
+      "difficultyTier": "medium",
+      "tags": ["world-religions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7d3b14eb3a728997",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where did Islam originate?"},
+      "options": [
+        {"id":"a","content":{"text":"originating with the ancient Israelites in the Middle East"},"isCorrect":false},
+        {"id":"b","content":{"text":"one of the oldest religions, originating in ancient India"},"isCorrect":false},
+        {"id":"c","content":{"text":"founded by the Prophet Muhammad in the Arabian Peninsula"},"isCorrect":true},
+        {"id":"d","content":{"text":"founded by Siddhartha Gautama (the Buddha) in ancient India"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Islam is founded by the Prophet Muhammad in the Arabian Peninsula."},
+      "difficultyTier": "medium",
+      "tags": ["world-religions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_889bca8be93a9ec8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Studying world religions helps students:"},
+      "options": [
+        {"id":"a","content":{"text":"Ignore cultural differences"},"isCorrect":false},
+        {"id":"b","content":{"text":"Decide which religion is the correct one"},"isCorrect":false},
+        {"id":"c","content":{"text":"Understand different cultures and beliefs"},"isCorrect":true},
+        {"id":"d","content":{"text":"Avoid learning about history"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Learning about world religions builds cultural understanding and historical context, without judging which beliefs are \"correct.\""},
+      "difficultyTier": "medium",
+      "tags": ["world-religions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cf76e45824d21fa5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A religious text sacred to Judaism, containing its core teachings and laws, is called the:"},
+      "options": [
+        {"id":"a","content":{"text":"Tripitaka"},"isCorrect":false},
+        {"id":"b","content":{"text":"Quran"},"isCorrect":false},
+        {"id":"c","content":{"text":"Bhagavad Gita"},"isCorrect":false},
+        {"id":"d","content":{"text":"Torah"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Torah is the central text of Judaism, containing its foundational teachings and laws."},
+      "difficultyTier": "hard",
+      "tags": ["world-religions","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e82f18cc68d81292",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A central belief in Buddhism is that suffering can be overcome by following:"},
+      "options": [
+        {"id":"a","content":{"text":"The Eightfold Path"},"isCorrect":true},
+        {"id":"b","content":{"text":"The Ten Commandments"},"isCorrect":false},
+        {"id":"c","content":{"text":"The Five Pillars"},"isCorrect":false},
+        {"id":"d","content":{"text":"A strict legal code"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Buddhism teaches that following the Eightfold Path leads to the end of suffering."},
+      "difficultyTier": "hard",
+      "tags": ["world-religions","buddhism","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

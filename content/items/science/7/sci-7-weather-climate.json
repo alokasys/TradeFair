@@ -1,0 +1,142 @@
+{
+  "skillId": "sci-7-weather-climate",
+  "subject": "science",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_9ac5af75ded9cf0b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens at a cold front?"},
+      "options": [
+        {"id":"a","content":{"text":"Warm air slides up over cold air, bringing steady rain"},"isCorrect":false},
+        {"id":"b","content":{"text":"Air stays still, so the weather stays the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cold air pushes under warm air, often bringing storms"},"isCorrect":true},
+        {"id":"d","content":{"text":"Clouds clear away and the air turns calm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"At a cold front, a mass of cold air pushes under warm air, often causing sudden, intense storms."},
+      "difficultyTier": "easy",
+      "tags": ["weather-climate","fronts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_27b8162638d7d61a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens at a warm front?"},
+      "options": [
+        {"id":"a","content":{"text":"Warm air slides over cold air, bringing steady rain"},"isCorrect":true},
+        {"id":"b","content":{"text":"Cold air pushes under warm air, bringing storms"},"isCorrect":false},
+        {"id":"c","content":{"text":"Air stays still, so the weather stays the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"Clouds clear away and the air turns calm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"At a warm front, a mass of warm air slides over cold air, often causing long periods of light rain."},
+      "difficultyTier": "easy",
+      "tags": ["weather-climate","fronts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bb8344052d0fca75",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens at an occluded front?"},
+      "options": [
+        {"id":"a","content":{"text":"Warm air slides up over a mass of cold air"},"isCorrect":false},
+        {"id":"b","content":{"text":"Two air masses stop and do not move"},"isCorrect":false},
+        {"id":"c","content":{"text":"A cold front catches up to a warm front"},"isCorrect":true},
+        {"id":"d","content":{"text":"Cold air pushes under warm air"},"isCorrect":false}
+      ],
+      "explanation": {"text":"At an occluded front, a faster cold front catches up to a warm front and lifts the warm air off the ground."},
+      "difficultyTier": "easy",
+      "tags": ["weather-climate","fronts","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_848dfa544c9775f2",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A front where two air masses meet but neither moves much, often causing days of unsettled weather is called a(n) ____."},
+      "answer": {"acceptedValues":["stationary front"],"displayAnswer":"stationary front"},
+      "explanation": {"text":"A stationary front is where two air masses meet but neither moves much, often causing days of unsettled weather."},
+      "difficultyTier": "medium",
+      "tags": ["weather-climate","fronts","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cc9a6bd3fed88aab",
+      "questionType": "true_false",
+      "prompt": {"text":"Weather describes short-term conditions in the atmosphere, while climate describes long-term weather patterns in a region over many years."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Weather is day-to-day, while climate is the long-term average pattern over many years."},
+      "difficultyTier": "medium",
+      "tags": ["weather-climate","weather-vs-climate","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5a8c73c6eb60ea44",
+      "questionType": "true_false",
+      "prompt": {"text":"Climate and weather mean exactly the same thing and can be used interchangeably."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Weather is short-term, day-to-day conditions, while climate is the long-term average pattern in a region."},
+      "difficultyTier": "medium",
+      "tags": ["weather-climate","weather-vs-climate","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9b405cda2edca23e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An air mass is best described as:"},
+      "options": [
+        {"id":"a","content":{"text":"A permanent, unchanging part of the atmosphere"},"isCorrect":false},
+        {"id":"b","content":{"text":"The boundary where two air masses meet"},"isCorrect":false},
+        {"id":"c","content":{"text":"A type of cloud that brings rain"},"isCorrect":false},
+        {"id":"d","content":{"text":"A huge body of air with similar temperature and humidity"},"isCorrect":true}
+      ],
+      "explanation": {"text":"An air mass is a huge volume of air that shares similar temperature and moisture characteristics, shaped by the surface it formed over."},
+      "difficultyTier": "medium",
+      "tags": ["weather-climate","air-masses","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_53ee796595e347af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A region’s climate is mainly shaped by factors like:"},
+      "options": [
+        {"id":"a","content":{"text":"Today's temperature and wind speed"},"isCorrect":false},
+        {"id":"b","content":{"text":"How many people and cities are in the region"},"isCorrect":false},
+        {"id":"c","content":{"text":"The time zone the region is in"},"isCorrect":false},
+        {"id":"d","content":{"text":"Latitude, elevation, and nearness to oceans"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Climate depends on long-term physical factors — such as how close a place is to the equator, its elevation, and its proximity to oceans — not day-to-day events."},
+      "difficultyTier": "hard",
+      "tags": ["weather-climate","climate-factors","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_75a78e8185280434",
+      "questionType": "matching",
+      "prompt": {"text":"Match each type of weather front to what happens there."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"cold front"},"rightId":"r0","rightContent":{"text":"a mass of cold air pushes under warm air, often causing sudden, intense storms"}},
+        {"leftId":"l1","leftContent":{"text":"warm front"},"rightId":"r1","rightContent":{"text":"a mass of warm air slides over cold air, often causing long periods of light rain"}},
+        {"leftId":"l2","leftContent":{"text":"occluded front"},"rightId":"r2","rightContent":{"text":"a cold front catches up to a warm front, lifting the warm air completely off the ground"}},
+        {"leftId":"l3","leftContent":{"text":"stationary front"},"rightId":"r3","rightContent":{"text":"two air masses meet but neither moves much, often causing days of unsettled weather"}}
+      ],
+      "explanation": {"text":"Weather fronts form where two air masses meet, and the type of front affects what weather results."},
+      "difficultyTier": "medium",
+      "tags": ["weather-climate","fronts","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

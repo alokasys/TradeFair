@@ -1,0 +1,103 @@
+{
+  "skillId": "math-8-functions",
+  "subject": "math",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_14a725ea39dd3341",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A function assigns each input:"},
+      "options": [
+        {"id":"a","content":{"text":"No outputs"},"isCorrect":false},
+        {"id":"b","content":{"text":"Exactly one output"},"isCorrect":true},
+        {"id":"c","content":{"text":"Two outputs"},"isCorrect":false},
+        {"id":"d","content":{"text":"As many outputs as needed"},"isCorrect":false}
+      ],
+      "explanation": {"text":"By definition, a function assigns exactly one output to each input."},
+      "difficultyTier": "easy",
+      "tags": ["functions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ae89664454427ac6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which set of points represents a function: A = (1,2),(1,3),(2,4) or B = (1,2),(2,3),(3,4)?"},
+      "options": [
+        {"id":"a","content":{"text":"Set A"},"isCorrect":false},
+        {"id":"b","content":{"text":"Set B"},"isCorrect":true},
+        {"id":"c","content":{"text":"Both"},"isCorrect":false},
+        {"id":"d","content":{"text":"Neither"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Set A has the input 1 mapped to two different outputs (2 and 3), so it is not a function. Set B is a function."},
+      "difficultyTier": "easy",
+      "tags": ["functions","definition"],
+      "irt": {"a":1,"b":-0.7,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c4b3e1ab54eabb5c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If f(x) = 2x + 1, what is f(3)?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"6"},"isCorrect":false},
+        {"id":"c","content":{"text":"7"},"isCorrect":true},
+        {"id":"d","content":{"text":"9"},"isCorrect":false}
+      ],
+      "explanation": {"text":"F(3) = 2(3) + 1 = 6 + 1 = 7."},
+      "difficultyTier": "medium",
+      "tags": ["functions","evaluating"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_653ff8158684cc9d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If f(x) = x² - 1, what is f(4)?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":false},
+        {"id":"c","content":{"text":"15"},"isCorrect":true},
+        {"id":"d","content":{"text":"16"},"isCorrect":false}
+      ],
+      "explanation": {"text":"F(4) = 4² - 1 = 16 - 1 = 15."},
+      "difficultyTier": "medium",
+      "tags": ["functions","evaluating"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b229bb128fbc88c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Function A is y=3x. Function B is given by the table (0,0),(1,4),(2,8). Which has a greater rate of change?"},
+      "options": [
+        {"id":"a","content":{"text":"Function A"},"isCorrect":false},
+        {"id":"b","content":{"text":"Function B"},"isCorrect":true},
+        {"id":"c","content":{"text":"They are equal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cannot tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Function A has rate 3. Function B has rate 4 (from the table). Function B is greater."},
+      "difficultyTier": "medium",
+      "tags": ["functions","comparing"],
+      "irt": {"a":1,"b":0.3,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4fe40fd8c91249e5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If f(x) = 2x - 3, for what value of x does f(x) = 7?"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":false},
+        {"id":"c","content":{"text":"5"},"isCorrect":true},
+        {"id":"d","content":{"text":"10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Set 2x-3=7. Add 3: 2x=10. Divide by 2: x=5."},
+      "difficultyTier": "hard",
+      "tags": ["functions","solving"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

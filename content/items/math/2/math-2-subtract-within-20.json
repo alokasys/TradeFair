@@ -1,0 +1,55 @@
+{
+  "skillId": "math-2-subtract-within-20",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_507a19e5777c9123",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"18 - 9 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"7"},"isCorrect":false},
+        {"id":"b","content":{"text":"8"},"isCorrect":false},
+        {"id":"c","content":{"text":"9"},"isCorrect":true},
+        {"id":"d","content":{"text":"10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"18 - 9 = 9. This is a doubles fact in reverse: 9 + 9 = 18."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","doubles","within-20"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_074b758fe8e1deb6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"15 - 7 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"6"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":false},
+        {"id":"c","content":{"text":"8"},"isCorrect":true},
+        {"id":"d","content":{"text":"9"},"isCorrect":false}
+      ],
+      "explanation": {"text":"15 - 7 = 8. Think: 7 + 8 = 15."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","fact-families"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6137840832b6e0f7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"20 - 13 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"6"},"isCorrect":false},
+        {"id":"c","content":{"text":"7"},"isCorrect":true},
+        {"id":"d","content":{"text":"8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"20 - 13 = 7. Count up from 13: 13 + 7 = 20."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","within-20"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

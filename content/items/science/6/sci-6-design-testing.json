@@ -1,0 +1,945 @@
+{
+  "skillId": "sci-6-design-testing",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_9f69f18e269cd09f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a prototype?"},
+      "options": [
+        {"id":"a","content":{"text":"a drawing of the problem made before any design"},"isCorrect":false},
+        {"id":"b","content":{"text":"a list of all the criteria that a design must meet"},"isCorrect":false},
+        {"id":"c","content":{"text":"an early working model of a design, built for testing"},"isCorrect":true},
+        {"id":"d","content":{"text":"the final product that is sold to people in stores"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A prototype is a first version built so the team can test it, learn from it and improve the design."},
+      "hint": {"text":"It comes before the final product."},
+      "difficultyTier": "easy",
+      "tags": ["models"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8057e35a174eebe0",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An early working model of a design, built so it can be tested, is called a ____."},
+      "answer": {"acceptedValues":["prototype"],"displayAnswer":"prototype"},
+      "explanation": {"text":"Engineers build prototypes to test ideas before making the final version."},
+      "hint": {"text":"It starts with \"proto,\" meaning first."},
+      "difficultyTier": "easy",
+      "tags": ["models"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e08a62bf1fd8f633",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do engineers test models before building the full-size product?"},
+      "options": [
+        {"id":"a","content":{"text":"to avoid ever collecting any test data"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make sure the full product costs more money"},"isCorrect":false},
+        {"id":"c","content":{"text":"because models are the same as the final product"},"isCorrect":false},
+        {"id":"d","content":{"text":"to find and fix problems while it is cheaper and safer"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Fixing a problem in a model is far cheaper and safer than discovering it in a finished bridge, car or building."},
+      "hint": {"text":"Where would you rather find a problem: in a model or the real thing?"},
+      "difficultyTier": "easy",
+      "tags": ["models"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8d0763090f74fb9a",
+      "questionType": "true_false",
+      "prompt": {"text":"Models can be physical objects, drawings, computer programs or math equations."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Any of these can stand for a design and be used to predict or test how it will behave."},
+      "hint": {"text":"Is a computer program a kind of model?"},
+      "difficultyTier": "easy",
+      "tags": ["models"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ca382fd8ad75d31d",
+      "questionType": "matching",
+      "prompt": {"text":"Match each kind of model with an example."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"physical model"},"rightId":"r0","rightContent":{"text":"a cardboard version of an emergency shelter"}},
+        {"leftId":"l1","leftContent":{"text":"computer simulation"},"rightId":"r1","rightContent":{"text":"software predicting how a tower sways in wind"}},
+        {"leftId":"l2","leftContent":{"text":"mathematical model"},"rightId":"r2","rightContent":{"text":"an equation predicting how far a toy car rolls"}},
+        {"leftId":"l3","leftContent":{"text":"diagram"},"rightId":"r3","rightContent":{"text":"a labeled drawing of a water filter's layers"}}
+      ],
+      "explanation": {"text":"Engineers use all four kinds of models to test ideas before building."},
+      "hint": {"text":"Which one is software?"},
+      "difficultyTier": "medium",
+      "tags": ["models"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_988d319bfd6bac36",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these are models engineers can use to test a design? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"the finished product already sold in stores"},"isCorrect":false},
+        {"id":"b","content":{"text":"a small-scale physical model"},"isCorrect":true},
+        {"id":"c","content":{"text":"a computer simulation"},"isCorrect":true},
+        {"id":"d","content":{"text":"a list of the team members' names"},"isCorrect":false},
+        {"id":"e","content":{"text":"an equation that predicts results"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Physical models, simulations and equations all stand in for a design so it can be tested. A finished product isn't a model of itself."},
+      "hint": {"text":"Which ones stand in for the real design?"},
+      "difficultyTier": "medium",
+      "tags": ["models"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b158276cacaf6827",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do engineers use computer simulations?"},
+      "options": [
+        {"id":"a","content":{"text":"to test many versions quickly without building each one"},"isCorrect":true},
+        {"id":"b","content":{"text":"because simulations give perfect answers every time"},"isCorrect":false},
+        {"id":"c","content":{"text":"to avoid having to decide on any criteria"},"isCorrect":false},
+        {"id":"d","content":{"text":"because simulations don't need any data to run"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A simulation can try hundreds of versions in the time it takes to build one, though its predictions still need checking with real tests."},
+      "hint": {"text":"How long does it take to change a computer model?"},
+      "difficultyTier": "easy",
+      "tags": ["models"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_16626757461b4317",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a scale model of a bridge?"},
+      "options": [
+        {"id":"a","content":{"text":"a drawing of the bridge as it looks from above"},"isCorrect":false},
+        {"id":"b","content":{"text":"a copy built twice as large as the real bridge will be"},"isCorrect":false},
+        {"id":"c","content":{"text":"a smaller copy with the same proportions, used for testing"},"isCorrect":true},
+        {"id":"d","content":{"text":"a bridge that measures weight the way a scale does"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A scale model shrinks every part by the same amount, so engineers can test the design on a tabletop."},
+      "hint": {"text":"Think of a model train."},
+      "difficultyTier": "easy",
+      "tags": ["models"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c41f7b3404375e66",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is one limitation of testing a small scale model?"},
+      "options": [
+        {"id":"a","content":{"text":"It can't be tested at all until the real object is built."},"isCorrect":false},
+        {"id":"b","content":{"text":"It may not behave exactly the way the full-size object will."},"isCorrect":true},
+        {"id":"c","content":{"text":"It costs more to build than the full-size object does."},"isCorrect":false},
+        {"id":"d","content":{"text":"It gives no data that could be used to improve the design."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Some things don't shrink evenly, like the strength of materials or the way air flows, so model results need checking at full size."},
+      "hint": {"text":"Does everything work the same when it's smaller?"},
+      "difficultyTier": "hard",
+      "tags": ["models"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_37680f013cdf73dc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Engineers test a car's safety with crash-test dummies instead of people. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"Dummies weigh nothing, so the cars can be crashed at faster speeds."},"isCorrect":false},
+        {"id":"b","content":{"text":"Dummies keep the cars from being damaged when they are crashed."},"isCorrect":false},
+        {"id":"c","content":{"text":"Dummies make the crash tests cost much more than using real drivers."},"isCorrect":false},
+        {"id":"d","content":{"text":"Sensors in the dummies measure the forces without putting anyone at risk."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A crash-test dummy is a model of a person. Its sensors give data that guide safer designs."},
+      "hint": {"text":"What would happen to a real person?"},
+      "difficultyTier": "hard",
+      "tags": ["models"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b7359ec9032899fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Car makers test new car shapes in a wind tunnel. What are they measuring?"},
+      "options": [
+        {"id":"a","content":{"text":"how fast the car's engine can turn its wheels on a road"},"isCorrect":false},
+        {"id":"b","content":{"text":"how many people can fit inside the car comfortably"},"isCorrect":false},
+        {"id":"c","content":{"text":"how air flows around the car and how hard it pushes back"},"isCorrect":true},
+        {"id":"d","content":{"text":"how much fuel the car's tank can hold when full"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Air pushing against a car (drag) wastes fuel. Wind tunnel data helps engineers shape cars to cut through the air."},
+      "hint": {"text":"What blows in a wind tunnel?"},
+      "difficultyTier": "medium",
+      "tags": ["models"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2009ed30fee325f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A model of a building sits on a shake table that imitates an earthquake. Which data would most help improve the design?"},
+      "options": [
+        {"id":"a","content":{"text":"how long it took the team to build the model"},"isCorrect":false},
+        {"id":"b","content":{"text":"where and when the model cracked or swayed the most"},"isCorrect":true},
+        {"id":"c","content":{"text":"the color of the paint used on the model building"},"isCorrect":false},
+        {"id":"d","content":{"text":"how many windows the model building has in all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Knowing where the model fails shows where to strengthen the real building."},
+      "hint": {"text":"What would you need to fix?"},
+      "difficultyTier": "hard",
+      "tags": ["models"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0b2c2ed4c487d426",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why might engineers build a computer model of a dam before building a physical model?"},
+      "options": [
+        {"id":"a","content":{"text":"The computer model replaces the need to ever test a real dam before it is built."},"isCorrect":false},
+        {"id":"b","content":{"text":"The computer model makes the river change course to fit the dam's design."},"isCorrect":false},
+        {"id":"c","content":{"text":"Physical models of dams are against the law, so computer models must be used."},"isCorrect":false},
+        {"id":"d","content":{"text":"The computer model is quick and cheap to change, so many designs can be tried first."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Trying many designs on a computer narrows the choices, and the best ones can then be built and tested as physical models."},
+      "hint": {"text":"Which is faster to change?"},
+      "difficultyTier": "hard",
+      "tags": ["models"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7f9c7e02ae53117d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does it mean to \"iterate\" a design?"},
+      "options": [
+        {"id":"a","content":{"text":"to build the final product without any testing"},"isCorrect":false},
+        {"id":"b","content":{"text":"to copy another team's design exactly"},"isCorrect":false},
+        {"id":"c","content":{"text":"to repeat the cycle of testing, improving and retesting"},"isCorrect":true},
+        {"id":"d","content":{"text":"to test once and then stop making changes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Iteration means going around the test-and-improve cycle many times, getting closer to the best design each time."},
+      "hint": {"text":"Iterate means repeat."},
+      "difficultyTier": "easy",
+      "tags": ["iteration"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c84da171f1b6d840",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of iterative design in order."},
+      "items": [
+        {"id":"a","content":{"text":"Build a prototype."},"correctPosition":0},
+        {"id":"b","content":{"text":"Test it and record data."},"correctPosition":1},
+        {"id":"c","content":{"text":"Analyze where it fell short."},"correctPosition":2},
+        {"id":"d","content":{"text":"Modify the design."},"correctPosition":3},
+        {"id":"e","content":{"text":"Test the new version."},"correctPosition":4}
+      ],
+      "explanation": {"text":"Engineers build, test, analyze and modify, then test again, repeating until the design is as good as it can be."},
+      "hint": {"text":"You can't analyze before you test."},
+      "difficultyTier": "medium",
+      "tags": ["iteration"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_717ce0c334e01440",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A paper airplane flies 4 meters. A student makes the wings bigger and it flies 6 meters, then adds a paper clip to the nose and it flies 8 meters. What is the student doing?"},
+      "options": [
+        {"id":"a","content":{"text":"testing and changing the design to improve it step by step"},"isCorrect":true},
+        {"id":"b","content":{"text":"making changes without testing the results of each one"},"isCorrect":false},
+        {"id":"c","content":{"text":"collecting data that has nothing to do with the design"},"isCorrect":false},
+        {"id":"d","content":{"text":"building the final airplane before testing any versions"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each change was tested, and the results guided the next change. That is iterative design."},
+      "hint": {"text":"What happened after each change?"},
+      "difficultyTier": "medium",
+      "tags": ["iteration"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0965dc9d1ae9eb53",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why should a team usually change just one feature between tests?"},
+      "options": [
+        {"id":"a","content":{"text":"so each test takes less time than the one before it"},"isCorrect":false},
+        {"id":"b","content":{"text":"so the design costs less money each time it is tested"},"isCorrect":false},
+        {"id":"c","content":{"text":"so they can tell which change caused the new result"},"isCorrect":true},
+        {"id":"d","content":{"text":"so the photos of each version look the same as before"},"isCorrect":false}
+      ],
+      "explanation": {"text":"If two features change at once, the team can't tell which one helped or hurt."},
+      "hint": {"text":"What if two things change and the result improves?"},
+      "difficultyTier": "hard",
+      "tags": ["iteration"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_280fa5a406802851",
+      "questionType": "true_false",
+      "prompt": {"text":"A test where a design fails can still give useful information."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A failure shows where the design is weak, which tells the team what to improve next."},
+      "hint": {"text":"What does a failure show you?"},
+      "difficultyTier": "easy",
+      "tags": ["iteration"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_84c17a2a0614ecb6",
+      "questionType": "true_false",
+      "prompt": {"text":"Once a design passes its first test, engineers stop improving it."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Engineers keep testing and refining to make a design cheaper, stronger, safer or easier to build."},
+      "hint": {"text":"Can a working design still get better?"},
+      "difficultyTier": "hard",
+      "tags": ["iteration"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e0ed975fade86524",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which situation shows iterative testing?"},
+      "options": [
+        {"id":"a","content":{"text":"A team draws three kites on paper and then picks the prettiest drawing."},"isCorrect":false},
+        {"id":"b","content":{"text":"A team reads a book about kites and writes a report about what it learned."},"isCorrect":false},
+        {"id":"c","content":{"text":"A team builds one kite and enters it in a contest without trying it out first."},"isCorrect":false},
+        {"id":"d","content":{"text":"A team tests a kite, lengthens its tail, tests it, then adds a vent and tests again."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Testing, changing and retesting, again and again, is iteration."},
+      "hint": {"text":"Look for repeated testing."},
+      "difficultyTier": "easy",
+      "tags": ["iteration"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5cf7c11e3c9aa8cc",
+      "questionType": "multi_select",
+      "prompt": {"text":"A team's first phone-stand prototype tips over when a phone is placed on it. Which next steps follow an iterative process? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"find out why the stand tips over"},"isCorrect":true},
+        {"id":"b","content":{"text":"declare the design finished"},"isCorrect":false},
+        {"id":"c","content":{"text":"record the results of the new test"},"isCorrect":true},
+        {"id":"d","content":{"text":"skip testing and build 100 copies"},"isCorrect":false},
+        {"id":"e","content":{"text":"widen the base and test it again"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Iteration means analyzing the failure, making a change, retesting and recording the results."},
+      "hint": {"text":"What would help the next version work?"},
+      "difficultyTier": "hard",
+      "tags": ["iteration"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_761106679216a889",
+      "questionType": "ordering",
+      "prompt": {"text":"A model boat sinks after holding just a few pennies. Put the team's next steps in order."},
+      "items": [
+        {"id":"a","content":{"text":"Count how many pennies the boat holds."},"correctPosition":0},
+        {"id":"b","content":{"text":"Notice that water spills in over the sides."},"correctPosition":1},
+        {"id":"c","content":{"text":"Make the sides of the boat taller."},"correctPosition":2},
+        {"id":"d","content":{"text":"Test the boat again with pennies."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Test, find the cause of failure, change that one feature, and test again."},
+      "hint": {"text":"Find the problem before fixing it."},
+      "difficultyTier": "hard",
+      "tags": ["iteration"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_253de84e54022673",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In iterative design, what comes right after analyzing the test results?"},
+      "options": [
+        {"id":"a","content":{"text":"building many copies of the first design"},"isCorrect":false},
+        {"id":"b","content":{"text":"throwing out all the data from the test"},"isCorrect":false},
+        {"id":"c","content":{"text":"changing the design based on what was learned"},"isCorrect":true},
+        {"id":"d","content":{"text":"choosing new criteria for a new problem"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Analysis shows what to change. The team modifies the design and tests it again."},
+      "hint": {"text":"What do you do with what you learned?"},
+      "difficultyTier": "medium",
+      "tags": ["iteration"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_aeae2f647d1d99b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do engineers keep testing a design even after it works?"},
+      "options": [
+        {"id":"a","content":{"text":"to make sure it stops working the way that it was planned"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make it better, for example cheaper, stronger or easier to build"},"isCorrect":true},
+        {"id":"c","content":{"text":"to use up all the materials that were left over from before"},"isCorrect":false},
+        {"id":"d","content":{"text":"because the rules say every design must fail at least once"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A working design can often be improved. Further tests help optimize it."},
+      "hint": {"text":"Can a working design improve?"},
+      "difficultyTier": "medium",
+      "tags": ["iteration"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b4d0b969ba131395",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team tests a bridge model, and it breaks in the middle. Their next version adds a support under the middle and holds twice as much. What did testing the model help them do?"},
+      "options": [
+        {"id":"a","content":{"text":"find the weak point and test a fix before building the real bridge"},"isCorrect":true},
+        {"id":"b","content":{"text":"prove the first design was strong enough to be built as it was"},"isCorrect":false},
+        {"id":"c","content":{"text":"avoid ever having to test the full-size bridge before it opens"},"isCorrect":false},
+        {"id":"d","content":{"text":"make the real bridge twice as long as the model bridge was"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The model's failure showed exactly where to add strength, and the next test showed that the fix worked."},
+      "hint": {"text":"What did the break tell them?"},
+      "difficultyTier": "hard",
+      "tags": ["iteration"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6ae059c94d4ea3c0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What should engineers do with test data?"},
+      "options": [
+        {"id":"a","content":{"text":"use it to decide how to improve the design"},"isCorrect":true},
+        {"id":"b","content":{"text":"throw it away once the test is done"},"isCorrect":false},
+        {"id":"c","content":{"text":"keep it secret from the rest of the team"},"isCorrect":false},
+        {"id":"d","content":{"text":"change it so the design looks better"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Data shows what worked and what didn't, so it guides the next change."},
+      "hint": {"text":"Why collect data at all?"},
+      "difficultyTier": "easy",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2a8c024b5dbd8eda",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do engineers record data from every test?"},
+      "options": [
+        {"id":"a","content":{"text":"so they don't need to test the next version"},"isCorrect":false},
+        {"id":"b","content":{"text":"to compare versions and see which changes helped"},"isCorrect":true},
+        {"id":"c","content":{"text":"so the tests take less time in the future"},"isCorrect":false},
+        {"id":"d","content":{"text":"because data makes the design stronger by itself"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Records let the team compare versions side by side and keep the changes that improved results."},
+      "hint": {"text":"How would you know which version was best?"},
+      "difficultyTier": "easy",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_09408a4c1f51b6d5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the main reason to test a design several times before changing it?"},
+      "options": [
+        {"id":"a","content":{"text":"to wear the design out so it breaks"},"isCorrect":false},
+        {"id":"b","content":{"text":"to get a different result each time"},"isCorrect":false},
+        {"id":"c","content":{"text":"to make sure the result is consistent, not a fluke"},"isCorrect":true},
+        {"id":"d","content":{"text":"to make the test take as long as possible"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Repeated trials show whether a result is reliable. One lucky or unlucky trial could mislead the team."},
+      "hint": {"text":"Could one test be a lucky one?"},
+      "difficultyTier": "medium",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_76bd6b7acd1b15fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team tests a model wind turbine with 2, 3, 4 and 6 blades. It makes 10, 15, 14 and 11 units of power. Which number of blades should the team choose?"},
+      "options": [
+        {"id":"a","content":{"text":"3 blades, because it made the most power in these tests"},"isCorrect":true},
+        {"id":"b","content":{"text":"6 blades, because more blades must mean more power"},"isCorrect":false},
+        {"id":"c","content":{"text":"4 blades, because it is in the middle of the choices"},"isCorrect":false},
+        {"id":"d","content":{"text":"2 blades, because fewer blades are cheaper to build"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The data show power peaked at 3 blades and dropped with more. The test results, not a guess, should decide."},
+      "hint": {"text":"Which number of blades made the most power?"},
+      "difficultyTier": "hard",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7a2c796bcbd9d430",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team's model car slows down on carpet. Their tests show wider wheels went farther on carpet. What is the best next step?"},
+      "options": [
+        {"id":"a","content":{"text":"build a version with wider wheels and test it again on carpet"},"isCorrect":true},
+        {"id":"b","content":{"text":"stop testing, because the car already moves on the carpet"},"isCorrect":false},
+        {"id":"c","content":{"text":"paint the car a brighter color and test it again on carpet"},"isCorrect":false},
+        {"id":"d","content":{"text":"switch to testing the car on a smooth floor instead of carpet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The data points to a change that helped. The team should make it and test again under the same conditions."},
+      "hint": {"text":"What did the data say helped?"},
+      "difficultyTier": "hard",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_91c67e3700b64838",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student tests egg-drop parachutes 20, 30, 40 and 50 cm wide. The egg cracked with the 20 and 30 cm ones and survived with the 40 and 50 cm ones, but the 50 cm one drifted far off target. Which size should the student choose?"},
+      "options": [
+        {"id":"a","content":{"text":"40 cm, because it protects the egg and lands nearer the target"},"isCorrect":true},
+        {"id":"b","content":{"text":"20 cm, because it landed fastest and closest to the target"},"isCorrect":false},
+        {"id":"c","content":{"text":"30 cm, because it is halfway between the smallest and largest"},"isCorrect":false},
+        {"id":"d","content":{"text":"50 cm, because the biggest parachute is the safest one"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The 40 cm parachute meets both goals: the egg survives and the landing stays on target."},
+      "hint": {"text":"Which size met both goals?"},
+      "difficultyTier": "hard",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ab4757aac227e6af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two versions of a water filter are tested with the same muddy water. Version 1 removes 70 percent of the dirt. Version 2, with an added layer of sand, removes 85 percent. What does the data suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"The data can't tell the team anything about the sand."},"isCorrect":false},
+        {"id":"b","content":{"text":"The two versions remove about the same amount of dirt."},"isCorrect":false},
+        {"id":"c","content":{"text":"The sand layer made the filter work worse than before."},"isCorrect":false},
+        {"id":"d","content":{"text":"The sand layer helped, so keep it and keep testing."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The one change, adding sand, raised the amount removed from 70 to 85 percent, so it improved the filter."},
+      "hint": {"text":"What changed between the versions, and what happened?"},
+      "difficultyTier": "medium",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_88e72b66a9b1aa28",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team improves a solar oven three times. Adding a reflective flap raised its temperature from 60°C to 72°C. Painting the inside black raised it to 81°C. Adding a second glass layer raised it to 82°C. Which change helped least?"},
+      "options": [
+        {"id":"a","content":{"text":"the reflective flap"},"isCorrect":false},
+        {"id":"b","content":{"text":"the second glass layer"},"isCorrect":true},
+        {"id":"c","content":{"text":"All three helped equally."},"isCorrect":false},
+        {"id":"d","content":{"text":"the black paint"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The flap added 12°C, the paint 9°C and the second glass layer just 1°C."},
+      "hint": {"text":"Find how much each change added."},
+      "difficultyTier": "hard",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fe200e85cdfa9fc3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team tests a solar oven after each change. A reflective flap raised it from 60°C to 72°C, black paint raised it to 81°C, and a second glass layer raised it to 82°C. Which change made the biggest difference?"},
+      "options": [
+        {"id":"a","content":{"text":"the second glass layer, which added 22°C"},"isCorrect":false},
+        {"id":"b","content":{"text":"the reflective flap, which added 12°C"},"isCorrect":true},
+        {"id":"c","content":{"text":"the black paint, which added 9°C"},"isCorrect":false},
+        {"id":"d","content":{"text":"the black paint, which added 21°C"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each change is the difference from the step before: the flap added 12°C, the paint 9°C and the glass 1°C."},
+      "hint": {"text":"Subtract each temperature from the one before it."},
+      "difficultyTier": "hard",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ab23d4f3287196c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team tests three cups to see which keeps cocoa hot longest. Foam stays hot for 45 minutes, ceramic for 30 and paper for 20. Which material should the next prototype use?"},
+      "options": [
+        {"id":"a","content":{"text":"a mix of paper and ceramic"},"isCorrect":false},
+        {"id":"b","content":{"text":"foam"},"isCorrect":true},
+        {"id":"c","content":{"text":"ceramic"},"isCorrect":false},
+        {"id":"d","content":{"text":"paper"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Foam kept the cocoa hot longest, so the data points to foam."},
+      "hint": {"text":"Which number is biggest?"},
+      "difficultyTier": "easy",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a8a4b1f89235c4c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A model rocket is tested with small, medium and large fins. Small fins made it wobble. Medium fins flew straight and highest. Large fins flew straight but lower. What should the team conclude?"},
+      "options": [
+        {"id":"a","content":{"text":"Fin size made no difference to how the rocket flew."},"isCorrect":false},
+        {"id":"b","content":{"text":"Small fins are best, because they weigh the least of all."},"isCorrect":false},
+        {"id":"c","content":{"text":"Large fins are best, because bigger fins make any rocket safer."},"isCorrect":false},
+        {"id":"d","content":{"text":"Medium fins give the best balance of steady flight and height."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The medium fins met both goals. Large fins added drag, which cut the height."},
+      "hint": {"text":"Which fins did well on both goals?"},
+      "difficultyTier": "hard",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_28c55d6ea25d87a2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A computer model predicts that a bridge design will hold 500 tons. A scale-model test shows cracks at a load equal to 400 tons. What should the engineers do?"},
+      "options": [
+        {"id":"a","content":{"text":"trust the scale model and rule out bridges as a solution for good"},"isCorrect":false},
+        {"id":"b","content":{"text":"find out why the predictions differ, and improve the design before building"},"isCorrect":true},
+        {"id":"c","content":{"text":"average the two results and say the bridge holds 450 tons"},"isCorrect":false},
+        {"id":"d","content":{"text":"trust the computer model and build the bridge as it is designed"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When two models disagree, engineers investigate. Building on the higher number could be dangerous."},
+      "hint": {"text":"Which number would be safer to rely on until they know?"},
+      "difficultyTier": "hard",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6e62448a7108385a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does it mean that a model \"generates data\"?"},
+      "options": [
+        {"id":"a","content":{"text":"The model runs by itself without any team members."},"isCorrect":false},
+        {"id":"b","content":{"text":"The model makes up numbers when the team needs them."},"isCorrect":false},
+        {"id":"c","content":{"text":"The model turns its test results into a finished product."},"isCorrect":false},
+        {"id":"d","content":{"text":"Testing the model produces measurements the team can analyze."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A model is useful because testing it gives real measurements, like how much weight it held or how far it went."},
+      "hint": {"text":"What do you get when you test a model?"},
+      "difficultyTier": "medium",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_635f69b97471ec4a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team tests a model greenhouse with its roof vent open 0, 2, 4 and 6 cm. The inside reaches 41°C, 33°C, 27°C and 26°C on a hot day. The plants need it below 30°C, and the team wants the smallest opening that works, to keep warmth in on cool days. Which opening should they use?"},
+      "options": [
+        {"id":"a","content":{"text":"4 cm"},"isCorrect":true},
+        {"id":"b","content":{"text":"0 cm"},"isCorrect":false},
+        {"id":"c","content":{"text":"2 cm"},"isCorrect":false},
+        {"id":"d","content":{"text":"6 cm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Openings of 4 and 6 cm both keep the greenhouse below 30°C, and 4 cm is the smaller of the two."},
+      "hint": {"text":"Which openings meet the 30°C goal? Then pick the smallest."},
+      "difficultyTier": "hard",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_10c05f342f10153f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A model robot arm drops objects 3 times out of 10. After rubber grips are added, it drops 1 out of 10. After the fingers are then made longer, it drops 2 out of 10. What should the team do?"},
+      "options": [
+        {"id":"a","content":{"text":"keep the rubber grips and go back to the shorter fingers"},"isCorrect":true},
+        {"id":"b","content":{"text":"keep both changes, since the arm still beats the first test"},"isCorrect":false},
+        {"id":"c","content":{"text":"keep the longer fingers and take off the rubber grips"},"isCorrect":false},
+        {"id":"d","content":{"text":"undo both changes and go back to the very first design"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The grips cut the drops from 3 to 1. The longer fingers raised it back to 2, so that change made things worse."},
+      "hint": {"text":"Which change helped, and which one hurt?"},
+      "difficultyTier": "hard",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d66b3d3e70b157db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team tests a model pet house in a freezer to see how well it keeps warmth in. Which measurement would show this best?"},
+      "options": [
+        {"id":"a","content":{"text":"the time it took the team to build the model and paint it"},"isCorrect":false},
+        {"id":"b","content":{"text":"the number of doors and windows built into the model house"},"isCorrect":false},
+        {"id":"c","content":{"text":"the weight of the house before and after it goes into the freezer"},"isCorrect":false},
+        {"id":"d","content":{"text":"the temperature inside the house after a set time, compared with outside"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A good insulated house stays warmer inside than the cold air around it. Comparing the two temperatures over time measures that."},
+      "hint": {"text":"What does \"keeps warmth in\" mean you should measure?"},
+      "difficultyTier": "medium",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6ef86b41d45448ab",
+      "questionType": "true_false",
+      "prompt": {"text":"Testing sometimes shows engineers that the problem itself wasn't defined well, so they go back and revise the criteria."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The design process is a cycle. Test results can reveal a missing criterion or constraint, and the team updates the problem."},
+      "hint": {"text":"Can testing teach you something about the problem?"},
+      "difficultyTier": "medium",
+      "tags": ["iteration"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fdf4ec83c41af2d9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team tests a model catapult with arms 10, 15 and 20 cm long. It throws a ball 2, 3 and 4 meters. The target is 3 meters away. Which arm length should they use?"},
+      "options": [
+        {"id":"a","content":{"text":"15 cm"},"isCorrect":true},
+        {"id":"b","content":{"text":"none of the three lengths"},"isCorrect":false},
+        {"id":"c","content":{"text":"20 cm"},"isCorrect":false},
+        {"id":"d","content":{"text":"10 cm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The 15 cm arm threw the ball 3 meters, exactly the target distance."},
+      "hint": {"text":"Which distance matches the target?"},
+      "difficultyTier": "medium",
+      "tags": ["test-data"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6503630d4bf5bea8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does it mean to \"optimize\" a design?"},
+      "options": [
+        {"id":"a","content":{"text":"to make it as expensive as the budget allows"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make it as good as possible within its constraints"},"isCorrect":true},
+        {"id":"c","content":{"text":"to choose the first design that the team built"},"isCorrect":false},
+        {"id":"d","content":{"text":"to change it so that it no longer needs testing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Optimizing means improving a design, often by balancing several criteria, until it is the best it can be within the limits."},
+      "hint": {"text":"Optimal means best."},
+      "difficultyTier": "medium",
+      "tags": ["optimization"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f45d7ab36fc53d0a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team makes a backpack lighter, but in the next test its strap tears. What is this an example of?"},
+      "options": [
+        {"id":"a","content":{"text":"a constraint: the budget for the backpack ran out"},"isCorrect":false},
+        {"id":"b","content":{"text":"a criterion: the backpack has to have a strap"},"isCorrect":false},
+        {"id":"c","content":{"text":"a prototype: the backpack was the final product"},"isCorrect":false},
+        {"id":"d","content":{"text":"a trade-off: improving one criterion made another worse"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Design often involves trade-offs. Making something lighter can make it weaker, so the team must find the best balance."},
+      "hint": {"text":"What got better, and what got worse?"},
+      "difficultyTier": "hard",
+      "tags": ["optimization"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_784ab73f27bcbf89",
+      "questionType": "true_false",
+      "prompt": {"text":"An optimal design usually meets every criterion perfectly, with no trade-offs."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Most designs balance competing criteria, like strength against weight or cost. The optimal design is the best balance within the constraints."},
+      "hint": {"text":"Can strength and lightness both be perfect?"},
+      "difficultyTier": "hard",
+      "tags": ["optimization"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cf030453680c8854",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student tests paper bridges folded like an accordion with 1, 2, 3 and 4 folds. They hold 5, 12, 20 and 21 paper clips. The fourth fold made the paper much harder to fold neatly. Which design is the best choice?"},
+      "options": [
+        {"id":"a","content":{"text":"2 folds, because it is halfway between the fewest and the most"},"isCorrect":false},
+        {"id":"b","content":{"text":"4 folds, because it held the most clips of all the bridges"},"isCorrect":false},
+        {"id":"c","content":{"text":"3 folds: almost as strong as 4 and much easier to make"},"isCorrect":true},
+        {"id":"d","content":{"text":"1 fold, because it is the fastest and easiest bridge to make"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The fourth fold added just one clip but made the bridge much harder to build. Three folds balance strength and ease."},
+      "hint": {"text":"How much did the fourth fold add?"},
+      "difficultyTier": "hard",
+      "tags": ["optimization"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_08e5b2d87d082545",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Tests of a model playground slide show children would reach too high a speed at the bottom. Which change should the team test next?"},
+      "options": [
+        {"id":"a","content":{"text":"a steeper slope so children reach the bottom sooner"},"isCorrect":false},
+        {"id":"b","content":{"text":"a gentler slope or a longer flat section at the end"},"isCorrect":true},
+        {"id":"c","content":{"text":"a taller ladder so the slide can be seen from far away"},"isCorrect":false},
+        {"id":"d","content":{"text":"a slicker surface so the slide is easier to clean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A gentler slope or a flat run-out slows children down. The other changes would keep the speed high or do nothing about it."},
+      "hint": {"text":"What would slow a child down?"},
+      "difficultyTier": "hard",
+      "tags": ["optimization"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0ea8d9b952d42de1",
+      "questionType": "true_false",
+      "prompt": {"text":"Testing a model usually costs less than building and testing the full-size product."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Models use fewer materials and less time, so problems can be found cheaply before building the real thing."},
+      "hint": {"text":"Which is cheaper to build?"},
+      "difficultyTier": "easy",
+      "tags": ["optimization"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b4e8667958e19f4f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team's phone case passes the drop test but is too bulky to fit in a pocket. What should the team do next?"},
+      "options": [
+        {"id":"a","content":{"text":"give up on protecting the phone and make the case as thin as possible"},"isCorrect":false},
+        {"id":"b","content":{"text":"stop testing, because a case can't be both slim and protective"},"isCorrect":false},
+        {"id":"c","content":{"text":"test thinner versions to find one that is slim but still protects the phone"},"isCorrect":true},
+        {"id":"d","content":{"text":"keep the bulky case, since it passed the most important test of all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Iterating with thinner versions helps the team find the best balance between protection and size."},
+      "hint": {"text":"Which choice keeps both goals in mind?"},
+      "difficultyTier": "medium",
+      "tags": ["optimization"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ETS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

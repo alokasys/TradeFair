@@ -1,0 +1,110 @@
+{
+  "skillId": "ela-7-vocabulary-context-clues",
+  "subject": "ela",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_6eb9f15be96dd5c7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the context, what does \"dilapidated\" most likely mean in this sentence: \"The ancient castle was dilapidated, with crumbling walls and a collapsed roof.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A type of musical instrument"},"isCorrect":false},
+        {"id":"b","content":{"text":"Extremely colorful"},"isCorrect":false},
+        {"id":"c","content":{"text":"Related to cooking"},"isCorrect":false},
+        {"id":"d","content":{"text":"In a state of disrepair or ruin"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In this sentence, \"dilapidated\" means in a state of disrepair or ruin."},
+      "difficultyTier": "easy",
+      "tags": ["vocabulary-context-clues","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e701239ba7a1fda7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the context, what does \"meticulous\" most likely mean in this sentence: \"Her meticulous attention to every tiny detail made the project flawless.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Bright, bold, and full of color"},"isCorrect":false},
+        {"id":"b","content":{"text":"Very careful and precise about details"},"isCorrect":true},
+        {"id":"c","content":{"text":"Quick but a little careless with work"},"isCorrect":false},
+        {"id":"d","content":{"text":"Simple and plain in style"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Attention to every tiny detail made the project flawless, so meticulous means very careful and precise."},
+      "difficultyTier": "easy",
+      "tags": ["vocabulary-context-clues","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e1d67e59fa8e57af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Based on the context, what does \"obstinate\" most likely mean in this sentence: \"The stubborn mule was obstinate and refused to move no matter how hard they pulled.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Gentle and easy to lead"},"isCorrect":false},
+        {"id":"b","content":{"text":"Stubbornly refusing to change one’s mind"},"isCorrect":true},
+        {"id":"c","content":{"text":"Tired and too weak to move"},"isCorrect":false},
+        {"id":"d","content":{"text":"Eager to please the people pulling"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The mule refused to move no matter how hard they pulled, so obstinate means stubbornly refusing to change."},
+      "difficultyTier": "easy",
+      "tags": ["vocabulary-context-clues","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fe16173666f33a49",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"After the long drought, the withered, brown plants looked frail and lifeless.\" Which word in this sentence means \"dried up and shriveled, especially from lack of water\"?"},
+      "answer": {"acceptedValues":["withered"],"displayAnswer":"withered"},
+      "explanation": {"text":"\"withered\" means dried up and shriveled, especially from lack of water."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-context-clues","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8328eb83bb3c8585",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"The audience was captivated, completely absorbed in the thrilling performance.\" Which word in this sentence means \"having one’s attention completely held or fascinated\"?"},
+      "answer": {"acceptedValues":["captivated"],"displayAnswer":"captivated"},
+      "explanation": {"text":"\"captivated\" means having one’s attention completely held or fascinated."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-context-clues","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_418a3950513e7844",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"His candid response surprised everyone because he is usually so secretive.\" Which word in this sentence means \"honest and direct, without hiding anything\"?"},
+      "answer": {"acceptedValues":["candid"],"displayAnswer":"candid"},
+      "explanation": {"text":"\"candid\" means honest and direct, without hiding anything."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-context-clues","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_937b14b9ca4f54b6",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"The scientist’s hypothesis was later corroborated by several independent experiments.\" Which word in this sentence means \"confirmed or supported with additional evidence\"?"},
+      "answer": {"acceptedValues":["corroborated"],"displayAnswer":"corroborated"},
+      "explanation": {"text":"\"corroborated\" means confirmed or supported with additional evidence."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-context-clues","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_af396e1e9254655f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"The toddler’s tenacious grip on the toy meant no one could pry it from her hands.\" Which word in this sentence means \"holding on tightly and refusing to let go\"?"},
+      "answer": {"acceptedValues":["tenacious"],"displayAnswer":"tenacious"},
+      "explanation": {"text":"\"tenacious\" means holding on tightly and refusing to let go."},
+      "difficultyTier": "medium",
+      "tags": ["vocabulary-context-clues","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

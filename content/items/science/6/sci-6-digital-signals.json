@@ -1,0 +1,773 @@
+{
+  "skillId": "sci-6-digital-signals",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_3022f358e8500001",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is an analog signal?"},
+      "options": [
+        {"id":"a","content":{"text":"a signal that carries no information from place to place"},"isCorrect":false},
+        {"id":"b","content":{"text":"a signal sent on paper folded inside a written letter"},"isCorrect":false},
+        {"id":"c","content":{"text":"a signal that changes smoothly, copying the original wave"},"isCorrect":true},
+        {"id":"d","content":{"text":"a signal made of separate pulses that switch on and off"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An analog signal varies continuously, the way a sound wave or the groove of a vinyl record does."},
+      "hint": {"text":"Think of a smooth, wavy line."},
+      "difficultyTier": "easy",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_eddfd78dc95503d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a digital signal?"},
+      "options": [
+        {"id":"a","content":{"text":"a signal that carries the exact smooth shape of a sound"},"isCorrect":false},
+        {"id":"b","content":{"text":"a wave that changes smoothly and continuously over time"},"isCorrect":false},
+        {"id":"c","content":{"text":"information sent as separate pulses, like on and off"},"isCorrect":true},
+        {"id":"d","content":{"text":"a sound that is too high-pitched for people to hear"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A digital signal carries information as distinct values, such as pulses that are either on or off."},
+      "hint": {"text":"Think of a light switch: on or off."},
+      "difficultyTier": "easy",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4660d1d1ad2af455",
+      "questionType": "matching",
+      "prompt": {"text":"Match each example with the kind of signal it uses."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"the grooves in a vinyl record"},"rightId":"r0","rightContent":{"text":"analog"}},
+        {"leftId":"l1","leftContent":{"text":"the pattern of light pulses in a fiber-optic cable"},"rightId":"r1","rightContent":{"text":"digital"}}
+      ],
+      "explanation": {"text":"A record's groove copies the sound wave's smooth shape. Fiber-optic cables send information as separate pulses of light."},
+      "hint": {"text":"Is the information smooth or in separate pulses?"},
+      "difficultyTier": "easy",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_81a5244a4f087a19",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these use digital signals? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"an old cassette tape's magnetic pattern"},"isCorrect":false},
+        {"id":"b","content":{"text":"Wi-Fi carrying a video to a laptop"},"isCorrect":true},
+        {"id":"c","content":{"text":"a music file stored on a computer"},"isCorrect":true},
+        {"id":"d","content":{"text":"a cell phone sending a text message"},"isCorrect":true},
+        {"id":"e","content":{"text":"the groove in a vinyl record"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Phones, Wi-Fi and computer files use digital patterns. Records and cassette tapes store sound as smooth, analog patterns."},
+      "hint": {"text":"Which use pulses or stored patterns of numbers?"},
+      "difficultyTier": "medium",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_63486c496fef9b48",
+      "questionType": "true_false",
+      "prompt": {"text":"A digital signal stores information as a pattern of separate values instead of a smooth, continuous wave."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"That is the key difference: digital signals use distinct values, often just two, like on and off."},
+      "hint": {"text":"Think of on-and-off pulses."},
+      "difficultyTier": "easy",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_132669efb92732a0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"To turn a sound into a digital signal, a device measures the sound wave many times each second. What is this measuring called?"},
+      "options": [
+        {"id":"a","content":{"text":"echoing"},"isCorrect":false},
+        {"id":"b","content":{"text":"amplifying"},"isCorrect":false},
+        {"id":"c","content":{"text":"reflecting"},"isCorrect":false},
+        {"id":"d","content":{"text":"sampling"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Each measurement is a sample. Together the samples make a digital version of the smooth sound wave."},
+      "hint": {"text":"Each measurement is a small sample of the wave."},
+      "difficultyTier": "medium",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_882f5d5b0a6573b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A sound wave is measured 100 times a second in one recording and 40,000 times a second in another. Which digital recording is closer to the original sound?"},
+      "options": [
+        {"id":"a","content":{"text":"the one measured 40,000 times a second"},"isCorrect":true},
+        {"id":"b","content":{"text":"Neither one, since digital can't record sound."},"isCorrect":false},
+        {"id":"c","content":{"text":"the one measured 100 times a second"},"isCorrect":false},
+        {"id":"d","content":{"text":"They are exactly the same."},"isCorrect":false}
+      ],
+      "explanation": {"text":"More samples capture more of the wave's detail, so the digital version matches the original sound more closely."},
+      "hint": {"text":"More measurements capture more detail."},
+      "difficultyTier": "hard",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f0e4a87ea51c1283",
+      "questionType": "true_false",
+      "prompt": {"text":"A digital copy of a smooth sound wave captures it by measuring the wave at many separate moments."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A digital recording is made of many separate samples. With enough of them, it sounds the same as the original."},
+      "hint": {"text":"How is a smooth wave turned into separate values?"},
+      "difficultyTier": "hard",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f2924c338a3b2fa6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Morse code sends letters as patterns of short and long beeps. Why is it like a digital signal?"},
+      "options": [
+        {"id":"a","content":{"text":"It uses a small set of separate symbols to stand for information."},"isCorrect":true},
+        {"id":"b","content":{"text":"It needs no energy, waves or wires at all to send its message."},"isCorrect":false},
+        {"id":"c","content":{"text":"It copies the smooth shape of a person's voice as it speaks."},"isCorrect":false},
+        {"id":"d","content":{"text":"It uses smooth waves whose height changes along with the sound."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Morse code sends just two kinds of signal, dots and dashes, which is the main idea behind digital signals."},
+      "hint": {"text":"How many kinds of beep does it use?"},
+      "difficultyTier": "medium",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_75aa8da44b34b597",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A dimmer switch can set a lamp to any brightness. A regular switch can set it to just on or off. Which one works like a digital signal?"},
+      "options": [
+        {"id":"a","content":{"text":"both switches"},"isCorrect":false},
+        {"id":"b","content":{"text":"the regular switch"},"isCorrect":true},
+        {"id":"c","content":{"text":"the dimmer switch"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither switch"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A digital signal uses separate values, like on and off. A dimmer changes smoothly, like an analog signal."},
+      "hint": {"text":"Which one has just two settings?"},
+      "difficultyTier": "easy",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e7eb958dd2de9f00",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A store's scanner reads a barcode made of black and white stripes. Why is a barcode more like a digital signal than an analog one?"},
+      "options": [
+        {"id":"a","content":{"text":"The stripes are read by touch instead of by light."},"isCorrect":false},
+        {"id":"b","content":{"text":"Each stripe slowly changes color from black to white."},"isCorrect":false},
+        {"id":"c","content":{"text":"Each stripe is read as one of two values, black or white."},"isCorrect":true},
+        {"id":"d","content":{"text":"The stripes copy the smooth shape of a sound wave."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A barcode uses just two kinds of stripe, so a scanner can read it reliably even if it is a little smudged."},
+      "hint": {"text":"How many kinds of stripe are there?"},
+      "difficultyTier": "medium",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_51a3fe984e8efd97",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are digital signals usually more reliable than analog signals?"},
+      "options": [
+        {"id":"a","content":{"text":"Digital signals travel faster than the speed of light through any wire."},"isCorrect":false},
+        {"id":"b","content":{"text":"Digital signals carry no energy, so nothing can interfere with them."},"isCorrect":false},
+        {"id":"c","content":{"text":"Digital signals never pick up any noise as they travel through the air."},"isCorrect":false},
+        {"id":"d","content":{"text":"A receiver needs to tell only on from off, so small noise doesn't change the message."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Noise slightly changes a signal's shape. In an analog signal that change becomes part of the message; a digital receiver just decides on or off."},
+      "hint": {"text":"How hard is it to mistake \"on\" for \"off\"?"},
+      "difficultyTier": "medium",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e89d59d6926c6d9f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An analog radio station sounds full of static far from the transmitter. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"The signal gets louder and louder as it travels farther away."},"isCorrect":false},
+        {"id":"b","content":{"text":"The radio turns the station off when it is far away."},"isCorrect":false},
+        {"id":"c","content":{"text":"Noise mixes into the smooth signal and can't be separated from it."},"isCorrect":true},
+        {"id":"d","content":{"text":"Analog radio waves change into sound waves while in the air."},"isCorrect":false}
+      ],
+      "explanation": {"text":"With analog, any noise picked up along the way becomes part of what you hear."},
+      "hint": {"text":"What gets added to a weak analog signal?"},
+      "difficultyTier": "medium",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a6ec4c3ac0634bea",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A digital signal arrives a little blurred by noise. How can the receiver still get the exact message?"},
+      "options": [
+        {"id":"a","content":{"text":"It guesses the message based on what most people usually say."},"isCorrect":false},
+        {"id":"b","content":{"text":"It plays the blurred signal louder until the noise goes away."},"isCorrect":false},
+        {"id":"c","content":{"text":"It asks the sender to switch to an analog signal instead."},"isCorrect":false},
+        {"id":"d","content":{"text":"It decides whether each pulse is on or off and rebuilds clean pulses."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Because each pulse only needs to be recognized as on or off, small blurring doesn't change the message, and clean pulses can be rebuilt."},
+      "hint": {"text":"Does a slightly blurry \"on\" still look like \"on\"?"},
+      "difficultyTier": "hard",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c6c7b62c0e9c342f",
+      "questionType": "true_false",
+      "prompt": {"text":"Each time an analog tape is copied, the copy loses a little quality."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Copying an analog recording adds noise each time, so a copy of a copy sounds worse."},
+      "hint": {"text":"What happens when you photocopy a photocopy?"},
+      "difficultyTier": "easy",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_edd9fdc755cc9773",
+      "questionType": "true_false",
+      "prompt": {"text":"A digital file can be copied many times and still be identical to the original."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Copying a digital file copies its exact pattern, so the hundredth copy matches the first."},
+      "hint": {"text":"Is a copied pattern of on-and-off values exact?"},
+      "difficultyTier": "easy",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2784855723503ffb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A song is copied from cassette to cassette 10 times, and a music file is copied from computer to computer 10 times. How do the final copies compare?"},
+      "options": [
+        {"id":"a","content":{"text":"Both final copies sound worse than the original recording did."},"isCorrect":false},
+        {"id":"b","content":{"text":"The file copy sounds worse, while the tape copy matches the original."},"isCorrect":false},
+        {"id":"c","content":{"text":"Both final copies sound exactly the same as the original."},"isCorrect":false},
+        {"id":"d","content":{"text":"The tape copy sounds worse, while the file copy matches the original."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Analog copying adds noise every time. Digital copying reproduces the same pattern exactly."},
+      "hint": {"text":"Which kind of copy adds noise each time?"},
+      "difficultyTier": "hard",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5daf77cf2dc32b41",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which facts support the claim that digital signals are more reliable than analog signals? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Digital copies are identical to the original."},"isCorrect":true},
+        {"id":"b","content":{"text":"A digital receiver can rebuild clean pulses from a noisy signal."},"isCorrect":true},
+        {"id":"c","content":{"text":"Digital signals can include extra codes that catch errors."},"isCorrect":true},
+        {"id":"d","content":{"text":"Digital signals can't be sent through the air."},"isCorrect":false},
+        {"id":"e","content":{"text":"Analog signals carry no information."},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Exact copies, rebuilding pulses and error-checking codes all make digital signals reliable. The other statements are false."},
+      "hint": {"text":"Which statements are true and about reliability?"},
+      "difficultyTier": "hard",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b486a84623fc06c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Digital messages often include extra check codes. What are they for?"},
+      "options": [
+        {"id":"a","content":{"text":"to turn the digital signal into an analog one"},"isCorrect":false},
+        {"id":"b","content":{"text":"to help the receiver catch and fix errors from noise"},"isCorrect":true},
+        {"id":"c","content":{"text":"to make the message take up as little space as possible"},"isCorrect":false},
+        {"id":"d","content":{"text":"to slow the message so it arrives later"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Error-checking codes let a device notice when part of a message was changed by noise and correct it or ask for it again."},
+      "hint": {"text":"What could go wrong when a message travels?"},
+      "difficultyTier": "hard",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_de860b1ff56e6a41",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Old photos printed on paper fade and yellow over time. A digital photo file doesn't. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"The file is stored as a pattern of values that doesn't change by itself."},"isCorrect":true},
+        {"id":"b","content":{"text":"The file is an analog copy, so it improves over the years."},"isCorrect":false},
+        {"id":"c","content":{"text":"The file is printed with special ink that can't fade in the sun."},"isCorrect":false},
+        {"id":"d","content":{"text":"The file is kept in the dark, so light can't ever reach it."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Digital information is stored as exact values. As long as the file is kept safe, the pattern stays the same."},
+      "hint": {"text":"What is the photo file stored as?"},
+      "difficultyTier": "medium",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4c26342ebc7f5a43",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A video call over a weak connection suddenly freezes, but when it works, the picture is perfectly clear. An old analog TV with a weak signal shows a snowy, fuzzy picture. What does this show about digital signals?"},
+      "options": [
+        {"id":"a","content":{"text":"They are less reliable than analog signals in every situation."},"isCorrect":false},
+        {"id":"b","content":{"text":"They stay clear until the noise gets very large, then they fail."},"isCorrect":true},
+        {"id":"c","content":{"text":"They get a little fuzzier with every bit of noise they pick up."},"isCorrect":false},
+        {"id":"d","content":{"text":"They keep working, however weak the connection becomes."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Digital signals stay perfect through small amounts of noise. Only when noise is too large to tell on from off do they cut out."},
+      "hint": {"text":"Compare the frozen video and the fuzzy TV."},
+      "difficultyTier": "hard",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_580eab4ce29bb6e5",
+      "questionType": "true_false",
+      "prompt": {"text":"Digital signals can still fail if the noise becomes so large that on and off can't be told apart."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Digital is more reliable, not perfect. Very strong interference can still break the signal."},
+      "hint": {"text":"Is any signal perfect?"},
+      "difficultyTier": "hard",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8bff0ed109ee71fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can a digital phone call sound just as clear across the world as across town?"},
+      "options": [
+        {"id":"a","content":{"text":"Digital signals don't lose any strength at all as they travel."},"isCorrect":false},
+        {"id":"b","content":{"text":"Phone calls across the world travel through a shorter wire than calls across town."},"isCorrect":false},
+        {"id":"c","content":{"text":"The phone company adds more noise to long calls to make them sound better."},"isCorrect":false},
+        {"id":"d","content":{"text":"The signal can be cleaned up and resent along the way without losing quality."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Along the route, equipment reads the pulses and sends fresh, clean copies, so noise doesn't build up over distance."},
+      "hint": {"text":"Can a digital signal be rebuilt on the way?"},
+      "difficultyTier": "medium",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_db79acd237f88fc7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student claims, \"Analog is better because it copies the sound wave exactly.\" What is the best response?"},
+      "options": [
+        {"id":"a","content":{"text":"Digital copies the sound wave exactly too, with no sampling or measuring at all."},"isCorrect":false},
+        {"id":"b","content":{"text":"Analog copies the shape, but it also picks up noise that can't be removed, so digital is more reliable."},"isCorrect":true},
+        {"id":"c","content":{"text":"Analog doesn't copy sound waves at all; it copies light waves from the sun instead."},"isCorrect":false},
+        {"id":"d","content":{"text":"The student is right, so digital should not be used for sending any information."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Analog follows the wave's shape, but every bit of noise becomes part of the signal. Digital trades a little detail for reliability."},
+      "hint": {"text":"What happens to noise in each kind of signal?"},
+      "difficultyTier": "hard",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_59c53ca4b1692c1b",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order for sending a voice message digitally."},
+      "items": [
+        {"id":"a","content":{"text":"A microphone turns the voice into an electrical signal."},"correctPosition":0},
+        {"id":"b","content":{"text":"A device samples the signal and turns it into pulses."},"correctPosition":1},
+        {"id":"c","content":{"text":"The pulses travel as radio waves or light."},"correctPosition":2},
+        {"id":"d","content":{"text":"The receiving phone turns the pulses back into sound."},"correctPosition":3}
+      ],
+      "explanation": {"text":"The voice is changed into digital pulses, sent and then changed back into sound."},
+      "hint": {"text":"Start with the microphone."},
+      "difficultyTier": "hard",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9866bfadd0173b70",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do fiber-optic cables carry internet data?"},
+      "options": [
+        {"id":"a","content":{"text":"as pulses of light traveling through thin glass strands"},"isCorrect":true},
+        {"id":"b","content":{"text":"as sound waves traveling through copper tubes"},"isCorrect":false},
+        {"id":"c","content":{"text":"as water flowing through thin plastic pipes"},"isCorrect":false},
+        {"id":"d","content":{"text":"as tiny magnets rolling through the cable"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fiber-optic cables send information as rapid flashes of light through glass fibers."},
+      "hint": {"text":"Optic has to do with light."},
+      "difficultyTier": "easy",
+      "tags": ["waves-carry-information"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a29cb67e5c217afb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does a Wi-Fi router send information to a laptop?"},
+      "options": [
+        {"id":"a","content":{"text":"with sound waves too high to hear"},"isCorrect":false},
+        {"id":"b","content":{"text":"with flashes of visible light"},"isCorrect":false},
+        {"id":"c","content":{"text":"with pulses of radio waves"},"isCorrect":true},
+        {"id":"d","content":{"text":"with a thin wire hidden in the air"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wi-Fi uses radio waves turned on and off in patterns to carry digital information."},
+      "hint": {"text":"Wi-Fi is wireless."},
+      "difficultyTier": "easy",
+      "tags": ["waves-carry-information"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cb9d773f546c5214",
+      "questionType": "true_false",
+      "prompt": {"text":"Waves such as light and radio waves can be used to send information over long distances."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Radios, cell phones, satellites and fiber-optic cables all use waves to carry information."},
+      "hint": {"text":"How does a phone call reach another country?"},
+      "difficultyTier": "easy",
+      "tags": ["waves-carry-information"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f07f7a06777f9d57",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A computer stores a song as a long pattern of on-and-off values. What must happen before you can hear it?"},
+      "options": [
+        {"id":"a","content":{"text":"The pattern must be copied onto a cassette tape before playing."},"isCorrect":false},
+        {"id":"b","content":{"text":"The pattern must be sent to a radio station to be broadcast."},"isCorrect":false},
+        {"id":"c","content":{"text":"The pattern must be turned back into a sound wave by a speaker."},"isCorrect":true},
+        {"id":"d","content":{"text":"The pattern must be printed out on paper and read out loud."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Stored digital patterns are converted back into an electrical signal that moves a speaker, which makes the sound wave."},
+      "hint": {"text":"What device makes sound?"},
+      "difficultyTier": "medium",
+      "tags": ["waves-carry-information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_33a0c578473545a6",
+      "questionType": "matching",
+      "prompt": {"text":"Match each technology with the kind of wave it uses to carry information."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a fiber-optic internet cable"},"rightId":"r0","rightContent":{"text":"light"}},
+        {"leftId":"l1","leftContent":{"text":"a cell phone call"},"rightId":"r1","rightContent":{"text":"radio waves"}},
+        {"leftId":"l2","leftContent":{"text":"a doctor's ultrasound picture"},"rightId":"r2","rightContent":{"text":"high-pitched sound waves"}}
+      ],
+      "explanation": {"text":"Each technology encodes information in a wave: light in glass fibers, radio waves through the air, and sound too high to hear for ultrasound."},
+      "hint": {"text":"Which one uses glass strands?"},
+      "difficultyTier": "medium",
+      "tags": ["waves-carry-information"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a4a09823adb6f34a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can a fiber-optic cable carry far more information than an old copper telephone wire?"},
+      "options": [
+        {"id":"a","content":{"text":"Fiber-optic cables carry sound waves, which hold more than electricity."},"isCorrect":false},
+        {"id":"b","content":{"text":"Light travels through the cable much more slowly than electricity does."},"isCorrect":false},
+        {"id":"c","content":{"text":"Light pulses can be switched on and off extremely fast."},"isCorrect":true},
+        {"id":"d","content":{"text":"Glass is heavier than copper, so it can hold much more information."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The faster pulses can be sent, the more information fits through the cable each second."},
+      "hint": {"text":"How fast can a light be switched on and off?"},
+      "difficultyTier": "medium",
+      "tags": ["waves-carry-information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1f89ea3030cff9dc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text on a computer screen comes from a stored pattern of values. Which statement is true?"},
+      "options": [
+        {"id":"a","content":{"text":"The screen guesses the letters, since the pattern holds no text."},"isCorrect":false},
+        {"id":"b","content":{"text":"The same stored pattern always makes the same letters on the screen."},"isCorrect":true},
+        {"id":"c","content":{"text":"The stored pattern slowly fades the way that ink does on paper."},"isCorrect":false},
+        {"id":"d","content":{"text":"The letters change a little each time the file is opened again."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Because the pattern of values doesn't change, the text it encodes appears the same every time."},
+      "hint": {"text":"Does a stored digital pattern change by itself?"},
+      "difficultyTier": "hard",
+      "tags": ["waves-carry-information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c89af8c953242bc1",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are advantages of storing information digitally? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Large amounts fit in a small space."},"isCorrect":true},
+        {"id":"b","content":{"text":"Files fade with sunlight."},"isCorrect":false},
+        {"id":"c","content":{"text":"Files can be sent quickly over networks."},"isCorrect":true},
+        {"id":"d","content":{"text":"Each copy adds noise."},"isCorrect":false},
+        {"id":"e","content":{"text":"Copies are exact."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Digital information copies exactly, stores compactly and travels quickly. Fading and added noise are problems with analog storage."},
+      "hint": {"text":"Which choices are good things about digital?"},
+      "difficultyTier": "medium",
+      "tags": ["waves-carry-information"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ccfea24cc479770f",
+      "questionType": "true_false",
+      "prompt": {"text":"Turning a smooth sound into a digital signal can lose a tiny bit of detail between samples."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Samples are taken at separate moments, so some detail between them is missed. Taking many samples makes the loss too small to hear."},
+      "hint": {"text":"What happens between two samples?"},
+      "difficultyTier": "medium",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ec904270e8426c3a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A scientist sends data from a space probe billions of kilometers away. Why does the probe send it digitally?"},
+      "options": [
+        {"id":"a","content":{"text":"The weak signal can still be read accurately and checked for errors."},"isCorrect":true},
+        {"id":"b","content":{"text":"Digital signals get stronger the farther they travel through space."},"isCorrect":false},
+        {"id":"c","content":{"text":"Digital signals use no energy, so the probe saves its power."},"isCorrect":false},
+        {"id":"d","content":{"text":"Analog signals can't travel through the vacuum of outer space."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Over such distances the signal is very weak and noisy. Digital pulses and error-checking codes let scientists recover the exact data."},
+      "hint": {"text":"What happens to a signal over billions of kilometers?"},
+      "difficultyTier": "hard",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5f4335d88c5d61c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is an example of an analog signal?"},
+      "options": [
+        {"id":"a","content":{"text":"a video stored as a file on a laptop computer's drive"},"isCorrect":false},
+        {"id":"b","content":{"text":"a light that blinks on and off in a secret code"},"isCorrect":false},
+        {"id":"c","content":{"text":"a text message sent from one phone to another"},"isCorrect":false},
+        {"id":"d","content":{"text":"a thermometer whose red liquid rises smoothly as it warms"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The liquid in a thermometer rises smoothly, taking any value along the scale, which is what makes it analog."},
+      "hint": {"text":"Which one changes smoothly?"},
+      "difficultyTier": "medium",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f98d82f3dddc4e47",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student says digital signals are better because they are newer. Why is this a weak argument?"},
+      "options": [
+        {"id":"a","content":{"text":"Newer things are better, so the argument is already strong and needs nothing else."},"isCorrect":false},
+        {"id":"b","content":{"text":"Being newer isn't evidence; the argument should use facts about noise and copying."},"isCorrect":true},
+        {"id":"c","content":{"text":"Digital signals are actually much older than analog signals are, by many years."},"isCorrect":false},
+        {"id":"d","content":{"text":"Analog signals are newer than digital signals in every case that has been studied."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A strong argument uses scientific evidence, like how each type handles noise and copying, not how new something is."},
+      "hint": {"text":"What should an argument be based on?"},
+      "difficultyTier": "hard",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_76d076035d8f05a2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do digital TV broadcasts show either a clear picture or none at all, while old analog broadcasts could be fuzzy?"},
+      "options": [
+        {"id":"a","content":{"text":"Digital TV uses sound waves instead of radio waves to send the picture to homes."},"isCorrect":false},
+        {"id":"b","content":{"text":"Digital pulses are read as on or off, so the picture is perfect until the signal is too weak."},"isCorrect":true},
+        {"id":"c","content":{"text":"Digital TV antennas are larger, so they can pick up fuzzy pictures much better."},"isCorrect":false},
+        {"id":"d","content":{"text":"Analog TV pictures were made of pulses, so they were easier to read in the rain."},"isCorrect":false}
+      ],
+      "explanation": {"text":"An analog picture gets fuzzier as noise grows. A digital picture stays perfect until on and off can no longer be told apart."},
+      "hint": {"text":"How does each signal handle noise?"},
+      "difficultyTier": "medium",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bd80c68b46e3f1ac",
+      "questionType": "true_false",
+      "prompt": {"text":"Noise added to an analog signal becomes part of the signal and is hard to remove."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Because an analog signal can take any value, the receiver can't tell which part is noise and which is the message."},
+      "hint": {"text":"Can the receiver tell noise from message in an analog signal?"},
+      "difficultyTier": "hard",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a3db511aef7c3cdb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which device most likely stores music as an analog signal?"},
+      "options": [
+        {"id":"a","content":{"text":"a vinyl record player"},"isCorrect":true},
+        {"id":"b","content":{"text":"a smartphone music app"},"isCorrect":false},
+        {"id":"c","content":{"text":"a laptop music file"},"isCorrect":false},
+        {"id":"d","content":{"text":"a streaming speaker"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A record's groove has the same smooth shape as the sound wave, so it is analog."},
+      "hint": {"text":"Which one uses a groove?"},
+      "difficultyTier": "easy",
+      "tags": ["analog-digital"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0b482d69ef94f2a2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Old telephones sent a voice as a smoothly changing electric current. Today, most calls are sent digitally. What is the main benefit?"},
+      "options": [
+        {"id":"a","content":{"text":"Calls stay clear over long distances because noise can be removed."},"isCorrect":true},
+        {"id":"b","content":{"text":"Calls are slower, so people have more time to think."},"isCorrect":false},
+        {"id":"c","content":{"text":"Calls can be heard just by people who speak very loudly."},"isCorrect":false},
+        {"id":"d","content":{"text":"Calls use no electricity, so phones don't need to be charged."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Digital calls can be cleaned up and rebuilt along the route, so they sound clear even over long distances."},
+      "hint": {"text":"What happens to noise in a digital call?"},
+      "difficultyTier": "medium",
+      "tags": ["reliability"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS4-3"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

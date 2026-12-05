@@ -1,0 +1,103 @@
+{
+  "skillId": "ela-7-theme-analysis",
+  "subject": "ela",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_b90a388982e8e141",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"After failing the tryout three times, Jordan almost quit the team. But each time, she studied what went wrong and practiced harder. On her fourth attempt, she finally made the team — not because she was naturally the best, but because she refused to give up.\" What is the THEME (central message) of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"It is better to quit than to keep failing at something"},"isCorrect":false},
+        {"id":"b","content":{"text":"Natural talent matters more than practice and effort"},"isCorrect":false},
+        {"id":"c","content":{"text":"Persistence and hard work can overcome repeated failure"},"isCorrect":true},
+        {"id":"d","content":{"text":"Making a team depends mostly on good luck"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Jordan fails three times but keeps learning and practicing, and makes the team because she refused to give up."},
+      "difficultyTier": "medium",
+      "tags": ["theme-analysis","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e679fffef070ceb3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The two neighboring kingdoms had fought for generations over a small strip of farmland. When a terrible famine struck both lands, their leaders finally met and agreed to share resources. Working together, both kingdoms survived the famine and never fought again.\" What is the THEME (central message) of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Kingdoms are safer when they stay apart from neighbors"},"isCorrect":false},
+        {"id":"b","content":{"text":"War is the best way to settle a fight over land"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cooperation can resolve conflict and benefit everyone involved"},"isCorrect":true},
+        {"id":"d","content":{"text":"A famine hurts one side in a conflict more than the other"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Generations of fighting end when the famine pushes the kingdoms to share, and working together saves both. Cooperation resolves the conflict."},
+      "difficultyTier": "medium",
+      "tags": ["theme-analysis","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_95ab4a45cb665fa4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Though Elena’s family had very little money, her mother always found a way to help neighbors who had even less, sharing meals and extra clothing. Years later, Elena realized this had taught her more about generosity than any lecture ever could.\" What is the THEME (central message) of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Generosity can be taught through example, even without wealth"},"isCorrect":true},
+        {"id":"b","content":{"text":"You need plenty of money to be truly generous"},"isCorrect":false},
+        {"id":"c","content":{"text":"Lectures are the best way to teach children values"},"isCorrect":false},
+        {"id":"d","content":{"text":"Helping neighbors wastes what a poor family has"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Elena's mother shared with neighbors even though her family had little, and Elena learned generosity by watching her, not from a lecture."},
+      "difficultyTier": "medium",
+      "tags": ["theme-analysis","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eb920dbbc2170114",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The young apprentice wanted to skip the boring, basic lessons and go straight to advanced blacksmithing. His teacher refused, insisting he master the fundamentals first. Years later, the apprentice understood: his strong foundation was what made his advanced work possible.\" What is the THEME (central message) of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Basic lessons are a waste of a student's time"},"isCorrect":false},
+        {"id":"b","content":{"text":"Mastering the basics makes advanced skill possible"},"isCorrect":true},
+        {"id":"c","content":{"text":"Advanced skills come without any preparation"},"isCorrect":false},
+        {"id":"d","content":{"text":"Teachers should let eager students skip steps"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The apprentice wanted to skip the basics, but years later he sees that his strong foundation is what made his advanced work possible."},
+      "difficultyTier": "hard",
+      "tags": ["theme-analysis","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f14e4c2cab728759",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"When the town’s only bridge collapsed in a storm, two rival construction crews who had competed for years put aside their differences and worked through the night, combining their equipment and expertise to build a temporary crossing before the next supply shipment was due.\" What is the THEME (central message) of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Rivals should stay apart, even in an emergency"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rivals who work together can do what neither could alone"},"isCorrect":true},
+        {"id":"c","content":{"text":"A town can get by without its bridge for a while"},"isCorrect":false},
+        {"id":"d","content":{"text":"Competition makes crews work faster than cooperation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The rival crews combine their equipment and skills to build a crossing overnight, something that took both of them working together."},
+      "difficultyTier": "hard",
+      "tags": ["theme-analysis","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0b267cd9e9821679",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Lena spent weeks memorizing facts for the science fair instead of actually testing her hypothesis. When judges asked simple follow-up questions, she realized memorized answers were no substitute for real understanding, and vowed to actually experiment next time.\" What is the THEME (central message) of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Science fairs do not require any preparation"},"isCorrect":false},
+        {"id":"b","content":{"text":"Memorizing facts is all the preparation you need"},"isCorrect":false},
+        {"id":"c","content":{"text":"Genuine understanding matters more than memorization alone"},"isCorrect":true},
+        {"id":"d","content":{"text":"Judges ask questions to trick students"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lena's memorized answers fail her when judges ask simple questions, and she learns that real understanding, from actually experimenting, matters more."},
+      "difficultyTier": "hard",
+      "tags": ["theme-analysis","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+# Runs on every commit, whoever makes it (a person, Claude, Qwen): the full
+# Playwright suite for any change but docs, then typecheck, lint, unit tests
+# and db:verify. pre-push runs the same checks as CI. Bypassing with
+# --no-verify is for emergencies.
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+
+fail() {
+  printf '\npre-commit: %s\n' "$1" >&2
+  exit 1
+}
+
+staged=$(git diff --cached --name-only --diff-filter=ACMR)
+[ -z "$staged" ] && exit 0
+
+# The local username, and so any absolute home path, must never be committed.
+if git diff --cached -U0 --diff-filter=ACMR | grep '^+' | grep -v '^+++' | grep -qiF "$(whoami)"; then
+  fail "a staged line contains the local username (or a path under the home folder). Use dev.alokasys instead."
+fi
+
+# Any change other than docs or agent config ships with a version bump and a
+# CHANGES.md entry, in the same commit.
+# Git doesn't tell hooks about --amend, so an unpushed HEAD that already made
+# the change counts too; otherwise amending a commit would always fail here.
+head_unpushed() { ! git merge-base --is-ancestor HEAD origin/main 2>/dev/null; }
+head_changed() { head_unpushed && git diff --name-only HEAD~1 HEAD -- "$1" | grep -q .; }
+if grep -qvE '(\.md$|^docs/|^\.qwen/|^\.claude/)' <<<"$staged"; then
+  grep -qx 'CHANGES.md' <<<"$staged" || head_changed CHANGES.md ||
+    fail "code changed but CHANGES.md isn't staged. Add an entry for this change."
+  git diff --cached -U0 -- apps/web/package.json | grep -qE '^\+\s*"version"' ||
+    { head_changed apps/web/package.json && git diff -U0 HEAD~1 HEAD -- apps/web/package.json | grep -qE '^\+\s*"version"'; } ||
+    fail "code changed but the version in apps/web/package.json wasn't bumped."
+fi
+
+echo "pre-commit: typecheck, lint, unit tests…"
+npx turbo run typecheck lint test:unit --output-logs=errors-only ||
+  fail "typecheck, lint or unit tests failed. Fix them; don't commit around them."
+
+if grep -vE '\.test\.ts$' <<<"$staged" | grep -qE '^(content/|apps/api/src/lib/seed|apps/api/src/families/)'; then
+  echo "pre-commit: question bank content changed, running db:verify…"
+  npm run db:verify --workspace=@cognimesh/api --silent >/dev/null ||
+    fail "db:verify failed. Run it from apps/api to see why."
+fi
+
+# Last, since it's slow: the whole Playwright suite, run locally rather than in
+# CI. A pass recorded for this exact working tree counts (scripts/e2e-full.sh),
+# so several commits made from one tested tree don't each take 45 minutes.
+if grep -qvE '(\.md$|^docs/|^\.qwen/|^\.claude/)' <<<"$staged" && ! scripts/e2e-full.sh --check; then
+  echo "pre-commit: no full Playwright pass for this working tree yet; running it now (about 45 minutes)…"
+  scripts/e2e-full.sh || fail "the Playwright suite didn't pass (or couldn't run). Fix it and commit again."
+fi

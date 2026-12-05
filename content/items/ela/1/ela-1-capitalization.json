@@ -1,0 +1,403 @@
+{
+  "skillId": "ela-1-capitalization",
+  "subject": "ela",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_373a7266ba311acb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Should \"Maria\" start with a capital letter? Pick the correctly-capitalized version from these four words."},
+      "options": [
+        {"id":"a","content":{"text":"blue"},"isCorrect":false},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"house"},"isCorrect":false},
+        {"id":"d","content":{"text":"Maria"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Maria\" is a specific name (a proper noun), so it should be capitalized."},
+      "difficultyTier": "easy",
+      "tags": ["capitalization","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_17766b552c87522f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Should \"James\" start with a capital letter? Pick the correctly-capitalized version from these four words."},
+      "options": [
+        {"id":"a","content":{"text":"James"},"isCorrect":true},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"house"},"isCorrect":false},
+        {"id":"d","content":{"text":"blue"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"James\" is a specific name (a proper noun), so it should be capitalized."},
+      "difficultyTier": "easy",
+      "tags": ["capitalization","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7008bd24d2cf6362",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ana goes to a school named oakwood elementary. Which shows the school's name with correct capital letters?"},
+      "options": [
+        {"id":"a","content":{"text":"oakwood elementary"},"isCorrect":false},
+        {"id":"b","content":{"text":"Oakwood Elementary"},"isCorrect":true},
+        {"id":"c","content":{"text":"Oakwood elementary"},"isCorrect":false},
+        {"id":"d","content":{"text":"oakwood Elementary"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A school's name is a proper noun, so each word in it starts with a capital letter: Oakwood Elementary."},
+      "difficultyTier": "easy",
+      "tags": ["capitalization","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f97d8fff7e698a06",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"monday\" should always be capitalized because it names a specific person, place, or thing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Monday\" is a proper noun (a specific name), so it is always capitalized."},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","proper-nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4397110bf07c033a",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"december\" should always be capitalized because it names a specific person, place, or thing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"December\" is a proper noun (a specific name), so it is always capitalized."},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","proper-nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_16d17ffda1c4b4b4",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"texas\" should always be capitalized because it names a specific person, place, or thing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Texas\" is a proper noun (a specific name), so it is always capitalized."},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","proper-nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_62072a4adc6e6f06",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"mr. lee\" should always be capitalized because it names a specific person, place, or thing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Mr. Lee\" is a proper noun (a specific name), so it is always capitalized."},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","proper-nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_76a5c86946343765",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"lake erie\" should always be capitalized because it names a specific person, place, or thing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Lake Erie\" is a proper noun (a specific name), so it is always capitalized."},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","proper-nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_444774bd03c2f131",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"friday\" should always be capitalized because it names a specific person, place, or thing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Friday\" is a proper noun (a specific name), so it is always capitalized."},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","proper-nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d2ffe3de4fd5b332",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"july\" should always be capitalized because it names a specific person, place, or thing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"July\" is a proper noun (a specific name), so it is always capitalized."},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","proper-nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_57437efbdfc9551c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Should \"Mrs. Patel\" start with a capital letter? Pick the correctly-capitalized version from these four words."},
+      "options": [
+        {"id":"a","content":{"text":"blue"},"isCorrect":false},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"house"},"isCorrect":false},
+        {"id":"d","content":{"text":"Mrs. Patel"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Mrs. Patel\" is a specific name (a proper noun), so it should be capitalized."},
+      "difficultyTier": "easy",
+      "tags": ["capitalization","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_00393120afc8e69f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Should \"Ohio\" start with a capital letter? Pick the correctly-capitalized version from these four words."},
+      "options": [
+        {"id":"a","content":{"text":"Ohio"},"isCorrect":true},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"house"},"isCorrect":false},
+        {"id":"d","content":{"text":"blue"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Ohio\" is a specific name (a proper noun), so it should be capitalized."},
+      "difficultyTier": "easy",
+      "tags": ["capitalization","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cd173dbceda835eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Should \"Aunt Sue\" start with a capital letter? Pick the correctly-capitalized version from these four words."},
+      "options": [
+        {"id":"a","content":{"text":"Aunt Sue"},"isCorrect":true},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"house"},"isCorrect":false},
+        {"id":"d","content":{"text":"blue"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Aunt Sue\" is a specific name (a proper noun), so it should be capitalized."},
+      "difficultyTier": "easy",
+      "tags": ["capitalization","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2ff24863e262922c",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"main street\" should always be capitalized because it names a specific person, place, or thing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Main Street\" is a proper noun (a specific name), so it is always capitalized."},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","proper-nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_90f22122e5dd0fa3",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"dr. kim\" should always be capitalized because it names a specific person, place, or thing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Dr. Kim\" is a proper noun (a specific name), so it is always capitalized."},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","proper-nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_14dcc60d72aff9f5",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"thanksgiving\" should always be capitalized because it names a specific person, place, or thing."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Thanksgiving\" is a proper noun (a specific name), so it is always capitalized."},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","proper-nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_304928213381dd3f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which version of this sentence uses capitalization correctly: \"the dog ran away.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"the dog ran away."},"isCorrect":false},
+        {"id":"b","content":{"text":"The dog ran away."},"isCorrect":true},
+        {"id":"c","content":{"text":"THE DOG RAN AWAY."},"isCorrect":false},
+        {"id":"d","content":{"text":"the dog ran away.!"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The dog ran away.\" is correct — the first word of a sentence is always capitalized."},
+      "difficultyTier": "easy",
+      "tags": ["capitalization","sentence-start","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5990d23512458323",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which version of this sentence uses capitalization correctly: \"we went to the store.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"we went to the store.!"},"isCorrect":false},
+        {"id":"b","content":{"text":"we went to the store."},"isCorrect":false},
+        {"id":"c","content":{"text":"WE WENT TO THE STORE."},"isCorrect":false},
+        {"id":"d","content":{"text":"We went to the store."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"We went to the store.\" is correct — the first word of a sentence is always capitalized."},
+      "difficultyTier": "easy",
+      "tags": ["capitalization","sentence-start","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_385ab5d44db9673d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which version of this sentence uses capitalization correctly: \"she is my best friend.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"she is my best friend.!"},"isCorrect":false},
+        {"id":"b","content":{"text":"she is my best friend."},"isCorrect":false},
+        {"id":"c","content":{"text":"SHE IS MY BEST FRIEND."},"isCorrect":false},
+        {"id":"d","content":{"text":"She is my best friend."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"She is my best friend.\" is correct — the first word of a sentence is always capitalized."},
+      "difficultyTier": "easy",
+      "tags": ["capitalization","sentence-start","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_04dc93c0ab5efc71",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fix the capitalization: \"it was a sunny day.\" should be written as what?"},
+      "options": [
+        {"id":"a","content":{"text":"It was a sunny day."},"isCorrect":true},
+        {"id":"b","content":{"text":"it was a sunny day."},"isCorrect":false},
+        {"id":"c","content":{"text":"It Was A Sunny Day."},"isCorrect":false},
+        {"id":"d","content":{"text":"it Was a sunny day."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first word of a sentence always starts with a capital letter. The other words are not names, so they stay lowercase: \"It was a sunny day.\""},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","sentence-start","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0635af18d9416fef",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fix the capitalization: \"they played outside.\" should be written as what?"},
+      "options": [
+        {"id":"a","content":{"text":"they played outside."},"isCorrect":false},
+        {"id":"b","content":{"text":"They played outside."},"isCorrect":true},
+        {"id":"c","content":{"text":"They Played Outside."},"isCorrect":false},
+        {"id":"d","content":{"text":"they Played outside."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first word of a sentence always starts with a capital letter. The other words are not names, so they stay lowercase: \"They played outside.\""},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","sentence-start","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_10a4a452a55d09a7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fix the capitalization: \"my dad cooked dinner.\" should be written as what?"},
+      "options": [
+        {"id":"a","content":{"text":"My Dad Cooked Dinner."},"isCorrect":false},
+        {"id":"b","content":{"text":"my dad cooked dinner."},"isCorrect":false},
+        {"id":"c","content":{"text":"My dad cooked dinner."},"isCorrect":true},
+        {"id":"d","content":{"text":"my Dad cooked dinner."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first word of a sentence always starts with a capital letter. The other words are not names, so they stay lowercase: \"My dad cooked dinner.\""},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","sentence-start","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_26204bcd9f0c5300",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fix the capitalization: \"our class went on a field trip.\" should be written as what?"},
+      "options": [
+        {"id":"a","content":{"text":"our class went on a field trip."},"isCorrect":false},
+        {"id":"b","content":{"text":"Our class went on a field trip."},"isCorrect":true},
+        {"id":"c","content":{"text":"Our Class Went On A Field Trip."},"isCorrect":false},
+        {"id":"d","content":{"text":"our Class went on a field trip."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first word of a sentence always starts with a capital letter. The other words are not names, so they stay lowercase: \"Our class went on a field trip.\""},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","sentence-start","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5750e6b812f1cf6c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fix the capitalization: \"he forgot his lunch box.\" should be written as what?"},
+      "options": [
+        {"id":"a","content":{"text":"He Forgot His Lunch Box."},"isCorrect":false},
+        {"id":"b","content":{"text":"he forgot his lunch box."},"isCorrect":false},
+        {"id":"c","content":{"text":"He forgot his lunch box."},"isCorrect":true},
+        {"id":"d","content":{"text":"he Forgot his lunch box."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first word of a sentence always starts with a capital letter. The other words are not names, so they stay lowercase: \"He forgot his lunch box.\""},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","sentence-start","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_35efcfa23a80deaa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fix the capitalization: \"you can sit next to me.\" should be written as what?"},
+      "options": [
+        {"id":"a","content":{"text":"You can sit next to me."},"isCorrect":true},
+        {"id":"b","content":{"text":"you can sit next to me."},"isCorrect":false},
+        {"id":"c","content":{"text":"You Can Sit Next To Me."},"isCorrect":false},
+        {"id":"d","content":{"text":"you Can sit next to me."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first word of a sentence always starts with a capital letter. The other words are not names, so they stay lowercase: \"You can sit next to me.\""},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","sentence-start","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cde9ea98c1029b01",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fix the capitalization: \"this is my new backpack.\" should be written as what?"},
+      "options": [
+        {"id":"a","content":{"text":"This is my new backpack."},"isCorrect":true},
+        {"id":"b","content":{"text":"this is my new backpack."},"isCorrect":false},
+        {"id":"c","content":{"text":"This Is My New Backpack."},"isCorrect":false},
+        {"id":"d","content":{"text":"this Is my new backpack."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first word of a sentence always starts with a capital letter. The other words are not names, so they stay lowercase: \"This is my new backpack.\""},
+      "difficultyTier": "medium",
+      "tags": ["capitalization","sentence-start","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

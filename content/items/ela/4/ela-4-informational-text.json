@@ -1,0 +1,329 @@
+{
+  "skillId": "ela-4-informational-text",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_e874b14f6671f901",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A heading in an informational text helps the reader by:"},
+      "options": [
+        {"id":"a","content":{"text":"Making the text look nice"},"isCorrect":false},
+        {"id":"b","content":{"text":"Telling what a section is about"},"isCorrect":true},
+        {"id":"c","content":{"text":"Giving the author's opinion"},"isCorrect":false},
+        {"id":"d","content":{"text":"Summarizing the whole book"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Headings are titles for sections that tell readers what information is in that section."},
+      "difficultyTier": "easy",
+      "tags": ["informational-text","text-features"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c421932acdbe7623",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An index in a book helps you:"},
+      "options": [
+        {"id":"a","content":{"text":"Find the page number for a specific topic"},"isCorrect":true},
+        {"id":"b","content":{"text":"Learn what hard words in the book mean"},"isCorrect":false},
+        {"id":"c","content":{"text":"See photos and maps of the topic"},"isCorrect":false},
+        {"id":"d","content":{"text":"Find out who wrote the book"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An index is an alphabetical list at the back of a book with page numbers where you can find topics."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","text-features"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e9b5dde981855619",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Honeybees are important pollinators. As they travel from flower to flower collecting nectar, pollen sticks to their bodies and spreads to other flowers. This helps plants make seeds and fruit. Without bees, many crops that people eat would produce far less food.\" What is the main idea?"},
+      "options": [
+        {"id":"a","content":{"text":"Honeybees play an important role in pollinating plants"},"isCorrect":true},
+        {"id":"b","content":{"text":"Bees mostly help plants by eating harmful insects"},"isCorrect":false},
+        {"id":"c","content":{"text":"Bees collect nectar so they can make honey"},"isCorrect":false},
+        {"id":"d","content":{"text":"Crops grow better when there are fewer bees"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every sentence explains how bees spread pollen and why that matters for plants and crops."},
+      "difficultyTier": "easy",
+      "tags": ["informational-text","main-idea","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_538f3036a94e525f",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"Honeybees are important pollinators. As they travel from flo...\", this is a true supporting detail: \"Pollen sticks to bees as they collect nectar\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: Pollen sticks to bees as they collect nectar."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_774a37d6b57be2b7",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"Honeybees are important pollinators. As they travel from flo...\", this is a true supporting detail: \"Pollination helps plants make seeds and fruit\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: Pollination helps plants make seeds and fruit."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bcde13ac67aaee44",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"Honeybees are important pollinators. As they travel from flo...\", this is a true supporting detail: \"Many food crops depend on bee pollination\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: Many food crops depend on bee pollination."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b01a33760536cd31",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"The human heart is a powerful muscle that pumps blood throughout the body. It beats about 100,000 times a day, sending oxygen and nutrients to every cell. Regular exercise helps keep the heart strong and healthy.\" What is the main idea?"},
+      "options": [
+        {"id":"a","content":{"text":"The heart does not need any exercise to stay healthy"},"isCorrect":false},
+        {"id":"b","content":{"text":"The heart beats about 100,000 times each day"},"isCorrect":false},
+        {"id":"c","content":{"text":"The heart is a vital muscle that pumps blood through the body"},"isCorrect":true},
+        {"id":"d","content":{"text":"Blood carries food but not oxygen to the cells"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first sentence states the main idea, and the rest gives details: how often the heart beats, what blood carries, and how exercise keeps it strong."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","main-idea","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_02fa89acedac6ee1",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"The human heart is a powerful muscle that pumps blood throug...\", this is a true supporting detail: \"The heart beats about 100,000 times a day\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: The heart beats about 100,000 times a day."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_75957840502b02f5",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"The human heart is a powerful muscle that pumps blood throug...\", this is a true supporting detail: \"Blood carries oxygen and nutrients to cells\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: Blood carries oxygen and nutrients to cells."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9dd793a9fd1531ae",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"The human heart is a powerful muscle that pumps blood throug...\", this is a true supporting detail: \"Exercise helps keep the heart healthy\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: Exercise helps keep the heart healthy."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_502b0ff76f63f51c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Recycling helps reduce waste and protect the environment. When paper, plastic, and metal are recycled, they can be turned into new products instead of being thrown away. This saves natural resources and reduces the amount of trash in landfills.\" What is the main idea?"},
+      "options": [
+        {"id":"a","content":{"text":"Recycled materials cannot be reused"},"isCorrect":false},
+        {"id":"b","content":{"text":"Recycling increases the amount of waste"},"isCorrect":false},
+        {"id":"c","content":{"text":"Recycling helps protect the environment by reducing waste"},"isCorrect":true},
+        {"id":"d","content":{"text":"Recycled paper and plastic cannot become new products"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage explains that recycled materials become new products, which saves resources and keeps trash out of landfills."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","main-idea","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e28419a428962cde",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"Recycling helps reduce waste and protect the environment. Wh...\", this is a true supporting detail: \"Recycled materials become new products\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: Recycled materials become new products."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_359b2940692c7871",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"Recycling helps reduce waste and protect the environment. Wh...\", this is a true supporting detail: \"Recycling saves natural resources\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: Recycling saves natural resources."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_500f9de1ddedae16",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"Recycling helps reduce waste and protect the environment. Wh...\", this is a true supporting detail: \"Recycling reduces trash in landfills\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: Recycling reduces trash in landfills."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1af022e55c7f66c7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Volcanoes form when melted rock, called magma, rises from deep inside the Earth. When pressure builds up enough, the volcano erupts, releasing lava, ash, and gases. Over time, layers of cooled lava and ash can build up into a tall mountain shape.\" What is the main idea?"},
+      "options": [
+        {"id":"a","content":{"text":"Volcanoes form when ice and snow melt on a mountain"},"isCorrect":false},
+        {"id":"b","content":{"text":"Volcanoes form when magma from deep inside the Earth erupts"},"isCorrect":true},
+        {"id":"c","content":{"text":"Volcanoes release lava but not ash or gases"},"isCorrect":false},
+        {"id":"d","content":{"text":"Magma stays deep underground and does not rise"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage follows how a volcano forms: magma rises, pressure builds until it erupts, and layers of cooled lava and ash build a mountain."},
+      "difficultyTier": "easy",
+      "tags": ["informational-text","main-idea","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_af328204da8a946b",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"Volcanoes form when melted rock, called magma, rises from de...\", this is a true supporting detail: \"Magma rises from deep inside the Earth\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: Magma rises from deep inside the Earth."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_56e7c1374618cb1b",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"Volcanoes form when melted rock, called magma, rises from de...\", this is a true supporting detail: \"Eruptions release lava, ash, and gases\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: Eruptions release lava, ash, and gases."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3ea31889de7cb4f2",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"Volcanoes form when melted rock, called magma, rises from de...\", this is a true supporting detail: \"Cooled layers can build up into a mountain\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: Cooled layers can build up into a mountain."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a9902d9f4c23a20a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read the passage: \"Sleep is essential for a growing brain and body. During sleep, the body repairs muscles and the brain organizes memories from the day. Most children between ages 6 and 12 need about 9 to 12 hours of sleep each night to stay healthy and focused.\" What is the main idea?"},
+      "options": [
+        {"id":"a","content":{"text":"Children need less sleep than adults do each night"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sleep is mostly a way to pass the time at night"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sleep helps the body repair itself and the brain sort memories"},"isCorrect":true},
+        {"id":"d","content":{"text":"The brain rests and does no work during sleep"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage says sleep is essential, then explains why: the body repairs muscles and the brain organizes memories."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","main-idea","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_367f5b4483cfe24a",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"Sleep is essential for a growing brain and body. During slee...\", this is a true supporting detail: \"The body repairs muscles during sleep\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: The body repairs muscles during sleep."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aa4ec6c3de646638",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"Sleep is essential for a growing brain and body. During slee...\", this is a true supporting detail: \"The brain organizes memories during sleep\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: The brain organizes memories during sleep."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_03962c1f693e9076",
+      "questionType": "true_false",
+      "prompt": {"text":"According to the passage \"Sleep is essential for a growing brain and body. During slee...\", this is a true supporting detail: \"Children ages 6-12 need about 9 to 12 hours of sleep\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage states: Children ages 6-12 need about 9 to 12 hours of sleep."},
+      "difficultyTier": "medium",
+      "tags": ["informational-text","supporting-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

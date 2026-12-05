@@ -1,0 +1,305 @@
+{
+  "skillId": "sci-2-light-sound",
+  "subject": "science",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_8b1fffbd76e2e581",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Light travels in a:"},
+      "options": [
+        {"id":"a","content":{"text":"Straight line"},"isCorrect":true},
+        {"id":"b","content":{"text":"Curved circle"},"isCorrect":false},
+        {"id":"c","content":{"text":"Zigzag"},"isCorrect":false},
+        {"id":"d","content":{"text":"Spiral"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light moves in straight lines. That's why you can't see around a corner and why objects cast shadows."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8be619f993832866",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A shadow forms when:"},
+      "options": [
+        {"id":"a","content":{"text":"It gets dark outside"},"isCorrect":false},
+        {"id":"b","content":{"text":"Light bends around a corner"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sound bounces off a wall"},"isCorrect":false},
+        {"id":"d","content":{"text":"An object blocks the light"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Light travels in straight lines and can't pass through an opaque object, so a dark area forms behind it: the shadow."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_023e70a2e5eb201b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sound is made by:"},
+      "options": [
+        {"id":"a","content":{"text":"Vibrations"},"isCorrect":true},
+        {"id":"b","content":{"text":"Light bouncing off objects"},"isCorrect":false},
+        {"id":"c","content":{"text":"Objects melting"},"isCorrect":false},
+        {"id":"d","content":{"text":"Air getting colder"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every sound starts with something vibrating, like a guitar string or your vocal cords, and the vibrations travel to your ear."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f5f7d4e581964188",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sound CANNOT travel through:"},
+      "options": [
+        {"id":"a","content":{"text":"The air in a classroom"},"isCorrect":false},
+        {"id":"b","content":{"text":"Empty space (a vacuum)"},"isCorrect":true},
+        {"id":"c","content":{"text":"Water in a swimming pool"},"isCorrect":false},
+        {"id":"d","content":{"text":"Solid objects like a wall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sound travels by making particles vibrate. Empty space has no particles, so sound can't travel through it."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f63eaeff53b4195a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A material that lets light pass through clearly, like glass, is called:"},
+      "options": [
+        {"id":"a","content":{"text":"Transparent"},"isCorrect":true},
+        {"id":"b","content":{"text":"Opaque"},"isCorrect":false},
+        {"id":"c","content":{"text":"Magnetic"},"isCorrect":false},
+        {"id":"d","content":{"text":"Flexible"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Transparent materials let light pass straight through, so you can see clearly through them."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a44799bc5b8e257e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A material that blocks light completely, like wood, is called:"},
+      "options": [
+        {"id":"a","content":{"text":"Opaque"},"isCorrect":true},
+        {"id":"b","content":{"text":"Transparent"},"isCorrect":false},
+        {"id":"c","content":{"text":"Magnetic"},"isCorrect":false},
+        {"id":"d","content":{"text":"Flexible"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Opaque materials let no light through, so you can't see through them and they cast dark shadows."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_570f3352e703bd81",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A high-pitched sound, like a whistle, has:"},
+      "options": [
+        {"id":"a","content":{"text":"Bright light"},"isCorrect":false},
+        {"id":"b","content":{"text":"Slow vibrations"},"isCorrect":false},
+        {"id":"c","content":{"text":"No vibrations"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fast vibrations"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pitch depends on how fast something vibrates. A whistle's high pitch comes from very fast vibrations."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1ccf1042b583c25a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A low-pitched sound, like a drum, has:"},
+      "options": [
+        {"id":"a","content":{"text":"Fast vibrations"},"isCorrect":false},
+        {"id":"b","content":{"text":"Slow vibrations"},"isCorrect":true},
+        {"id":"c","content":{"text":"No vibrations"},"isCorrect":false},
+        {"id":"d","content":{"text":"Bright light"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pitch depends on how fast something vibrates. A big drum vibrates slowly, so it makes a low sound."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_307bd310fa2f3543",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A mirror lets you see your reflection because light:"},
+      "options": [
+        {"id":"a","content":{"text":"Bounces off its smooth surface"},"isCorrect":true},
+        {"id":"b","content":{"text":"Passes straight through it"},"isCorrect":false},
+        {"id":"c","content":{"text":"Soaks into the glass"},"isCorrect":false},
+        {"id":"d","content":{"text":"Changes into a different color"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mirror's smooth, shiny surface reflects light evenly, sending it back to your eyes as an image."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e258e4b3040efa52",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A material that lets some light through but blurs what you see, like frosted glass, is called:"},
+      "options": [
+        {"id":"a","content":{"text":"Magnetic"},"isCorrect":false},
+        {"id":"b","content":{"text":"Transparent"},"isCorrect":false},
+        {"id":"c","content":{"text":"Opaque"},"isCorrect":false},
+        {"id":"d","content":{"text":"Translucent"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Translucent materials let some light through but scatter it, so things on the other side look blurry."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eaf086297bc6f104",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sound travels FASTEST through:"},
+      "options": [
+        {"id":"a","content":{"text":"Water"},"isCorrect":false},
+        {"id":"b","content":{"text":"Air"},"isCorrect":false},
+        {"id":"c","content":{"text":"A solid, like metal"},"isCorrect":true},
+        {"id":"d","content":{"text":"A vacuum (empty space)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sound travels by vibrating particles. They're packed closest in solids, so sound moves fastest through metal, then water, then air."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dd0da1a21d01e900",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When light bounces off a surface, this is called:"},
+      "options": [
+        {"id":"a","content":{"text":"Vibration"},"isCorrect":false},
+        {"id":"b","content":{"text":"Refraction"},"isCorrect":false},
+        {"id":"c","content":{"text":"Absorption"},"isCorrect":false},
+        {"id":"d","content":{"text":"Reflection"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Reflection is light bouncing off a surface, the way a mirror reflects your image."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_36e770cf454ec70f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When light bends as it passes from air into water, this is called:"},
+      "options": [
+        {"id":"a","content":{"text":"Echo"},"isCorrect":false},
+        {"id":"b","content":{"text":"Reflection"},"isCorrect":false},
+        {"id":"c","content":{"text":"Absorption"},"isCorrect":false},
+        {"id":"d","content":{"text":"Refraction"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Refraction is light bending as it moves from one material into another. It makes a straw in water look bent."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9adede5f57f92e46",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An echo happens when:"},
+      "options": [
+        {"id":"a","content":{"text":"Sound passes through a thin wall and fades"},"isCorrect":false},
+        {"id":"b","content":{"text":"Light bounces off a mirror"},"isCorrect":false},
+        {"id":"c","content":{"text":"A sound keeps getting louder"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sound bounces off a surface and comes back"},"isCorrect":true}
+      ],
+      "explanation": {"text":"An echo is sound reflecting: it hits a hard surface like a cliff and bounces back, so you hear it again."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_005cb8c6a627100e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The pitch of a sound depends mainly on:"},
+      "options": [
+        {"id":"a","content":{"text":"What color the object is"},"isCorrect":false},
+        {"id":"b","content":{"text":"How bright the light is nearby"},"isCorrect":false},
+        {"id":"c","content":{"text":"How far away the listener is"},"isCorrect":false},
+        {"id":"d","content":{"text":"How fast something vibrates"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Fast vibrations make a high pitch and slow vibrations make a low pitch."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_23104b3850b63861",
+      "questionType": "true_false",
+      "prompt": {"text":"The Sun is a natural source of light."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — the Sun is the main natural source of light (and heat) for Earth."},
+      "difficultyTier": "easy",
+      "tags": ["light-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_10be334d0d12845f",
+      "questionType": "true_false",
+      "prompt": {"text":"A flashlight is a natural source of light."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — a flashlight is a man-made (artificial) light source, not a natural one."},
+      "difficultyTier": "easy",
+      "tags": ["light-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d2102d54cc8af175",
+      "questionType": "true_false",
+      "prompt": {"text":"You can hear sound underwater."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — sound can travel through water, though it sounds different than it does through air."},
+      "difficultyTier": "medium",
+      "tags": ["light-sound","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_69487b12d302beb5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a natural source of light?"},
+      "options": [
+        {"id":"a","content":{"text":"The Sun"},"isCorrect":true},
+        {"id":"b","content":{"text":"A lamp"},"isCorrect":false},
+        {"id":"c","content":{"text":"A flashlight"},"isCorrect":false},
+        {"id":"d","content":{"text":"A candle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Sun is a natural light source. Lamps, flashlights, and candles are all man-made."},
+      "difficultyTier": "easy",
+      "tags": ["light-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

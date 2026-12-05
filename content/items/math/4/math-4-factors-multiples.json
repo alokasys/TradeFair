@@ -1,0 +1,136 @@
+{
+  "skillId": "math-4-factors-multiples",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_22af175f37b3e6ea",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a factor of 24?"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":false},
+        {"id":"c","content":{"text":"8"},"isCorrect":true},
+        {"id":"d","content":{"text":"9"},"isCorrect":false}
+      ],
+      "explanation": {"text":"24 ÷ 8 = 3. So 8 is a factor of 24."},
+      "difficultyTier": "medium",
+      "tags": ["factors","number-theory"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8c44b964d0964cef",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a multiple of 6?"},
+      "options": [
+        {"id":"a","content":{"text":"14"},"isCorrect":false},
+        {"id":"b","content":{"text":"22"},"isCorrect":false},
+        {"id":"c","content":{"text":"36"},"isCorrect":true},
+        {"id":"d","content":{"text":"44"},"isCorrect":false}
+      ],
+      "explanation": {"text":"6 × 6 = 36. So 36 is a multiple of 6."},
+      "difficultyTier": "easy",
+      "tags": ["multiples"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_999a5036715a4cf7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is 17 prime or composite?"},
+      "options": [
+        {"id":"a","content":{"text":"Prime"},"isCorrect":true},
+        {"id":"b","content":{"text":"Composite"},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both"},"isCorrect":false}
+      ],
+      "explanation": {"text":"17 has only two factors, 1 and 17, so it is prime."},
+      "difficultyTier": "medium",
+      "tags": ["prime-composite"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5751e18b6053c412",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is 21 prime or composite?"},
+      "options": [
+        {"id":"a","content":{"text":"Prime"},"isCorrect":false},
+        {"id":"b","content":{"text":"Composite"},"isCorrect":true},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both"},"isCorrect":false}
+      ],
+      "explanation": {"text":"21 = 3 × 7, so it has factors other than 1 and itself — it is composite."},
+      "difficultyTier": "medium",
+      "tags": ["prime-composite"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_24bef29ca39b5976",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these numbers is prime?"},
+      "options": [
+        {"id":"a","content":{"text":"9"},"isCorrect":false},
+        {"id":"b","content":{"text":"15"},"isCorrect":false},
+        {"id":"c","content":{"text":"23"},"isCorrect":true},
+        {"id":"d","content":{"text":"27"},"isCorrect":false}
+      ],
+      "explanation": {"text":"23 has only two factors, 1 and 23. 9, 15, and 27 can each be divided evenly by a number other than 1 and themselves."},
+      "difficultyTier": "hard",
+      "tags": ["prime-composite"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_563aafa2764c75ee",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these are factors of 18? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":true},
+        {"id":"b","content":{"text":"4"},"isCorrect":false},
+        {"id":"c","content":{"text":"6"},"isCorrect":true},
+        {"id":"d","content":{"text":"9"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"18 = 2 × 9 = 6 × 3, so 2, 6, and 9 are all factors of 18. (4 does not divide 18 evenly.)"},
+      "difficultyTier": "medium",
+      "tags": ["factors"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d4438f1c4af6fac3",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these are multiples of 4? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"12"},"isCorrect":true},
+        {"id":"b","content":{"text":"14"},"isCorrect":false},
+        {"id":"c","content":{"text":"20"},"isCorrect":true},
+        {"id":"d","content":{"text":"22"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"12 = 4 × 3 and 20 = 4 × 5, so both are multiples of 4. (14 and 22 are not evenly divisible by 4.)"},
+      "difficultyTier": "medium",
+      "tags": ["multiples"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ad264e975de36643",
+      "questionType": "matching",
+      "prompt": {"text":"Match each number to whether it is prime or composite."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"13"},"rightId":"r0","rightContent":{"text":"Prime"}},
+        {"leftId":"l1","leftContent":{"text":"16"},"rightId":"r1","rightContent":{"text":"Composite"}},
+        {"leftId":"l2","leftContent":{"text":"29"},"rightId":"r2","rightContent":{"text":"Prime"}}
+      ],
+      "explanation": {"text":"13 and 29 have only two factors (1 and themselves), so they are prime. 16 = 2 × 8, so it is composite."},
+      "difficultyTier": "hard",
+      "tags": ["prime-composite"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

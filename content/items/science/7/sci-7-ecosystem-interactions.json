@@ -1,0 +1,944 @@
+{
+  "skillId": "sci-7-ecosystem-interactions",
+  "subject": "science",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_8399f6256c7396b8",
+      "questionType": "matching",
+      "prompt": {"text":"Match each interaction with an example."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"competition"},"rightId":"r0","rightContent":{"text":"two hawks hunting the same mice"}},
+        {"leftId":"l1","leftContent":{"text":"predation"},"rightId":"r1","rightContent":{"text":"a lion catching a zebra"}},
+        {"leftId":"l2","leftContent":{"text":"mutualism"},"rightId":"r2","rightContent":{"text":"a bee drinking nectar while pollinating a flower"}}
+      ],
+      "explanation": {"text":"Competition means needing the same resource; predation means one eats the other; mutualism means both benefit."},
+      "hint": {"text":"In which one do both living things gain?"},
+      "difficultyTier": "easy",
+      "tags": ["interaction-patterns"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_944876de233997fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two kinds of birds in a forest both eat the same seeds. What kind of interaction is this?"},
+      "options": [
+        {"id":"a","content":{"text":"mutualism"},"isCorrect":false},
+        {"id":"b","content":{"text":"competition"},"isCorrect":true},
+        {"id":"c","content":{"text":"decomposition"},"isCorrect":false},
+        {"id":"d","content":{"text":"predation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When organisms need the same limited resource, they compete for it."},
+      "hint": {"text":"They both want the same thing."},
+      "difficultyTier": "easy",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3473832961ba2802",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An owl catches and eats a mouse. What kind of interaction is this?"},
+      "options": [
+        {"id":"a","content":{"text":"mutualism"},"isCorrect":false},
+        {"id":"b","content":{"text":"predation"},"isCorrect":true},
+        {"id":"c","content":{"text":"competition"},"isCorrect":false},
+        {"id":"d","content":{"text":"pollination"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In predation, one organism (the predator) kills and eats another (the prey)."},
+      "hint": {"text":"Who eats whom?"},
+      "difficultyTier": "easy",
+      "tags": ["predation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5d0dc8b3b0eb915d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A clownfish lives among a sea anemone's stinging tentacles, which protect it. The clownfish chases away fish that eat anemones. What kind of interaction is this?"},
+      "options": [
+        {"id":"a","content":{"text":"competition"},"isCorrect":false},
+        {"id":"b","content":{"text":"parasitism"},"isCorrect":false},
+        {"id":"c","content":{"text":"predation"},"isCorrect":false},
+        {"id":"d","content":{"text":"mutualism"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Both partners benefit: the clownfish gets protection, and the anemone gets a defender."},
+      "hint": {"text":"Does each one get something?"},
+      "difficultyTier": "easy",
+      "tags": ["mutualism"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4bfe4da73bb7b886",
+      "questionType": "true_false",
+      "prompt": {"text":"In mutualism, both organisms benefit from the interaction."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Examples include bees and flowers, and clownfish and anemones."},
+      "hint": {"text":"Mutual means shared."},
+      "difficultyTier": "easy",
+      "tags": ["mutualism"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_43d79f8aba0c9467",
+      "questionType": "fill_blank",
+      "prompt": {"text":"An animal that hunts and eats other animals is called a ____."},
+      "answer": {"acceptedValues":["predator"],"displayAnswer":"predator"},
+      "explanation": {"text":"Predators hunt prey. Lions, hawks, sharks and spiders are all predators."},
+      "hint": {"text":"Its prey runs from it."},
+      "difficultyTier": "easy",
+      "tags": ["predation"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_73d9b40648806e09",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Tall trees in a forest shade the ground, and small plants below grow poorly. What resource are the plants competing for?"},
+      "options": [
+        {"id":"a","content":{"text":"sunlight"},"isCorrect":true},
+        {"id":"b","content":{"text":"wind"},"isCorrect":false},
+        {"id":"c","content":{"text":"oxygen"},"isCorrect":false},
+        {"id":"d","content":{"text":"sand"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Plants compete for light, water, nutrients and space. Tall trees capture most of the light."},
+      "hint": {"text":"What do plants need from the sky?"},
+      "difficultyTier": "easy",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_88d7a4809ff6bf73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"During a drought, the deer and elk in a valley both have less to eat. What is most likely to happen to the competition between them?"},
+      "options": [
+        {"id":"a","content":{"text":"It stays the same, because drought doesn't affect food."},"isCorrect":false},
+        {"id":"b","content":{"text":"It decreases, because both are too tired to compete."},"isCorrect":false},
+        {"id":"c","content":{"text":"It stops, because deer and elk eat different foods."},"isCorrect":false},
+        {"id":"d","content":{"text":"It increases, because there is less food to share."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Competition grows stronger when resources become scarcer."},
+      "hint": {"text":"What happens when there is less of something everyone needs?"},
+      "difficultyTier": "hard",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4e7ef5938d7df317",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are resources that organisms commonly compete for? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"space"},"isCorrect":true},
+        {"id":"b","content":{"text":"gravity"},"isCorrect":false},
+        {"id":"c","content":{"text":"food"},"isCorrect":true},
+        {"id":"d","content":{"text":"water"},"isCorrect":true},
+        {"id":"e","content":{"text":"moonlight"},"isCorrect":false},
+        {"id":"f","content":{"text":"sunlight"},"isCorrect":true}
+      ],
+      "minCorrect": 4,
+      "explanation": {"text":"Living things compete for limited resources they need to survive and reproduce."},
+      "hint": {"text":"Which ones can run short?"},
+      "difficultyTier": "medium",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_04291150014915de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Five kinds of warblers all eat insects in the same spruce trees, but each feeds mostly in a different part of the tree. How does this help them?"},
+      "options": [
+        {"id":"a","content":{"text":"It reduces competition, so all five can live in the same forest."},"isCorrect":true},
+        {"id":"b","content":{"text":"It increases competition, so the strongest kind wins."},"isCorrect":false},
+        {"id":"c","content":{"text":"It makes the insects move to a different forest."},"isCorrect":false},
+        {"id":"d","content":{"text":"It lets the warblers eat the tree instead of insects."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dividing up a resource, such as different parts of a tree, lets similar species share it with less competition."},
+      "hint": {"text":"Do they all reach for the same insects?"},
+      "difficultyTier": "hard",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d949522a1e17cd06",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Lions and hyenas in the African savanna both hunt zebras and wildebeest, and they sometimes steal each other's kills. What pattern does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"competition between predators for the same prey"},"isCorrect":true},
+        {"id":"b","content":{"text":"decomposition of the prey's remains"},"isCorrect":false},
+        {"id":"c","content":{"text":"mutualism, since both benefit from sharing"},"isCorrect":false},
+        {"id":"d","content":{"text":"pollination of grasses by the predators"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Predators that hunt the same prey also compete with each other."},
+      "hint": {"text":"What do lions and hyenas both want?"},
+      "difficultyTier": "hard",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4317c79c0869cef8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Barnacles on a rocky shore crowd together and grow over one another. What are they competing for?"},
+      "options": [
+        {"id":"a","content":{"text":"nectar from flowers"},"isCorrect":false},
+        {"id":"b","content":{"text":"space on the rocks"},"isCorrect":true},
+        {"id":"c","content":{"text":"mates in the sand"},"isCorrect":false},
+        {"id":"d","content":{"text":"sunlight from above"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Barnacles need a hard surface to attach to. Space on rocks is limited, so they compete for it."},
+      "hint": {"text":"What do barnacles need to attach to?"},
+      "difficultyTier": "medium",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_44fe6eacbff42435",
+      "questionType": "true_false",
+      "prompt": {"text":"Organisms of the same species can compete with each other."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Members of the same species need the same resources, so they often compete, sometimes more than with other species."},
+      "hint": {"text":"Do two robins want the same worms?"},
+      "difficultyTier": "medium",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e392ba1dbd272d2d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Reef-building corals have tiny algae living inside them. The algae make food for the coral, and the coral gives the algae shelter. When the water stays too warm, the algae leave. What happens to the coral?"},
+      "options": [
+        {"id":"a","content":{"text":"It is unaffected, since it didn't need the algae."},"isCorrect":false},
+        {"id":"b","content":{"text":"It loses its main food source and may starve."},"isCorrect":true},
+        {"id":"c","content":{"text":"It grows faster without the algae inside it."},"isCorrect":false},
+        {"id":"d","content":{"text":"It starts making its own food from sunlight."},"isCorrect":false}
+      ],
+      "explanation": {"text":"This mutualism feeds the coral. Without its algae, the coral turns white and can die if the algae don't return."},
+      "hint": {"text":"What did the algae give the coral?"},
+      "difficultyTier": "hard",
+      "tags": ["mutualism"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_eac066b4c0d96a08",
+      "questionType": "true_false",
+      "prompt": {"text":"Animals can compete for mates as well as for food and space."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Males of many species compete for mates, for example by fighting, singing or displaying."},
+      "hint": {"text":"Think of two deer locking antlers."},
+      "difficultyTier": "medium",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d342baff9fe73bdc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a desert, both kangaroo rats and ants eat seeds. When scientists fenced kangaroo rats out of some test plots, the number of ant colonies there rose. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Kangaroo rats and ants compete for seeds."},"isCorrect":true},
+        {"id":"b","content":{"text":"Ants need kangaroo rats to survive in the desert."},"isCorrect":false},
+        {"id":"c","content":{"text":"Kangaroo rats are predators that eat ants."},"isCorrect":false},
+        {"id":"d","content":{"text":"Kangaroo rats and ants help each other find seeds."},"isCorrect":false}
+      ],
+      "explanation": {"text":"With one competitor removed, more seeds were left for the ants, so their numbers grew."},
+      "hint": {"text":"What did both animals eat?"},
+      "difficultyTier": "hard",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0a363baa4f1a0832",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Over many years, populations of snowshoe hares and the lynx that hunt them rise and fall in a repeating cycle, with lynx numbers peaking a little after hare numbers. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"The hares hunt the lynx when the lynx population gets very large."},"isCorrect":false},
+        {"id":"b","content":{"text":"Lynx and hares compete for the same plants, so they rise and fall together."},"isCorrect":false},
+        {"id":"c","content":{"text":"The cycle is random and has nothing to do with predation at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"More hares feed more lynx; then more lynx eat so many hares that both fall."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Prey numbers drive predator numbers, and predators then reduce prey, so the two populations cycle."},
+      "hint": {"text":"What do lynx need to survive?"},
+      "difficultyTier": "hard",
+      "tags": ["predation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_838a525258740a6d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Wolves are removed from a forest. What is most likely to happen to the deer population at first?"},
+      "options": [
+        {"id":"a","content":{"text":"It increases, because fewer deer are eaten."},"isCorrect":true},
+        {"id":"b","content":{"text":"It disappears, because deer leave the forest."},"isCorrect":false},
+        {"id":"c","content":{"text":"It stays the same, since wolves eat plants."},"isCorrect":false},
+        {"id":"d","content":{"text":"It decreases, because deer need wolves."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Without predators, more prey survive, so the prey population grows, at least until food runs short."},
+      "hint": {"text":"What did wolves do to deer?"},
+      "difficultyTier": "easy",
+      "tags": ["predation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_99bfad625c09b94d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A predator's population depends on its prey. Which prediction follows from this pattern?"},
+      "options": [
+        {"id":"a","content":{"text":"If the prey population crashes, the predator population will soon fall."},"isCorrect":true},
+        {"id":"b","content":{"text":"If predators increase, prey will increase at the very same time."},"isCorrect":false},
+        {"id":"c","content":{"text":"Predator populations don't change when prey populations change."},"isCorrect":false},
+        {"id":"d","content":{"text":"If the prey population crashes, the predator population will grow."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fewer prey means less food for predators, so fewer predators survive and reproduce."},
+      "hint": {"text":"What do predators eat?"},
+      "difficultyTier": "hard",
+      "tags": ["predation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3c38922533f195f9",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are examples of predation? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a frog catching a fly"},"isCorrect":true},
+        {"id":"b","content":{"text":"a spider eating a moth trapped in its web"},"isCorrect":true},
+        {"id":"c","content":{"text":"two squirrels fighting over acorns"},"isCorrect":false},
+        {"id":"d","content":{"text":"a shark eating a seal"},"isCorrect":true},
+        {"id":"e","content":{"text":"a bee pollinating a flower"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"In each predation example, one animal kills and eats another. Pollination is mutualism, and squirrels fighting is competition."},
+      "hint": {"text":"Look for one animal eating another."},
+      "difficultyTier": "medium",
+      "tags": ["predation"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_240037bb996a0809",
+      "questionType": "true_false",
+      "prompt": {"text":"Predators often help keep prey populations from growing so large that they eat all their own food."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"By limiting prey numbers, predators can prevent overgrazing and keep the ecosystem in balance."},
+      "hint": {"text":"What happens to plants if there are too many deer?"},
+      "difficultyTier": "hard",
+      "tags": ["predation"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_00e58d1968b1e5e3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a desert, coyotes eat rabbits. In the Arctic, foxes eat lemmings. In the ocean, seals eat fish. What do these have in common?"},
+      "options": [
+        {"id":"a","content":{"text":"They show competition between animals for the same water."},"isCorrect":false},
+        {"id":"b","content":{"text":"They show that predation happens just in cold places."},"isCorrect":false},
+        {"id":"c","content":{"text":"They show the same predator-prey pattern in different ecosystems."},"isCorrect":true},
+        {"id":"d","content":{"text":"They show mutualism, because both animals benefit each time."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The same kinds of interactions appear in very different ecosystems, which lets scientists predict patterns."},
+      "hint": {"text":"What is the same in all three?"},
+      "difficultyTier": "hard",
+      "tags": ["predation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fe9f92decc2517e6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Many prey animals have eyes on the sides of their heads, while many predators have eyes facing forward. How does each help?"},
+      "options": [
+        {"id":"a","content":{"text":"Eye position has nothing to do with how the animals survive."},"isCorrect":false},
+        {"id":"b","content":{"text":"Both eye positions help the animals see in total darkness at night."},"isCorrect":false},
+        {"id":"c","content":{"text":"Side eyes help prey spot danger; forward eyes help predators judge distance."},"isCorrect":true},
+        {"id":"d","content":{"text":"Side eyes help prey hunt; forward eyes help predators hide from danger."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Prey benefit from a wide view to spot predators. Predators benefit from depth perception for catching prey."},
+      "hint": {"text":"What does each animal need to see?"},
+      "difficultyTier": "medium",
+      "tags": ["predation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_faff5f8a49ee5238",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Small cleaner fish eat parasites off larger fish, which wait calmly while being cleaned. What kind of interaction is this, and why?"},
+      "options": [
+        {"id":"a","content":{"text":"competition, because both fish want the same parasites to eat"},"isCorrect":false},
+        {"id":"b","content":{"text":"parasitism, because the large fish are harmed by the cleaner fish"},"isCorrect":false},
+        {"id":"c","content":{"text":"predation, because the cleaner fish are eating the larger fish slowly"},"isCorrect":false},
+        {"id":"d","content":{"text":"mutualism, because the cleaners get food and the large fish lose parasites"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Both benefit: one gets a meal, the other gets rid of pests."},
+      "hint": {"text":"What does each fish get?"},
+      "difficultyTier": "medium",
+      "tags": ["mutualism"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5f2b62a039e95191",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Acacia trees give ants shelter in hollow thorns and food from their leaves. The ants attack animals that try to eat the tree. What would most likely happen if the ants disappeared?"},
+      "options": [
+        {"id":"a","content":{"text":"More animals would eat the acacias, and the trees would suffer."},"isCorrect":true},
+        {"id":"b","content":{"text":"The animals that eat acacias would disappear too."},"isCorrect":false},
+        {"id":"c","content":{"text":"The acacias would grow faster with no ants on them."},"isCorrect":false},
+        {"id":"d","content":{"text":"Nothing would change, since the ants don't help the trees."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The ants protect the tree. Without them, the acacia loses its defense against browsing animals."},
+      "hint": {"text":"What do the ants do for the tree?"},
+      "difficultyTier": "hard",
+      "tags": ["mutualism"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2494261edf186ec5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fungi grow around plant roots and help the roots take in water and minerals. The plants give the fungi sugar. Which prediction is best?"},
+      "options": [
+        {"id":"a","content":{"text":"Plants with these fungi will die, because the fungi steal their sugar."},"isCorrect":false},
+        {"id":"b","content":{"text":"Plants with these fungi will grow better in poor soil than plants without them."},"isCorrect":true},
+        {"id":"c","content":{"text":"The fungi will grow without plants, since they make their own sugar."},"isCorrect":false},
+        {"id":"d","content":{"text":"Plants without fungi will grow better, since they keep all their sugar."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In this mutualism, the fungi extend the roots' reach, so the plants get more water and minerals."},
+      "hint": {"text":"What do the fungi add?"},
+      "difficultyTier": "hard",
+      "tags": ["mutualism"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_192a5689fdc4ed36",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Yucca plants can be pollinated by just one kind of moth, and that moth lays its eggs only in yucca flowers. What would happen to the yucca if the moth died out?"},
+      "options": [
+        {"id":"a","content":{"text":"It would switch to being pollinated by wind."},"isCorrect":false},
+        {"id":"b","content":{"text":"It would grow more flowers to replace the moth."},"isCorrect":false},
+        {"id":"c","content":{"text":"It couldn't make seeds, so its population would decline."},"isCorrect":true},
+        {"id":"d","content":{"text":"It would be unaffected, since moths eat yucca."},"isCorrect":false}
+      ],
+      "explanation": {"text":"When partners depend completely on each other, losing one threatens the other."},
+      "hint": {"text":"Who pollinates the yucca?"},
+      "difficultyTier": "hard",
+      "tags": ["mutualism"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3673c44e36cad684",
+      "questionType": "true_false",
+      "prompt": {"text":"Lichens are a partnership between a fungus and algae, in which both benefit."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The algae make food by photosynthesis, and the fungus provides shelter and holds water."},
+      "hint": {"text":"What does each partner provide?"},
+      "difficultyTier": "medium",
+      "tags": ["mutualism"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fed7ed430782b29a",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are examples of mutualism? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"bees pollinating flowers while collecting nectar"},"isCorrect":true},
+        {"id":"b","content":{"text":"two trees competing for sunlight"},"isCorrect":false},
+        {"id":"c","content":{"text":"a mosquito biting a person"},"isCorrect":false},
+        {"id":"d","content":{"text":"bacteria in a cow's stomach helping it digest grass"},"isCorrect":true},
+        {"id":"e","content":{"text":"birds eating fruit and spreading the seeds"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"In each mutualism, both partners gain. A mosquito harms its host, and competing trees both lose."},
+      "hint": {"text":"Does each partner gain?"},
+      "difficultyTier": "hard",
+      "tags": ["mutualism"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c510dccb434703f6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Bacteria living in your intestines get food and a home, and they help you digest food and make some vitamins. What kind of relationship is this?"},
+      "options": [
+        {"id":"a","content":{"text":"decomposition"},"isCorrect":false},
+        {"id":"b","content":{"text":"predation"},"isCorrect":false},
+        {"id":"c","content":{"text":"mutualism"},"isCorrect":true},
+        {"id":"d","content":{"text":"competition"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Both you and the bacteria benefit, which makes it mutualism."},
+      "hint": {"text":"Who benefits?"},
+      "difficultyTier": "easy",
+      "tags": ["mutualism"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0f6b31765144d90e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A tick feeds on a deer's blood, and the deer is harmed. What kind of relationship is this?"},
+      "options": [
+        {"id":"a","content":{"text":"mutualism"},"isCorrect":false},
+        {"id":"b","content":{"text":"commensalism"},"isCorrect":false},
+        {"id":"c","content":{"text":"competition"},"isCorrect":false},
+        {"id":"d","content":{"text":"parasitism"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In parasitism, one organism benefits and the host is harmed, usually without being killed right away."},
+      "hint": {"text":"Is the deer helped or harmed?"},
+      "difficultyTier": "easy",
+      "tags": ["interaction-patterns"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9727b7872531a26e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Remora fish attach to sharks and eat scraps from the sharks' meals. The sharks are mostly unaffected. What kind of relationship is this?"},
+      "options": [
+        {"id":"a","content":{"text":"parasitism"},"isCorrect":false},
+        {"id":"b","content":{"text":"commensalism"},"isCorrect":true},
+        {"id":"c","content":{"text":"predation"},"isCorrect":false},
+        {"id":"d","content":{"text":"mutualism"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In commensalism, one partner benefits and the other is neither helped nor harmed."},
+      "hint": {"text":"Does the shark gain or lose?"},
+      "difficultyTier": "medium",
+      "tags": ["interaction-patterns"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b24d5b9bd0e60674",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Bees pollinate flowers in meadows, hummingbirds pollinate flowers in rain forests, and bats pollinate cactus flowers in deserts. What general pattern do these share?"},
+      "options": [
+        {"id":"a","content":{"text":"Flowers hunt the animals that visit them in every kind of ecosystem."},"isCorrect":false},
+        {"id":"b","content":{"text":"Animals eat the whole flower and keep the plants from reproducing."},"isCorrect":false},
+        {"id":"c","content":{"text":"Animals compete with the flowers for water in dry and wet places alike."},"isCorrect":false},
+        {"id":"d","content":{"text":"Animals get food from flowers and carry pollen, so both partners benefit."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pollination mutualisms appear in many ecosystems with different partners but the same pattern."},
+      "hint": {"text":"What does each animal get, and what does each plant get?"},
+      "difficultyTier": "hard",
+      "tags": ["interaction-patterns"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 3,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7995e178701b1c5d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scientists know that in grasslands, more rain leads to more grass and then more grazing animals. Which prediction about a rainy year in a desert ecosystem follows the same pattern?"},
+      "options": [
+        {"id":"a","content":{"text":"Grazing animals decrease, because rain scares them away."},"isCorrect":false},
+        {"id":"b","content":{"text":"Desert plants die, because they can't use extra water."},"isCorrect":false},
+        {"id":"c","content":{"text":"Nothing changes, since deserts don't follow any patterns."},"isCorrect":false},
+        {"id":"d","content":{"text":"More desert plants grow, and the animals that eat them increase."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Patterns of interaction repeat across ecosystems, so scientists can use them to predict."},
+      "hint": {"text":"Apply the grassland pattern to the desert."},
+      "difficultyTier": "hard",
+      "tags": ["interaction-patterns"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6542dca60884deab",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which interaction patterns are found in nearly every ecosystem, from forests to oceans? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"organisms competing for limited resources"},"isCorrect":true},
+        {"id":"b","content":{"text":"predators eating prey"},"isCorrect":true},
+        {"id":"c","content":{"text":"partners helping each other"},"isCorrect":true},
+        {"id":"d","content":{"text":"plants hunting animals for food"},"isCorrect":false},
+        {"id":"e","content":{"text":"animals making food from sunlight"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Competition, predation and mutualism occur in all kinds of ecosystems. Animals don't photosynthesize, and plants don't hunt (with rare exceptions like Venus flytraps catching insects)."},
+      "hint": {"text":"Which ones did you see in many examples?"},
+      "difficultyTier": "hard",
+      "tags": ["interaction-patterns"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a7a2a066fe278929",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A new kind of fish that eats the same insects as the native trout is added to a stream. What is most likely to happen to the trout?"},
+      "options": [
+        {"id":"a","content":{"text":"They will have more food because the new fish share."},"isCorrect":false},
+        {"id":"b","content":{"text":"They will be unaffected, since the fish eat at night."},"isCorrect":false},
+        {"id":"c","content":{"text":"They will have less food because of the new competition."},"isCorrect":true},
+        {"id":"d","content":{"text":"They will start eating the new fish's plants."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A new competitor for the same food leaves less for the trout."},
+      "hint": {"text":"Who else wants the insects?"},
+      "difficultyTier": "medium",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9c2a0a71e06fbda1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A scientist studying a pond notices that frogs, fish and dragonfly larvae all eat mosquito larvae. Which prediction is best if the mosquito larvae suddenly become scarce?"},
+      "options": [
+        {"id":"a","content":{"text":"The mosquito larvae will start eating the frogs and fish."},"isCorrect":false},
+        {"id":"b","content":{"text":"The frogs, fish and larvae will begin to help one another."},"isCorrect":false},
+        {"id":"c","content":{"text":"Competition among the frogs, fish and dragonfly larvae will increase."},"isCorrect":true},
+        {"id":"d","content":{"text":"Competition among the frogs, fish and dragonfly larvae will stop."},"isCorrect":false}
+      ],
+      "explanation": {"text":"When a shared food source shrinks, the animals that depend on it compete more strongly."},
+      "hint": {"text":"What happens when a shared food gets scarce?"},
+      "difficultyTier": "hard",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b4691b39a58df906",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these events in order after a predator is added to an island with many rabbits."},
+      "items": [
+        {"id":"a","content":{"text":"The predator finds plenty of rabbits and its numbers grow."},"correctPosition":0},
+        {"id":"b","content":{"text":"The growing predator population eats more rabbits."},"correctPosition":1},
+        {"id":"c","content":{"text":"The rabbit population falls."},"correctPosition":2},
+        {"id":"d","content":{"text":"With less food, the predator population falls too."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Predator and prey populations affect each other in a repeating pattern."},
+      "hint": {"text":"Start with plenty of food for the predator."},
+      "difficultyTier": "hard",
+      "tags": ["predation"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_09c72182f9556290",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two kinds of plants grow on a sand dune. One has deep roots; the other has wide, shallow roots. How does this reduce competition between them?"},
+      "options": [
+        {"id":"a","content":{"text":"They both take water from the same spot each day."},"isCorrect":false},
+        {"id":"b","content":{"text":"They grow in different seasons so they don't overlap."},"isCorrect":false},
+        {"id":"c","content":{"text":"They take water from different depths in the soil."},"isCorrect":true},
+        {"id":"d","content":{"text":"They take sunlight from different sides of the dune."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Using a resource in different ways, here water at different depths, lets two species share a habitat."},
+      "hint": {"text":"Where does each root system reach?"},
+      "difficultyTier": "medium",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a597e275a0a35d28",
+      "questionType": "true_false",
+      "prompt": {"text":"The same kinds of interactions, such as competition and predation, can be used to predict what will happen in ecosystems that scientists haven't studied yet."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Because these patterns repeat across ecosystems, they help scientists make predictions about new places."},
+      "hint": {"text":"Do patterns help you predict?"},
+      "difficultyTier": "hard",
+      "tags": ["interaction-patterns"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5f11b0cf6a7737dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of organisms is most likely to compete?"},
+      "options": [
+        {"id":"a","content":{"text":"a lion and the gazelle it hunts"},"isCorrect":false},
+        {"id":"b","content":{"text":"a flower and the bee that pollinates it"},"isCorrect":false},
+        {"id":"c","content":{"text":"two kinds of birds that eat the same insects"},"isCorrect":true},
+        {"id":"d","content":{"text":"a fish and the river it swims in"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Competitors need the same limited resource. A flower and bee are partners, a lion and gazelle are predator and prey, and a river isn't a living thing."},
+      "hint": {"text":"Who wants the same thing?"},
+      "difficultyTier": "easy",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8921f6366f3e837c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sea otters eat sea urchins, and sea urchins eat kelp. Where sea otters were hunted out, kelp forests disappeared. What is the best explanation?"},
+      "options": [
+        {"id":"a","content":{"text":"Otters had been eating the kelp, so it grew too thick."},"isCorrect":false},
+        {"id":"b","content":{"text":"Without otters, urchins grew in number and ate the kelp."},"isCorrect":true},
+        {"id":"c","content":{"text":"Without otters, kelp had no one to plant its seeds."},"isCorrect":false},
+        {"id":"d","content":{"text":"Urchins and kelp are partners, so both disappeared."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Removing a predator let its prey multiply, and the prey then overate their own food, a pattern seen in many ecosystems."},
+      "hint": {"text":"What did otters do to urchins?"},
+      "difficultyTier": "hard",
+      "tags": ["predation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7b9ba6d96b23b787",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hummingbird drinks nectar from a flower, and pollen sticks to its head. How does each partner benefit?"},
+      "options": [
+        {"id":"a","content":{"text":"The bird gets food, and the flower's pollen is carried to other flowers."},"isCorrect":true},
+        {"id":"b","content":{"text":"The bird gets pollen to eat, and the flower gets water from the bird."},"isCorrect":false},
+        {"id":"c","content":{"text":"The flower traps and eats the bird, and the bird gets shelter inside."},"isCorrect":false},
+        {"id":"d","content":{"text":"Neither one benefits, because they compete for the same nectar."},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is mutualism: the hummingbird gets nectar, and the flower gets pollinated."},
+      "hint": {"text":"What does each one get?"},
+      "difficultyTier": "easy",
+      "tags": ["mutualism"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a69bcfa566223340",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a lake, a fish species that eats algae is overfished. What is most likely to happen to the algae?"},
+      "options": [
+        {"id":"a","content":{"text":"The algae population will grow, since less of it is eaten."},"isCorrect":true},
+        {"id":"b","content":{"text":"The algae will disappear, since they needed the fish."},"isCorrect":false},
+        {"id":"c","content":{"text":"The algae will start eating the remaining fish."},"isCorrect":false},
+        {"id":"d","content":{"text":"Nothing will happen to the algae at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Removing a consumer lets its food source increase."},
+      "hint": {"text":"Who was eating the algae?"},
+      "difficultyTier": "hard",
+      "tags": ["predation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6379015a9c561a7c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Barnacles ride on the skin of whales, getting carried to food-rich waters. The whales are not noticeably helped or harmed. What kind of relationship is this?"},
+      "options": [
+        {"id":"a","content":{"text":"predation"},"isCorrect":false},
+        {"id":"b","content":{"text":"commensalism"},"isCorrect":true},
+        {"id":"c","content":{"text":"competition"},"isCorrect":false},
+        {"id":"d","content":{"text":"mutualism"},"isCorrect":false}
+      ],
+      "explanation": {"text":"One partner benefits and the other is unaffected, so it is commensalism."},
+      "hint": {"text":"Is the whale affected?"},
+      "difficultyTier": "medium",
+      "tags": ["interaction-patterns"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8408d2079c9ad7bc",
+      "questionType": "matching",
+      "prompt": {"text":"Match each relationship with who benefits."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"mutualism"},"rightId":"r0","rightContent":{"text":"both organisms benefit"}},
+        {"leftId":"l1","leftContent":{"text":"commensalism"},"rightId":"r1","rightContent":{"text":"one benefits; the other is unaffected"}},
+        {"leftId":"l2","leftContent":{"text":"parasitism"},"rightId":"r2","rightContent":{"text":"one benefits; the other is harmed"}},
+        {"leftId":"l3","leftContent":{"text":"competition"},"rightId":"r3","rightContent":{"text":"both have less of a shared resource"}}
+      ],
+      "explanation": {"text":"The kinds of relationships differ in how each partner is affected."},
+      "hint": {"text":"Which one harms a host?"},
+      "difficultyTier": "hard",
+      "tags": ["interaction-patterns"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_11059a36c2c8c87d",
+      "questionType": "true_false",
+      "prompt": {"text":"A predator and its prey can be found in almost every ecosystem on Earth."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Predation is one of the most common interactions in forests, oceans, deserts and grasslands alike."},
+      "hint": {"text":"Think of hunters in different places."},
+      "difficultyTier": "easy",
+      "tags": ["interaction-patterns"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_55f4fc97d92b65ef",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A farmer brings in ladybugs to a field where aphids are eating crops. Which interaction is the farmer relying on, and what is the prediction?"},
+      "options": [
+        {"id":"a","content":{"text":"mutualism: ladybugs and aphids will help the crops grow faster together"},"isCorrect":false},
+        {"id":"b","content":{"text":"predation: ladybugs will eat aphids, and the aphid population will fall"},"isCorrect":true},
+        {"id":"c","content":{"text":"competition: ladybugs and aphids will both eat the farmer's crops"},"isCorrect":false},
+        {"id":"d","content":{"text":"commensalism: ladybugs will live near aphids without affecting them"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ladybugs are predators of aphids, so adding them should reduce the aphid population."},
+      "hint": {"text":"What do ladybugs eat?"},
+      "difficultyTier": "hard",
+      "tags": ["predation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_00c73568ad70686e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two kinds of squirrels live in the same forest. Over time, one kind takes over most of the food, and the other kind becomes rare there. What interaction explains this?"},
+      "options": [
+        {"id":"a","content":{"text":"pollination of the trees"},"isCorrect":false},
+        {"id":"b","content":{"text":"mutualism between them"},"isCorrect":false},
+        {"id":"c","content":{"text":"predation by the rare squirrel"},"isCorrect":false},
+        {"id":"d","content":{"text":"competition for food"},"isCorrect":true}
+      ],
+      "explanation": {"text":"When two species compete for the same resource, the better competitor can crowd out the other."},
+      "hint": {"text":"What did they both need?"},
+      "difficultyTier": "medium",
+      "tags": ["competition"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_75c40e5fe0d31419",
+      "questionType": "true_false",
+      "prompt": {"text":"In a mutualism, if one partner disappears, the other may struggle to survive."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Partners that depend on each other, like the yucca and its moth, can be harmed when one is lost."},
+      "hint": {"text":"What if a flower loses its only pollinator?"},
+      "difficultyTier": "medium",
+      "tags": ["mutualism"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.MS-LS2-2"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

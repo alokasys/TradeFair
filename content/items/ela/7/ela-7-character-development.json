@@ -1,0 +1,87 @@
+{
+  "skillId": "ela-7-character-development",
+  "subject": "ela",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_8bf4f490042d4ec8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"When the fire alarm rang during the test, panic spread through the classroom. While other students rushed for the door, Amir calmly helped a classmate in a wheelchair navigate the crowded hallway, even though it meant he was one of the last ones out.\" Based on this passage, which trait best describes the main character?"},
+      "options": [
+        {"id":"a","content":{"text":"Careless and quick to panic"},"isCorrect":false},
+        {"id":"b","content":{"text":"Nervous and eager to escape"},"isCorrect":false},
+        {"id":"c","content":{"text":"Selfish and focused on himself"},"isCorrect":false},
+        {"id":"d","content":{"text":"Selfless and calm under pressure"},"isCorrect":true}
+      ],
+      "explanation": {"text":"While others rushed out, Amir calmly helped a classmate, even though it made him one of the last out: selfless and calm under pressure."},
+      "difficultyTier": "medium",
+      "tags": ["character-development","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aafd614459140429",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Every time the team lost a game, Coach Rivera gathered the players and pointed out three things they had done well before discussing what to improve. Even after their worst loss of the season, she stayed positive and focused on growth.\" Based on this passage, which trait best describes the main character?"},
+      "options": [
+        {"id":"a","content":{"text":"Harsh and quick to blame players"},"isCorrect":false},
+        {"id":"b","content":{"text":"Encouraging and focused on growth"},"isCorrect":true},
+        {"id":"c","content":{"text":"Discouraged after every loss"},"isCorrect":false},
+        {"id":"d","content":{"text":"Focused on winning above all else"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The character shows they are encouraging and focused on growth rather than failure, evidenced by: she always highlighted what the team did well before discussing mistakes, even after a bad loss."},
+      "difficultyTier": "medium",
+      "tags": ["character-development","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c91dbf1c221ff84d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Despite being offered an easy shortcut that would guarantee first place, Mei refused, saying she’d rather lose fairly than win by cheating. She finished the race in fourth place, but shook hands with every competitor afterward.\" Based on this passage, which trait best describes the main character?"},
+      "options": [
+        {"id":"a","content":{"text":"Honest and committed to fairness"},"isCorrect":true},
+        {"id":"b","content":{"text":"Competitive and set on winning"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sneaky and willing to cheat"},"isCorrect":false},
+        {"id":"d","content":{"text":"Shy and afraid of other racers"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The character shows they are honest and committed to fairness, evidenced by: she refused a cheating shortcut even though it would have guaranteed her first place."},
+      "difficultyTier": "medium",
+      "tags": ["character-development","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8b14365f0d9bfc16",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Noah had saved for months to buy the newest gaming console, but when he learned his neighbor’s family lost their home in a fire, he quietly donated the money instead, telling no one until his sister found the empty donation receipt in his room.\" Which detail from the passage best shows the character is generous and humble?"},
+      "options": [
+        {"id":"a","content":{"text":"His neighbor’s family lost their home in a fire"},"isCorrect":false},
+        {"id":"b","content":{"text":"He had saved for months to buy the newest gaming console"},"isCorrect":false},
+        {"id":"c","content":{"text":"He donated his savings to help his neighbors and did not tell anyone about it"},"isCorrect":true},
+        {"id":"d","content":{"text":"She deliberately made space for a quieter classmate’s idea to be heard"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The evidence is: he donated his savings to help his neighbors and did not tell anyone about it. The other choices either don't show that the character is generous and humble, or come from a different story."},
+      "difficultyTier": "hard",
+      "tags": ["character-development","textual-evidence","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e05edccb88f1433a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"During the group project, Priya noticed a quieter classmate’s idea kept getting talked over. She made a point of saying, \"Wait, I want to hear what Sam was saying,\" and made sure his contribution was heard before the group moved on.\" Which detail from the passage best shows the character is considerate and inclusive?"},
+      "options": [
+        {"id":"a","content":{"text":"He helped a classmate instead of rushing to safety first himself"},"isCorrect":false},
+        {"id":"b","content":{"text":"The class was working on a group project"},"isCorrect":false},
+        {"id":"c","content":{"text":"A quieter classmate’s idea kept getting talked over"},"isCorrect":false},
+        {"id":"d","content":{"text":"She deliberately made space for a quieter classmate’s idea to be heard"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The evidence is: she deliberately made space for a quieter classmate’s idea to be heard. The other choices either don't show that the character is considerate and inclusive, or come from a different story."},
+      "difficultyTier": "hard",
+      "tags": ["character-development","textual-evidence","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

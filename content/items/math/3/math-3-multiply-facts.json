@@ -1,0 +1,87 @@
+{
+  "skillId": "math-3-multiply-facts",
+  "subject": "math",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_13814f764a3df51b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"6 × 7 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"40"},"isCorrect":false},
+        {"id":"b","content":{"text":"41"},"isCorrect":false},
+        {"id":"c","content":{"text":"42"},"isCorrect":true},
+        {"id":"d","content":{"text":"43"},"isCorrect":false}
+      ],
+      "explanation": {"text":"6 × 7 = 42. This is a multiplication fact to memorize."},
+      "difficultyTier": "medium",
+      "tags": ["multiplication","facts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d2cf5620a47665b2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"8 × 9 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"63"},"isCorrect":false},
+        {"id":"b","content":{"text":"70"},"isCorrect":false},
+        {"id":"c","content":{"text":"72"},"isCorrect":true},
+        {"id":"d","content":{"text":"81"},"isCorrect":false}
+      ],
+      "explanation": {"text":"8 × 9 = 72. This is one of the harder multiplication facts."},
+      "difficultyTier": "hard",
+      "tags": ["multiplication","facts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f2cbff57c2ebc944",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"There are 4 bags with 6 apples each. How many apples in total?"},
+      "options": [
+        {"id":"a","content":{"text":"10"},"isCorrect":false},
+        {"id":"b","content":{"text":"20"},"isCorrect":false},
+        {"id":"c","content":{"text":"24"},"isCorrect":true},
+        {"id":"d","content":{"text":"28"},"isCorrect":false}
+      ],
+      "explanation": {"text":"4 × 6 = 24. Repeated addition: 6 + 6 + 6 + 6 = 24."},
+      "difficultyTier": "medium",
+      "tags": ["multiplication","word-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_49d26e5a7fc3466d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"5 × 8 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"35"},"isCorrect":false},
+        {"id":"b","content":{"text":"40"},"isCorrect":true},
+        {"id":"c","content":{"text":"45"},"isCorrect":false},
+        {"id":"d","content":{"text":"50"},"isCorrect":false}
+      ],
+      "explanation": {"text":"5 × 8 = 40. Multiplying by 5: count by 5s eight times."},
+      "difficultyTier": "easy",
+      "tags": ["multiplication","fives"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_813cf42bb236ae6f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is 7 × 7?"},
+      "options": [
+        {"id":"a","content":{"text":"42"},"isCorrect":false},
+        {"id":"b","content":{"text":"47"},"isCorrect":false},
+        {"id":"c","content":{"text":"49"},"isCorrect":true},
+        {"id":"d","content":{"text":"56"},"isCorrect":false}
+      ],
+      "explanation": {"text":"7 × 7 = 49. This is a perfect square."},
+      "difficultyTier": "medium",
+      "tags": ["multiplication","squares"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

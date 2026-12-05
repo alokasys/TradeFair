@@ -1,0 +1,479 @@
+{
+  "skillId": "ela-1-sentence-structure",
+  "subject": "ela",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_428777900df3d45a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which group of words is a complete sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"The big dog in the yard."},"isCorrect":false},
+        {"id":"b","content":{"text":"Ran all the way to school."},"isCorrect":false},
+        {"id":"c","content":{"text":"The cat sat on the mat."},"isCorrect":true},
+        {"id":"d","content":{"text":"Over the hill and far away."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The cat sat on the mat\" is a complete sentence — it has a subject (cat) and a verb (sat)."},
+      "difficultyTier": "medium",
+      "tags": ["grammar","sentences"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9b68cd553bd5dfca",
+      "questionType": "true_false",
+      "prompt": {"text":"A sentence must end with a punctuation mark."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! A sentence ends with a period (.), question mark (?), or exclamation point (!)."},
+      "difficultyTier": "easy",
+      "tags": ["grammar","punctuation"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d423cd4e06b54caf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sentence check #1: one of these four word groups has a subject, a verb, and a full thought — the rest are incomplete. Which one is the COMPLETE sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"Ran to the store"},"isCorrect":false},
+        {"id":"b","content":{"text":"The big brown"},"isCorrect":false},
+        {"id":"c","content":{"text":"The dog ran fast."},"isCorrect":true},
+        {"id":"d","content":{"text":"Under the table"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The dog ran fast.\" is a complete sentence — it has a subject and a verb, and expresses a full thought."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-structure","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4da3012c0844e87c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sentence check #2: one of these four word groups has a subject, a verb, and a full thought — the rest are incomplete. Which one is the COMPLETE sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"Ran to the store"},"isCorrect":false},
+        {"id":"b","content":{"text":"She likes to read books."},"isCorrect":true},
+        {"id":"c","content":{"text":"Under the table"},"isCorrect":false},
+        {"id":"d","content":{"text":"Because it was raining"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"She likes to read books.\" is a complete sentence — it has a subject and a verb, and expresses a full thought."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-structure","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3eb60c1e5f317e23",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sentence check #3: one of these four word groups has a subject, a verb, and a full thought — the rest are incomplete. Which one is the COMPLETE sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"Under the table"},"isCorrect":false},
+        {"id":"b","content":{"text":"We played in the park."},"isCorrect":true},
+        {"id":"c","content":{"text":"Because it was raining"},"isCorrect":false},
+        {"id":"d","content":{"text":"A very fast"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"We played in the park.\" is a complete sentence — it has a subject and a verb, and expresses a full thought."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-structure","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_76cd6f46a9329fd3",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Because it was raining\" is a complete sentence."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not a complete sentence — it is missing a subject or a verb, so it does not express a full thought."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6813d3f44121a1bb",
+      "questionType": "true_false",
+      "prompt": {"text":"\"A very fast\" is a complete sentence."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not a complete sentence — it is missing a subject or a verb, so it does not express a full thought."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_220ec446eda758cc",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Jumped over the\" is a complete sentence."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not a complete sentence — it is missing a subject or a verb, so it does not express a full thought."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2b9724e8179ac5d6",
+      "questionType": "true_false",
+      "prompt": {"text":"\"When the bell rang\" is a complete sentence."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not a complete sentence — it is missing a subject or a verb, so it does not express a full thought."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6eeb5a08adf147f8",
+      "questionType": "true_false",
+      "prompt": {"text":"\"The tall green\" is a complete sentence."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not a complete sentence — it is missing a subject or a verb, so it does not express a full thought."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7986781547c8faf3",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Near the old barn\" is a complete sentence."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not a complete sentence — it is missing a subject or a verb, so it does not express a full thought."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b1d4c0dc303ba39e",
+      "questionType": "true_false",
+      "prompt": {"text":"\"With a loud bark\" is a complete sentence."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not a complete sentence — it is missing a subject or a verb, so it does not express a full thought."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_33a6ca58900f5e56",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sentence check #11: one of these four word groups has a subject, a verb, and a full thought — the rest are incomplete. Which one is the COMPLETE sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"Three little kittens"},"isCorrect":false},
+        {"id":"b","content":{"text":"After the long trip"},"isCorrect":false},
+        {"id":"c","content":{"text":"The baby is crying."},"isCorrect":true},
+        {"id":"d","content":{"text":"The big brown"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The baby is crying.\" is a complete sentence — it has a subject and a verb, and expresses a full thought."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-structure","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6a4517ac1c3ccc2e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sentence check #12: one of these four word groups has a subject, a verb, and a full thought — the rest are incomplete. Which one is the COMPLETE sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"Ran to the store"},"isCorrect":false},
+        {"id":"b","content":{"text":"Three little kittens"},"isCorrect":false},
+        {"id":"c","content":{"text":"The big brown"},"isCorrect":false},
+        {"id":"d","content":{"text":"Our class painted pictures."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Our class painted pictures.\" is a complete sentence — it has a subject and a verb, and expresses a full thought."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-structure","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_27d52eaff22952f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sentence check #13: one of these four word groups has a subject, a verb, and a full thought — the rest are incomplete. Which one is the COMPLETE sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"Ran to the store after lunch"},"isCorrect":false},
+        {"id":"b","content":{"text":"The big brown dog by the gate"},"isCorrect":false},
+        {"id":"c","content":{"text":"Grandpa fixed the fence."},"isCorrect":true},
+        {"id":"d","content":{"text":"Under the kitchen table"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Grandpa fixed the fence.\" is a complete sentence — it has a subject and a verb, and expresses a full thought."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-structure","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b1fb62fb0ea1fd25",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Ran to the store\" is a complete sentence."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not a complete sentence — it is missing a subject or a verb, so it does not express a full thought."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c0830b98fab6200c",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Under the table\" is a complete sentence."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"That's not a complete sentence — it is missing a subject or a verb, so it does not express a full thought."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_09f12c7ead390329",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"The dog ran fast\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-structure","punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cb062957bfa675fb",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"She likes to read books\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-structure","punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f0370615aa989701",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"We played in the park\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-structure","punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_79faf5133a935f03",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"My cat is sleeping\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2c78e7f7065d0123",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"He ate a sandwich\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a7d0820dcb162138",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"The sun is bright today\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0d109fc7b943aa4c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"They went to school\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_af8e8417cf50eed8",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"I have a red bike\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_67e6b3f1c18d9a21",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"The bird can fly high\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8e0e41ad7ea8550c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"We saw a big truck\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_86de2fb691476e1c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"The baby is crying\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-structure","punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ce3c78e2323cf2d4",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"Our class painted pictures\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-structure","punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7b7bc33666cca9f8",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"Grandpa fixed the fence\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-structure","punctuation","standard"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c85922f0dedb1bda",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"The flowers smell nice\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f889535f6e2e8563",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"I brushed my teeth\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_81456e3287254ccf",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"The train left the station\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bfd5a75a081fd0f2",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"Her shoes are new\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e1232fa445c32d49",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"The frog jumped into the pond\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fdc2d7ceac0f7957",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"We ate pizza for dinner\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d427df8c029d2971",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Every sentence must end with punctuation. What punctuation mark ends this sentence: \"The teacher wrote on the board\"?"},
+      "answer": {"acceptedValues":["."],"displayAnswer":"."},
+      "explanation": {"text":"A sentence that makes a statement ends with a period (.)."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-structure","punctuation","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

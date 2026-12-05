@@ -1,0 +1,55 @@
+{
+  "skillId": "math-2-tell-time",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_99cba7c974394665",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A clock shows the minute hand on 6 and the hour hand between 3 and 4. What time is it?"},
+      "options": [
+        {"id":"a","content":{"text":"3:06"},"isCorrect":false},
+        {"id":"b","content":{"text":"3:30"},"isCorrect":true},
+        {"id":"c","content":{"text":"6:03"},"isCorrect":false},
+        {"id":"d","content":{"text":"6:30"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the minute hand is on 6, it is 30 minutes past the hour. The hour hand is between 3 and 4, so the time is 3:30."},
+      "difficultyTier": "medium",
+      "tags": ["time","analog-clock","half-hour"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_dccc168852438c49",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What time is 15 minutes after 2:00?"},
+      "options": [
+        {"id":"a","content":{"text":"1:45"},"isCorrect":false},
+        {"id":"b","content":{"text":"2:15"},"isCorrect":true},
+        {"id":"c","content":{"text":"2:45"},"isCorrect":false},
+        {"id":"d","content":{"text":"3:15"},"isCorrect":false}
+      ],
+      "explanation": {"text":"15 minutes after 2:00 is 2:15. Each number on the clock represents 5 minutes."},
+      "difficultyTier": "medium",
+      "tags": ["time","elapsed-time"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_981a24ac1bb59289",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The minute hand is on the 9. How many minutes past the hour is it?"},
+      "options": [
+        {"id":"a","content":{"text":"9"},"isCorrect":false},
+        {"id":"b","content":{"text":"36"},"isCorrect":false},
+        {"id":"c","content":{"text":"45"},"isCorrect":true},
+        {"id":"d","content":{"text":"54"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each number on the clock represents 5 minutes. 9 × 5 = 45 minutes."},
+      "difficultyTier": "hard",
+      "tags": ["time","analog-clock"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

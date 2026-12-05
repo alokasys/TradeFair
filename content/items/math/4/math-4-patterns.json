@@ -1,0 +1,96 @@
+{
+  "skillId": "math-4-patterns",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_4ecbaf9787506db1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the next number in this pattern? 4, 8, 12, 16, ___"},
+      "options": [
+        {"id":"a","content":{"text":"18"},"isCorrect":false},
+        {"id":"b","content":{"text":"19"},"isCorrect":false},
+        {"id":"c","content":{"text":"20"},"isCorrect":true},
+        {"id":"d","content":{"text":"24"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The rule is \"add 4\" each time. 16 + 4 = 20."},
+      "difficultyTier": "easy",
+      "tags": ["patterns","rules"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2d8db9dd0eb894aa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pattern starts at 3 and adds 5 each time. What are the first four numbers?"},
+      "options": [
+        {"id":"a","content":{"text":"3, 5, 7, 9"},"isCorrect":false},
+        {"id":"b","content":{"text":"3, 8, 13, 18"},"isCorrect":true},
+        {"id":"c","content":{"text":"3, 8, 11, 14"},"isCorrect":false},
+        {"id":"d","content":{"text":"5, 10, 15, 20"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Start at 3, then add 5 each time: 3, 3+5=8, 8+5=13, 13+5=18."},
+      "difficultyTier": "medium",
+      "tags": ["patterns","rules"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_abc1b71b188235e7",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A pattern follows the rule \"subtract 3,\" starting at 30. What is the 4th number? (30, 27, 24, ___)"},
+      "answer": {"acceptedValues":["21"],"displayAnswer":"21"},
+      "explanation": {"text":"24 - 3 = 21."},
+      "difficultyTier": "medium",
+      "tags": ["patterns","rules"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f42d75c3bd63f308",
+      "questionType": "true_false",
+      "prompt": {"text":"In the pattern 2, 4, 6, 8, 10, every number is even."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — the rule \"add 2\" starting from an even number always produces even numbers."},
+      "difficultyTier": "easy",
+      "tags": ["patterns","even-odd"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_38cd3b85d1b6645c",
+      "questionType": "multi_select",
+      "prompt": {"text":"A pattern follows the rule \"add 6\" starting at 1: 1, 7, 13, 19, 25. Which of these are true? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"All numbers in the pattern are odd"},"isCorrect":true},
+        {"id":"b","content":{"text":"The 5th number is 25"},"isCorrect":true},
+        {"id":"c","content":{"text":"The next number after 25 is 31"},"isCorrect":true},
+        {"id":"d","content":{"text":"The rule is \"add 5\""},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Every number in the pattern is odd. The 5th number is 25. The next number is 25 + 6 = 31. (The rule is \"add 6,\" not \"add 5.\")"},
+      "difficultyTier": "hard",
+      "tags": ["patterns","rules"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_76204d664b209f3e",
+      "questionType": "ordering",
+      "prompt": {"text":"These are terms from a growing pattern that starts at 6 and adds 6 each time. Put them in order from smallest to largest."},
+      "items": [
+        {"id":"a","content":{"text":"6"},"correctPosition":0},
+        {"id":"b","content":{"text":"12"},"correctPosition":1},
+        {"id":"c","content":{"text":"18"},"correctPosition":2}
+      ],
+      "explanation": {"text":"Starting at 6 and adding 6 each time gives 6, 12, 18 — already smallest to largest."},
+      "difficultyTier": "medium",
+      "tags": ["patterns","ordering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

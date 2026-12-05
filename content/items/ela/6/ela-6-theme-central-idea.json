@@ -1,0 +1,103 @@
+{
+  "skillId": "ela-6-theme-central-idea",
+  "subject": "ela",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_d82032e5e217abae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this summary: \"A young athlete trains every day for months, facing setbacks and injuries, but keeps practicing until she finally wins the championship.\" What is the CENTRAL IDEA (theme) of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Injuries usually end an athlete's career early"},"isCorrect":false},
+        {"id":"b","content":{"text":"Championships are not worth months of effort"},"isCorrect":false},
+        {"id":"c","content":{"text":"Natural talent matters more than daily practice"},"isCorrect":false},
+        {"id":"d","content":{"text":"Perseverance can lead to success, even after setbacks"},"isCorrect":true}
+      ],
+      "explanation": {"text":"She keeps practicing through setbacks and injuries until she wins, so the passage shows perseverance leading to success."},
+      "difficultyTier": "medium",
+      "tags": ["theme","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7109aca10f065c38",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this summary: \"Two neighboring kingdoms go to war over a small disagreement, and after years of fighting and loss, the leaders finally realize that talking things out would have been better.\" What is the CENTRAL IDEA (theme) of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Neighbors are better off keeping to themselves"},"isCorrect":false},
+        {"id":"b","content":{"text":"Wars are needed to settle small disagreements"},"isCorrect":false},
+        {"id":"c","content":{"text":"Communication and compromise are better than conflict"},"isCorrect":true},
+        {"id":"d","content":{"text":"Kingdoms grow strong by fighting for land"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After years of fighting and loss, the leaders realize talking would have been better, so the idea is that communication beats conflict."},
+      "difficultyTier": "medium",
+      "tags": ["theme","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d7db43ffa4725319",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this summary: \"A boy moves to a new town and feels like an outsider, but after joining a club and making an effort to connect with others, he finds true friendship.\" What is the CENTRAL IDEA (theme) of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Joining clubs takes time away from friends"},"isCorrect":false},
+        {"id":"b","content":{"text":"Moving to a new town is a bad experience"},"isCorrect":false},
+        {"id":"c","content":{"text":"Reaching out to others can lead to true friendship"},"isCorrect":true},
+        {"id":"d","content":{"text":"New friends are hard to make in a new town"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The boy feels like an outsider until he joins a club and makes an effort, and then he finds friends. Reaching out is what changes things."},
+      "difficultyTier": "medium",
+      "tags": ["theme","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_21ef56b3cd142ce9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this summary: \"A scientist spends years on an experiment that keeps failing. Colleagues suggest she give up, but she adjusts her approach each time, and her persistence eventually leads to an important discovery.\" What is the CENTRAL IDEA (theme) of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Scientists should give up after the first failure"},"isCorrect":false},
+        {"id":"b","content":{"text":"Persisting and adapting can lead to success after failure"},"isCorrect":true},
+        {"id":"c","content":{"text":"Experiments that fail at first should be dropped"},"isCorrect":false},
+        {"id":"d","content":{"text":"Good scientists succeed on their first try"},"isCorrect":false}
+      ],
+      "explanation": {"text":"She keeps failing but changes her approach each time instead of quitting, and that leads to a discovery: persistence plus adapting."},
+      "difficultyTier": "medium",
+      "tags": ["theme","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0f355c62d244ef34",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read this summary: \"A village divided by an old feud comes together to rebuild after a flood destroys their homes, discovering that working side by side matters more than their past disagreements.\" What is the CENTRAL IDEA (theme) of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Facing hardship together can end old conflicts"},"isCorrect":true},
+        {"id":"b","content":{"text":"Floods destroy communities beyond repair"},"isCorrect":false},
+        {"id":"c","content":{"text":"Old feuds are too deep to be resolved"},"isCorrect":false},
+        {"id":"d","content":{"text":"Villages do best when they stay apart"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rebuilding after the flood brings the divided village together, and they find working side by side matters more than the feud."},
+      "difficultyTier": "medium",
+      "tags": ["theme","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_31e4899bdb36c271",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A central idea is usually supported by:"},
+      "options": [
+        {"id":"a","content":{"text":"The title and the page numbers"},"isCorrect":false},
+        {"id":"b","content":{"text":"The very first sentence alone"},"isCorrect":false},
+        {"id":"c","content":{"text":"Nothing — it stands alone"},"isCorrect":false},
+        {"id":"d","content":{"text":"Specific details throughout the text"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A central idea (or theme) is developed and supported by details across the whole text, not stated once and ignored."},
+      "difficultyTier": "medium",
+      "tags": ["theme","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

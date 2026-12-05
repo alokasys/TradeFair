@@ -1,0 +1,96 @@
+{
+  "skillId": "math-4-fractions-multiply-whole",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_b649e41c0aef8c09",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"3 × 1/4 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"1/12"},"isCorrect":false},
+        {"id":"b","content":{"text":"3/4"},"isCorrect":true},
+        {"id":"c","content":{"text":"3/12"},"isCorrect":false},
+        {"id":"d","content":{"text":"4/3"},"isCorrect":false}
+      ],
+      "explanation": {"text":"3 × 1/4 means 3 copies of 1/4, which is 3/4."},
+      "difficultyTier": "medium",
+      "tags": ["fractions","multiplication"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_021bafdedc8d3554",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"5 × 2/3 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"7/3"},"isCorrect":false},
+        {"id":"b","content":{"text":"10/3"},"isCorrect":true},
+        {"id":"c","content":{"text":"10/15"},"isCorrect":false},
+        {"id":"d","content":{"text":"2/15"},"isCorrect":false}
+      ],
+      "explanation": {"text":"5 × 2/3 = (5×2)/3 = 10/3."},
+      "difficultyTier": "hard",
+      "tags": ["fractions","multiplication"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_62fe3017f43631ed",
+      "questionType": "fill_blank",
+      "prompt": {"text":"4 × 1/5 = ___"},
+      "answer": {"acceptedValues":["4/5"],"displayAnswer":"4/5"},
+      "explanation": {"text":"4 × 1/5 means 4 copies of 1/5, which is 4/5."},
+      "difficultyTier": "medium",
+      "tags": ["fractions","multiplication"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4580a49c0ff1e52f",
+      "questionType": "true_false",
+      "prompt": {"text":"2/3 can be written as 2 × 1/3."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! Any fraction a/b can be thought of as a copies of the unit fraction 1/b."},
+      "difficultyTier": "medium",
+      "tags": ["fractions","unit-fractions"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_fc60cc421d28388f",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these fraction products in order from smallest to largest."},
+      "items": [
+        {"id":"a","content":{"text":"2 × 1/8"},"correctPosition":0},
+        {"id":"b","content":{"text":"2 × 1/6"},"correctPosition":1},
+        {"id":"c","content":{"text":"3 × 1/4"},"correctPosition":2}
+      ],
+      "explanation": {"text":"2 × 1/8 = 2/8 = 0.25. 2 × 1/6 = 2/6 ≈ 0.33. 3 × 1/4 = 3/4 = 0.75. In order: 0.25, 0.33, 0.75."},
+      "difficultyTier": "hard",
+      "tags": ["fractions","ordering"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_89d7a4d073c6798d",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these equal 6/5? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"6 × 1/5"},"isCorrect":true},
+        {"id":"b","content":{"text":"3 × 2/5"},"isCorrect":true},
+        {"id":"c","content":{"text":"2 × 3/5"},"isCorrect":true},
+        {"id":"d","content":{"text":"5 × 1/6"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"6 × 1/5 = 6/5. 3 × 2/5 = 6/5. 2 × 3/5 = 6/5. (5 × 1/6 = 5/6, not 6/5.)"},
+      "difficultyTier": "hard",
+      "tags": ["fractions","multiplication"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

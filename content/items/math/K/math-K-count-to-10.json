@@ -1,0 +1,87 @@
+{
+  "skillId": "math-K-count-to-10",
+  "subject": "math",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_586f0b03fb92fe4a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What number comes after 6?"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":true},
+        {"id":"c","content":{"text":"8"},"isCorrect":false},
+        {"id":"d","content":{"text":"9"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When counting, the number after 6 is 7."},
+      "difficultyTier": "easy",
+      "tags": ["counting","sequence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_fdfe7fff6623b311",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many stars are there? ⭐⭐⭐"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":true},
+        {"id":"c","content":{"text":"4"},"isCorrect":false},
+        {"id":"d","content":{"text":"5"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There are 3 stars. Count: 1, 2, 3."},
+      "difficultyTier": "easy",
+      "tags": ["counting","visual"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_dad5cac3e774cf0b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which number is missing? 1, 2, 3, __, 5"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":true},
+        {"id":"b","content":{"text":"6"},"isCorrect":false},
+        {"id":"c","content":{"text":"7"},"isCorrect":false},
+        {"id":"d","content":{"text":"8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The missing number is 4. The sequence is 1, 2, 3, 4, 5."},
+      "difficultyTier": "easy",
+      "tags": ["counting","sequence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ca3783f004420332",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What number comes before 9?"},
+      "options": [
+        {"id":"a","content":{"text":"7"},"isCorrect":false},
+        {"id":"b","content":{"text":"8"},"isCorrect":true},
+        {"id":"c","content":{"text":"10"},"isCorrect":false},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The number before 9 is 8."},
+      "difficultyTier": "easy",
+      "tags": ["counting","sequence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_bbe3e049cb9e424e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many apples are there? 🍎🍎🍎🍎🍎 🍎"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"6"},"isCorrect":true},
+        {"id":"c","content":{"text":"7"},"isCorrect":false},
+        {"id":"d","content":{"text":"8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There are 6 apples."},
+      "difficultyTier": "medium",
+      "tags": ["counting","visual"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

@@ -1,0 +1,1381 @@
+{
+  "skillId": "ela-K-grammar-words",
+  "subject": "ela",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_80449b90ad17822a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is something you can do?"},
+      "options": [
+        {"id":"a","content":{"text":"cup"},"isCorrect":false},
+        {"id":"b","content":{"text":"bed"},"isCorrect":false},
+        {"id":"c","content":{"text":"hat"},"isCorrect":false},
+        {"id":"d","content":{"text":"jump"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Jump is an action word: you can jump. A cup, a bed and a hat are things, not things you do."},
+      "difficultyTier": "easy",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 1,
+      "hint": {"text":"Try each word in \"I can ___.\" Which one makes sense?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_48ed7021b92a8228",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word names a thing you can hold?"},
+      "options": [
+        {"id":"a","content":{"text":"run"},"isCorrect":false},
+        {"id":"b","content":{"text":"ball"},"isCorrect":true},
+        {"id":"c","content":{"text":"sing"},"isCorrect":false},
+        {"id":"d","content":{"text":"sleep"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ball is a naming word: it names a thing you can hold. Run, sing and sleep are things you do."},
+      "difficultyTier": "easy",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 1,
+      "hint": {"text":"Which one could you pick up in your hands?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d942216c611de313",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is an action word?"},
+      "options": [
+        {"id":"a","content":{"text":"pond"},"isCorrect":false},
+        {"id":"b","content":{"text":"boat"},"isCorrect":false},
+        {"id":"c","content":{"text":"shell"},"isCorrect":false},
+        {"id":"d","content":{"text":"swim"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Swim tells about something you do. A pond, a boat and a shell are things you can see."},
+      "difficultyTier": "easy",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 1,
+      "hint": {"text":"An action word is something you can do. Try \"I can ___.\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_76fca05db35069e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word names an animal?"},
+      "options": [
+        {"id":"a","content":{"text":"hop"},"isCorrect":false},
+        {"id":"b","content":{"text":"eat"},"isCorrect":false},
+        {"id":"c","content":{"text":"goat"},"isCorrect":true},
+        {"id":"d","content":{"text":"sit"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Goat is a naming word for an animal. Hop, eat and sit are things an animal can do."},
+      "difficultyTier": "easy",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 1,
+      "hint": {"text":"Which word could you point to on a farm?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_83953679ef4de889",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word names a place?"},
+      "options": [
+        {"id":"a","content":{"text":"school"},"isCorrect":true},
+        {"id":"b","content":{"text":"read"},"isCorrect":false},
+        {"id":"c","content":{"text":"write"},"isCorrect":false},
+        {"id":"d","content":{"text":"sing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"School names a place you go. Read, write and sing are things you do there."},
+      "difficultyTier": "easy",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 1,
+      "hint": {"text":"Which word could finish \"I go to the ___\"?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_610ffabc3bc6a4e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word names a person?"},
+      "options": [
+        {"id":"a","content":{"text":"teach"},"isCorrect":false},
+        {"id":"b","content":{"text":"teacher"},"isCorrect":true},
+        {"id":"c","content":{"text":"read"},"isCorrect":false},
+        {"id":"d","content":{"text":"help"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Teacher names a person. Teach, read and help are things a teacher does."},
+      "difficultyTier": "medium",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 1,
+      "hint": {"text":"Which word could finish \"I see the ___\"?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f7918e4b9396b617",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The big cat naps.\" Which word names an animal?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":true},
+        {"id":"b","content":{"text":"naps"},"isCorrect":false},
+        {"id":"c","content":{"text":"big"},"isCorrect":false},
+        {"id":"d","content":{"text":"The"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cat names the animal the sentence is about. Naps tells what the cat does, and big tells what the cat is like."},
+      "difficultyTier": "medium",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 2,
+      "hint": {"text":"Which word tells who the sentence is about?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c1a3ee70d2f5dcff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Sam kicks the ball.\" Which word is the action word?"},
+      "options": [
+        {"id":"a","content":{"text":"Sam"},"isCorrect":false},
+        {"id":"b","content":{"text":"ball"},"isCorrect":false},
+        {"id":"c","content":{"text":"the"},"isCorrect":false},
+        {"id":"d","content":{"text":"kicks"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Kicks tells what Sam does. Sam names a person, and ball names a thing."},
+      "difficultyTier": "medium",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 2,
+      "hint": {"text":"What does Sam do? Find that word."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ee2e45a61ce10e82",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"The bird can ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"nest"},"isCorrect":false},
+        {"id":"b","content":{"text":"egg"},"isCorrect":false},
+        {"id":"c","content":{"text":"fly"},"isCorrect":true},
+        {"id":"d","content":{"text":"wing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sentence needs something the bird can do, so it needs an action word. Fly is one; a nest, an egg and a wing are things."},
+      "difficultyTier": "medium",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 2,
+      "hint": {"text":"Say each word in the sentence. Which one tells what the bird does?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2fb9d9adcc5d252f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"I ___ my teeth.\""},
+      "options": [
+        {"id":"a","content":{"text":"sink"},"isCorrect":false},
+        {"id":"b","content":{"text":"soap"},"isCorrect":false},
+        {"id":"c","content":{"text":"cup"},"isCorrect":false},
+        {"id":"d","content":{"text":"brush"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The sentence needs what you do to your teeth, an action word. A sink, soap and a cup are things."},
+      "difficultyTier": "easy",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 1,
+      "hint": {"text":"What do you do to your teeth every night?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c64601d95ab2f8d8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"The ___ is up in the sky.\""},
+      "options": [
+        {"id":"a","content":{"text":"run"},"isCorrect":false},
+        {"id":"b","content":{"text":"sing"},"isCorrect":false},
+        {"id":"c","content":{"text":"sun"},"isCorrect":true},
+        {"id":"d","content":{"text":"jump"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sentence needs a naming word for a thing in the sky. Sun is one; run, sing and jump are actions."},
+      "difficultyTier": "easy",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 1,
+      "hint": {"text":"Look up in the day sky. What do you see?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9306075767d15040",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap all the action words."},
+      "options": [
+        {"id":"a","content":{"text":"run"},"isCorrect":true},
+        {"id":"b","content":{"text":"clap"},"isCorrect":true},
+        {"id":"c","content":{"text":"hop"},"isCorrect":true},
+        {"id":"d","content":{"text":"hat"},"isCorrect":false},
+        {"id":"e","content":{"text":"sun"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Run, hop and clap are things you can do. A hat and the sun are things, so they are naming words."},
+      "difficultyTier": "hard",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 2,
+      "hint": {"text":"Try each word in \"I can ___.\" Tap the ones that make sense."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e1dae1c424367d44",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap all the naming words."},
+      "options": [
+        {"id":"a","content":{"text":"eat"},"isCorrect":false},
+        {"id":"b","content":{"text":"tree"},"isCorrect":true},
+        {"id":"c","content":{"text":"dog"},"isCorrect":true},
+        {"id":"d","content":{"text":"bed"},"isCorrect":true},
+        {"id":"e","content":{"text":"sit"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Dog, bed and tree name things you can see. Sit and eat are things you do."},
+      "difficultyTier": "hard",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 2,
+      "hint": {"text":"Can you point to it? Then it is a naming word."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dc998704b6cfd864",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Mom bakes a cake.\" Which word tells what Mom does?"},
+      "options": [
+        {"id":"a","content":{"text":"bakes"},"isCorrect":true},
+        {"id":"b","content":{"text":"Mom"},"isCorrect":false},
+        {"id":"c","content":{"text":"cake"},"isCorrect":false},
+        {"id":"d","content":{"text":"a"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bakes is the action word: it tells what Mom does. Mom names a person and cake names a thing."},
+      "difficultyTier": "hard",
+      "tags": ["nouns-verbs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.B"],
+      "dok": 2,
+      "hint": {"text":"Ask, \"What does Mom do?\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_74c7ef1823c670f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One 🦊 fox. Two 🦊🦊 ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"foxes"},"isCorrect":true},
+        {"id":"b","content":{"text":"fox"},"isCorrect":false},
+        {"id":"c","content":{"text":"foxs"},"isCorrect":false},
+        {"id":"d","content":{"text":"fixes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fox ends with an x, so more than one fox gets -es and an extra beat: fox-es. Fox is just one, and foxs is missing the e."},
+      "difficultyTier": "medium",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"Say \"two fox___\" out loud. Do you hear an extra beat at the end?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e5162a6380dde8d7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One 🐶 dog. Two 🐶🐶 ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"dogs"},"isCorrect":true},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"doges"},"isCorrect":false},
+        {"id":"d","content":{"text":"logs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"For more than one dog, add -s: dogs. Dog is just one, doges has an extra e, and logs are pieces of wood."},
+      "difficultyTier": "easy",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"Say \"two dog___\". Do you hear an extra beat, or just an /s/ sound?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d97a50fbf36465e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One 📦 box. Three 📦📦📦 ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"box"},"isCorrect":false},
+        {"id":"b","content":{"text":"boxs"},"isCorrect":false},
+        {"id":"c","content":{"text":"boxes"},"isCorrect":true},
+        {"id":"d","content":{"text":"bikes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Box ends with an x, so it gets -es for more than one: box-es. Boxs is missing the e, and bikes is a different word."},
+      "difficultyTier": "medium",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"Clap as you say \"three box___\". Is there an extra beat?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_918ad2936b09a382",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One 🐱 cat. Two 🐱🐱 ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":false},
+        {"id":"b","content":{"text":"cats"},"isCorrect":true},
+        {"id":"c","content":{"text":"cates"},"isCorrect":false},
+        {"id":"d","content":{"text":"hats"},"isCorrect":false}
+      ],
+      "explanation": {"text":"For more than one cat, add -s: cats. Cat is just one, cates has an extra e, and hats are things you wear."},
+      "difficultyTier": "easy",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"Find the word that starts like cat and means more than one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0f096f59035fb307",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One 🚌 bus. Two 🚌🚌 ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"bus"},"isCorrect":false},
+        {"id":"b","content":{"text":"buses"},"isCorrect":true},
+        {"id":"c","content":{"text":"buss"},"isCorrect":false},
+        {"id":"d","content":{"text":"bugs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bus ends with an s sound, so it gets -es for more than one: bus-es. Bus is just one, buss is missing the e, and bugs are small animals."},
+      "difficultyTier": "hard",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"Say \"two bus___\". Do you hear an extra beat?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d4ab94b856fe9392",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One 🐸 frog. Three 🐸🐸🐸 ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"frog"},"isCorrect":false},
+        {"id":"b","content":{"text":"frogs"},"isCorrect":true},
+        {"id":"c","content":{"text":"froges"},"isCorrect":false},
+        {"id":"d","content":{"text":"flags"},"isCorrect":false}
+      ],
+      "explanation": {"text":"For more than one frog, add -s: frogs. Frog is just one, froges has an extra e, and flags are a different word."},
+      "difficultyTier": "easy",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"More than one frog. Which word adds just an s?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_898c2dd33efae0ef",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One 🍽️ dish. Two 🍽️🍽️ ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"dishes"},"isCorrect":true},
+        {"id":"b","content":{"text":"dish"},"isCorrect":false},
+        {"id":"c","content":{"text":"dishs"},"isCorrect":false},
+        {"id":"d","content":{"text":"fishes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Dish ends with sh, so it gets -es for more than one: dish-es. Dishs is missing the e, and fishes is a different word."},
+      "difficultyTier": "hard",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"Say \"two dish___\" out loud. Do you hear an extra beat?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8f49174c2a38a547",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One 🦆 duck. Two 🦆🦆 ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"ducks"},"isCorrect":true},
+        {"id":"b","content":{"text":"duck"},"isCorrect":false},
+        {"id":"c","content":{"text":"duckes"},"isCorrect":false},
+        {"id":"d","content":{"text":"socks"},"isCorrect":false}
+      ],
+      "explanation": {"text":"For more than one duck, add -s: ducks. Duck is just one, duckes has an extra e, and socks go on your feet."},
+      "difficultyTier": "easy",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"More than one duck. Which word adds just an s?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4c8d3b32bd89b78d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One 🍑 peach. Two 🍑🍑 ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"peach"},"isCorrect":false},
+        {"id":"b","content":{"text":"peachs"},"isCorrect":false},
+        {"id":"c","content":{"text":"peaches"},"isCorrect":true},
+        {"id":"d","content":{"text":"beaches"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Peach ends with ch, so it gets -es for more than one: peach-es. Peachs is missing the e, and beaches are by the sea."},
+      "difficultyTier": "hard",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"Clap as you say \"two peach___\". Is there an extra beat?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1b55ff9112b42780",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One 🥚 egg. Six 🥚🥚🥚🥚🥚🥚 ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"egg"},"isCorrect":false},
+        {"id":"b","content":{"text":"egges"},"isCorrect":false},
+        {"id":"c","content":{"text":"eggs"},"isCorrect":true},
+        {"id":"d","content":{"text":"legs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"For more than one egg, add -s: eggs. Egg is just one, egges has an extra e, and legs are what you walk on."},
+      "difficultyTier": "easy",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"More than one egg. Which word adds just an s?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9bf37e4738dcb0a0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One 👗 dress. Two 👗👗 ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"dress"},"isCorrect":false},
+        {"id":"b","content":{"text":"dresss"},"isCorrect":false},
+        {"id":"c","content":{"text":"presses"},"isCorrect":false},
+        {"id":"d","content":{"text":"dresses"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Dress ends with an s sound, so it gets -es for more than one: dress-es. Dresss has three s's and no e, and presses is a different word."},
+      "difficultyTier": "hard",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"Say \"two dress___\". Do you hear an extra beat at the end?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1973fb5e66a15278",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One ⭐ star. Five ⭐⭐⭐⭐⭐ ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"stars"},"isCorrect":true},
+        {"id":"b","content":{"text":"star"},"isCorrect":false},
+        {"id":"c","content":{"text":"stares"},"isCorrect":false},
+        {"id":"d","content":{"text":"cars"},"isCorrect":false}
+      ],
+      "explanation": {"text":"For more than one star, add -s: stars. Star is just one, stares means looks hard, and cars are a different word."},
+      "difficultyTier": "medium",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"More than one star. Which word adds just an s?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3821296e4ab769b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One ⌚ watch. Two ⌚⌚ ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"watches"},"isCorrect":true},
+        {"id":"b","content":{"text":"watch"},"isCorrect":false},
+        {"id":"c","content":{"text":"watchs"},"isCorrect":false},
+        {"id":"d","content":{"text":"matches"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Watch ends with ch, so it gets -es for more than one: watch-es. Watchs is missing the e, and matches is a different word."},
+      "difficultyTier": "hard",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"Clap as you say it. Does \"two watch___\" need an extra beat?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_78bf8fd329bc28b6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One 🌳 tree. Three 🌳🌳🌳 ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"tree"},"isCorrect":false},
+        {"id":"b","content":{"text":"treees"},"isCorrect":false},
+        {"id":"c","content":{"text":"trees"},"isCorrect":true},
+        {"id":"d","content":{"text":"bees"},"isCorrect":false}
+      ],
+      "explanation": {"text":"For more than one tree, add -s: trees. Tree is just one, treees has an extra e, and bees are insects."},
+      "difficultyTier": "easy",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"More than one tree. Which word adds just an s?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cba4b10303f9a150",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One 🖌️ brush. Two 🖌️🖌️ ___. Which word fits?"},
+      "options": [
+        {"id":"a","content":{"text":"brush"},"isCorrect":false},
+        {"id":"b","content":{"text":"brushs"},"isCorrect":false},
+        {"id":"c","content":{"text":"brushes"},"isCorrect":true},
+        {"id":"d","content":{"text":"bushes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Brush ends with sh, so it gets -es for more than one: brush-es. Brushs is missing the e, and bushes are plants."},
+      "difficultyTier": "medium",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 1,
+      "hint": {"text":"Say \"two brush___\" out loud. Do you hear an extra beat?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4f80d254e4383fbd",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap all the words that mean more than one."},
+      "options": [
+        {"id":"a","content":{"text":"dog"},"isCorrect":false},
+        {"id":"b","content":{"text":"hat"},"isCorrect":false},
+        {"id":"c","content":{"text":"bus"},"isCorrect":false},
+        {"id":"d","content":{"text":"boxes"},"isCorrect":true},
+        {"id":"e","content":{"text":"cats"},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Cats and boxes mean more than one. Bus ends in s, but it means one bus; more than one is buses. Dog and hat are just one."},
+      "difficultyTier": "hard",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 2,
+      "hint": {"text":"Picture each word. Is it one thing, or more than one?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bb2c931c48bb46ba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means just one?"},
+      "options": [
+        {"id":"a","content":{"text":"dresses"},"isCorrect":false},
+        {"id":"b","content":{"text":"shoes"},"isCorrect":false},
+        {"id":"c","content":{"text":"hats"},"isCorrect":false},
+        {"id":"d","content":{"text":"dress"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Dress ends in s, but it means one dress. Dresses, shoes and hats each mean more than one."},
+      "difficultyTier": "hard",
+      "tags": ["plurals"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.C"],
+      "dok": 2,
+      "hint": {"text":"Some words end in s even when there is only one. Picture each word."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_83dd4c4f1467f41c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word asks about a person?"},
+      "options": [
+        {"id":"a","content":{"text":"who"},"isCorrect":true},
+        {"id":"b","content":{"text":"where"},"isCorrect":false},
+        {"id":"c","content":{"text":"when"},"isCorrect":false},
+        {"id":"d","content":{"text":"how"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Who asks about a person: \"Who is that?\" Where asks about a place, when about a time, and how about a way."},
+      "difficultyTier": "easy",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 1,
+      "hint": {"text":"Which word could start \"___ is your friend?\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_40feee8add8003d5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word asks about a place?"},
+      "options": [
+        {"id":"a","content":{"text":"who"},"isCorrect":false},
+        {"id":"b","content":{"text":"when"},"isCorrect":false},
+        {"id":"c","content":{"text":"where"},"isCorrect":true},
+        {"id":"d","content":{"text":"why"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Where asks about a place: \"Where is the park?\" Who asks about a person, when about a time, and why about a reason."},
+      "difficultyTier": "easy",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 1,
+      "hint": {"text":"Which word could start \"___ is my hat?\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e90c665cfaefeb40",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word asks about a time?"},
+      "options": [
+        {"id":"a","content":{"text":"when"},"isCorrect":true},
+        {"id":"b","content":{"text":"where"},"isCorrect":false},
+        {"id":"c","content":{"text":"who"},"isCorrect":false},
+        {"id":"d","content":{"text":"how"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When asks about a time: \"When is lunch?\" Where asks about a place, who about a person, and how about a way."},
+      "difficultyTier": "easy",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 1,
+      "hint": {"text":"Which word could start \"___ is lunch?\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_38e54046150e2060",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word asks for a reason?"},
+      "options": [
+        {"id":"a","content":{"text":"who"},"isCorrect":false},
+        {"id":"b","content":{"text":"why"},"isCorrect":true},
+        {"id":"c","content":{"text":"where"},"isCorrect":false},
+        {"id":"d","content":{"text":"when"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Why asks for a reason: \"Why are you sad?\" The answer often starts with \"because\"."},
+      "difficultyTier": "medium",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 1,
+      "hint": {"text":"Which word does \"because\" answer?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0feda07b03a7330d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word starts the question? \"___ is your name?\""},
+      "options": [
+        {"id":"a","content":{"text":"Who"},"isCorrect":false},
+        {"id":"b","content":{"text":"Where"},"isCorrect":false},
+        {"id":"c","content":{"text":"When"},"isCorrect":false},
+        {"id":"d","content":{"text":"What"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"What is your name?\" asks for a name. \"Who is your name?\" and \"Where is your name?\" don't make sense."},
+      "difficultyTier": "medium",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 1,
+      "hint": {"text":"Try each word at the start. Which question sounds right?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9bdb905d84229810",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You hear a knock. Which word starts the question? \"___ is at the door?\""},
+      "options": [
+        {"id":"a","content":{"text":"Who"},"isCorrect":true},
+        {"id":"b","content":{"text":"When"},"isCorrect":false},
+        {"id":"c","content":{"text":"Why"},"isCorrect":false},
+        {"id":"d","content":{"text":"How"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A knock means a person is there, so you ask \"Who is at the door?\" When, why and how don't ask about a person."},
+      "difficultyTier": "medium",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 1,
+      "hint": {"text":"A person is knocking. Which word asks about a person?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d4141fae38edd00d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word starts the question? \"___ do you live?\""},
+      "options": [
+        {"id":"a","content":{"text":"Who"},"isCorrect":false},
+        {"id":"b","content":{"text":"What"},"isCorrect":false},
+        {"id":"c","content":{"text":"When"},"isCorrect":false},
+        {"id":"d","content":{"text":"Where"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Where do you live?\" asks about the place your home is. The other words don't make a question that makes sense."},
+      "difficultyTier": "medium",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 1,
+      "hint": {"text":"Your home is a place. Which word asks about a place?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5bc3e89bea2071d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You want to know the day of your friend's party. Which word starts your question?"},
+      "options": [
+        {"id":"a","content":{"text":"Who"},"isCorrect":false},
+        {"id":"b","content":{"text":"When"},"isCorrect":true},
+        {"id":"c","content":{"text":"Where"},"isCorrect":false},
+        {"id":"d","content":{"text":"Why"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A day is a time, and \"when\" asks about a time: \"When is your party?\""},
+      "difficultyTier": "medium",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 2,
+      "hint": {"text":"Is a day a person, a place, a time or a reason?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cd58be5ce78baa02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You want to know the reason Mom is smiling. Which word starts your question?"},
+      "options": [
+        {"id":"a","content":{"text":"Who"},"isCorrect":false},
+        {"id":"b","content":{"text":"Where"},"isCorrect":false},
+        {"id":"c","content":{"text":"When"},"isCorrect":false},
+        {"id":"d","content":{"text":"Why"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A reason answers \"why\": \"Why are you smiling?\" Mom might say, \"Because I am happy.\""},
+      "difficultyTier": "medium",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 2,
+      "hint": {"text":"Which question word gets an answer that starts with \"because\"?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5b5734e29b81d515",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You want to know the way to make a paper hat. Which word starts your question?"},
+      "options": [
+        {"id":"a","content":{"text":"How"},"isCorrect":true},
+        {"id":"b","content":{"text":"Who"},"isCorrect":false},
+        {"id":"c","content":{"text":"Where"},"isCorrect":false},
+        {"id":"d","content":{"text":"When"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"How\" asks about the way to do something: \"How do you make a paper hat?\""},
+      "difficultyTier": "hard",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 2,
+      "hint": {"text":"You want to know the steps. Which word asks about a way to do it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c5c76346e6563d30",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question asks about a place?"},
+      "options": [
+        {"id":"a","content":{"text":"Who has my hat?"},"isCorrect":false},
+        {"id":"b","content":{"text":"When can we go?"},"isCorrect":false},
+        {"id":"c","content":{"text":"Why is it red?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Where is my hat?"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Where is my hat?\" asks about a place. The others ask about a person, a time and a reason."},
+      "difficultyTier": "medium",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 2,
+      "hint": {"text":"Find the question word that asks about a place."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d74229fc10b98cc2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question asks about a person?"},
+      "options": [
+        {"id":"a","content":{"text":"Who made this cake?"},"isCorrect":true},
+        {"id":"b","content":{"text":"Where is the cake?"},"isCorrect":false},
+        {"id":"c","content":{"text":"When do we eat?"},"isCorrect":false},
+        {"id":"d","content":{"text":"How big is it?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Who made this cake?\" asks about a person. The others ask about a place, a time and a size."},
+      "difficultyTier": "medium",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 2,
+      "hint": {"text":"Find the question word that asks about a person."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f5f800355c3b363d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mia asks, \"Where is the park?\" Which answer fits?"},
+      "options": [
+        {"id":"a","content":{"text":"at three o'clock"},"isCorrect":false},
+        {"id":"b","content":{"text":"next to the school"},"isCorrect":true},
+        {"id":"c","content":{"text":"my mom and me"},"isCorrect":false},
+        {"id":"d","content":{"text":"because it is fun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Where\" asks about a place, so the answer tells a place: next to the school. The others tell a time, people and a reason."},
+      "difficultyTier": "hard",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 2,
+      "hint": {"text":"Mia asked \"where\". Which answer is a place?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fad5fb87444d32e7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ben asks, \"When do we eat lunch?\" Which answer fits?"},
+      "options": [
+        {"id":"a","content":{"text":"in the lunchroom"},"isCorrect":false},
+        {"id":"b","content":{"text":"at twelve o'clock"},"isCorrect":true},
+        {"id":"c","content":{"text":"with my friends"},"isCorrect":false},
+        {"id":"d","content":{"text":"a ham sandwich"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"When\" asks about a time, so the answer tells a time: at twelve o'clock. The others tell a place, people and a food."},
+      "difficultyTier": "hard",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 2,
+      "hint": {"text":"Ben asked \"when\". Which answer is a time?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c3178aa414635895",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Kim asks, \"Who is your teacher?\" Which answer fits?"},
+      "options": [
+        {"id":"a","content":{"text":"in room 5"},"isCorrect":false},
+        {"id":"b","content":{"text":"on Monday"},"isCorrect":false},
+        {"id":"c","content":{"text":"Mr. Diaz"},"isCorrect":true},
+        {"id":"d","content":{"text":"because he is kind"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Who\" asks about a person, so the answer names a person: Mr. Diaz. The others tell a place, a day and a reason."},
+      "difficultyTier": "hard",
+      "tags": ["question-words"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.D"],
+      "dok": 2,
+      "hint": {"text":"Kim asked \"who\". Which answer is a person?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0f9f542c63593f53",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"Put your coat ___ the hook.\""},
+      "options": [
+        {"id":"a","content":{"text":"off"},"isCorrect":false},
+        {"id":"b","content":{"text":"from"},"isCorrect":false},
+        {"id":"c","content":{"text":"out"},"isCorrect":false},
+        {"id":"d","content":{"text":"on"},"isCorrect":true}
+      ],
+      "explanation": {"text":"You hang a coat on a hook. Off, from and out would mean taking it away, so they don't fit \"put\"."},
+      "difficultyTier": "easy",
+      "tags": ["prepositions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.E"],
+      "dok": 1,
+      "hint": {"text":"Where does a coat go when you hang it up?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4163f255bed45c1e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"The fish swims ___ the water.\" 🐟"},
+      "options": [
+        {"id":"a","content":{"text":"off"},"isCorrect":false},
+        {"id":"b","content":{"text":"in"},"isCorrect":true},
+        {"id":"c","content":{"text":"for"},"isCorrect":false},
+        {"id":"d","content":{"text":"of"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A fish lives and swims in the water. \"Off the water\", \"for the water\" and \"of the water\" don't say where it swims."},
+      "difficultyTier": "easy",
+      "tags": ["prepositions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.E"],
+      "dok": 1,
+      "hint": {"text":"Is the fish inside the water, or not?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_542503603c177d74",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"We go ___ school in the morning.\""},
+      "options": [
+        {"id":"a","content":{"text":"from"},"isCorrect":false},
+        {"id":"b","content":{"text":"off"},"isCorrect":false},
+        {"id":"c","content":{"text":"to"},"isCorrect":true},
+        {"id":"d","content":{"text":"of"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In the morning you go to school. \"To\" tells where you are going. You come home from school later."},
+      "difficultyTier": "medium",
+      "tags": ["prepositions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.E"],
+      "dok": 1,
+      "hint": {"text":"Are you going toward school, or leaving it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ed32b9ecddf4d157",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"I got a card ___ Grandma.\" ✉️"},
+      "options": [
+        {"id":"a","content":{"text":"off"},"isCorrect":false},
+        {"id":"b","content":{"text":"from"},"isCorrect":true},
+        {"id":"c","content":{"text":"out"},"isCorrect":false},
+        {"id":"d","content":{"text":"on"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Grandma sent the card, so it came from her. \"From\" tells who sent it."},
+      "difficultyTier": "medium",
+      "tags": ["prepositions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.E"],
+      "dok": 1,
+      "hint": {"text":"Who sent the card? It came ___ her."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_39d7dd17b6f6156d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"This gift is ___ you.\" 🎁"},
+      "options": [
+        {"id":"a","content":{"text":"off"},"isCorrect":false},
+        {"id":"b","content":{"text":"for"},"isCorrect":true},
+        {"id":"c","content":{"text":"out"},"isCorrect":false},
+        {"id":"d","content":{"text":"up"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A gift that someone gives you is for you. \"For\" tells who gets it."},
+      "difficultyTier": "easy",
+      "tags": ["prepositions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.E"],
+      "dok": 1,
+      "hint": {"text":"Who gets the gift?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_137f91d6b780f83a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"It is time to sleep. Turn ___ the light.\" 💡"},
+      "options": [
+        {"id":"a","content":{"text":"in"},"isCorrect":false},
+        {"id":"b","content":{"text":"of"},"isCorrect":false},
+        {"id":"c","content":{"text":"for"},"isCorrect":false},
+        {"id":"d","content":{"text":"off"},"isCorrect":true}
+      ],
+      "explanation": {"text":"At bedtime you turn the light off so it is dark. \"Turn in\", \"turn of\" and \"turn for\" the light don't make sense."},
+      "difficultyTier": "easy",
+      "tags": ["prepositions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.E"],
+      "dok": 1,
+      "hint": {"text":"Is the room dark or bright when you sleep?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2911ecf9f3285ac8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"The cat ran ___ of the box.\" 📦"},
+      "options": [
+        {"id":"a","content":{"text":"on"},"isCorrect":false},
+        {"id":"b","content":{"text":"to"},"isCorrect":false},
+        {"id":"c","content":{"text":"for"},"isCorrect":false},
+        {"id":"d","content":{"text":"out"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The cat left the box, so it ran out of the box. \"Ran on of\" and \"ran to of\" don't make sense."},
+      "difficultyTier": "medium",
+      "tags": ["prepositions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.E"],
+      "dok": 1,
+      "hint": {"text":"Was the cat going into the box, or leaving it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3de0dc60427424e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"I eat soup ___ a spoon.\" 🥄"},
+      "options": [
+        {"id":"a","content":{"text":"with"},"isCorrect":true},
+        {"id":"b","content":{"text":"by"},"isCorrect":false},
+        {"id":"c","content":{"text":"of"},"isCorrect":false},
+        {"id":"d","content":{"text":"off"},"isCorrect":false}
+      ],
+      "explanation": {"text":"You use a spoon to eat soup, so you eat it with a spoon. \"With\" tells what you use."},
+      "difficultyTier": "medium",
+      "tags": ["prepositions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.E"],
+      "dok": 1,
+      "hint": {"text":"What do you use to eat soup? You eat ___ it."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a6d42fc0eec2070a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"The dog naps ___ the door.\" 🐶"},
+      "options": [
+        {"id":"a","content":{"text":"of"},"isCorrect":false},
+        {"id":"b","content":{"text":"by"},"isCorrect":true},
+        {"id":"c","content":{"text":"for"},"isCorrect":false},
+        {"id":"d","content":{"text":"off"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The dog naps next to the door, so it naps by the door. \"By\" means next to."},
+      "difficultyTier": "hard",
+      "tags": ["prepositions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.E"],
+      "dok": 1,
+      "hint": {"text":"Which word means next to?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_47c6a65b6d816df2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"Please get ___ the bed. It is not for jumping!\""},
+      "options": [
+        {"id":"a","content":{"text":"on"},"isCorrect":false},
+        {"id":"b","content":{"text":"to"},"isCorrect":false},
+        {"id":"c","content":{"text":"off"},"isCorrect":true},
+        {"id":"d","content":{"text":"of"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The bed is not for jumping, so the child must get off it. Get on the bed would be the opposite."},
+      "difficultyTier": "medium",
+      "tags": ["prepositions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.E"],
+      "dok": 2,
+      "hint": {"text":"Should the child be on the bed, or leave it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b528cf40dcfd6371",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"I drink a cup ___ milk.\" 🥛"},
+      "options": [
+        {"id":"a","content":{"text":"off"},"isCorrect":false},
+        {"id":"b","content":{"text":"by"},"isCorrect":false},
+        {"id":"c","content":{"text":"out"},"isCorrect":false},
+        {"id":"d","content":{"text":"of"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A cup of milk is a cup with milk in it. \"Of\" tells what is in the cup."},
+      "difficultyTier": "hard",
+      "tags": ["prepositions"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.E"],
+      "dok": 1,
+      "hint": {"text":"Say each one: \"a cup ___ milk\". Which sounds right?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_72647a31a44944cf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"I walk home ___ my friend.\""},
+      "options": [
+        {"id":"a","content":{"text":"of"},"isCorrect":false},
+        {"id":"b","content":{"text":"off"},"isCorrect":false},
+        {"id":"c","content":{"text":"with"},"isCorrect":true},
+        {"id":"d","content":{"text":"out"},"isCorrect":false}
+      ],
+      "explanation": {"text":"You and your friend walk together, so you walk with your friend. \"With\" means together."},
+      "difficultyTier": "medium",
+      "tags": ["prepositions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.E"],
+      "dok": 1,
+      "hint": {"text":"Which word means together?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9ac4c772c35b0ced",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word fits? \"The book is ___ the table.\" 📕"},
+      "options": [
+        {"id":"a","content":{"text":"of"},"isCorrect":false},
+        {"id":"b","content":{"text":"to"},"isCorrect":false},
+        {"id":"c","content":{"text":"on"},"isCorrect":true},
+        {"id":"d","content":{"text":"for"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The book sits on top of the table. \"On\" tells where it is."},
+      "difficultyTier": "easy",
+      "tags": ["prepositions"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.E"],
+      "dok": 1,
+      "hint": {"text":"Is the book on top of the table?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_934d637bc9c10c50",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one about a dog is a whole sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"The big dog."},"isCorrect":false},
+        {"id":"b","content":{"text":"The dog runs."},"isCorrect":true},
+        {"id":"c","content":{"text":"runs fast"},"isCorrect":false},
+        {"id":"d","content":{"text":"big red dog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A whole sentence tells who and what they do: \"The dog runs.\" \"The big dog.\" has no action, and \"runs fast\" doesn't say who."},
+      "difficultyTier": "medium",
+      "tags": ["sentences"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.F"],
+      "dok": 2,
+      "hint": {"text":"Look for one that tells who AND what they do."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_72959569135a3969",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one about cake is a whole sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"like cake"},"isCorrect":false},
+        {"id":"b","content":{"text":"I like cake."},"isCorrect":true},
+        {"id":"c","content":{"text":"I cake."},"isCorrect":false},
+        {"id":"d","content":{"text":"the cake"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"I like cake.\" tells who (I) and what (like cake), and starts with a capital and ends with a period."},
+      "difficultyTier": "easy",
+      "tags": ["sentences"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.F"],
+      "dok": 1,
+      "hint": {"text":"Which one makes sense all by itself?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_190989d9f4632aa6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one about playing is a whole sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"can play"},"isCorrect":false},
+        {"id":"b","content":{"text":"We the."},"isCorrect":false},
+        {"id":"c","content":{"text":"We can play."},"isCorrect":true},
+        {"id":"d","content":{"text":"the play"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"We can play.\" tells who (we) and what (can play). The others are missing who or what."},
+      "difficultyTier": "medium",
+      "tags": ["sentences"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.F"],
+      "dok": 2,
+      "hint": {"text":"Which one makes sense all by itself?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_27dd36d859377d76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence tells how the dog ran?"},
+      "options": [
+        {"id":"a","content":{"text":"The dog ran fast."},"isCorrect":true},
+        {"id":"b","content":{"text":"The dog ran home."},"isCorrect":false},
+        {"id":"c","content":{"text":"The big dog ran."},"isCorrect":false},
+        {"id":"d","content":{"text":"The dog ran to me."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Fast\" tells how the dog ran. \"Home\" and \"to me\" tell where, and \"big\" tells what the dog is like."},
+      "difficultyTier": "hard",
+      "tags": ["sentences"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.F"],
+      "dok": 2,
+      "hint": {"text":"Which word tells how something happened?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b69f3f8c091bf7e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence tells what color the ball is?"},
+      "options": [
+        {"id":"a","content":{"text":"The ball is big."},"isCorrect":false},
+        {"id":"b","content":{"text":"The ball is mine."},"isCorrect":false},
+        {"id":"c","content":{"text":"The ball is round."},"isCorrect":false},
+        {"id":"d","content":{"text":"The ball is red."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Red is a color. Big tells the size, round tells the shape, and mine tells whose ball it is."},
+      "difficultyTier": "easy",
+      "tags": ["sentences"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.F"],
+      "dok": 1,
+      "hint": {"text":"Which word is a color?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fc63b5f25df2bcdc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence tells where the cat sleeps?"},
+      "options": [
+        {"id":"a","content":{"text":"The cat sleeps a lot."},"isCorrect":false},
+        {"id":"b","content":{"text":"The cat sleeps on my bed."},"isCorrect":true},
+        {"id":"c","content":{"text":"The gray cat sleeps."},"isCorrect":false},
+        {"id":"d","content":{"text":"The cat sleeps all day."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"On my bed\" tells where. \"A lot\" and \"all day\" tell how much, and \"gray\" tells what the cat looks like."},
+      "difficultyTier": "hard",
+      "tags": ["sentences"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.F"],
+      "dok": 2,
+      "hint": {"text":"Look for words that name a place."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fb637d68136ce426",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order to make a sentence about a cat."},
+      "items": [
+        {"id":"a","content":{"text":"I"},"correctPosition":0},
+        {"id":"b","content":{"text":"see"},"correctPosition":1},
+        {"id":"c","content":{"text":"a"},"correctPosition":2},
+        {"id":"d","content":{"text":"cat."},"correctPosition":3}
+      ],
+      "explanation": {"text":"The sentence is \"I see a cat.\" It starts with the capital I and ends with the word that has the period."},
+      "difficultyTier": "medium",
+      "tags": ["sentences"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.F"],
+      "dok": 2,
+      "hint": {"text":"Find the word with a capital letter. That one goes first."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8d48cc028aa7b9b1",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order to make a sentence about the sun."},
+      "items": [
+        {"id":"a","content":{"text":"The"},"correctPosition":0},
+        {"id":"b","content":{"text":"sun"},"correctPosition":1},
+        {"id":"c","content":{"text":"is"},"correctPosition":2},
+        {"id":"d","content":{"text":"hot."},"correctPosition":3}
+      ],
+      "explanation": {"text":"The sentence is \"The sun is hot.\" \"The\" has the capital, so it goes first, and \"hot.\" has the period, so it goes last."},
+      "difficultyTier": "medium",
+      "tags": ["sentences"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.F"],
+      "dok": 2,
+      "hint": {"text":"The word with the capital letter goes first, and the word with the period goes last."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_62d7730157f79191",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order to make a sentence about running."},
+      "items": [
+        {"id":"a","content":{"text":"We"},"correctPosition":0},
+        {"id":"b","content":{"text":"can"},"correctPosition":1},
+        {"id":"c","content":{"text":"run."},"correctPosition":2}
+      ],
+      "explanation": {"text":"The sentence is \"We can run.\" It tells who (we) and what we can do (run)."},
+      "difficultyTier": "easy",
+      "tags": ["sentences"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.F"],
+      "dok": 2,
+      "hint": {"text":"Find the word with a capital letter. That one goes first."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5303019794601679",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order to make a sentence about my dog."},
+      "items": [
+        {"id":"a","content":{"text":"My"},"correctPosition":0},
+        {"id":"b","content":{"text":"dog"},"correctPosition":1},
+        {"id":"c","content":{"text":"is"},"correctPosition":2},
+        {"id":"d","content":{"text":"big."},"correctPosition":3}
+      ],
+      "explanation": {"text":"The sentence is \"My dog is big.\" \"My\" starts it with a capital, and \"big.\" ends it with a period."},
+      "difficultyTier": "medium",
+      "tags": ["sentences"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.F"],
+      "dok": 2,
+      "hint": {"text":"Start with the capital letter. End with the period."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2aa19f6b37267647",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order to make a sentence about apples."},
+      "items": [
+        {"id":"a","content":{"text":"I"},"correctPosition":0},
+        {"id":"b","content":{"text":"like"},"correctPosition":1},
+        {"id":"c","content":{"text":"red"},"correctPosition":2},
+        {"id":"d","content":{"text":"apples."},"correctPosition":3}
+      ],
+      "explanation": {"text":"The sentence is \"I like red apples.\" \"Red\" goes right before \"apples\" because it tells what the apples look like."},
+      "difficultyTier": "hard",
+      "tags": ["sentences"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.F"],
+      "dok": 2,
+      "hint": {"text":"Start with the capital letter. Which word tells about the apples?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5b6f13f597a494e6",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order to make a sentence about a frog."},
+      "items": [
+        {"id":"a","content":{"text":"The"},"correctPosition":0},
+        {"id":"b","content":{"text":"frog"},"correctPosition":1},
+        {"id":"c","content":{"text":"can"},"correctPosition":2},
+        {"id":"d","content":{"text":"hop."},"correctPosition":3}
+      ],
+      "explanation": {"text":"The sentence is \"The frog can hop.\" It tells who (the frog) and what it can do (hop)."},
+      "difficultyTier": "medium",
+      "tags": ["sentences"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.F"],
+      "dok": 2,
+      "hint": {"text":"Who is the sentence about? What can it do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_eab0d38fc91af891",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order to make a sentence about a pet."},
+      "items": [
+        {"id":"a","content":{"text":"She"},"correctPosition":0},
+        {"id":"b","content":{"text":"has"},"correctPosition":1},
+        {"id":"c","content":{"text":"a"},"correctPosition":2},
+        {"id":"d","content":{"text":"pet"},"correctPosition":3},
+        {"id":"e","content":{"text":"fish."},"correctPosition":4}
+      ],
+      "explanation": {"text":"The sentence is \"She has a pet fish.\" \"A pet fish\" stays together: it names what she has."},
+      "difficultyTier": "hard",
+      "tags": ["sentences"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.K.1.F"],
+      "dok": 2,
+      "hint": {"text":"Start with the capital letter. What does she have?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

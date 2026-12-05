@@ -1,0 +1,100 @@
+{
+  "skillId": "math-4-symmetry",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_ebc8982a4c7fd31b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shape always has a line of symmetry?"},
+      "options": [
+        {"id":"a","content":{"text":"A square"},"isCorrect":true},
+        {"id":"b","content":{"text":"A scalene triangle (all sides different lengths)"},"isCorrect":false},
+        {"id":"c","content":{"text":"The letter F"},"isCorrect":false},
+        {"id":"d","content":{"text":"The letter R"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A square can be folded exactly in half along several lines, so it has lines of symmetry. A scalene triangle, F, and R do not fold evenly in half."},
+      "difficultyTier": "easy",
+      "tags": ["geometry","symmetry"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_238047ae7cc91c35",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many lines of symmetry does a non-square rectangle have?"},
+      "options": [
+        {"id":"a","content":{"text":"0"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":true},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A rectangle (not a square) has exactly 2 lines of symmetry: one horizontal, one vertical."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","symmetry"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_39a9408298873381",
+      "questionType": "true_false",
+      "prompt": {"text":"A circle has infinitely many lines of symmetry."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! Any line through the center of a circle divides it into two matching halves."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","symmetry"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_0733d2ffd7d786b4",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these capital letters have at least one line of symmetry? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"A"},"isCorrect":true},
+        {"id":"b","content":{"text":"B"},"isCorrect":true},
+        {"id":"c","content":{"text":"F"},"isCorrect":false},
+        {"id":"d","content":{"text":"H"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"A has a vertical line of symmetry. B has a horizontal line of symmetry. H has both. (F has no line of symmetry.)"},
+      "difficultyTier": "hard",
+      "tags": ["geometry","symmetry"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_38503cc9c9e1addb",
+      "questionType": "matching",
+      "prompt": {"text":"Match each shape to its number of lines of symmetry."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Non-square rectangle"},"rightId":"r0","rightContent":{"text":"2"}},
+        {"leftId":"l1","leftContent":{"text":"Square"},"rightId":"r1","rightContent":{"text":"4"}},
+        {"leftId":"l2","leftContent":{"text":"Regular pentagon"},"rightId":"r2","rightContent":{"text":"5"}}
+      ],
+      "explanation": {"text":"A rectangle has 2 lines of symmetry, a square has 4, and a regular pentagon has 5 — one through each vertex."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","symmetry"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_1066027a271c9ac5",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these shapes in order from fewest lines of symmetry to most."},
+      "items": [
+        {"id":"a","content":{"text":"Non-square rectangle"},"correctPosition":0},
+        {"id":"b","content":{"text":"Square"},"correctPosition":1},
+        {"id":"c","content":{"text":"Regular pentagon"},"correctPosition":2}
+      ],
+      "explanation": {"text":"A non-square rectangle has 2 lines of symmetry, a square has 4, and a regular pentagon has 5."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","symmetry","ordering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

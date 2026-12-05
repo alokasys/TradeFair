@@ -1,0 +1,103 @@
+{
+  "skillId": "math-7-two-step-equations",
+  "subject": "math",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_d2a4386b047dc72c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve: 2x + 3 = 11"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":true},
+        {"id":"c","content":{"text":"7"},"isCorrect":false},
+        {"id":"d","content":{"text":"14"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Subtract 3: 2x=8. Divide by 2: x=4."},
+      "difficultyTier": "easy",
+      "tags": ["equations","two-step"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_90c2efb58ee2d962",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve: 3x - 4 = 8"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":true},
+        {"id":"c","content":{"text":"12"},"isCorrect":false},
+        {"id":"d","content":{"text":"24"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Add 4: 3x=12. Divide by 3: x=4."},
+      "difficultyTier": "easy",
+      "tags": ["equations","two-step"],
+      "irt": {"a":1,"b":-0.9,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_012ffda8086876a2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve: 5x + 1 = 21"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":true},
+        {"id":"c","content":{"text":"5"},"isCorrect":false},
+        {"id":"d","content":{"text":"22"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Subtract 1: 5x=20. Divide by 5: x=4."},
+      "difficultyTier": "medium",
+      "tags": ["equations","two-step"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_09890f5a737130d1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve: x/2 + 3 = 7"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":false},
+        {"id":"c","content":{"text":"8"},"isCorrect":true},
+        {"id":"d","content":{"text":"20"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Subtract 3: x/2=4. Multiply by 2: x=8."},
+      "difficultyTier": "medium",
+      "tags": ["equations","two-step"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a6fbc73c69d06e2c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve: -2x + 5 = 1"},
+      "options": [
+        {"id":"a","content":{"text":"-3"},"isCorrect":false},
+        {"id":"b","content":{"text":"-2"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":true},
+        {"id":"d","content":{"text":"3"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Subtract 5: -2x=-4. Divide by -2: x=2."},
+      "difficultyTier": "medium",
+      "tags": ["equations","negative-numbers"],
+      "irt": {"a":1,"b":0.3,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4b24fed31e20468e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve the inequality: 3x - 2 < 10"},
+      "options": [
+        {"id":"a","content":{"text":"x<2"},"isCorrect":false},
+        {"id":"b","content":{"text":"x<4"},"isCorrect":true},
+        {"id":"c","content":{"text":"x<8"},"isCorrect":false},
+        {"id":"d","content":{"text":"x<12"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Add 2: 3x<12. Divide by 3: x<4."},
+      "difficultyTier": "hard",
+      "tags": ["inequalities"],
+      "irt": {"a":1,"b":1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

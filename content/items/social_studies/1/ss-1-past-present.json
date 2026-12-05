@@ -1,0 +1,358 @@
+{
+  "skillId": "ss-1-past-present",
+  "subject": "social_studies",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_d9e6defbbb6923e3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Long ago, what did people use to travel to a faraway town?"},
+      "options": [
+        {"id":"a","content":{"text":"Electric lights"},"isCorrect":false},
+        {"id":"b","content":{"text":"A car or an airplane"},"isCorrect":false},
+        {"id":"c","content":{"text":"A handwritten letter"},"isCorrect":false},
+        {"id":"d","content":{"text":"A horse and wagon"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Long ago, people used a horse and wagon to travel to a faraway town. Today, people use a car or an airplane."},
+      "difficultyTier": "easy",
+      "tags": ["past-present","then-and-now","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1fc2eef068bba777",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Long ago, what did people use to send a message to a friend far away?"},
+      "options": [
+        {"id":"a","content":{"text":"A handwritten letter"},"isCorrect":true},
+        {"id":"b","content":{"text":"A phone call, text, or email"},"isCorrect":false},
+        {"id":"c","content":{"text":"Candles or oil lamps"},"isCorrect":false},
+        {"id":"d","content":{"text":"A refrigerator"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Long ago, people used a handwritten letter to send a message to a friend far away. Today, people use a phone call, text, or email."},
+      "difficultyTier": "easy",
+      "tags": ["past-present","then-and-now","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b150800db91c1aff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Long ago, what did people use to light a room at night?"},
+      "options": [
+        {"id":"a","content":{"text":"Electric lights"},"isCorrect":false},
+        {"id":"b","content":{"text":"Candles or oil lamps"},"isCorrect":true},
+        {"id":"c","content":{"text":"An icebox with a big block of ice"},"isCorrect":false},
+        {"id":"d","content":{"text":"A washing machine"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Long ago, people used candles or oil lamps to light a room at night. Today, people use electric lights."},
+      "difficultyTier": "easy",
+      "tags": ["past-present","then-and-now","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c856bd30527c894a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Today, what do most people use to keep food cold?"},
+      "options": [
+        {"id":"a","content":{"text":"A washboard and a tub of water"},"isCorrect":false},
+        {"id":"b","content":{"text":"An icebox with a big block of ice"},"isCorrect":false},
+        {"id":"c","content":{"text":"A refrigerator"},"isCorrect":true},
+        {"id":"d","content":{"text":"A wood-burning stove"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Today, most people use a refrigerator to keep food cold. Long ago, people used an icebox with a big block of ice."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","then-and-now","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aef3cb59fd1b2b42",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Today, what do most people use to wash clothes?"},
+      "options": [
+        {"id":"a","content":{"text":"A small slate board and chalk"},"isCorrect":false},
+        {"id":"b","content":{"text":"A washboard and a tub of water"},"isCorrect":false},
+        {"id":"c","content":{"text":"A wood-burning stove"},"isCorrect":false},
+        {"id":"d","content":{"text":"A washing machine"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Today, most people use a washing machine to wash clothes. Long ago, people used a washboard and a tub of water."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","then-and-now","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aaff65f8c142903d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Today, what do most people use to cook dinner?"},
+      "options": [
+        {"id":"a","content":{"text":"A big camera on a stand"},"isCorrect":false},
+        {"id":"b","content":{"text":"A wood-burning stove"},"isCorrect":false},
+        {"id":"c","content":{"text":"A small slate board and chalk"},"isCorrect":false},
+        {"id":"d","content":{"text":"A gas or electric stove"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Today, most people use a gas or electric stove to cook dinner. Long ago, people used a wood-burning stove."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","then-and-now","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_71225bd0e12be814",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Today, what do most people use to write at school?"},
+      "options": [
+        {"id":"a","content":{"text":"A horse and wagon"},"isCorrect":false},
+        {"id":"b","content":{"text":"A small slate board and chalk"},"isCorrect":false},
+        {"id":"c","content":{"text":"A big camera on a stand"},"isCorrect":false},
+        {"id":"d","content":{"text":"Paper, pencils, and computers"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Today, most people use paper, pencils, and computers to write at school. Long ago, people used a small slate board and chalk."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","then-and-now","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c5c7d3f607058b39",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Today, what do most people use to take a picture?"},
+      "options": [
+        {"id":"a","content":{"text":"A handwritten letter"},"isCorrect":false},
+        {"id":"b","content":{"text":"A big camera on a stand"},"isCorrect":false},
+        {"id":"c","content":{"text":"A horse and wagon"},"isCorrect":false},
+        {"id":"d","content":{"text":"A phone camera"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Today, most people use a phone camera to take a picture. Long ago, people used a big camera on a stand."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","then-and-now","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e802acc6f6419074",
+      "questionType": "true_false",
+      "prompt": {"text":"Long ago, people sent text messages to friends far away."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Text messages need cell phones, which are new. Long ago, people wrote letters."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","then-and-now","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0f93658dd6ff8c11",
+      "questionType": "true_false",
+      "prompt": {"text":"Long ago, people took pictures with phone cameras."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Phone cameras are new. Long ago, cameras were big and stood on a stand."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","then-and-now","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c21acd8500ef1bef",
+      "questionType": "true_false",
+      "prompt": {"text":"Long ago, children wrote on computers at school."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Computers are new. Long ago, many children wrote on small slate boards with chalk."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","then-and-now","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_380f4547fe5cd574",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means the time that already happened?"},
+      "options": [
+        {"id":"a","content":{"text":"Past"},"isCorrect":true},
+        {"id":"b","content":{"text":"Present"},"isCorrect":false},
+        {"id":"c","content":{"text":"Future"},"isCorrect":false},
+        {"id":"d","content":{"text":"Tomorrow"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Past means the time that already happened."},
+      "difficultyTier": "easy",
+      "tags": ["past-present","time-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ee284292be8a6f11",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Yesterday is part of the ____."},
+      "answer": {"acceptedValues":["past"],"displayAnswer":"past"},
+      "explanation": {"text":"Yesterday is part of the past: the time that already happened."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","time-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_67bb9b19190bb8f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means the time that is happening now?"},
+      "options": [
+        {"id":"a","content":{"text":"Past"},"isCorrect":false},
+        {"id":"b","content":{"text":"Future"},"isCorrect":false},
+        {"id":"c","content":{"text":"Present"},"isCorrect":true},
+        {"id":"d","content":{"text":"Yesterday"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Present means the time that is happening now."},
+      "difficultyTier": "easy",
+      "tags": ["past-present","time-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_476fac4adc08691b",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Today is part of the ____."},
+      "answer": {"acceptedValues":["present"],"displayAnswer":"present"},
+      "explanation": {"text":"Today is part of the present: the time that is happening now."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","time-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7fc22c034648ec5c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means the time that has not happened yet?"},
+      "options": [
+        {"id":"a","content":{"text":"Present"},"isCorrect":false},
+        {"id":"b","content":{"text":"Past"},"isCorrect":false},
+        {"id":"c","content":{"text":"Future"},"isCorrect":true},
+        {"id":"d","content":{"text":"Yesterday"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Future means the time that has not happened yet."},
+      "difficultyTier": "easy",
+      "tags": ["past-present","time-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6a8f3adfbae16362",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Tomorrow is part of the ____."},
+      "answer": {"acceptedValues":["future"],"displayAnswer":"future"},
+      "explanation": {"text":"Tomorrow is part of the future: the time that has not happened yet."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","time-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_770cf47b69671b21",
+      "questionType": "true_false",
+      "prompt": {"text":"An old photograph can help us learn about life long ago."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Old photographs show what people, homes, and towns looked like long ago."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","sources","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_21fff3fcade2f7b4",
+      "questionType": "true_false",
+      "prompt": {"text":"A story from a grandparent about when they were young can help us learn about life long ago."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Older family members remember what life was like in the past."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","sources","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_82a78b4a9f7885c7",
+      "questionType": "true_false",
+      "prompt": {"text":"A visit to a history museum can help us learn about life long ago."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Museums keep real objects from long ago for us to see."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","sources","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9bc7ec7d4a590874",
+      "questionType": "true_false",
+      "prompt": {"text":"An old letter or diary can help us learn about life long ago."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Letters and diaries written long ago tell us about people’s lives back then."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","sources","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9fec049934b5b404",
+      "questionType": "true_false",
+      "prompt": {"text":"The weather forecast for tomorrow can help us learn about life long ago."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A weather forecast is about the future, not the past."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","sources","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f8dd14743cd6b74c",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these days in order, starting with the earliest."},
+      "items": [
+        {"id":"a","content":{"text":"Yesterday"},"correctPosition":0},
+        {"id":"b","content":{"text":"Today"},"correctPosition":1},
+        {"id":"c","content":{"text":"Tomorrow"},"correctPosition":2}
+      ],
+      "explanation": {"text":"Yesterday is in the past, today is the present, and tomorrow is in the future."},
+      "difficultyTier": "easy",
+      "tags": ["past-present","time-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4ef65b468cbd3f68",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these ways to light a room in order, from oldest to newest."},
+      "items": [
+        {"id":"a","content":{"text":"Candles"},"correctPosition":0},
+        {"id":"b","content":{"text":"Electric light bulbs"},"correctPosition":1},
+        {"id":"c","content":{"text":"LED lights"},"correctPosition":2}
+      ],
+      "explanation": {"text":"People used candles long ago. Electric light bulbs came next, and LED lights are newer still."},
+      "difficultyTier": "medium",
+      "tags": ["past-present","then-and-now","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

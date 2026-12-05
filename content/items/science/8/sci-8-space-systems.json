@@ -1,0 +1,119 @@
+{
+  "skillId": "sci-8-space-systems",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_87c232e2d9a86556",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A galaxy is:"},
+      "options": [
+        {"id":"a","content":{"text":"A huge system of stars held together by gravity"},"isCorrect":true},
+        {"id":"b","content":{"text":"A single star and the planets around it"},"isCorrect":false},
+        {"id":"c","content":{"text":"A type of planet"},"isCorrect":false},
+        {"id":"d","content":{"text":"A small cluster of just a few stars"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A galaxy is a huge system of billions of stars, plus gas and dust, held together by gravity. The Milky Way is ours."},
+      "difficultyTier": "hard",
+      "tags": ["space-systems","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8d39195f66e1e7cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Our solar system is located in which galaxy?"},
+      "options": [
+        {"id":"a","content":{"text":"The Sombrero Galaxy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Andromeda"},"isCorrect":false},
+        {"id":"c","content":{"text":"The Pinwheel Galaxy"},"isCorrect":false},
+        {"id":"d","content":{"text":"The Milky Way"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Our solar system is in the Milky Way, about halfway out from its center. Andromeda is our nearest large neighboring galaxy."},
+      "difficultyTier": "hard",
+      "tags": ["space-systems","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8408a3d11c4f5af9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A star’s apparent daily motion across the sky is actually caused by:"},
+      "options": [
+        {"id":"a","content":{"text":"Earth's rotation on its axis"},"isCorrect":true},
+        {"id":"b","content":{"text":"The star's own daily orbit around Earth"},"isCorrect":false},
+        {"id":"c","content":{"text":"The star moving extremely fast"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nothing — stars do not appear to move"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth spins on its axis once a day, so stars seem to sweep across the sky even though they aren't moving that way."},
+      "difficultyTier": "hard",
+      "tags": ["space-systems","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d9d4de8f90d4c57e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The universe is estimated to contain:"},
+      "options": [
+        {"id":"a","content":{"text":"One galaxy, the Milky Way, and nothing else"},"isCorrect":false},
+        {"id":"b","content":{"text":"Billions of galaxies, each with billions of stars"},"isCorrect":true},
+        {"id":"c","content":{"text":"A few hundred stars spread through space"},"isCorrect":false},
+        {"id":"d","content":{"text":"Exactly one star, our Sun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Telescopes show billions of galaxies, and a typical galaxy holds billions of stars."},
+      "difficultyTier": "hard",
+      "tags": ["space-systems","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aa995ab555e76881",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Stars appear to shift position slightly throughout the year due to:"},
+      "options": [
+        {"id":"a","content":{"text":"The Moon blocking certain stars"},"isCorrect":false},
+        {"id":"b","content":{"text":"Stars moving extremely quickly"},"isCorrect":false},
+        {"id":"c","content":{"text":"Earth's orbit around the Sun"},"isCorrect":true},
+        {"id":"d","content":{"text":"Clouds passing in front of them"},"isCorrect":false}
+      ],
+      "explanation": {"text":"As Earth travels around the Sun, we view nearby stars from slightly different places, so they appear to shift against farther stars."},
+      "difficultyTier": "hard",
+      "tags": ["space-systems","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_25e2ad07cce07d73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A light-year is a unit used to measure:"},
+      "options": [
+        {"id":"a","content":{"text":"The distance light travels in a year"},"isCorrect":true},
+        {"id":"b","content":{"text":"How bright a star looks from Earth"},"isCorrect":false},
+        {"id":"c","content":{"text":"How long a star has existed"},"isCorrect":false},
+        {"id":"d","content":{"text":"The temperature of a star"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A light-year is a distance, not a time: how far light goes in one year, about 9.5 trillion kilometers."},
+      "difficultyTier": "hard",
+      "tags": ["space-systems","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c0d4c57fd82a3a12",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Sun is classified as:"},
+      "options": [
+        {"id":"a","content":{"text":"A very large planet"},"isCorrect":false},
+        {"id":"b","content":{"text":"A galaxy of many stars"},"isCorrect":false},
+        {"id":"c","content":{"text":"A medium-sized star"},"isCorrect":true},
+        {"id":"d","content":{"text":"A comet with a bright tail"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Sun is a star, a medium-sized yellow dwarf. It looks bigger and brighter than other stars because it is so close to us."},
+      "difficultyTier": "hard",
+      "tags": ["space-systems","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

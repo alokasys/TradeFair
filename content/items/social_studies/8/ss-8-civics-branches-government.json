@@ -1,0 +1,103 @@
+{
+  "skillId": "ss-8-civics-branches-government",
+  "subject": "social_studies",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_9b63acee3afef447",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the Legislative branch of the U.S. government do?"},
+      "options": [
+        {"id":"a","content":{"text":"makes laws (Congress: the Senate and House of Representatives)"},"isCorrect":true},
+        {"id":"b","content":{"text":"enforces laws (the President and federal agencies)"},"isCorrect":false},
+        {"id":"c","content":{"text":"interprets laws and decides if they are constitutional (the courts)"},"isCorrect":false},
+        {"id":"d","content":{"text":"manages each state's school budgets"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Legislative branch makes laws (Congress: the Senate and House of Representatives)."},
+      "difficultyTier": "medium",
+      "tags": ["civics","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0dfb30fe8c72c9d3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the Executive branch of the U.S. government do?"},
+      "options": [
+        {"id":"a","content":{"text":"interprets laws and decides if they are constitutional (the courts)"},"isCorrect":false},
+        {"id":"b","content":{"text":"enforces laws (the President and federal agencies)"},"isCorrect":true},
+        {"id":"c","content":{"text":"makes laws (Congress: the Senate and House of Representatives)"},"isCorrect":false},
+        {"id":"d","content":{"text":"manages each state's school budgets"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Executive branch enforces laws (the President and federal agencies)."},
+      "difficultyTier": "medium",
+      "tags": ["civics","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f4e9843315ff90e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the Judicial branch of the U.S. government do?"},
+      "options": [
+        {"id":"a","content":{"text":"interprets laws and decides if they are constitutional (the courts)"},"isCorrect":true},
+        {"id":"b","content":{"text":"makes laws (Congress: the Senate and House of Representatives)"},"isCorrect":false},
+        {"id":"c","content":{"text":"enforces laws (the President and federal agencies)"},"isCorrect":false},
+        {"id":"d","content":{"text":"manages each state's school budgets"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Judicial branch interprets laws and decides if they are constitutional (the courts, including the Supreme Court)."},
+      "difficultyTier": "medium",
+      "tags": ["civics","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fdc4e79a95eb1f13",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Checks and balances means:"},
+      "options": [
+        {"id":"a","content":{"text":"The President can overrule the Constitution at will"},"isCorrect":false},
+        {"id":"b","content":{"text":"One branch holds all of the power"},"isCorrect":false},
+        {"id":"c","content":{"text":"The branches work without affecting each other"},"isCorrect":false},
+        {"id":"d","content":{"text":"Each branch has some power to limit the others"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Checks and balances prevents any one branch from becoming too powerful by giving each some ability to limit the others."},
+      "difficultyTier": "medium",
+      "tags": ["civics","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_42230a54358f1e27",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The President can check the Legislative branch by:"},
+      "options": [
+        {"id":"a","content":{"text":"Appointing all members of Congress"},"isCorrect":false},
+        {"id":"b","content":{"text":"Writing laws directly, without Congress"},"isCorrect":false},
+        {"id":"c","content":{"text":"Vetoing a bill passed by Congress"},"isCorrect":true},
+        {"id":"d","content":{"text":"Dissolving Congress permanently"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The President can veto (reject) bills passed by Congress, though Congress can override a veto with enough votes."},
+      "difficultyTier": "hard",
+      "tags": ["civics","checks-and-balances","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_915ccf207cec3a4e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Judicial branch can check the other two branches through:"},
+      "options": [
+        {"id":"a","content":{"text":"Appointing the President and Cabinet members"},"isCorrect":false},
+        {"id":"b","content":{"text":"Writing and passing the federal budget"},"isCorrect":false},
+        {"id":"c","content":{"text":"Judicial review of laws and actions"},"isCorrect":true},
+        {"id":"d","content":{"text":"Declaring war on another country"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Judicial review lets courts strike down laws or actions that violate the Constitution, checking the other branches."},
+      "difficultyTier": "hard",
+      "tags": ["civics","checks-and-balances","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

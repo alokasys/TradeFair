@@ -1,0 +1,138 @@
+{
+  "id": "blind-men-and-elephant",
+  "skillId": "ela-3-reading-literature",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "title": "The Blind Men and the Elephant",
+  "kind": "literary",
+  "attribution": "A tale from India, retold by James Baldwin (1896)",
+  "source": {"type":"public-domain","author":"James Baldwin","work":"Fifty Famous Stories Retold (American Book Company, 1896)","published":1896,"url":"https://www.gutenberg.org/ebooks/18442","note":"Syllable hyphens the book printed as a reading aid (el-e-phant, ex-act-ly) are removed."},
+  "paragraphs": [
+    "There were once six blind men who stood by the road-side every day, and begged from the people who passed. They had often heard of elephants, but they had never seen one; for, being blind, how could they?",
+    "It so happened one morning that an elephant was driven down the road where they stood. When they were told that the great beast was before them, they asked the driver to let him stop so that they might see him.",
+    "Of course they could not see him with their eyes; but they thought that by touching him they could learn just what kind of animal he was.",
+    "The first one happened to put his hand on the elephant's side. \"Well, well!\" he said, \"now I know all about this beast. He is exactly like a wall.\"",
+    "The second felt only of the elephant's tusk. \"My brother,\" he said, \"you are mistaken. He is not at all like a wall. He is round and smooth and sharp. He is more like a spear than anything else.\"",
+    "The third happened to take hold of the elephant's trunk. \"Both of you are wrong,\" he said. \"Anybody who knows anything can see that this elephant is like a snake.\"",
+    "The fourth reached out his arms, and grasped one of the elephant's legs. \"Oh, how blind you are!\" he said. \"It is very plain to me that he is round and tall like a tree.\"",
+    "The fifth was a very tall man, and he chanced to take hold of the elephant's ear. \"The blindest man ought to know that this beast is not like any of the things that you name,\" he said. \"He is exactly like a huge fan.\"",
+    "The sixth was very blind indeed, and it was some time before he could find the elephant at all. At last he seized the animal's tail. \"O foolish fellows!\" he cried. \"You surely have lost your senses. This elephant is not like a wall, or a spear, or a snake, or a tree; neither is he like a fan. But any man with a particle of sense can see that he is exactly like a rope.\"",
+    "Then the elephant moved on, and the six blind men sat by the roadside all day, and quarreled about him. Each believed that he knew just how the animal looked; and each called the others hard names because they did not agree with him. People who have eyes sometimes act as foolishly."
+  ],
+  "items": [
+    {
+      "id": "q_9749ef11ded7eb12",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do the six men touch the elephant?"},
+      "options": [
+        {"id":"a","content":{"text":"They want to lead it down the road."},"isCorrect":false},
+        {"id":"b","content":{"text":"They want to learn what it is like."},"isCorrect":true},
+        {"id":"c","content":{"text":"They want to help the elephant's driver."},"isCorrect":false},
+        {"id":"d","content":{"text":"They want to make it move out of the way."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 3 says they thought that by touching him they could learn just what kind of animal he was."},
+      "difficultyTier": "easy",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.1"],
+      "dok": 1,
+      "hint": {"text":"Look at paragraph 3."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f28e3bc85f42f03f",
+      "questionType": "matching",
+      "prompt": {"text":"Match each part of the elephant with what the man who touched it said it was like."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"the tusk"},"rightId":"r0","rightContent":{"text":"a spear"}},
+        {"leftId":"l1","leftContent":{"text":"the trunk"},"rightId":"r1","rightContent":{"text":"a snake"}},
+        {"leftId":"l2","leftContent":{"text":"a leg"},"rightId":"r2","rightContent":{"text":"a tree"}},
+        {"leftId":"l3","leftContent":{"text":"the tail"},"rightId":"r3","rightContent":{"text":"a rope"}}
+      ],
+      "explanation": {"text":"The tusk felt like a spear (paragraph 5), the trunk like a snake (paragraph 6), a leg like a tree (paragraph 7) and the tail like a rope (paragraph 9)."},
+      "difficultyTier": "medium",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.1"],
+      "dok": 2,
+      "hint": {"text":"Each man names the part he touched and what it felt like."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7d0ed06c7cafc0c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does each man think the others are wrong?"},
+      "options": [
+        {"id":"a","content":{"text":"Each touched only one part of the elephant."},"isCorrect":true},
+        {"id":"b","content":{"text":"Each man had seen an elephant before."},"isCorrect":false},
+        {"id":"c","content":{"text":"The driver told each man something different."},"isCorrect":false},
+        {"id":"d","content":{"text":"The elephant changed its shape as it moved."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each man felt a different part (paragraphs 4 to 9), so each believed the whole animal was like the part he touched."},
+      "difficultyTier": "medium",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.3"],
+      "dok": 2,
+      "hint": {"text":"What part did each man touch?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_de62371592510845",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In paragraph 9, the sixth man talks about any man \"with a particle of sense.\" What does \"a particle of sense\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"even a tiny bit of good sense"},"isCorrect":true},
+        {"id":"b","content":{"text":"a large amount of strength"},"isCorrect":false},
+        {"id":"c","content":{"text":"a small part of the elephant"},"isCorrect":false},
+        {"id":"d","content":{"text":"a good sense of smell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A particle is a very small piece. He means anyone with even a little good sense would see that he is right."},
+      "difficultyTier": "hard",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.4"],
+      "dok": 2,
+      "hint": {"text":"Is a particle big or small?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9be1331fdad668bb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The last sentence says, \"People who have eyes sometimes act as foolishly.\" What does the narrator mean?"},
+      "options": [
+        {"id":"a","content":{"text":"People who can see should help those who are blind."},"isCorrect":false},
+        {"id":"b","content":{"text":"People who can see may also judge from only part of the story."},"isCorrect":true},
+        {"id":"c","content":{"text":"People who can see know more about elephants."},"isCorrect":false},
+        {"id":"d","content":{"text":"People who can see should not argue on roads."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The men argued because each knew only one part. The narrator says people who can see do the same when they judge from a small part of the facts."},
+      "difficultyTier": "hard",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.6"],
+      "dok": 3,
+      "hint": {"text":"What was foolish about the six men?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1ab24d71a16d6687",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do the six men spend the rest of the day?"},
+      "options": [
+        {"id":"a","content":{"text":"following the elephant down the road"},"isCorrect":false},
+        {"id":"b","content":{"text":"agreeing that the elephant is a fan"},"isCorrect":false},
+        {"id":"c","content":{"text":"sitting by the road and arguing"},"isCorrect":true},
+        {"id":"d","content":{"text":"thanking the driver for his help"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 10 says they sat by the roadside all day and quarreled about the elephant."},
+      "difficultyTier": "easy",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.3.1"],
+      "dok": 1,
+      "hint": {"text":"Look at the last paragraph."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

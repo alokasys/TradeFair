@@ -1,0 +1,103 @@
+{
+  "skillId": "math-6-divide-fractions",
+  "subject": "math",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_17a60f2f48cfab02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"1/2 ÷ 1/4 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"1/8"},"isCorrect":false},
+        {"id":"b","content":{"text":"1/2"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":true},
+        {"id":"d","content":{"text":"8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Multiply by the reciprocal: 1/2 × 4/1 = 4/2 = 2."},
+      "difficultyTier": "easy",
+      "tags": ["fractions","division"],
+      "irt": {"a":1,"b":-1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7e7b1caca80e7062",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"2/3 ÷ 1/3 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"2/9"},"isCorrect":false},
+        {"id":"b","content":{"text":"2"},"isCorrect":true},
+        {"id":"c","content":{"text":"3"},"isCorrect":false},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Multiply by the reciprocal: 2/3 × 3/1 = 6/3 = 2."},
+      "difficultyTier": "easy",
+      "tags": ["fractions","division"],
+      "irt": {"a":1,"b":-0.9,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e31ab17432758938",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"3/4 ÷ 1/2 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"3/8"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"1 1/2"},"isCorrect":true},
+        {"id":"d","content":{"text":"2"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Multiply by the reciprocal: 3/4 × 2/1 = 6/4 = 1 1/2."},
+      "difficultyTier": "medium",
+      "tags": ["fractions","division"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3c674cf6a4625493",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"5/6 ÷ 2/3 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"5/9"},"isCorrect":false},
+        {"id":"b","content":{"text":"5/4"},"isCorrect":true},
+        {"id":"c","content":{"text":"4/5"},"isCorrect":false},
+        {"id":"d","content":{"text":"10/18"},"isCorrect":false}
+      ],
+      "explanation": {"text":"5/6 × 3/2 = 15/12 = 5/4."},
+      "difficultyTier": "medium",
+      "tags": ["fractions","division"],
+      "irt": {"a":1,"b":0.3,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2177a50701fac41d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many 1/4-cup servings are in 2 cups of flour?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"6"},"isCorrect":false},
+        {"id":"c","content":{"text":"8"},"isCorrect":true},
+        {"id":"d","content":{"text":"10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"2 ÷ 1/4 = 2 × 4 = 8 servings."},
+      "difficultyTier": "medium",
+      "tags": ["fractions","word-problem"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5a5c41d205e03f43",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"2 1/2 ÷ 1/2 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"1 1/4"},"isCorrect":false},
+        {"id":"b","content":{"text":"2 1/2"},"isCorrect":false},
+        {"id":"c","content":{"text":"5"},"isCorrect":true},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"2 1/2 = 5/2. 5/2 ÷ 1/2 = 5/2 × 2/1 = 5."},
+      "difficultyTier": "hard",
+      "tags": ["fractions","mixed-numbers"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

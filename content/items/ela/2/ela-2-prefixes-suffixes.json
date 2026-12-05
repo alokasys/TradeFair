@@ -1,0 +1,983 @@
+{
+  "skillId": "ela-2-prefixes-suffixes",
+  "subject": "ela",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_e55430dcb215d0ca",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The prefix \"un-\" means:"},
+      "options": [
+        {"id":"a","content":{"text":"again"},"isCorrect":false},
+        {"id":"b","content":{"text":"not"},"isCorrect":true},
+        {"id":"c","content":{"text":"before"},"isCorrect":false},
+        {"id":"d","content":{"text":"after"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The prefix \"un-\" means NOT. For example: unhappy means not happy."},
+      "difficultyTier": "easy",
+      "tags": ["prefixes","vocabulary"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4ce62584b596fa12",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"retell\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"to tell before"},"isCorrect":false},
+        {"id":"b","content":{"text":"to tell again"},"isCorrect":true},
+        {"id":"c","content":{"text":"to not tell"},"isCorrect":false},
+        {"id":"d","content":{"text":"to tell after"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Re-\" means again. \"Retell\" means to tell again."},
+      "difficultyTier": "easy",
+      "tags": ["prefixes","vocabulary"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_968800430ea1c80c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The suffix \"-ful\" means:"},
+      "options": [
+        {"id":"a","content":{"text":"without"},"isCorrect":false},
+        {"id":"b","content":{"text":"full of"},"isCorrect":true},
+        {"id":"c","content":{"text":"one who"},"isCorrect":false},
+        {"id":"d","content":{"text":"before"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"-ful\" means full of. Joyful = full of joy."},
+      "difficultyTier": "easy",
+      "tags": ["suffixes","vocabulary"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b4f37c2633927c47",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"careful\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"not caring"},"isCorrect":false},
+        {"id":"b","content":{"text":"full of care"},"isCorrect":true},
+        {"id":"c","content":{"text":"care again"},"isCorrect":false},
+        {"id":"d","content":{"text":"before caring"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Careful\" = care + -ful. It means full of care, or taking care to avoid problems."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","vocabulary"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e62d94a9ba4ef0bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the prefix \"un-\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"not, describing a simple opposite state"},"isCorrect":true},
+        {"id":"b","content":{"text":"again"},"isCorrect":false},
+        {"id":"c","content":{"text":"before"},"isCorrect":false},
+        {"id":"d","content":{"text":"not, describing the reverse of an action"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The prefix \"un-\" means not, describing a simple opposite state."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9843efbb5a5c88d8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"unhappy\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"do again"},"isCorrect":false},
+        {"id":"b","content":{"text":"not able"},"isCorrect":false},
+        {"id":"c","content":{"text":"not fair"},"isCorrect":false},
+        {"id":"d","content":{"text":"not happy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"unhappy\" means not happy (the prefix \"un-\" means not, describing a simple opposite state)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e7bcc9c9d2835c8a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"unable\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"not happy"},"isCorrect":false},
+        {"id":"b","content":{"text":"not able"},"isCorrect":true},
+        {"id":"c","content":{"text":"not fair"},"isCorrect":false},
+        {"id":"d","content":{"text":"do again"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"unable\" means not able (the prefix \"un-\" means not, describing a simple opposite state)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_af6b4f3893535d1b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"unfair\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"not able"},"isCorrect":false},
+        {"id":"b","content":{"text":"not happy"},"isCorrect":false},
+        {"id":"c","content":{"text":"not fair"},"isCorrect":true},
+        {"id":"d","content":{"text":"do again"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"unfair\" means not fair (the prefix \"un-\" means not, describing a simple opposite state)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2b78b80606e345c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the prefix \"re-\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"wrongly or badly"},"isCorrect":false},
+        {"id":"b","content":{"text":"before"},"isCorrect":false},
+        {"id":"c","content":{"text":"not, describing the reverse of an action"},"isCorrect":false},
+        {"id":"d","content":{"text":"again"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The prefix \"re-\" means again."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2bbaa5efef94941b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"redo\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"write again"},"isCorrect":false},
+        {"id":"b","content":{"text":"play again"},"isCorrect":false},
+        {"id":"c","content":{"text":"do again"},"isCorrect":true},
+        {"id":"d","content":{"text":"view before"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"redo\" means do again (the prefix \"re-\" means again)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9aa242b7838b5ba4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"replay\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"view before"},"isCorrect":false},
+        {"id":"b","content":{"text":"do again"},"isCorrect":false},
+        {"id":"c","content":{"text":"write again"},"isCorrect":false},
+        {"id":"d","content":{"text":"play again"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"replay\" means play again (the prefix \"re-\" means again)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d41f4739918b0493",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"rewrite\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"write again"},"isCorrect":true},
+        {"id":"b","content":{"text":"do again"},"isCorrect":false},
+        {"id":"c","content":{"text":"play again"},"isCorrect":false},
+        {"id":"d","content":{"text":"view before"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"rewrite\" means write again (the prefix \"re-\" means again)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9b1fd218796c0611",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the prefix \"pre-\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"wrongly or badly"},"isCorrect":false},
+        {"id":"b","content":{"text":"not, describing the reverse of an action"},"isCorrect":false},
+        {"id":"c","content":{"text":"before"},"isCorrect":true},
+        {"id":"d","content":{"text":"too much"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The prefix \"pre-\" means before."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fd2e0e3a9b2af51f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"preview\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"heat before"},"isCorrect":false},
+        {"id":"b","content":{"text":"test before"},"isCorrect":false},
+        {"id":"c","content":{"text":"view before"},"isCorrect":true},
+        {"id":"d","content":{"text":"not agree"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"preview\" means view before (the prefix \"pre-\" means before)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f75e8e40758e347d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"pretest\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"view before"},"isCorrect":false},
+        {"id":"b","content":{"text":"test before"},"isCorrect":true},
+        {"id":"c","content":{"text":"heat before"},"isCorrect":false},
+        {"id":"d","content":{"text":"not agree"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pretest\" means test before (the prefix \"pre-\" means before)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eefe0c5e893d87d1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"preheat\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"test before"},"isCorrect":false},
+        {"id":"b","content":{"text":"view before"},"isCorrect":false},
+        {"id":"c","content":{"text":"heat before"},"isCorrect":true},
+        {"id":"d","content":{"text":"not agree"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"preheat\" means heat before (the prefix \"pre-\" means before)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_05da531f11648fc3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the prefix \"dis-\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"not enough, or below"},"isCorrect":false},
+        {"id":"b","content":{"text":"wrongly or badly"},"isCorrect":false},
+        {"id":"c","content":{"text":"too much, or over"},"isCorrect":false},
+        {"id":"d","content":{"text":"not, or the opposite of"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Dis- means not, or the opposite of: disagree means not agree, and disappear is the opposite of appear."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7271e5182d165b1b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"disagree\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"spell wrongly"},"isCorrect":false},
+        {"id":"b","content":{"text":"not like"},"isCorrect":false},
+        {"id":"c","content":{"text":"the opposite of appear"},"isCorrect":false},
+        {"id":"d","content":{"text":"not agree"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"disagree\" means not agree (the prefix \"dis-\" means not, describing the reverse of an action)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d5e879a4a77fcc23",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"dislike\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"not agree"},"isCorrect":false},
+        {"id":"b","content":{"text":"not like"},"isCorrect":true},
+        {"id":"c","content":{"text":"the opposite of appear"},"isCorrect":false},
+        {"id":"d","content":{"text":"spell wrongly"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"dislike\" means not like (the prefix \"dis-\" means not, describing the reverse of an action)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_345fd5cba00c0698",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"disappear\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"to spell a word wrongly"},"isCorrect":false},
+        {"id":"b","content":{"text":"to not agree with someone"},"isCorrect":false},
+        {"id":"c","content":{"text":"to not like something"},"isCorrect":false},
+        {"id":"d","content":{"text":"the opposite of appear"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Dis- means not, or the opposite of, so disappear is the opposite of appear: to go out of sight."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_285a0afdc2c9d95c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the prefix \"mis-\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"not, describing a simple opposite state"},"isCorrect":false},
+        {"id":"b","content":{"text":"too much"},"isCorrect":false},
+        {"id":"c","content":{"text":"not enough, or below"},"isCorrect":false},
+        {"id":"d","content":{"text":"wrongly or badly"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The prefix \"mis-\" means wrongly or badly."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b2f6643a4ceffa20",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"misspell\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"eat too much"},"isCorrect":false},
+        {"id":"b","content":{"text":"read wrongly"},"isCorrect":false},
+        {"id":"c","content":{"text":"treat badly"},"isCorrect":false},
+        {"id":"d","content":{"text":"spell wrongly"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"misspell\" means spell wrongly (the prefix \"mis-\" means wrongly or badly)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_02d0d7ecf84ab0e7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"misread\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"read wrongly"},"isCorrect":true},
+        {"id":"b","content":{"text":"spell wrongly"},"isCorrect":false},
+        {"id":"c","content":{"text":"treat badly"},"isCorrect":false},
+        {"id":"d","content":{"text":"eat too much"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"misread\" means read wrongly (the prefix \"mis-\" means wrongly or badly)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d49d2a4a9f2293cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"mistreat\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"treat badly"},"isCorrect":true},
+        {"id":"b","content":{"text":"spell wrongly"},"isCorrect":false},
+        {"id":"c","content":{"text":"read wrongly"},"isCorrect":false},
+        {"id":"d","content":{"text":"eat too much"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"mistreat\" means treat badly (the prefix \"mis-\" means wrongly or badly)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cab182f92dbd95ec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the prefix \"over-\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"not, describing a simple opposite state"},"isCorrect":false},
+        {"id":"b","content":{"text":"not enough, or below"},"isCorrect":false},
+        {"id":"c","content":{"text":"too much"},"isCorrect":true},
+        {"id":"d","content":{"text":"again"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The prefix \"over-\" means too much."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_92b21a0a3f01c251",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"overeat\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"fed not enough"},"isCorrect":false},
+        {"id":"b","content":{"text":"slept too much"},"isCorrect":false},
+        {"id":"c","content":{"text":"too full"},"isCorrect":false},
+        {"id":"d","content":{"text":"eat too much"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"overeat\" means eat too much (the prefix \"over-\" means too much)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ea1f8a423d7b3461",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"overslept\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"too full"},"isCorrect":false},
+        {"id":"b","content":{"text":"eat too much"},"isCorrect":false},
+        {"id":"c","content":{"text":"slept too much"},"isCorrect":true},
+        {"id":"d","content":{"text":"fed not enough"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"overslept\" means slept too much (the prefix \"over-\" means too much)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_486d59f1c272480f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"overfull\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"fed not enough"},"isCorrect":false},
+        {"id":"b","content":{"text":"eat too much"},"isCorrect":false},
+        {"id":"c","content":{"text":"slept too much"},"isCorrect":false},
+        {"id":"d","content":{"text":"too full"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"overfull\" means too full (the prefix \"over-\" means too much)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b34f80da21dbd52c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the prefix \"under-\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"not, describing a simple opposite state"},"isCorrect":false},
+        {"id":"b","content":{"text":"not enough, or below"},"isCorrect":true},
+        {"id":"c","content":{"text":"again"},"isCorrect":false},
+        {"id":"d","content":{"text":"before"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The prefix \"under-\" means not enough, or below."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_081de2ce2cb62c1a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"underfed\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"cooked not enough"},"isCorrect":false},
+        {"id":"b","content":{"text":"draw a line below"},"isCorrect":false},
+        {"id":"c","content":{"text":"fed not enough"},"isCorrect":true},
+        {"id":"d","content":{"text":"not happy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"underfed\" means fed not enough (the prefix \"under-\" means not enough, or below)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a243ace81f7e2548",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"underline\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"fed not enough"},"isCorrect":false},
+        {"id":"b","content":{"text":"draw a line below"},"isCorrect":true},
+        {"id":"c","content":{"text":"cooked not enough"},"isCorrect":false},
+        {"id":"d","content":{"text":"not happy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"underline\" means draw a line below (the prefix \"under-\" means not enough, or below)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d76772192c9ea651",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"undercooked\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"not happy"},"isCorrect":false},
+        {"id":"b","content":{"text":"fed not enough"},"isCorrect":false},
+        {"id":"c","content":{"text":"draw a line below"},"isCorrect":false},
+        {"id":"d","content":{"text":"cooked not enough"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"undercooked\" means cooked not enough (the prefix \"under-\" means not enough, or below)."},
+      "difficultyTier": "medium",
+      "tags": ["prefixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c24d0f31a2a85a69",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the suffix \"-ful\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"full of"},"isCorrect":true},
+        {"id":"b","content":{"text":"without"},"isCorrect":false},
+        {"id":"c","content":{"text":"a person who does something, or \"more\""},"isCorrect":false},
+        {"id":"d","content":{"text":"in a certain way"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The suffix \"-ful\" means full of."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9bce86c67656c9d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"joyful\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"full of color"},"isCorrect":false},
+        {"id":"b","content":{"text":"full of care"},"isCorrect":false},
+        {"id":"c","content":{"text":"full of joy"},"isCorrect":true},
+        {"id":"d","content":{"text":"without care"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"joyful\" means full of joy (the suffix \"-ful\" means full of)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4262314dd868bae5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"colorful\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"without care"},"isCorrect":false},
+        {"id":"b","content":{"text":"full of joy"},"isCorrect":false},
+        {"id":"c","content":{"text":"full of care"},"isCorrect":false},
+        {"id":"d","content":{"text":"full of color"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"colorful\" means full of color (the suffix \"-ful\" means full of)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_497e624a622fafc9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the suffix \"-less\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a person who does something, or \"more\""},"isCorrect":false},
+        {"id":"b","content":{"text":"without"},"isCorrect":true},
+        {"id":"c","content":{"text":"in a certain way"},"isCorrect":false},
+        {"id":"d","content":{"text":"able to be"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The suffix \"-less\" means without."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dfe2f37edd00aa77",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"careless\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"without care"},"isCorrect":true},
+        {"id":"b","content":{"text":"without hope"},"isCorrect":false},
+        {"id":"c","content":{"text":"without fear"},"isCorrect":false},
+        {"id":"d","content":{"text":"a person who teaches"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"careless\" means without care (the suffix \"-less\" means without)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7a057cac512a71a3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"hopeless\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"without fear"},"isCorrect":false},
+        {"id":"b","content":{"text":"without care"},"isCorrect":false},
+        {"id":"c","content":{"text":"without hope"},"isCorrect":true},
+        {"id":"d","content":{"text":"a person who teaches"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hopeless\" means without hope (the suffix \"-less\" means without)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c44ccf903a1e5268",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"fearless\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"without care"},"isCorrect":false},
+        {"id":"b","content":{"text":"without fear"},"isCorrect":true},
+        {"id":"c","content":{"text":"without hope"},"isCorrect":false},
+        {"id":"d","content":{"text":"a person who teaches"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"fearless\" means without fear (the suffix \"-less\" means without)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ae5081caffe665ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the suffix \"-er\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"in a certain way, as in quickly"},"isCorrect":false},
+        {"id":"b","content":{"text":"a person who does something, or \"more\""},"isCorrect":true},
+        {"id":"c","content":{"text":"able to be done, as in readable"},"isCorrect":false},
+        {"id":"d","content":{"text":"the state or quality of being"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The suffix -er can mean a person who does something (a teacher teaches) or more (taller means more tall)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ab84a5f6151c8a36",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"teacher\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a person who runs"},"isCorrect":false},
+        {"id":"b","content":{"text":"a person who teaches"},"isCorrect":true},
+        {"id":"c","content":{"text":"more fast"},"isCorrect":false},
+        {"id":"d","content":{"text":"in a quick way"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"teacher\" means a person who teaches (the suffix \"-er\" means a person who does something, or \"more\")."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cefb6fc780dc2758",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"runner\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"in a quick way"},"isCorrect":false},
+        {"id":"b","content":{"text":"a person who teaches"},"isCorrect":false},
+        {"id":"c","content":{"text":"more fast"},"isCorrect":false},
+        {"id":"d","content":{"text":"a person who runs"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"runner\" means a person who runs (the suffix \"-er\" means a person who does something, or \"more\")."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_af74fe68ef2afb15",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"faster\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"a person who teaches"},"isCorrect":false},
+        {"id":"b","content":{"text":"more fast"},"isCorrect":true},
+        {"id":"c","content":{"text":"a person who runs"},"isCorrect":false},
+        {"id":"d","content":{"text":"in a quick way"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"faster\" means more fast (the suffix \"-er\" means a person who does something, or \"more\")."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3bb2d582cfd2d03e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the suffix \"-ly\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"full of or having the quality of"},"isCorrect":false},
+        {"id":"b","content":{"text":"able to be"},"isCorrect":false},
+        {"id":"c","content":{"text":"the state or quality of being"},"isCorrect":false},
+        {"id":"d","content":{"text":"in a certain way"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The suffix \"-ly\" means in a certain way."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_37482c48b1f7b5ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"quickly\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"able to be washed"},"isCorrect":false},
+        {"id":"b","content":{"text":"in a slow way"},"isCorrect":false},
+        {"id":"c","content":{"text":"in a happy way"},"isCorrect":false},
+        {"id":"d","content":{"text":"in a quick way"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"quickly\" means in a quick way (the suffix \"-ly\" means in a certain way)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5f18f375d47f0200",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"slowly\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"in a happy way"},"isCorrect":false},
+        {"id":"b","content":{"text":"in a quick way"},"isCorrect":false},
+        {"id":"c","content":{"text":"in a slow way"},"isCorrect":true},
+        {"id":"d","content":{"text":"able to be washed"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"slowly\" means in a slow way (the suffix \"-ly\" means in a certain way)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_451db5f7274863b2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"happily\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"in a happy way"},"isCorrect":true},
+        {"id":"b","content":{"text":"in a quick way"},"isCorrect":false},
+        {"id":"c","content":{"text":"in a slow way"},"isCorrect":false},
+        {"id":"d","content":{"text":"able to be washed"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"happily\" means in a happy way (the suffix \"-ly\" means in a certain way)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_119bab22e8e451c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the suffix \"-able\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"full of or having the quality of"},"isCorrect":false},
+        {"id":"b","content":{"text":"the state or quality of being"},"isCorrect":false},
+        {"id":"c","content":{"text":"able to be"},"isCorrect":true},
+        {"id":"d","content":{"text":"full of"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The suffix \"-able\" means able to be."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9d2cbf15e7c9bc82",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"washable\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"able to be broken"},"isCorrect":false},
+        {"id":"b","content":{"text":"able to be washed"},"isCorrect":true},
+        {"id":"c","content":{"text":"able to be read"},"isCorrect":false},
+        {"id":"d","content":{"text":"the quality of being kind"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"washable\" means able to be washed (the suffix \"-able\" means able to be)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7ad4241969cebbf3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"breakable\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"able to be broken"},"isCorrect":true},
+        {"id":"b","content":{"text":"able to be washed"},"isCorrect":false},
+        {"id":"c","content":{"text":"able to be read"},"isCorrect":false},
+        {"id":"d","content":{"text":"the quality of being kind"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"breakable\" means able to be broken (the suffix \"-able\" means able to be)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_325cca74ab633b99",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"readable\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"the quality of being kind"},"isCorrect":false},
+        {"id":"b","content":{"text":"able to be washed"},"isCorrect":false},
+        {"id":"c","content":{"text":"able to be broken"},"isCorrect":false},
+        {"id":"d","content":{"text":"able to be read"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"readable\" means able to be read (the suffix \"-able\" means able to be)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2bffbfc5282cb7c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the suffix \"-ness\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"full of or having the quality of"},"isCorrect":false},
+        {"id":"b","content":{"text":"the state or quality of being"},"isCorrect":true},
+        {"id":"c","content":{"text":"full of"},"isCorrect":false},
+        {"id":"d","content":{"text":"without"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The suffix \"-ness\" means the state or quality of being."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_00ef5402fe8cc7a5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"kindness\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"the state of being happy"},"isCorrect":false},
+        {"id":"b","content":{"text":"the state of being dark"},"isCorrect":false},
+        {"id":"c","content":{"text":"the quality of being kind"},"isCorrect":true},
+        {"id":"d","content":{"text":"full of danger"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"kindness\" means the quality of being kind (the suffix \"-ness\" means the state or quality of being)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ec219530b11e39ee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"darkness\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"the quality of being kind"},"isCorrect":false},
+        {"id":"b","content":{"text":"the state of being dark"},"isCorrect":true},
+        {"id":"c","content":{"text":"the state of being happy"},"isCorrect":false},
+        {"id":"d","content":{"text":"full of danger"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"darkness\" means the state of being dark (the suffix \"-ness\" means the state or quality of being)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f68a8d603583fb51",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"happiness\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"the state of being dark"},"isCorrect":false},
+        {"id":"b","content":{"text":"the quality of being kind"},"isCorrect":false},
+        {"id":"c","content":{"text":"the state of being happy"},"isCorrect":true},
+        {"id":"d","content":{"text":"full of danger"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"happiness\" means the state of being happy (the suffix \"-ness\" means the state or quality of being)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8690f592212e78e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does the suffix \"-ous\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"full of"},"isCorrect":false},
+        {"id":"b","content":{"text":"full of or having the quality of"},"isCorrect":true},
+        {"id":"c","content":{"text":"without"},"isCorrect":false},
+        {"id":"d","content":{"text":"a person who does something, or \"more\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"The suffix \"-ous\" means full of or having the quality of."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3549b17722b7fb31",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"dangerous\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"full of joy"},"isCorrect":false},
+        {"id":"b","content":{"text":"having the quality of fame"},"isCorrect":false},
+        {"id":"c","content":{"text":"full of nervousness"},"isCorrect":false},
+        {"id":"d","content":{"text":"full of danger"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"dangerous\" means full of danger (the suffix \"-ous\" means full of or having the quality of)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d48695e0783522c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"famous\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"full of joy"},"isCorrect":false},
+        {"id":"b","content":{"text":"full of danger"},"isCorrect":false},
+        {"id":"c","content":{"text":"full of nervousness"},"isCorrect":false},
+        {"id":"d","content":{"text":"having the quality of fame"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"famous\" means having the quality of fame (the suffix \"-ous\" means full of or having the quality of)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b96000d9e86db894",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"nervous\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"having the quality of fame"},"isCorrect":false},
+        {"id":"b","content":{"text":"full of danger"},"isCorrect":false},
+        {"id":"c","content":{"text":"full of nervousness"},"isCorrect":true},
+        {"id":"d","content":{"text":"full of joy"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"nervous\" means full of nervousness (the suffix \"-ous\" means full of or having the quality of)."},
+      "difficultyTier": "medium",
+      "tags": ["suffixes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8725080586938932",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A prefix is added to:"},
+      "options": [
+        {"id":"a","content":{"text":"The END of a word"},"isCorrect":false},
+        {"id":"b","content":{"text":"The BEGINNING of a word"},"isCorrect":true},
+        {"id":"c","content":{"text":"The MIDDLE of a word"},"isCorrect":false},
+        {"id":"d","content":{"text":"Another word next to it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A prefix is attached to the start (beginning) of a word to change its meaning."},
+      "difficultyTier": "easy",
+      "tags": ["prefixes","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_38b02df4b818c97a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A suffix is added to:"},
+      "options": [
+        {"id":"a","content":{"text":"The MIDDLE of a word"},"isCorrect":false},
+        {"id":"b","content":{"text":"The BEGINNING of a word"},"isCorrect":false},
+        {"id":"c","content":{"text":"The END of a word"},"isCorrect":true},
+        {"id":"d","content":{"text":"Another word next to it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A suffix is attached to the end of a word to change its meaning."},
+      "difficultyTier": "easy",
+      "tags": ["suffixes","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

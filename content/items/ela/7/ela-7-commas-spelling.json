@@ -1,0 +1,1099 @@
+{
+  "skillId": "ela-7-commas-spelling",
+  "subject": "ela",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_d454b3a7cdcfe4ed",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the movie uses a comma correctly between adjectives?"},
+      "options": [
+        {"id":"a","content":{"text":"It was a fascinating enjoyable, movie."},"isCorrect":false},
+        {"id":"b","content":{"text":"It was a, fascinating enjoyable movie."},"isCorrect":false},
+        {"id":"c","content":{"text":"It was, a fascinating enjoyable movie."},"isCorrect":false},
+        {"id":"d","content":{"text":"It was a fascinating, enjoyable movie."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Fascinating\" and \"enjoyable\" each describe the movie equally, so a comma goes between them. No comma goes between the last adjective and the noun."},
+      "hint": {"text":"Put the comma between the two describing words, not after them."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_484445a6b54b0466",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence should NOT get a comma between its adjectives?"},
+      "options": [
+        {"id":"a","content":{"text":"She has a kind generous heart."},"isCorrect":false},
+        {"id":"b","content":{"text":"He wore an old green shirt."},"isCorrect":true},
+        {"id":"c","content":{"text":"It was a long boring speech."},"isCorrect":false},
+        {"id":"d","content":{"text":"We walked down a dark narrow alley."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Green shirt\" works as a unit, and \"green old shirt\" sounds wrong, so \"old green\" takes no comma. The other pairs can be switched or joined with \"and,\" so they need commas."},
+      "hint": {"text":"Try switching the two adjectives. Which pair sounds wrong switched?"},
+      "difficultyTier": "hard",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_72270c1cee6be8e6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which test tells you that \"bright, cheerful\" are coordinate adjectives?"},
+      "options": [
+        {"id":"a","content":{"text":"You can switch their order and put \"and\" between them."},"isCorrect":true},
+        {"id":"b","content":{"text":"They both end with the very same letter."},"isCorrect":false},
+        {"id":"c","content":{"text":"They both describe the color of the noun."},"isCorrect":false},
+        {"id":"d","content":{"text":"They both come right after the noun they describe."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Coordinate adjectives describe the noun equally. \"Cheerful, bright\" and \"bright and cheerful\" both sound natural."},
+      "hint": {"text":"What two changes can you try with the adjectives?"},
+      "difficultyTier": "medium",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d0c6f57ba46b41b8",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which phrases have adjectives that need a comma between them? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a smart funny friend"},"isCorrect":true},
+        {"id":"b","content":{"text":"a cold rainy day"},"isCorrect":true},
+        {"id":"c","content":{"text":"three red apples"},"isCorrect":false},
+        {"id":"d","content":{"text":"a loud annoying alarm"},"isCorrect":true},
+        {"id":"e","content":{"text":"a big wooden box"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"\"Cold and rainy,\" \"loud and annoying\" and \"smart and funny\" sound natural, so they need commas. \"Red three apples\" and \"wooden big box\" sound wrong, so those take no comma."},
+      "hint": {"text":"For each pair, try putting \"and\" between the adjectives."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a0964b5df7abe2de",
+      "questionType": "true_false",
+      "prompt": {"text":"\"A cute little puppy\" needs a comma between \"cute\" and \"little.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Little puppy\" works as a unit, and \"little cute puppy\" sounds wrong, so no comma is needed."},
+      "hint": {"text":"Try switching the adjectives."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ec93ece2e3cfcba7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does the comma go in \"We hiked up the steep rocky trail\"?"},
+      "options": [
+        {"id":"a","content":{"text":"between \"hiked\" and \"up\""},"isCorrect":false},
+        {"id":"b","content":{"text":"between \"steep\" and \"rocky\""},"isCorrect":true},
+        {"id":"c","content":{"text":"between \"the\" and \"steep\""},"isCorrect":false},
+        {"id":"d","content":{"text":"between \"rocky\" and \"trail\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Steep\" and \"rocky\" equally describe the trail (\"rocky, steep trail\" works too), so the comma goes between them."},
+      "hint": {"text":"Find the two adjectives that describe the trail."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0bafd0a369821131",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is there no comma in \"two large brown dogs\"?"},
+      "options": [
+        {"id":"a","content":{"text":"There are more than two adjectives here."},"isCorrect":false},
+        {"id":"b","content":{"text":"The noun after them is a plural noun."},"isCorrect":false},
+        {"id":"c","content":{"text":"Switching them or adding 'and' sounds wrong."},"isCorrect":true},
+        {"id":"d","content":{"text":"Number words need a comma after them."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Brown large two dogs\" and \"two and large and brown dogs\" sound wrong, so the adjectives are not coordinate and take no commas."},
+      "hint": {"text":"Try the switch test and the \"and\" test."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e62ee28268915eae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the kitten uses a comma correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"We adopted a, playful curious kitten."},"isCorrect":false},
+        {"id":"b","content":{"text":"We adopted a playful, curious kitten."},"isCorrect":true},
+        {"id":"c","content":{"text":"We adopted, a playful curious kitten."},"isCorrect":false},
+        {"id":"d","content":{"text":"We adopted a playful curious, kitten."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Playful\" and \"curious\" describe the kitten equally, so a comma goes between them."},
+      "hint": {"text":"Put the comma between the two adjectives."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b321fadbf0319101",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the sweater is punctuated correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"She knitted a warm, wool sweater."},"isCorrect":false},
+        {"id":"b","content":{"text":"She knitted a, warm wool sweater."},"isCorrect":false},
+        {"id":"c","content":{"text":"She knitted a warm wool, sweater."},"isCorrect":false},
+        {"id":"d","content":{"text":"She knitted a warm wool sweater."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Wool sweater\" is a unit, and \"wool warm sweater\" sounds wrong, so no comma goes between \"warm\" and \"wool.\""},
+      "hint": {"text":"Does \"wool warm sweater\" sound natural?"},
+      "difficultyTier": "hard",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f4d6d8be5d56c0e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence uses commas correctly with three coordinate adjectives?"},
+      "options": [
+        {"id":"a","content":{"text":"It was a long hot, tiring hike."},"isCorrect":false},
+        {"id":"b","content":{"text":"It was a long, hot, tiring, hike."},"isCorrect":false},
+        {"id":"c","content":{"text":"It was a long, hot, tiring hike."},"isCorrect":true},
+        {"id":"d","content":{"text":"It was a, long, hot, tiring hike."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each coordinate adjective is separated by a comma, but no comma goes after the last one, before the noun."},
+      "hint": {"text":"Commas go between the adjectives, never before the noun."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bedd764dfdd0b8b8",
+      "questionType": "true_false",
+      "prompt": {"text":"Coordinate adjectives, which describe a noun equally, are separated by a comma."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In \"a cold, windy night,\" cold and windy each describe the night, so a comma separates them."},
+      "hint": {"text":"Think of \"a long, boring speech.\""},
+      "difficultyTier": "easy",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_24a11e9a4deafe8f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the hallway uses a comma correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"We walked down a, long narrow hallway."},"isCorrect":false},
+        {"id":"b","content":{"text":"We walked down a long narrow, hallway."},"isCorrect":false},
+        {"id":"c","content":{"text":"We walked down a long, narrow hallway."},"isCorrect":true},
+        {"id":"d","content":{"text":"We walked, down a long narrow hallway."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Long\" and \"narrow\" equally describe the hallway, so a comma goes between them."},
+      "hint": {"text":"Find the two adjectives and put the comma between them."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ac2f3d5a356348cb",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these sentences about campers and coins are punctuated correctly? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"The tired, hungry campers ate dinner."},"isCorrect":true},
+        {"id":"b","content":{"text":"I found three, shiny pennies."},"isCorrect":false},
+        {"id":"c","content":{"text":"I found three shiny pennies."},"isCorrect":true},
+        {"id":"d","content":{"text":"The tired hungry, campers ate dinner."},"isCorrect":false},
+        {"id":"e","content":{"text":"It was a bright, sunny morning."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Tired and hungry, and bright and sunny, are coordinate, so they take commas. \"Three shiny\" is not coordinate, and no comma ever goes right before the noun."},
+      "hint": {"text":"Use the \"and\" test, and check for commas before nouns."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bcc30250ea0dda29",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In which phrase are the adjectives coordinate, equal and switchable?"},
+      "options": [
+        {"id":"a","content":{"text":"five small fish"},"isCorrect":false},
+        {"id":"b","content":{"text":"a brave, loyal dog"},"isCorrect":true},
+        {"id":"c","content":{"text":"an old stone wall"},"isCorrect":false},
+        {"id":"d","content":{"text":"a dark blue sky"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Loyal, brave dog\" and \"brave and loyal dog\" both sound natural. In the others, switching the adjectives sounds wrong."},
+      "hint": {"text":"Try switching the adjectives in each phrase."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4a5484612a9009a9",
+      "questionType": "true_false",
+      "prompt": {"text":"In \"a dark blue sky,\" a comma belongs between \"dark\" and \"blue.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Dark\" describes the shade of blue, not the sky by itself, so no comma is used."},
+      "hint": {"text":"Is the sky dark and blue, or a dark shade of blue?"},
+      "difficultyTier": "hard",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a0564f235f08f60c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision correctly punctuates \"The old creaky wooden stairs groaned\"?"},
+      "options": [
+        {"id":"a","content":{"text":"The old creaky, wooden stairs groaned."},"isCorrect":false},
+        {"id":"b","content":{"text":"The, old creaky wooden stairs groaned."},"isCorrect":false},
+        {"id":"c","content":{"text":"The old, creaky, wooden stairs groaned."},"isCorrect":false},
+        {"id":"d","content":{"text":"The old, creaky wooden stairs groaned."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Old\" and \"creaky\" are coordinate, so a comma separates them. \"Wooden stairs\" is a unit, so no comma goes before \"wooden.\""},
+      "hint": {"text":"Test each pair: old and creaky? creaky and wooden?"},
+      "difficultyTier": "hard",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bc55cfc90a3f0545",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the night uses a comma correctly between two describing words?"},
+      "options": [
+        {"id":"a","content":{"text":"It was a cold windy, night."},"isCorrect":false},
+        {"id":"b","content":{"text":"It was a, cold windy night."},"isCorrect":false},
+        {"id":"c","content":{"text":"It was, a cold windy night."},"isCorrect":false},
+        {"id":"d","content":{"text":"It was a cold, windy night."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Cold\" and \"windy\" equally describe the night, so a comma goes between them."},
+      "hint": {"text":"Put the comma between the two adjectives."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5a289b6c30063cbb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"The friendly old man waved.\" Should there be a comma after \"friendly\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Yes, because there are two adjectives."},"isCorrect":false},
+        {"id":"b","content":{"text":"No, because \"man\" is a noun."},"isCorrect":false},
+        {"id":"c","content":{"text":"No, because \"old friendly man\" sounds wrong."},"isCorrect":true},
+        {"id":"d","content":{"text":"Yes, because \"old\" is a color word."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Having two adjectives isn't enough. \"Old man\" works as a unit, so \"friendly old man\" takes no comma."},
+      "hint": {"text":"Try switching the two adjectives."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b42090a0c66c779b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the storm uses commas correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"A sudden, violent, storm hit the coast."},"isCorrect":false},
+        {"id":"b","content":{"text":"A sudden violent, storm hit the coast."},"isCorrect":false},
+        {"id":"c","content":{"text":"A, sudden violent storm hit the coast."},"isCorrect":false},
+        {"id":"d","content":{"text":"A sudden, violent storm hit the coast."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Sudden\" and \"violent\" equally describe the storm, so a comma separates them, with no comma before \"storm.\""},
+      "hint": {"text":"Commas go between coordinate adjectives, not before the noun."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_10dd5a66d7fff35f",
+      "questionType": "true_false",
+      "prompt": {"text":"If putting \"and\" between two adjectives sounds natural, they usually need a comma."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The \"and\" test is a quick check for coordinate adjectives: \"a long and boring speech\" sounds fine, so write \"a long, boring speech.\""},
+      "hint": {"text":"Try it with \"a long boring speech.\""},
+      "difficultyTier": "easy",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ce0d20614247f26d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which phrase needs a comma between its adjectives?"},
+      "options": [
+        {"id":"a","content":{"text":"a large brick house"},"isCorrect":false},
+        {"id":"b","content":{"text":"two blue pens"},"isCorrect":false},
+        {"id":"c","content":{"text":"her first soccer game"},"isCorrect":false},
+        {"id":"d","content":{"text":"a heavy awkward box"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Heavy and awkward\" sounds natural, so they are coordinate. In the others, switching or adding \"and\" sounds wrong."},
+      "hint": {"text":"Try the \"and\" test on each phrase."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fdfa6959f171f72f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the dog uses a comma correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"Our, neighbor has a big friendly dog."},"isCorrect":false},
+        {"id":"b","content":{"text":"Our neighbor has a big, friendly dog."},"isCorrect":true},
+        {"id":"c","content":{"text":"Our neighbor has a big friendly, dog."},"isCorrect":false},
+        {"id":"d","content":{"text":"Our neighbor has a, big friendly dog."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Big\" and \"friendly\" each describe the dog, so a comma goes between them."},
+      "hint": {"text":"Find the two describing words."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_142592bfbc50e271",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the soup is punctuated correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"We ate hot chicken noodle soup."},"isCorrect":true},
+        {"id":"b","content":{"text":"We ate hot chicken, noodle soup."},"isCorrect":false},
+        {"id":"c","content":{"text":"We ate hot, chicken, noodle soup."},"isCorrect":false},
+        {"id":"d","content":{"text":"We ate, hot chicken noodle soup."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Chicken noodle soup\" names one kind of soup, and \"hot\" describes it. None of these words are coordinate, so no commas are needed."},
+      "hint": {"text":"Is \"chicken noodle soup\" one kind of soup?"},
+      "difficultyTier": "medium",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3d2b378e850af94b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? Her ___ told her to return the wallet she found."},
+      "options": [
+        {"id":"a","content":{"text":"conscience"},"isCorrect":true},
+        {"id":"b","content":{"text":"consciense"},"isCorrect":false},
+        {"id":"c","content":{"text":"concience"},"isCorrect":false},
+        {"id":"d","content":{"text":"conscence"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Conscience is con + science: con-science."},
+      "hint": {"text":"The word \"science\" is inside it."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6fbd129c85339d46",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? A solar eclipse is a rare ___."},
+      "options": [
+        {"id":"a","content":{"text":"ocurrence"},"isCorrect":false},
+        {"id":"b","content":{"text":"occurence"},"isCorrect":false},
+        {"id":"c","content":{"text":"occurrence"},"isCorrect":true},
+        {"id":"d","content":{"text":"occurrance"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Occurrence has two c's, two r's and ends in -ence: oc-cur-rence."},
+      "hint": {"text":"Double both the c and the r."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_96c733c477775687",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? The building closed for ___ on the elevators."},
+      "options": [
+        {"id":"a","content":{"text":"maintanance"},"isCorrect":false},
+        {"id":"b","content":{"text":"maintenence"},"isCorrect":false},
+        {"id":"c","content":{"text":"maintainance"},"isCorrect":false},
+        {"id":"d","content":{"text":"maintenance"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Maintenance drops the \"ai\" of maintain: main-te-nance."},
+      "hint": {"text":"It does not keep the \"ai\" from \"maintain.\""},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bce8879055cf2d24",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? The dictionary shows the ___ of each word."},
+      "options": [
+        {"id":"a","content":{"text":"pronounciation"},"isCorrect":false},
+        {"id":"b","content":{"text":"pronunciation"},"isCorrect":true},
+        {"id":"c","content":{"text":"pronunciaton"},"isCorrect":false},
+        {"id":"d","content":{"text":"pronuntiation"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pronunciation drops the o of \"pronounce\": pro-nun-ci-a-tion."},
+      "hint": {"text":"It is not spelled like \"pronounce\" in the middle."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1b5fea0225955f4f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? Please come to the office ___."},
+      "options": [
+        {"id":"a","content":{"text":"imediately"},"isCorrect":false},
+        {"id":"b","content":{"text":"immediately"},"isCorrect":true},
+        {"id":"c","content":{"text":"immediatly"},"isCorrect":false},
+        {"id":"d","content":{"text":"immediatley"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Immediately is immediate + ly, keeping the e: im-me-di-ate-ly."},
+      "hint": {"text":"Start with \"immediate,\" then add -ly."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f3a5d16c08a7cadf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? The store is in a ___ spot near the bus stop."},
+      "options": [
+        {"id":"a","content":{"text":"conveniant"},"isCorrect":false},
+        {"id":"b","content":{"text":"convienient"},"isCorrect":false},
+        {"id":"c","content":{"text":"convenient"},"isCorrect":true},
+        {"id":"d","content":{"text":"convenent"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Convenient ends in -ient: con-ven-ient."},
+      "hint": {"text":"The ending sounds like \"yent\" and is spelled -ient."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_41f0d934b608895c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? We must protect the ___ from pollution."},
+      "options": [
+        {"id":"a","content":{"text":"environmant"},"isCorrect":false},
+        {"id":"b","content":{"text":"enviroment"},"isCorrect":false},
+        {"id":"c","content":{"text":"enviornment"},"isCorrect":false},
+        {"id":"d","content":{"text":"environment"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Environment has an n before the -ment: en-vi-ron-ment."},
+      "hint": {"text":"Say every sound: en-vi-ron-ment."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c7e44974425916bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? Over time, you will ___ new skills."},
+      "options": [
+        {"id":"a","content":{"text":"acquire"},"isCorrect":true},
+        {"id":"b","content":{"text":"aquire"},"isCorrect":false},
+        {"id":"c","content":{"text":"acquier"},"isCorrect":false},
+        {"id":"d","content":{"text":"accquire"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Acquire has a c before the q: ac-quire."},
+      "hint": {"text":"There is a c hiding before the q."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2c172497e0c7fb08",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? It was ___ from his smile that he had won."},
+      "options": [
+        {"id":"a","content":{"text":"apparent"},"isCorrect":true},
+        {"id":"b","content":{"text":"apparrent"},"isCorrect":false},
+        {"id":"c","content":{"text":"apparant"},"isCorrect":false},
+        {"id":"d","content":{"text":"aparent"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Apparent has two p's and ends in -ent: ap-par-ent."},
+      "hint": {"text":"Double the p, and end with -ent."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9500ee7405cdbb13",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? The ___ voted to plan a spring dance."},
+      "options": [
+        {"id":"a","content":{"text":"committee"},"isCorrect":true},
+        {"id":"b","content":{"text":"commitee"},"isCorrect":false},
+        {"id":"c","content":{"text":"comittee"},"isCorrect":false},
+        {"id":"d","content":{"text":"committe"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Committee doubles the m, the t and the e: com-mit-tee."},
+      "hint": {"text":"Three letters are doubled."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9460a2e22d50431c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? Please don't ___; the fish was not that big."},
+      "options": [
+        {"id":"a","content":{"text":"exagerrate"},"isCorrect":false},
+        {"id":"b","content":{"text":"exagerate"},"isCorrect":false},
+        {"id":"c","content":{"text":"exaggerate"},"isCorrect":true},
+        {"id":"d","content":{"text":"exxagerate"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Exaggerate has two g's and one r: ex-ag-ger-ate."},
+      "hint": {"text":"Double the g, not the r."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9037a9798fa3f262",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? A flash of ___ lit up the sky during the storm."},
+      "options": [
+        {"id":"a","content":{"text":"lightning"},"isCorrect":true},
+        {"id":"b","content":{"text":"lightening"},"isCorrect":false},
+        {"id":"c","content":{"text":"litening"},"isCorrect":false},
+        {"id":"d","content":{"text":"lightnin"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The flash in a storm is \"lightning,\" with no e. \"Lightening\" means making something lighter."},
+      "hint": {"text":"The storm word has no e in the middle."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bf6bd2e7296022a8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? A ___ is a period of one thousand years."},
+      "options": [
+        {"id":"a","content":{"text":"milennium"},"isCorrect":false},
+        {"id":"b","content":{"text":"millennium"},"isCorrect":true},
+        {"id":"c","content":{"text":"millenneum"},"isCorrect":false},
+        {"id":"d","content":{"text":"millenium"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Millennium has two l's and two n's: mil-len-ni-um."},
+      "hint": {"text":"Double both the l and the n."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_680b88aa7e27711c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? The old map was his most prized ___."},
+      "options": [
+        {"id":"a","content":{"text":"possesion"},"isCorrect":false},
+        {"id":"b","content":{"text":"posession"},"isCorrect":false},
+        {"id":"c","content":{"text":"posesion"},"isCorrect":false},
+        {"id":"d","content":{"text":"possession"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Possession has two sets of double s: pos-ses-sion."},
+      "hint": {"text":"There are two pairs of s's."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7fe47f3d68d95408",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? Please fill out the ___ about the school lunch menu."},
+      "options": [
+        {"id":"a","content":{"text":"questionnair"},"isCorrect":false},
+        {"id":"b","content":{"text":"questionnaire"},"isCorrect":true},
+        {"id":"c","content":{"text":"questionaire"},"isCorrect":false},
+        {"id":"d","content":{"text":"questionnare"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Questionnaire has two n's and ends in -aire: ques-tion-naire."},
+      "hint": {"text":"Double the n, and end with -aire."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_36a606578da12897",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? Check the bus ___ to see when it leaves."},
+      "options": [
+        {"id":"a","content":{"text":"schedual"},"isCorrect":false},
+        {"id":"b","content":{"text":"schedule"},"isCorrect":true},
+        {"id":"c","content":{"text":"shedule"},"isCorrect":false},
+        {"id":"d","content":{"text":"scedule"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Schedule starts with \"sch\" and ends in -dule: sched-ule."},
+      "hint": {"text":"It starts with the same letters as \"school.\""},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1aef28f1dd3cbe3b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? The bake sale was very ___ and raised $300."},
+      "options": [
+        {"id":"a","content":{"text":"sucessful"},"isCorrect":false},
+        {"id":"b","content":{"text":"successfull"},"isCorrect":false},
+        {"id":"c","content":{"text":"succesful"},"isCorrect":false},
+        {"id":"d","content":{"text":"successful"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Successful has two c's, two s's and one l at the end: suc-cess-ful."},
+      "hint": {"text":"Double the c and the s; -ful has one l."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8393ae624b6f604b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? Please ___ the rug in the living room."},
+      "options": [
+        {"id":"a","content":{"text":"vacuum"},"isCorrect":true},
+        {"id":"b","content":{"text":"vaccum"},"isCorrect":false},
+        {"id":"c","content":{"text":"vacum"},"isCorrect":false},
+        {"id":"d","content":{"text":"vacume"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Vacuum has one c and two u's: vac-u-um."},
+      "hint": {"text":"Double the u, not the c."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1bf31eac9279ef5e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add the suffix '-ous' to the word 'courage.' Write the new word."},
+      "answer": {"acceptedValues":["courageous"],"displayAnswer":"courageous"},
+      "explanation": {"text":"Courage keeps its e before -ous, so the g stays soft (a j sound): courageous."},
+      "hint": {"text":"Without the e, the g would sound hard, like in \"go.\""},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_22ff1749e616d74e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add the suffix '-able' to the word 'manage.' Write the new word."},
+      "answer": {"acceptedValues":["manageable"],"displayAnswer":"manageable"},
+      "explanation": {"text":"Manage keeps its e before -able to keep the g soft: manageable."},
+      "hint": {"text":"What keeps the g sounding like j?"},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c852c7fe11abf11c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add '-ing' to the word 'refer.' Write the new word."},
+      "answer": {"acceptedValues":["referring"],"displayAnswer":"referring"},
+      "explanation": {"text":"Refer is stressed on its last syllable (re-FER), so the r doubles: referring."},
+      "hint": {"text":"Which syllable of \"refer\" is stressed?"},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_981e929c12ffca5d",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add the suffix '-ence' to the word 'refer.' Write the new word."},
+      "answer": {"acceptedValues":["reference"],"displayAnswer":"reference"},
+      "explanation": {"text":"In reference, the stress moves to the first syllable (REF-er-ence), so the r does not double."},
+      "hint": {"text":"Say the new word. Is the second syllable stressed?"},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c60f29e10c4588a5",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add '-ed' to the word 'travel.' Write the new word."},
+      "answer": {"acceptedValues":["traveled","travelled"],"displayAnswer":"traveled"},
+      "explanation": {"text":"Travel is stressed on its first syllable, so American English writes traveled. British English writes travelled. Both are accepted."},
+      "hint": {"text":"Is the last syllable of \"travel\" stressed?"},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b4f0c4968a512d42",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Write the plural of the word 'echo.'"},
+      "answer": {"acceptedValues":["echoes"],"displayAnswer":"echoes"},
+      "explanation": {"text":"Echo ends in a consonant and o, and takes -es in the plural: echoes."},
+      "hint": {"text":"Like hero and potato, this word adds -es."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c48f097b03704ff5",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Add the suffix '-ly' to the word 'basic.' Write the new word."},
+      "answer": {"acceptedValues":["basically"],"displayAnswer":"basically"},
+      "explanation": {"text":"Words ending in -ic usually add -ally: basic becomes basically."},
+      "hint": {"text":"Words ending in -ic add more than just -ly."},
+      "difficultyTier": "hard",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fecd503bb450b3b5",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which words below are spelled correctly? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"colum"},"isCorrect":false},
+        {"id":"b","content":{"text":"answer"},"isCorrect":true},
+        {"id":"c","content":{"text":"anser"},"isCorrect":false},
+        {"id":"d","content":{"text":"column"},"isCorrect":true},
+        {"id":"e","content":{"text":"island"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Column has a silent n, answer a silent w and island a silent s. Leaving out the silent letter causes the misspellings."},
+      "hint": {"text":"Each correct word has a silent letter."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f6d617dc0b40caaf",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Lightning\" (the flash in a storm) and \"lightening\" (making something lighter) are spelled differently."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"They are different words: lightning has no e, and lightening has an e because it comes from \"lighten.\""},
+      "hint": {"text":"Which one comes from the verb \"lighten\"?"},
+      "difficultyTier": "medium",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a34e61d629de204e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Write the plural of the word 'shelf.'"},
+      "answer": {"acceptedValues":["shelves"],"displayAnswer":"shelves"},
+      "explanation": {"text":"Shelf changes its f to v and adds -es: shelves."},
+      "hint": {"text":"Say \"one shelf, two ___.\" Do you hear an f or a v?"},
+      "difficultyTier": "easy",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1649e8c8a8cbf9d0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? I ___ the answer to the riddle right away."},
+      "options": [
+        {"id":"a","content":{"text":"new"},"isCorrect":false},
+        {"id":"b","content":{"text":"knewe"},"isCorrect":false},
+        {"id":"c","content":{"text":"knew"},"isCorrect":true},
+        {"id":"d","content":{"text":"gnew"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Knew, the past of know, starts with a silent k. \"New\" sounds the same but means not old."},
+      "hint": {"text":"It is the past tense of \"know.\""},
+      "difficultyTier": "easy",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_76e20f06011c87b2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? We packed our ___ for the week at camp."},
+      "options": [
+        {"id":"a","content":{"text":"clothes"},"isCorrect":true},
+        {"id":"b","content":{"text":"close"},"isCorrect":false},
+        {"id":"c","content":{"text":"cloths"},"isCorrect":false},
+        {"id":"d","content":{"text":"clothse"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Clothes are what you wear. Cloths are pieces of fabric, and close means shut."},
+      "hint": {"text":"What do you wear?"},
+      "difficultyTier": "easy",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_99cf04928b6fcfd3",
+      "questionType": "true_false",
+      "prompt": {"text":"The word \"necessary\" has one c and two s's."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Necessary is spelled ne-ces-sar-y: one c, two s's."},
+      "hint": {"text":"Think \"one collar, two sleeves.\""},
+      "difficultyTier": "easy",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7f3d846d926806db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the pillow uses a comma correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"I love my soft, fluffy pillow."},"isCorrect":true},
+        {"id":"b","content":{"text":"I love my, soft fluffy pillow."},"isCorrect":false},
+        {"id":"c","content":{"text":"I love my soft fluffy, pillow."},"isCorrect":false},
+        {"id":"d","content":{"text":"I love, my soft fluffy pillow."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Soft\" and \"fluffy\" equally describe the pillow, so a comma goes between them."},
+      "hint": {"text":"Find the two describing words."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9fb42e681b25568b",
+      "questionType": "true_false",
+      "prompt": {"text":"No comma goes between the last adjective and the noun, as in \"a long, boring speech.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Commas separate coordinate adjectives from each other, never the last adjective from its noun."},
+      "hint": {"text":"Look at where the comma sits in \"a long, boring speech.\""},
+      "difficultyTier": "easy",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fca0ea096525bd19",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the ocean uses commas correctly?"},
+      "options": [
+        {"id":"a","content":{"text":"The deep, mysterious, ocean covers most of Earth."},"isCorrect":false},
+        {"id":"b","content":{"text":"The deep, mysterious ocean covers most of Earth."},"isCorrect":true},
+        {"id":"c","content":{"text":"The, deep mysterious ocean covers most of Earth."},"isCorrect":false},
+        {"id":"d","content":{"text":"The deep mysterious, ocean covers most of Earth."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Deep\" and \"mysterious\" are coordinate, so a comma separates them, and no comma comes before \"ocean.\""},
+      "hint": {"text":"A comma goes between the adjectives but not before the noun."},
+      "difficultyTier": "medium",
+      "tags": ["conventions","coordinate-adjectives"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e6c6fae5b442696f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? We had a ___ time at the beach."},
+      "options": [
+        {"id":"a","content":{"text":"wonderful"},"isCorrect":true},
+        {"id":"b","content":{"text":"wunderful"},"isCorrect":false},
+        {"id":"c","content":{"text":"wondeful"},"isCorrect":false},
+        {"id":"d","content":{"text":"wonderfull"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wonderful is wonder + ful. The suffix -ful has one l."},
+      "hint": {"text":"The suffix -ful has just one l."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2dbddcd0a7f7f515",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? ___ is the first meal of the day."},
+      "options": [
+        {"id":"a","content":{"text":"Breakfest"},"isCorrect":false},
+        {"id":"b","content":{"text":"Brekfast"},"isCorrect":false},
+        {"id":"c","content":{"text":"Breakfast"},"isCorrect":true},
+        {"id":"d","content":{"text":"Brakefast"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Breakfast comes from \"break\" + \"fast\": you break the night's fast."},
+      "hint": {"text":"Think of two words: break and fast."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8616782dcbac79e9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is spelled correctly to complete the sentence? The museum has a large ___ of rocks."},
+      "options": [
+        {"id":"a","content":{"text":"collectian"},"isCorrect":false},
+        {"id":"b","content":{"text":"collecshun"},"isCorrect":false},
+        {"id":"c","content":{"text":"collection"},"isCorrect":true},
+        {"id":"d","content":{"text":"colection"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Collection has two l's and ends in -tion: col-lec-tion."},
+      "hint": {"text":"Start with \"collect,\" then add -ion."},
+      "difficultyTier": "easy",
+      "tags": ["conventions","spelling"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.2.B"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

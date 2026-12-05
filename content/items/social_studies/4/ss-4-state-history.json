@@ -1,0 +1,391 @@
+{
+  "skillId": "ss-4-state-history",
+  "subject": "social_studies",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_a22638e7dbb73872",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who leads a state’s executive branch?"},
+      "options": [
+        {"id":"a","content":{"text":"The president"},"isCorrect":false},
+        {"id":"b","content":{"text":"The governor"},"isCorrect":true},
+        {"id":"c","content":{"text":"The mayor"},"isCorrect":false},
+        {"id":"d","content":{"text":"The chief justice of the United States"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The governor leads the executive branch of a state government."},
+      "difficultyTier": "easy",
+      "tags": ["state-government","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_446166aa79632d52",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which part of state government makes the state’s laws?"},
+      "options": [
+        {"id":"a","content":{"text":"The city council"},"isCorrect":false},
+        {"id":"b","content":{"text":"The governor’s office"},"isCorrect":false},
+        {"id":"c","content":{"text":"The state courts"},"isCorrect":false},
+        {"id":"d","content":{"text":"The state legislature"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The state legislature makes the state’s laws."},
+      "difficultyTier": "easy",
+      "tags": ["state-government","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f4009a171217d84a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many states are in the United States today?"},
+      "options": [
+        {"id":"a","content":{"text":"48"},"isCorrect":false},
+        {"id":"b","content":{"text":"13"},"isCorrect":false},
+        {"id":"c","content":{"text":"50"},"isCorrect":true},
+        {"id":"d","content":{"text":"52"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There are 50 states in the United States."},
+      "difficultyTier": "easy",
+      "tags": ["state-government","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c44178db1cac0e85",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a state capital?"},
+      "options": [
+        {"id":"a","content":{"text":"The city nearest the state's center"},"isCorrect":false},
+        {"id":"b","content":{"text":"The city where the state government meets"},"isCorrect":true},
+        {"id":"c","content":{"text":"The oldest town in the state"},"isCorrect":false},
+        {"id":"d","content":{"text":"The city with the most farms"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A state capital is the city where the state government meets."},
+      "difficultyTier": "easy",
+      "tags": ["state-government","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2a3b100405000b6f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which part of state government decides cases about what state laws mean?"},
+      "options": [
+        {"id":"a","content":{"text":"The governor"},"isCorrect":false},
+        {"id":"b","content":{"text":"The state legislature"},"isCorrect":false},
+        {"id":"c","content":{"text":"The state courts"},"isCorrect":true},
+        {"id":"d","content":{"text":"The state police"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The state courts make up the judicial branch. They decide cases about what state laws mean."},
+      "difficultyTier": "medium",
+      "tags": ["state-government","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_18569c9c99b30264",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What document sets up how a state’s government works?"},
+      "options": [
+        {"id":"a","content":{"text":"The state's official song"},"isCorrect":false},
+        {"id":"b","content":{"text":"The state's official flag"},"isCorrect":false},
+        {"id":"c","content":{"text":"A map of the state's counties"},"isCorrect":false},
+        {"id":"d","content":{"text":"The state constitution"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Every state has its own constitution that sets up how its government works."},
+      "difficultyTier": "medium",
+      "tags": ["state-government","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5618f37e05b513f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many branches does each state government have?"},
+      "options": [
+        {"id":"a","content":{"text":"One"},"isCorrect":false},
+        {"id":"b","content":{"text":"Three"},"isCorrect":true},
+        {"id":"c","content":{"text":"Two"},"isCorrect":false},
+        {"id":"d","content":{"text":"Five"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Like the national government, each state government has three branches: legislative, executive, and judicial."},
+      "difficultyTier": "medium",
+      "tags": ["state-government","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ce4fd745d1bab3d0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do the people of a state choose their governor?"},
+      "options": [
+        {"id":"a","content":{"text":"The job is passed down in a family"},"isCorrect":false},
+        {"id":"b","content":{"text":"The president picks the governor"},"isCorrect":false},
+        {"id":"c","content":{"text":"The oldest citizen becomes governor"},"isCorrect":false},
+        {"id":"d","content":{"text":"They vote in an election"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The voters of each state elect their governor."},
+      "difficultyTier": "medium",
+      "tags": ["state-government","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_23c0efbc0e11ca2f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What were the first 13 states before they became states?"},
+      "options": [
+        {"id":"a","content":{"text":"Spanish missions"},"isCorrect":false},
+        {"id":"b","content":{"text":"The 13 British colonies"},"isCorrect":true},
+        {"id":"c","content":{"text":"French territories"},"isCorrect":false},
+        {"id":"d","content":{"text":"Canadian provinces"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first 13 states were the 13 British colonies that declared independence in 1776."},
+      "difficultyTier": "medium",
+      "tags": ["state-government","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bc82120dcbf84a93",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two states were the last to join the United States, in 1959?"},
+      "options": [
+        {"id":"a","content":{"text":"Arizona and New Mexico"},"isCorrect":false},
+        {"id":"b","content":{"text":"Texas and California"},"isCorrect":false},
+        {"id":"c","content":{"text":"Alaska and Hawaii"},"isCorrect":true},
+        {"id":"d","content":{"text":"Maine and Vermont"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Alaska and Hawaii both became states in 1959, the last two of the 50."},
+      "difficultyTier": "medium",
+      "tags": ["state-government","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_45e945c95b951ad0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which was the first state to approve the U.S. Constitution, in 1787?"},
+      "options": [
+        {"id":"a","content":{"text":"Massachusetts"},"isCorrect":false},
+        {"id":"b","content":{"text":"Virginia"},"isCorrect":false},
+        {"id":"c","content":{"text":"New York"},"isCorrect":false},
+        {"id":"d","content":{"text":"Delaware"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Delaware was the first state to approve the U.S. Constitution, on December 7, 1787. Its nickname is \"The First State.\""},
+      "difficultyTier": "medium",
+      "tags": ["state-government","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dcea4790c5c80a92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which state symbol is a piece of cloth with colors and pictures, flown above government buildings?"},
+      "options": [
+        {"id":"a","content":{"text":"State flag"},"isCorrect":true},
+        {"id":"b","content":{"text":"State seal"},"isCorrect":false},
+        {"id":"c","content":{"text":"State motto"},"isCorrect":false},
+        {"id":"d","content":{"text":"State bird"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The state flag is a piece of cloth with colors and pictures, flown above government buildings."},
+      "difficultyTier": "medium",
+      "tags": ["state-symbols","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8a88ff685d737e40",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which state symbol is an official stamp pressed onto important government papers?"},
+      "options": [
+        {"id":"a","content":{"text":"State bird"},"isCorrect":false},
+        {"id":"b","content":{"text":"State motto"},"isCorrect":false},
+        {"id":"c","content":{"text":"State seal"},"isCorrect":true},
+        {"id":"d","content":{"text":"State flower"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The state seal is an official stamp pressed onto important government papers."},
+      "difficultyTier": "medium",
+      "tags": ["state-symbols","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9f66e6351103205d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which state symbol is a short saying that tells what the state values?"},
+      "options": [
+        {"id":"a","content":{"text":"State flower"},"isCorrect":false},
+        {"id":"b","content":{"text":"State bird"},"isCorrect":false},
+        {"id":"c","content":{"text":"State motto"},"isCorrect":true},
+        {"id":"d","content":{"text":"State nickname"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The state motto is a short saying that tells what the state values."},
+      "difficultyTier": "medium",
+      "tags": ["state-symbols","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_83d39dde53b38c90",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which state symbol is an animal with feathers chosen to represent the state?"},
+      "options": [
+        {"id":"a","content":{"text":"State flower"},"isCorrect":false},
+        {"id":"b","content":{"text":"State bird"},"isCorrect":true},
+        {"id":"c","content":{"text":"State nickname"},"isCorrect":false},
+        {"id":"d","content":{"text":"State flag"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The state bird is an animal with feathers chosen to represent the state."},
+      "difficultyTier": "medium",
+      "tags": ["state-symbols","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_928c5a21bcf7c658",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which state symbol is a blooming plant chosen to represent the state?"},
+      "options": [
+        {"id":"a","content":{"text":"State nickname"},"isCorrect":false},
+        {"id":"b","content":{"text":"State flower"},"isCorrect":true},
+        {"id":"c","content":{"text":"State flag"},"isCorrect":false},
+        {"id":"d","content":{"text":"State seal"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The state flower is a blooming plant chosen to represent the state."},
+      "difficultyTier": "medium",
+      "tags": ["state-symbols","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_19288e3589e1b51d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which state symbol is an extra name for a state, like \"The First State\" for Delaware?"},
+      "options": [
+        {"id":"a","content":{"text":"State seal"},"isCorrect":false},
+        {"id":"b","content":{"text":"State flag"},"isCorrect":false},
+        {"id":"c","content":{"text":"State nickname"},"isCorrect":true},
+        {"id":"d","content":{"text":"State motto"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The state nickname is an extra name for a state, like \"The First State\" for Delaware."},
+      "difficultyTier": "medium",
+      "tags": ["state-symbols","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1e7e8851cb9c7826",
+      "questionType": "true_false",
+      "prompt": {"text":"A state’s capital is always its largest city."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Not always. For example, the capital of New York is Albany, not New York City, and the capital of California is Sacramento, not Los Angeles."},
+      "difficultyTier": "medium",
+      "tags": ["state-government","misconceptions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e7df38938d7a454c",
+      "questionType": "true_false",
+      "prompt": {"text":"The president chooses each state’s governor."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Each state’s voters elect their own governor."},
+      "difficultyTier": "medium",
+      "tags": ["state-government","misconceptions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f87df8fc1b700448",
+      "questionType": "true_false",
+      "prompt": {"text":"All 50 states joined the United States at the same time."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"States joined at different times, from Delaware in 1787 to Alaska and Hawaii in 1959."},
+      "difficultyTier": "medium",
+      "tags": ["state-government","misconceptions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6efa88282df08a66",
+      "questionType": "true_false",
+      "prompt": {"text":"Every state has its own constitution."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each of the 50 states has its own constitution, as well as following the U.S. Constitution."},
+      "difficultyTier": "medium",
+      "tags": ["state-government","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c3b44a85dc3a8097",
+      "questionType": "true_false",
+      "prompt": {"text":"Each state government has three branches."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every state government has legislative, executive, and judicial branches."},
+      "difficultyTier": "easy",
+      "tags": ["state-government","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cebbc0b910b97329",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The leader of a state’s executive branch is called the ____."},
+      "answer": {"acceptedValues":["governor"],"displayAnswer":"governor"},
+      "explanation": {"text":"The governor leads a state’s executive branch."},
+      "difficultyTier": "medium",
+      "tags": ["state-government","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_22b2b62451880d17",
+      "questionType": "matching",
+      "prompt": {"text":"Match each branch of state government to its job."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Legislative branch"},"rightId":"r0","rightContent":{"text":"Makes the state’s laws"}},
+        {"leftId":"l1","leftContent":{"text":"Executive branch"},"rightId":"r1","rightContent":{"text":"Carries out the laws; led by the governor"}},
+        {"leftId":"l2","leftContent":{"text":"Judicial branch"},"rightId":"r2","rightContent":{"text":"Decides cases about what the laws mean"}}
+      ],
+      "explanation": {"text":"Power in each state is split among three branches so that no one branch has all the power."},
+      "difficultyTier": "medium",
+      "tags": ["state-government","branches","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_70f1f794380bed81",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order to show how a bill usually becomes a state law."},
+      "items": [
+        {"id":"a","content":{"text":"A member of the state legislature writes a bill"},"correctPosition":0},
+        {"id":"b","content":{"text":"The legislature votes to pass the bill"},"correctPosition":1},
+        {"id":"c","content":{"text":"The governor signs the bill"},"correctPosition":2},
+        {"id":"d","content":{"text":"The bill becomes a state law"},"correctPosition":3}
+      ],
+      "explanation": {"text":"A bill starts in the legislature. If the legislature passes it and the governor signs it, it becomes a state law."},
+      "difficultyTier": "hard",
+      "tags": ["state-government","lawmaking","advanced"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

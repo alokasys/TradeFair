@@ -1,0 +1,1029 @@
+{
+  "skillId": "ela-K-sight-words",
+  "subject": "ela",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_046ba3146b62f25b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word means the opposite of \"big\"?"},
+      "options": [
+        {"id":"a","content":{"text":"the"},"isCorrect":false},
+        {"id":"b","content":{"text":"and"},"isCorrect":false},
+        {"id":"c","content":{"text":"little"},"isCorrect":true},
+        {"id":"d","content":{"text":"is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Little\" means small, the opposite of big. Words like \"the\", \"and\", and \"is\" are sight words we see often."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","vocabulary"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_427e1bdac1700387",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct sentence: \"I ___ a dog.\""},
+      "options": [
+        {"id":"a","content":{"text":"see"},"isCorrect":true},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"I see a dog.\" The word \"see\" completes the sentence correctly."},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","sentences"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b4b7f01663f0cae2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word names a person, place, or thing?"},
+      "options": [
+        {"id":"a","content":{"text":"run"},"isCorrect":false},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Cat\" is a noun — it names a thing. Run is an action (verb), and \"the\" and \"and\" are connecting words."},
+      "difficultyTier": "medium",
+      "tags": ["nouns","vocabulary"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2b1965558c6a8c51",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"I ___ a bird in the tree.\""},
+      "options": [
+        {"id":"a","content":{"text":"and"},"isCorrect":false},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"see"},"isCorrect":true},
+        {"id":"d","content":{"text":"is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"see\": \"I see a bird in the tree.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_be2c0941601ae180",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"The sky ___ blue.\""},
+      "options": [
+        {"id":"a","content":{"text":"am"},"isCorrect":false},
+        {"id":"b","content":{"text":"are"},"isCorrect":false},
+        {"id":"c","content":{"text":"is"},"isCorrect":true},
+        {"id":"d","content":{"text":"and"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"is\": \"The sky is blue.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fd2e28c9883b34a2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"We ___ going to the park.\""},
+      "options": [
+        {"id":"a","content":{"text":"are"},"isCorrect":true},
+        {"id":"b","content":{"text":"is"},"isCorrect":false},
+        {"id":"c","content":{"text":"am"},"isCorrect":false},
+        {"id":"d","content":{"text":"do"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"are\": \"We are going to the park.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0a2cb4ff0f216718",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"I like ___ play outside.\""},
+      "options": [
+        {"id":"a","content":{"text":"you"},"isCorrect":false},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"to"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"to\": \"I like to play outside.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c307ee1e362df6de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"This is ___ book.\""},
+      "options": [
+        {"id":"a","content":{"text":"you"},"isCorrect":false},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"my"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"my\": \"This is my book.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3f92a713f8b30381",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"I ___ ice cream.\""},
+      "options": [
+        {"id":"a","content":{"text":"the"},"isCorrect":false},
+        {"id":"b","content":{"text":"like"},"isCorrect":true},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"was"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"like\": \"I like ice cream.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5933b0aabf101823",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"I have a cat ___ a dog.\""},
+      "options": [
+        {"id":"a","content":{"text":"is"},"isCorrect":false},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"to"},"isCorrect":false},
+        {"id":"d","content":{"text":"and"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"and\": \"I have a cat and a dog.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0b630882cbb4e775",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"Let’s ___ to the store.\""},
+      "options": [
+        {"id":"a","content":{"text":"go"},"isCorrect":true},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"go\": \"Let’s go to the store.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c3a191946aaf57f3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"___ are best friends.\""},
+      "options": [
+        {"id":"a","content":{"text":"we"},"isCorrect":true},
+        {"id":"b","content":{"text":"Me"},"isCorrect":false},
+        {"id":"c","content":{"text":"Him"},"isCorrect":false},
+        {"id":"d","content":{"text":"Them"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"we\": \"we are best friends.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_34159a17140bd68a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"I ___ run very fast.\""},
+      "options": [
+        {"id":"a","content":{"text":"the"},"isCorrect":false},
+        {"id":"b","content":{"text":"can"},"isCorrect":true},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"can\": \"I can run very fast.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ed19b56f62c857aa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"She ___ hello to me.\""},
+      "options": [
+        {"id":"a","content":{"text":"is"},"isCorrect":false},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"said"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"said\": \"She said hello to me.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0cb7aa14a37a6aea",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"It ___ a sunny day.\""},
+      "options": [
+        {"id":"a","content":{"text":"was"},"isCorrect":true},
+        {"id":"b","content":{"text":"are"},"isCorrect":false},
+        {"id":"c","content":{"text":"am"},"isCorrect":false},
+        {"id":"d","content":{"text":"do"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"was\": \"It was a sunny day.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_721c37eb736180a5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"I ___ two sisters.\""},
+      "options": [
+        {"id":"a","content":{"text":"is"},"isCorrect":false},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"have"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"have\": \"I have two sisters.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9b457d57967cbf9b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"___ is my favorite toy.\""},
+      "options": [
+        {"id":"a","content":{"text":"The"},"isCorrect":false},
+        {"id":"b","content":{"text":"this"},"isCorrect":true},
+        {"id":"c","content":{"text":"And"},"isCorrect":false},
+        {"id":"d","content":{"text":"Is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"this\": \"this is my favorite toy.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_07e9d291480310eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"Look at ___ big dog!\""},
+      "options": [
+        {"id":"a","content":{"text":"and"},"isCorrect":false},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"that"},"isCorrect":true},
+        {"id":"d","content":{"text":"is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"that\": \"Look at that big dog!\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0f1efeb1211c5afc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"The puppy is very ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"little"},"isCorrect":true},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"little\": \"The puppy is very little.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d4cb0964b826cc0d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"I only have ___ apple left.\""},
+      "options": [
+        {"id":"a","content":{"text":"three"},"isCorrect":false},
+        {"id":"b","content":{"text":"two"},"isCorrect":false},
+        {"id":"c","content":{"text":"one"},"isCorrect":true},
+        {"id":"d","content":{"text":"the"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"one\": \"I only have one apple left.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b0090d8aa2974998",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"She has ___ dogs.\""},
+      "options": [
+        {"id":"a","content":{"text":"one"},"isCorrect":false},
+        {"id":"b","content":{"text":"two"},"isCorrect":true},
+        {"id":"c","content":{"text":"three"},"isCorrect":false},
+        {"id":"d","content":{"text":"the"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"two\": \"She has two dogs.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_21a35dc95770e72d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"I counted ___ birds in the sky.\""},
+      "options": [
+        {"id":"a","content":{"text":"the"},"isCorrect":false},
+        {"id":"b","content":{"text":"one"},"isCorrect":false},
+        {"id":"c","content":{"text":"two"},"isCorrect":false},
+        {"id":"d","content":{"text":"three"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"three\": \"I counted three birds in the sky.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c8aeee518d1945db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"The balloon floated ___ into the sky.\""},
+      "options": [
+        {"id":"a","content":{"text":"in"},"isCorrect":false},
+        {"id":"b","content":{"text":"down"},"isCorrect":false},
+        {"id":"c","content":{"text":"up"},"isCorrect":true},
+        {"id":"d","content":{"text":"out"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"up\": \"The balloon floated up into the sky.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_104843a70663b607",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"The ball rolled ___ the hill.\""},
+      "options": [
+        {"id":"a","content":{"text":"down"},"isCorrect":true},
+        {"id":"b","content":{"text":"up"},"isCorrect":false},
+        {"id":"c","content":{"text":"in"},"isCorrect":false},
+        {"id":"d","content":{"text":"out"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"down\": \"The ball rolled down the hill.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5d81a7d2f11fe170",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"The toys are ___ the box.\""},
+      "options": [
+        {"id":"a","content":{"text":"down"},"isCorrect":false},
+        {"id":"b","content":{"text":"out"},"isCorrect":false},
+        {"id":"c","content":{"text":"up"},"isCorrect":false},
+        {"id":"d","content":{"text":"in"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"in\": \"The toys are in the box.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4b781f989d0e433e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"Please take the trash ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"up"},"isCorrect":false},
+        {"id":"b","content":{"text":"in"},"isCorrect":false},
+        {"id":"c","content":{"text":"out"},"isCorrect":true},
+        {"id":"d","content":{"text":"down"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"out\": \"Please take the trash out.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0946c70a89060148",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"The elephant is very ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"the"},"isCorrect":false},
+        {"id":"b","content":{"text":"little"},"isCorrect":false},
+        {"id":"c","content":{"text":"big"},"isCorrect":true},
+        {"id":"d","content":{"text":"and"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"big\": \"The elephant is very big.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2bccf660ccd3cde8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"___ at that rainbow!\""},
+      "options": [
+        {"id":"a","content":{"text":"Is"},"isCorrect":false},
+        {"id":"b","content":{"text":"The"},"isCorrect":false},
+        {"id":"c","content":{"text":"And"},"isCorrect":false},
+        {"id":"d","content":{"text":"look"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"look\": \"look at that rainbow!\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4f429f10d4b1dd78",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"Please ___ here.\""},
+      "options": [
+        {"id":"a","content":{"text":"and"},"isCorrect":false},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"come"},"isCorrect":true},
+        {"id":"d","content":{"text":"is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"come\": \"Please come here.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5f61258d36249dbd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"Let’s ___ outside today.\""},
+      "options": [
+        {"id":"a","content":{"text":"is"},"isCorrect":false},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"play"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"play\": \"Let’s play outside today.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8a4ec3c765061ea8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"That was a ___ job!\""},
+      "options": [
+        {"id":"a","content":{"text":"good"},"isCorrect":true},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"good\": \"That was a good job!\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_65472d710ccfc659",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"This is ___ my pencil.\""},
+      "options": [
+        {"id":"a","content":{"text":"the"},"isCorrect":false},
+        {"id":"b","content":{"text":"not"},"isCorrect":true},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"not\": \"This is not my pencil.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_59f89dc1bd85ee74",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"___, I would like some water.\""},
+      "options": [
+        {"id":"a","content":{"text":"No"},"isCorrect":false},
+        {"id":"b","content":{"text":"yes"},"isCorrect":true},
+        {"id":"c","content":{"text":"The"},"isCorrect":false},
+        {"id":"d","content":{"text":"And"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"yes\": \"yes, I would like some water.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7c4b0a210e9a7f7a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"___ is my best friend.\""},
+      "options": [
+        {"id":"a","content":{"text":"Him"},"isCorrect":false},
+        {"id":"b","content":{"text":"Her"},"isCorrect":false},
+        {"id":"c","content":{"text":"he"},"isCorrect":true},
+        {"id":"d","content":{"text":"They"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"he\": \"he is my best friend.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3cba7f6bee924973",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"___ likes to read books.\""},
+      "options": [
+        {"id":"a","content":{"text":"Him"},"isCorrect":false},
+        {"id":"b","content":{"text":"Her"},"isCorrect":false},
+        {"id":"c","content":{"text":"she"},"isCorrect":true},
+        {"id":"d","content":{"text":"They"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"she\": \"she likes to read books.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d99230d0c83e347a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"___ are playing in the yard.\""},
+      "options": [
+        {"id":"a","content":{"text":"Her"},"isCorrect":false},
+        {"id":"b","content":{"text":"It"},"isCorrect":false},
+        {"id":"c","content":{"text":"Him"},"isCorrect":false},
+        {"id":"d","content":{"text":"they"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"they\": \"they are playing in the yard.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2a3da531de8f31bc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"Can ___ help me carry this?\""},
+      "options": [
+        {"id":"a","content":{"text":"Me"},"isCorrect":false},
+        {"id":"b","content":{"text":"I"},"isCorrect":false},
+        {"id":"c","content":{"text":"you"},"isCorrect":true},
+        {"id":"d","content":{"text":"Us"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"you\": \"Can you help me carry this?\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_613222c219558693",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"Please give the ball to ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"They"},"isCorrect":false},
+        {"id":"b","content":{"text":"I"},"isCorrect":false},
+        {"id":"c","content":{"text":"She"},"isCorrect":false},
+        {"id":"d","content":{"text":"me"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"me\": \"Please give the ball to me.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_42b2e7e207ef2a01",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"This gift is ___ you.\""},
+      "options": [
+        {"id":"a","content":{"text":"the"},"isCorrect":false},
+        {"id":"b","content":{"text":"to"},"isCorrect":false},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"for"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"for\": \"This gift is for you.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9d9b00113365cd18",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"I went to the park ___ my mom.\""},
+      "options": [
+        {"id":"a","content":{"text":"for"},"isCorrect":false},
+        {"id":"b","content":{"text":"with"},"isCorrect":true},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"the"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"with\": \"I went to the park with my mom.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d75a91934367a1bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"We arrived ___ school early.\""},
+      "options": [
+        {"id":"a","content":{"text":"to"},"isCorrect":false},
+        {"id":"b","content":{"text":"at"},"isCorrect":true},
+        {"id":"c","content":{"text":"for"},"isCorrect":false},
+        {"id":"d","content":{"text":"and"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"at\": \"We arrived at school early.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d15a2dc2b46a4067",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"The cat is sitting ___ the chair.\""},
+      "options": [
+        {"id":"a","content":{"text":"at"},"isCorrect":false},
+        {"id":"b","content":{"text":"in"},"isCorrect":false},
+        {"id":"c","content":{"text":"on"},"isCorrect":true},
+        {"id":"d","content":{"text":"for"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"on\": \"The cat is sitting on the chair.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1275b4eab340eefa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"Come over ___, please.\""},
+      "options": [
+        {"id":"a","content":{"text":"home"},"isCorrect":false},
+        {"id":"b","content":{"text":"there"},"isCorrect":false},
+        {"id":"c","content":{"text":"where"},"isCorrect":false},
+        {"id":"d","content":{"text":"here"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"here\": \"Come over here, please.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5b5507c30ebe9f50",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"Put the box over ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"where"},"isCorrect":false},
+        {"id":"b","content":{"text":"here"},"isCorrect":false},
+        {"id":"c","content":{"text":"there"},"isCorrect":true},
+        {"id":"d","content":{"text":"home"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"there\": \"Put the box over there.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_91a29d63be0ed9a0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"___ did you put my shoes?\""},
+      "options": [
+        {"id":"a","content":{"text":"When"},"isCorrect":false},
+        {"id":"b","content":{"text":"Here"},"isCorrect":false},
+        {"id":"c","content":{"text":"There"},"isCorrect":false},
+        {"id":"d","content":{"text":"where"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"where\": \"where did you put my shoes?\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e916365963734e0b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"___ is your favorite color?\""},
+      "options": [
+        {"id":"a","content":{"text":"When"},"isCorrect":false},
+        {"id":"b","content":{"text":"Who"},"isCorrect":false},
+        {"id":"c","content":{"text":"what"},"isCorrect":true},
+        {"id":"d","content":{"text":"Where"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"what\": \"what is your favorite color?\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c596a5d3ee44275f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"___ is knocking at the door?\""},
+      "options": [
+        {"id":"a","content":{"text":"When"},"isCorrect":false},
+        {"id":"b","content":{"text":"What"},"isCorrect":false},
+        {"id":"c","content":{"text":"who"},"isCorrect":true},
+        {"id":"d","content":{"text":"Where"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"who\": \"who is knocking at the door?\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_effe6c936e83d9a8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"___ is your birthday?\""},
+      "options": [
+        {"id":"a","content":{"text":"Where"},"isCorrect":false},
+        {"id":"b","content":{"text":"Who"},"isCorrect":false},
+        {"id":"c","content":{"text":"What"},"isCorrect":false},
+        {"id":"d","content":{"text":"when"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"when\": \"when is your birthday?\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e14c7b7b473e3a97",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"___ of my friends are coming to the party.\""},
+      "options": [
+        {"id":"a","content":{"text":"all"},"isCorrect":true},
+        {"id":"b","content":{"text":"Some"},"isCorrect":false},
+        {"id":"c","content":{"text":"None"},"isCorrect":false},
+        {"id":"d","content":{"text":"The"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"all\": \"all of my friends are coming to the party.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_48fd5627a0cce3ea",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"We need to leave right ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"soon"},"isCorrect":false},
+        {"id":"b","content":{"text":"then"},"isCorrect":false},
+        {"id":"c","content":{"text":"later"},"isCorrect":false},
+        {"id":"d","content":{"text":"now"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"now\": \"We need to leave right now.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0bddc5aa33e6c843",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"I got a ___ pair of shoes.\""},
+      "options": [
+        {"id":"a","content":{"text":"the"},"isCorrect":false},
+        {"id":"b","content":{"text":"old"},"isCorrect":false},
+        {"id":"c","content":{"text":"big"},"isCorrect":false},
+        {"id":"d","content":{"text":"new"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"new\": \"I got a new pair of shoes.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2e16e1f504596a52",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"That is a very ___ book.\""},
+      "options": [
+        {"id":"a","content":{"text":"new"},"isCorrect":false},
+        {"id":"b","content":{"text":"old"},"isCorrect":true},
+        {"id":"c","content":{"text":"big"},"isCorrect":false},
+        {"id":"d","content":{"text":"the"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"old\": \"That is a very old book.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_39b85940eeec85dc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"Can you ___ me with my homework?\""},
+      "options": [
+        {"id":"a","content":{"text":"help"},"isCorrect":true},
+        {"id":"b","content":{"text":"hurt"},"isCorrect":false},
+        {"id":"c","content":{"text":"stop"},"isCorrect":false},
+        {"id":"d","content":{"text":"go"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"help\": \"Can you help me with my homework?\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_186717b6981031a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"Let’s ___ the lost toy.\""},
+      "options": [
+        {"id":"a","content":{"text":"find"},"isCorrect":true},
+        {"id":"b","content":{"text":"lose"},"isCorrect":false},
+        {"id":"c","content":{"text":"hide"},"isCorrect":false},
+        {"id":"d","content":{"text":"break"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"find\": \"Let’s find the lost toy.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e6f3156747874c8b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"We will ___ cookies today.\""},
+      "options": [
+        {"id":"a","content":{"text":"make"},"isCorrect":true},
+        {"id":"b","content":{"text":"break"},"isCorrect":false},
+        {"id":"c","content":{"text":"lose"},"isCorrect":false},
+        {"id":"d","content":{"text":"hide"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"make\": \"We will make cookies today.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_64cbc86f7535a037",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"Do you ___ the answer?\""},
+      "options": [
+        {"id":"a","content":{"text":"hide"},"isCorrect":false},
+        {"id":"b","content":{"text":"lose"},"isCorrect":false},
+        {"id":"c","content":{"text":"break"},"isCorrect":false},
+        {"id":"d","content":{"text":"know"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"know\": \"Do you know the answer?\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a8371787a5f299cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"It is time to ___ dinner.\""},
+      "options": [
+        {"id":"a","content":{"text":"sleep"},"isCorrect":false},
+        {"id":"b","content":{"text":"eat"},"isCorrect":true},
+        {"id":"c","content":{"text":"run"},"isCorrect":false},
+        {"id":"d","content":{"text":"jump"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"eat\": \"It is time to eat dinner.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4083ba4396f6cad6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"I need to ___ some water.\""},
+      "options": [
+        {"id":"a","content":{"text":"drink"},"isCorrect":true},
+        {"id":"b","content":{"text":"sleep"},"isCorrect":false},
+        {"id":"c","content":{"text":"run"},"isCorrect":false},
+        {"id":"d","content":{"text":"jump"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"drink\": \"I need to drink some water.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_deb8db69dc929772",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"We will ___ to the park together.\""},
+      "options": [
+        {"id":"a","content":{"text":"drink"},"isCorrect":false},
+        {"id":"b","content":{"text":"sleep"},"isCorrect":false},
+        {"id":"c","content":{"text":"eat"},"isCorrect":false},
+        {"id":"d","content":{"text":"walk"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"walk\": \"We will walk to the park together.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4ffea2562d270913",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"That joke was very ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"hungry"},"isCorrect":false},
+        {"id":"b","content":{"text":"sad"},"isCorrect":false},
+        {"id":"c","content":{"text":"tired"},"isCorrect":false},
+        {"id":"d","content":{"text":"funny"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"funny\": \"That joke was very funny.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_036c7b6a5a34d798",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"I feel ___ when I see my friends.\""},
+      "options": [
+        {"id":"a","content":{"text":"hungry"},"isCorrect":false},
+        {"id":"b","content":{"text":"sad"},"isCorrect":false},
+        {"id":"c","content":{"text":"tired"},"isCorrect":false},
+        {"id":"d","content":{"text":"happy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The correct word is \"happy\": \"I feel happy when I see my friends.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dcf5a83bee4f89c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Choose the correct word to complete the sentence: \"My backpack is right ___.\""},
+      "options": [
+        {"id":"a","content":{"text":"here"},"isCorrect":true},
+        {"id":"b","content":{"text":"there"},"isCorrect":false},
+        {"id":"c","content":{"text":"where"},"isCorrect":false},
+        {"id":"d","content":{"text":"home"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The correct word is \"here\": \"My backpack is right here.\""},
+      "difficultyTier": "easy",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_90660e3a6504e456",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words names a person, place, or thing (a noun)?"},
+      "options": [
+        {"id":"a","content":{"text":"is"},"isCorrect":false},
+        {"id":"b","content":{"text":"the"},"isCorrect":false},
+        {"id":"c","content":{"text":"and"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Cat\" is a noun — it names a thing. \"The\", \"and\", and \"is\" are not nouns."},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","nouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ba21d0aaac166b95",
+      "questionType": "true_false",
+      "prompt": {"text":"\"The\" is one of the most common words in English."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — \"the\" is the single most frequently used word in written English."},
+      "difficultyTier": "medium",
+      "tags": ["sight-words","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

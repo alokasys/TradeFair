@@ -1,0 +1,96 @@
+{
+  "skillId": "math-4-measurement-units",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_43332d55df6808ad",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many inches are in 1 foot?"},
+      "options": [
+        {"id":"a","content":{"text":"10"},"isCorrect":false},
+        {"id":"b","content":{"text":"12"},"isCorrect":true},
+        {"id":"c","content":{"text":"16"},"isCorrect":false},
+        {"id":"d","content":{"text":"100"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There are 12 inches in 1 foot."},
+      "difficultyTier": "easy",
+      "tags": ["units","length","conversion"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_88116ef4beb08a88",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many minutes are in 1 hour?"},
+      "options": [
+        {"id":"a","content":{"text":"30"},"isCorrect":false},
+        {"id":"b","content":{"text":"45"},"isCorrect":false},
+        {"id":"c","content":{"text":"60"},"isCorrect":true},
+        {"id":"d","content":{"text":"100"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There are 60 minutes in 1 hour."},
+      "difficultyTier": "easy",
+      "tags": ["units","time","conversion"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b31418ed4564dd5f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many grams are in 1 kilogram?"},
+      "answer": {"acceptedValues":["1000","1,000"],"displayAnswer":"1,000"},
+      "explanation": {"text":"There are 1,000 grams in 1 kilogram."},
+      "difficultyTier": "medium",
+      "tags": ["units","mass","conversion"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_743951f7645568cb",
+      "questionType": "true_false",
+      "prompt": {"text":"1 yard is longer than 1 foot."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — 1 yard equals 3 feet, so it is longer than 1 foot."},
+      "difficultyTier": "easy",
+      "tags": ["units","length"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ed8c82751f53402a",
+      "questionType": "matching",
+      "prompt": {"text":"Match each unit to what it measures."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Inches"},"rightId":"r0","rightContent":{"text":"Length"}},
+        {"leftId":"l1","leftContent":{"text":"Grams"},"rightId":"r1","rightContent":{"text":"Mass (weight)"}},
+        {"leftId":"l2","leftContent":{"text":"Minutes"},"rightId":"r2","rightContent":{"text":"Time"}}
+      ],
+      "explanation": {"text":"Inches measure length, grams measure mass, and minutes measure time."},
+      "difficultyTier": "medium",
+      "tags": ["units","vocabulary"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e0f9919dfd60d3ae",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these equal 2 feet? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"24 inches"},"isCorrect":true},
+        {"id":"b","content":{"text":"1 yard"},"isCorrect":false},
+        {"id":"c","content":{"text":"20 inches"},"isCorrect":false},
+        {"id":"d","content":{"text":"2 × 12 inches"},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"24 inches = 2 feet, and 2 × 12 inches = 24 inches = 2 feet. (1 yard = 3 feet, and 20 inches is less than 2 feet.)"},
+      "difficultyTier": "hard",
+      "tags": ["units","conversion"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

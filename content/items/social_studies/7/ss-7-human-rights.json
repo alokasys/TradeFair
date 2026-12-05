@@ -1,0 +1,145 @@
+{
+  "skillId": "ss-7-human-rights",
+  "subject": "social_studies",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_79e941cc730e4401",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"freedom of speech\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"The right to practice any religion or none"},"isCorrect":false},
+        {"id":"b","content":{"text":"The right of every person to go to school"},"isCorrect":false},
+        {"id":"c","content":{"text":"The right to a lawyer and a fair trial"},"isCorrect":false},
+        {"id":"d","content":{"text":"The right to share opinions without punishment"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"freedom of speech\" means the right to express opinions and ideas without government punishment."},
+      "difficultyTier": "easy",
+      "tags": ["human-rights","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f5117a3d0d337b10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"freedom of religion\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"The right to share opinions without punishment"},"isCorrect":false},
+        {"id":"b","content":{"text":"The right of every person to go to school"},"isCorrect":false},
+        {"id":"c","content":{"text":"The right to practice any religion or none"},"isCorrect":true},
+        {"id":"d","content":{"text":"The right to a lawyer and a fair trial"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"freedom of religion\" means the right to practice any religion, or none at all, without persecution."},
+      "difficultyTier": "easy",
+      "tags": ["human-rights","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_42e0fcc377bae34d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"the right to education\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"The right to share opinions without punishment"},"isCorrect":false},
+        {"id":"b","content":{"text":"The right of every person to go to school"},"isCorrect":true},
+        {"id":"c","content":{"text":"The right to practice any religion or none"},"isCorrect":false},
+        {"id":"d","content":{"text":"The right to a lawyer and a fair trial"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"the right to education\" means the right for every person to have access to learning and schooling."},
+      "difficultyTier": "easy",
+      "tags": ["human-rights","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_062cf1b3dbf06ebb",
+      "questionType": "true_false",
+      "prompt": {"text":"\"the right to a fair trial\" is considered a basic human right because it means the right to be judged fairly and openly if accused of a crime."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The right to a fair trial means the right to be judged fairly and openly if accused of a crime, and is recognized as a basic human right."},
+      "difficultyTier": "medium",
+      "tags": ["human-rights","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_39033931cdc5ce4a",
+      "questionType": "true_false",
+      "prompt": {"text":"\"freedom from discrimination\" is considered a basic human right because it means the right to be treated equally regardless of race, gender, or background."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Freedom from discrimination means the right to be treated equally regardless of race, gender, or background, and is recognized as a basic human right."},
+      "difficultyTier": "medium",
+      "tags": ["human-rights","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e93fdd611daa88e2",
+      "questionType": "true_false",
+      "prompt": {"text":"\"the right to safety\" is considered a basic human right because it means the right to be free from violence and to live without fear of harm."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The right to safety means the right to be free from violence and to live without fear of harm, and is recognized as a basic human right."},
+      "difficultyTier": "medium",
+      "tags": ["human-rights","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c3defd3da37094b6",
+      "questionType": "true_false",
+      "prompt": {"text":"\"the right to vote\" is considered a basic human right because it means the right of citizens to participate in choosing their government."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The right to vote means the right of citizens to participate in choosing their government, and is recognized as a basic human right."},
+      "difficultyTier": "medium",
+      "tags": ["human-rights","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c0ab03f7a2e6a87d",
+      "questionType": "true_false",
+      "prompt": {"text":"\"freedom of assembly\" is considered a basic human right because it means the right to gather peacefully with others, such as at a protest or meeting."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Freedom of assembly means the right to gather peacefully with others, such as at a protest or meeting, and is recognized as a basic human right."},
+      "difficultyTier": "medium",
+      "tags": ["human-rights","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4bf704bdd3c82ed8",
+      "questionType": "matching",
+      "prompt": {"text":"Match each human right to its meaning."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"freedom of speech"},"rightId":"r0","rightContent":{"text":"the right to express opinions and ideas without government punishment"}},
+        {"leftId":"l1","leftContent":{"text":"freedom of religion"},"rightId":"r1","rightContent":{"text":"the right to practice any religion, or none at all, without persecution"}},
+        {"leftId":"l2","leftContent":{"text":"the right to education"},"rightId":"r2","rightContent":{"text":"the right for every person to have access to learning and schooling"}},
+        {"leftId":"l3","leftContent":{"text":"the right to a fair trial"},"rightId":"r3","rightContent":{"text":"the right to be judged fairly and openly if accused of a crime"}},
+        {"leftId":"l4","leftContent":{"text":"freedom from discrimination"},"rightId":"r4","rightContent":{"text":"the right to be treated equally regardless of race, gender, or background"}},
+        {"leftId":"l5","leftContent":{"text":"the right to safety"},"rightId":"r5","rightContent":{"text":"the right to be free from violence and to live without fear of harm"}},
+        {"leftId":"l6","leftContent":{"text":"the right to vote"},"rightId":"r6","rightContent":{"text":"the right of citizens to participate in choosing their government"}},
+        {"leftId":"l7","leftContent":{"text":"freedom of assembly"},"rightId":"r7","rightContent":{"text":"the right to gather peacefully with others, such as at a protest or meeting"}}
+      ],
+      "explanation": {"text":"Human rights are basic protections and freedoms that belong to every person."},
+      "difficultyTier": "medium",
+      "tags": ["human-rights","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

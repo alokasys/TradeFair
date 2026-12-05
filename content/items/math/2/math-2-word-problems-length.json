@@ -1,0 +1,55 @@
+{
+  "skillId": "math-2-word-problems-length",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_f99bffeba9321ede",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rope is 45 cm long. You cut off 18 cm. How much rope is left?"},
+      "options": [
+        {"id":"a","content":{"text":"18 cm"},"isCorrect":false},
+        {"id":"b","content":{"text":"27 cm"},"isCorrect":true},
+        {"id":"c","content":{"text":"33 cm"},"isCorrect":false},
+        {"id":"d","content":{"text":"63 cm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"45 - 18 = 27 cm left."},
+      "difficultyTier": "medium",
+      "tags": ["measurement","word-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_05385744e49b6d02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One board is 24 inches long and another is 19 inches long. Laid end to end, how long are they together?"},
+      "options": [
+        {"id":"a","content":{"text":"5 inches"},"isCorrect":false},
+        {"id":"b","content":{"text":"33 inches"},"isCorrect":false},
+        {"id":"c","content":{"text":"43 inches"},"isCorrect":true},
+        {"id":"d","content":{"text":"45 inches"},"isCorrect":false}
+      ],
+      "explanation": {"text":"24 + 19 = 43 inches total."},
+      "difficultyTier": "medium",
+      "tags": ["measurement","word-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_023b3a4948e89c74",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A garden path is 60 feet long. So far, 25 feet have been paved. How many feet still need paving?"},
+      "options": [
+        {"id":"a","content":{"text":"25 feet"},"isCorrect":false},
+        {"id":"b","content":{"text":"35 feet"},"isCorrect":true},
+        {"id":"c","content":{"text":"45 feet"},"isCorrect":false},
+        {"id":"d","content":{"text":"85 feet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"60 - 25 = 35 feet still need paving."},
+      "difficultyTier": "hard",
+      "tags": ["measurement","word-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

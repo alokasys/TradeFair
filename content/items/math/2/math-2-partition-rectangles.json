@@ -1,0 +1,55 @@
+{
+  "skillId": "math-2-partition-rectangles",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_4ab42571d54f6ccd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rectangle is divided into 3 rows and 4 columns of equal squares. How many squares in total?"},
+      "options": [
+        {"id":"a","content":{"text":"7"},"isCorrect":false},
+        {"id":"b","content":{"text":"9"},"isCorrect":false},
+        {"id":"c","content":{"text":"12"},"isCorrect":true},
+        {"id":"d","content":{"text":"16"},"isCorrect":false}
+      ],
+      "explanation": {"text":"3 rows × 4 columns = 12 equal squares."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","arrays"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2735f667a338c260",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rectangle is partitioned into 2 rows and 5 columns of same-size squares. How many squares are there?"},
+      "options": [
+        {"id":"a","content":{"text":"7"},"isCorrect":false},
+        {"id":"b","content":{"text":"8"},"isCorrect":false},
+        {"id":"c","content":{"text":"10"},"isCorrect":true},
+        {"id":"d","content":{"text":"12"},"isCorrect":false}
+      ],
+      "explanation": {"text":"2 rows × 5 columns = 10 squares."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","arrays"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_dd6798866dd0fc8c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If you partition a rectangle into 4 rows and 4 columns of equal squares, how many squares result?"},
+      "options": [
+        {"id":"a","content":{"text":"8"},"isCorrect":false},
+        {"id":"b","content":{"text":"12"},"isCorrect":false},
+        {"id":"c","content":{"text":"16"},"isCorrect":true},
+        {"id":"d","content":{"text":"20"},"isCorrect":false}
+      ],
+      "explanation": {"text":"4 rows × 4 columns = 16 squares."},
+      "difficultyTier": "hard",
+      "tags": ["geometry","arrays"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

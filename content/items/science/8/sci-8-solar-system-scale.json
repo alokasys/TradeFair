@@ -1,0 +1,974 @@
+{
+  "skillId": "sci-8-solar-system-scale",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_b05dee55bef54253",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A table lists diameters: Mercury 4,879 km, Mars 6,779 km, Venus 12,104 km and Earth 12,742 km. Which of these planets is the widest?"},
+      "options": [
+        {"id":"a","content":{"text":"Earth"},"isCorrect":true},
+        {"id":"b","content":{"text":"Venus"},"isCorrect":false},
+        {"id":"c","content":{"text":"Mars"},"isCorrect":false},
+        {"id":"d","content":{"text":"Mercury"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth's 12,742 km is the largest number in the table, a little more than Venus's 12,104 km."},
+      "difficultyTier": "easy",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 1,
+      "hint": {"text":"Compare the four numbers."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b4028b547231db96",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Diameters of the outer planets: Jupiter 139,820 km, Saturn 116,460 km, Uranus 50,724 km and Neptune 49,244 km. Which is the narrowest?"},
+      "options": [
+        {"id":"a","content":{"text":"Uranus"},"isCorrect":false},
+        {"id":"b","content":{"text":"Neptune"},"isCorrect":true},
+        {"id":"c","content":{"text":"Saturn"},"isCorrect":false},
+        {"id":"d","content":{"text":"Jupiter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Neptune's 49,244 km is the smallest diameter, just under Uranus's 50,724 km."},
+      "difficultyTier": "easy",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 1,
+      "hint": {"text":"Look for the smallest number."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bd388d4fe6c65210",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Jupiter's diameter is about 139,800 km and Earth's is about 12,700 km. About how many Earths could line up across Jupiter?"},
+      "options": [
+        {"id":"a","content":{"text":"about 2"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 110"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 11"},"isCorrect":true},
+        {"id":"d","content":{"text":"about 1,100"},"isCorrect":false}
+      ],
+      "explanation": {"text":"139,800 ÷ 12,700 is about 11, so about 11 Earths would span Jupiter."},
+      "difficultyTier": "medium",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Divide the larger diameter by the smaller one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3f2dc2f4985f251b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Sun's diameter is about 1,391,000 km, and Earth's is about 12,700 km. About how many Earths would fit side by side across the Sun?"},
+      "options": [
+        {"id":"a","content":{"text":"about 11"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 1,100"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 110"},"isCorrect":true},
+        {"id":"d","content":{"text":"about 11,000"},"isCorrect":false}
+      ],
+      "explanation": {"text":"1,391,000 ÷ 12,700 is about 110. The Sun is about 110 Earths wide."},
+      "difficultyTier": "medium",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Divide the Sun's diameter by Earth's."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f932c94fda8a4fc7",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The Moon is about 3,500 km wide, and Earth is about 12,700 km wide. To the nearest whole number, about how many Moons would line up across Earth?"},
+      "answer": {"acceptedValues":["4","four","about 4"],"displayAnswer":"4"},
+      "explanation": {"text":"12,700 ÷ 3,500 is about 3.6, which rounds to 4."},
+      "difficultyTier": "medium",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Divide Earth's width by the Moon's, then round."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a7de5556d5d0bb7c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Distances from the Sun in astronomical units (AU), where 1 AU is Earth's distance: Mars 1.5, Jupiter 5.2, Saturn 9.5 and Neptune 30.1. About how many times farther from the Sun is Neptune than Jupiter?"},
+      "options": [
+        {"id":"a","content":{"text":"about 6 times"},"isCorrect":true},
+        {"id":"b","content":{"text":"about 3 times"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 25 times"},"isCorrect":false},
+        {"id":"d","content":{"text":"about 150 times"},"isCorrect":false}
+      ],
+      "explanation": {"text":"30.1 ÷ 5.2 is about 5.8, so Neptune is about 6 times as far from the Sun as Jupiter."},
+      "difficultyTier": "hard",
+      "tags": ["distances"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Divide Neptune's distance by Jupiter's."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1fb138dd1941da00",
+      "questionType": "ordering",
+      "prompt": {"text":"Using their distances from the Sun, put these planets in order from closest to farthest: Saturn 9.5 AU, Mars 1.5 AU, Uranus 19.2 AU, Venus 0.7 AU."},
+      "items": [
+        {"id":"a","content":{"text":"Venus"},"correctPosition":0},
+        {"id":"b","content":{"text":"Mars"},"correctPosition":1},
+        {"id":"c","content":{"text":"Saturn"},"correctPosition":2},
+        {"id":"d","content":{"text":"Uranus"},"correctPosition":3}
+      ],
+      "explanation": {"text":"Ordering the distances from smallest to largest gives 0.7, 1.5, 9.5 and 19.2 AU."},
+      "difficultyTier": "easy",
+      "tags": ["distances"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 1,
+      "hint": {"text":"Start with the smallest number."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7b090454b13307ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Orbit times: Mercury 0.24 Earth years, Earth 1, Mars 1.9, Jupiter 11.9 and Saturn 29.5. Their distances from the Sun are 0.39, 1.0, 1.5, 5.2 and 9.5 AU. What pattern do the data show?"},
+      "options": [
+        {"id":"a","content":{"text":"Planets farther from the Sun take less time to orbit it."},"isCorrect":false},
+        {"id":"b","content":{"text":"Orbit time has no link to distance from the Sun."},"isCorrect":false},
+        {"id":"c","content":{"text":"Every planet takes one Earth year to orbit the Sun."},"isCorrect":false},
+        {"id":"d","content":{"text":"Planets farther from the Sun take longer to orbit it."},"isCorrect":true}
+      ],
+      "explanation": {"text":"As the distance grows, so does the orbit time: from a quarter of a year for Mercury to almost 30 years for Saturn."},
+      "difficultyTier": "medium",
+      "tags": ["patterns"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Do the two lists rise together?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_68fd6263d71b6330",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Uranus is 19.2 AU from the Sun and takes 84 Earth years to orbit it. Neptune is 30.1 AU away. Following the pattern among the planets, which is the best estimate of Neptune's orbit time?"},
+      "options": [
+        {"id":"a","content":{"text":"165 Earth years"},"isCorrect":true},
+        {"id":"b","content":{"text":"50 Earth years"},"isCorrect":false},
+        {"id":"c","content":{"text":"84 Earth years"},"isCorrect":false},
+        {"id":"d","content":{"text":"19 Earth years"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Planets farther out take longer to orbit, so Neptune must take more than Uranus's 84 years. Its real orbit time is about 165 years."},
+      "difficultyTier": "hard",
+      "tags": ["patterns"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 3,
+      "hint": {"text":"Should a planet farther out take more or less time than Uranus?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5813d986d3dace4c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Densities in g/cm³: Mercury 5.4, Venus 5.2, Earth 5.5, Mars 3.9, Jupiter 1.3, Saturn 0.7, Uranus 1.3 and Neptune 1.6. What pattern do the data show?"},
+      "options": [
+        {"id":"a","content":{"text":"The four inner planets are denser than the four outer planets."},"isCorrect":true},
+        {"id":"b","content":{"text":"The four outer planets are denser than the four inner planets."},"isCorrect":false},
+        {"id":"c","content":{"text":"All eight planets have about the same density."},"isCorrect":false},
+        {"id":"d","content":{"text":"Density rises steadily with distance from the Sun."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The inner planets range from 3.9 to 5.5 g/cm³, and the outer planets from 0.7 to 1.6, so the inner ones are denser."},
+      "difficultyTier": "medium",
+      "tags": ["patterns"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Split the list into the first four and the last four planets."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2c10ea78bd5f41f6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Saturn's average density is about 0.7 g/cm³, and water's is 1.0 g/cm³. What do these data suggest about Saturn?"},
+      "options": [
+        {"id":"a","content":{"text":"It is made mostly of solid iron, like Earth's core."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is the densest planet in the solar system."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is made of material heavier than water."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is made mostly of light materials such as gases."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Saturn is less dense than water, which only makes sense if it is mostly light gases such as hydrogen and helium."},
+      "difficultyTier": "medium",
+      "tags": ["patterns"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Compare 0.7 with 1.0."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_440f97eb65ad4f48",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Olympus Mons on Mars rises about 22 km. Mount Everest on Earth rises about 8.8 km above sea level. About how many times taller is Olympus Mons?"},
+      "options": [
+        {"id":"a","content":{"text":"about 1.2 times"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 13 times"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 25 times"},"isCorrect":false},
+        {"id":"d","content":{"text":"about 2.5 times"},"isCorrect":true}
+      ],
+      "explanation": {"text":"22 ÷ 8.8 = 2.5, so Olympus Mons is about two and a half times as tall as Everest."},
+      "difficultyTier": "medium",
+      "tags": ["layers-features"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Divide the two heights."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_499620d6b137befe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mars is about 6,800 km wide, about half as wide as Earth. Yet its volcano Olympus Mons is about 22 km tall, while Earth's Mount Everest is 8.8 km. What does comparing these data show?"},
+      "options": [
+        {"id":"a","content":{"text":"A smaller planet can still have larger surface features."},"isCorrect":true},
+        {"id":"b","content":{"text":"Bigger planets must have the taller mountains on them."},"isCorrect":false},
+        {"id":"c","content":{"text":"Mars must really be wider than Earth is, not narrower."},"isCorrect":false},
+        {"id":"d","content":{"text":"Mountains on Mars can't be measured from orbit."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mars is the smaller planet but has the taller volcano, so a planet's size doesn't set the size of its features."},
+      "difficultyTier": "hard",
+      "tags": ["layers-features"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 3,
+      "hint": {"text":"Which planet is smaller, and which has the taller peak?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3dcf1390e04ac79c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Earth's radius is about 6,370 km. Its crust is about 5 to 70 km thick. Which comparison best describes the crust?"},
+      "options": [
+        {"id":"a","content":{"text":"It makes up about half of Earth's radius."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is a thin layer, like the skin on an apple."},"isCorrect":true},
+        {"id":"c","content":{"text":"It is thicker than the rest of Earth combined."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is about as thick as Earth is wide."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Even 70 km is about 1 percent of 6,370 km, so the crust is a very thin outer skin."},
+      "difficultyTier": "medium",
+      "tags": ["layers-features"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Compare 70 with 6,370."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c87937a9000c45c5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Most of the mass of Earth's atmosphere lies within about 12 km of the surface. Earth's radius is about 6,370 km. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"The atmosphere is thicker than Earth's radius."},"isCorrect":false},
+        {"id":"b","content":{"text":"The atmosphere reaches about halfway to the Moon."},"isCorrect":false},
+        {"id":"c","content":{"text":"Earth is made mostly of air by size."},"isCorrect":false},
+        {"id":"d","content":{"text":"The atmosphere is thin compared with the size of Earth."},"isCorrect":true}
+      ],
+      "explanation": {"text":"12 km is tiny next to 6,370 km, so most of the air is in a thin layer hugging the planet."},
+      "difficultyTier": "medium",
+      "tags": ["layers-features"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Compare 12 km with 6,370 km."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3b577ca88fbbcf03",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do scientists measure the heights of mountains on Mars?"},
+      "options": [
+        {"id":"a","content":{"text":"by climbing the mountains with ropes"},"isCorrect":false},
+        {"id":"b","content":{"text":"by looking at Mars without a telescope"},"isCorrect":false},
+        {"id":"c","content":{"text":"with instruments on spacecraft orbiting Mars"},"isCorrect":true},
+        {"id":"d","content":{"text":"by weighing rocks that fell to Earth"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Orbiting spacecraft carry lasers and cameras that measure the height of the ground below them."},
+      "difficultyTier": "easy",
+      "tags": ["layers-features"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 1,
+      "hint": {"text":"No person has been to Mars. What has?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_313f8057d7f95268",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which tools give scientists data about the sizes and features of other planets? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"space telescopes"},"isCorrect":true},
+        {"id":"b","content":{"text":"compasses held on Earth"},"isCorrect":false},
+        {"id":"c","content":{"text":"radar bounced off a planet's surface"},"isCorrect":true},
+        {"id":"d","content":{"text":"thermometers in a school lab"},"isCorrect":false},
+        {"id":"e","content":{"text":"spacecraft that fly past or orbit planets"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Telescopes, spacecraft and radar all collect data from far away. Compasses and lab thermometers measure things here on Earth."},
+      "difficultyTier": "medium",
+      "tags": ["layers-features"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 1,
+      "hint": {"text":"Which tools can gather information across space?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d9486ede77a9a8b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Venus is covered in thick clouds, so ordinary cameras can't see its surface. How did scientists map Venus's mountains and craters?"},
+      "options": [
+        {"id":"a","content":{"text":"with ordinary photos taken from Earth"},"isCorrect":false},
+        {"id":"b","content":{"text":"with radar that passes through the clouds"},"isCorrect":true},
+        {"id":"c","content":{"text":"with sound waves sent through space"},"isCorrect":false},
+        {"id":"d","content":{"text":"with a magnifying glass on a telescope"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Radar waves pass through clouds and bounce off the ground, so a spacecraft could map Venus's surface. Sound can't travel through space."},
+      "difficultyTier": "medium",
+      "tags": ["layers-features"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"What can get through clouds that light can't?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cfc15b807e53635f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a model, Earth is a 1 cm bead. At the same scale, the Sun would be about 109 cm wide and about 117 meters away. What does this model show?"},
+      "options": [
+        {"id":"a","content":{"text":"The distances between objects are huge compared with their sizes."},"isCorrect":true},
+        {"id":"b","content":{"text":"The Sun and Earth are about the same size as each other."},"isCorrect":false},
+        {"id":"c","content":{"text":"Earth sits very close to the Sun, nearly touching its surface."},"isCorrect":false},
+        {"id":"d","content":{"text":"The Sun is smaller than Earth but looks bigger from here."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A 1 cm Earth more than 100 meters from a 1 m Sun shows how empty the solar system is: the gaps dwarf the objects."},
+      "difficultyTier": "hard",
+      "tags": ["scale-models"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Compare the bead's size with the distance."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8ab2a9a6d6a698fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student wants to show the planets' sizes and their distances from the Sun at the same scale on one poster. Why is this hard?"},
+      "options": [
+        {"id":"a","content":{"text":"The planets are all too big to draw on any poster."},"isCorrect":false},
+        {"id":"b","content":{"text":"The distances between planets are too small to measure."},"isCorrect":false},
+        {"id":"c","content":{"text":"The planets are the same size, so scale doesn't matter."},"isCorrect":false},
+        {"id":"d","content":{"text":"If the planets are big enough to see, the distances won't fit."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Distances are thousands of times larger than the planets, so a poster can show sizes or distances well, but not both at one scale."},
+      "difficultyTier": "medium",
+      "tags": ["scale-models"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"How big are the gaps compared with the planets?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_90b76154675b4321",
+      "questionType": "fill_blank",
+      "prompt": {"text":"In a scale model, 1 cm stands for 10,000 km. Earth is about 12,700 km wide. How many centimeters wide is the model Earth, to the nearest tenth?"},
+      "answer": {"acceptedValues":["1.3","1.3 cm","about 1.3"],"displayAnswer":"1.3"},
+      "explanation": {"text":"12,700 ÷ 10,000 = 1.27, which rounds to 1.3 cm."},
+      "difficultyTier": "hard",
+      "tags": ["scale-models"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Divide the real width by 10,000."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dd3846b99497d874",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a scale model, 1 cm stands for 1,000 km. The Moon is about 384,000 km from Earth. How far from the model Earth should the model Moon go?"},
+      "options": [
+        {"id":"a","content":{"text":"about 3.8 cm"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 38 cm"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 3,840 cm"},"isCorrect":false},
+        {"id":"d","content":{"text":"about 384 cm"},"isCorrect":true}
+      ],
+      "explanation": {"text":"384,000 ÷ 1,000 = 384, so the model Moon goes about 384 cm, almost 4 meters, away."},
+      "difficultyTier": "hard",
+      "tags": ["scale-models"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Divide the real distance by 1,000."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6b023f82b0514f62",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The Moon is about 384,000 km from Earth, and Earth is about 12,700 km wide. About how many Earths could line up in the space between Earth and the Moon, to the nearest whole number?"},
+      "answer": {"acceptedValues":["30","about 30","thirty"],"displayAnswer":"30"},
+      "explanation": {"text":"384,000 ÷ 12,700 is about 30.2, so about 30 Earths would fit."},
+      "difficultyTier": "hard",
+      "tags": ["distances"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Divide the distance by Earth's width."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6bf5f9c3244bb25f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Diameters: Ganymede (a moon of Jupiter) 5,268 km, Titan (a moon of Saturn) 5,150 km and Mercury (a planet) 4,879 km. What do the data show?"},
+      "options": [
+        {"id":"a","content":{"text":"Every moon is smaller than every planet."},"isCorrect":false},
+        {"id":"b","content":{"text":"Some moons are wider than the planet Mercury."},"isCorrect":true},
+        {"id":"c","content":{"text":"Mercury is the widest of these three objects."},"isCorrect":false},
+        {"id":"d","content":{"text":"Titan is wider than Jupiter's moon Ganymede."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Both Ganymede and Titan are wider than Mercury, so being a moon doesn't mean being smaller than a planet."},
+      "difficultyTier": "medium",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Compare each moon with Mercury."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c740b9418a4590f6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Pluto is about 2,380 km wide. Earth's Moon is about 3,470 km wide. Which statement fits these data?"},
+      "options": [
+        {"id":"a","content":{"text":"Pluto is bigger than Earth's Moon."},"isCorrect":false},
+        {"id":"b","content":{"text":"Pluto and the Moon are the same width."},"isCorrect":false},
+        {"id":"c","content":{"text":"Pluto is wider than Earth."},"isCorrect":false},
+        {"id":"d","content":{"text":"Pluto is smaller than Earth's Moon."},"isCorrect":true}
+      ],
+      "explanation": {"text":"2,380 km is less than 3,470 km, so Pluto is narrower than our Moon."},
+      "difficultyTier": "easy",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 1,
+      "hint": {"text":"Which number is larger?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0087a5cf014e7299",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ceres, the largest object in the asteroid belt, is about 940 km wide. Earth is about 12,700 km wide. About how many times wider is Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"about 4 times"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 140 times"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 14 times"},"isCorrect":true},
+        {"id":"d","content":{"text":"about 1.4 times"},"isCorrect":false}
+      ],
+      "explanation": {"text":"12,700 ÷ 940 is about 13.5, or about 14 times."},
+      "difficultyTier": "medium",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Divide Earth's width by Ceres's."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4e5a81ef763070e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The asteroid belt lies between 2.2 and 3.2 AU from the Sun. Mars is 1.5 AU from the Sun, and Jupiter is 5.2 AU. Where is the belt?"},
+      "options": [
+        {"id":"a","content":{"text":"inside the orbit of Mars"},"isCorrect":false},
+        {"id":"b","content":{"text":"beyond the orbit of Jupiter"},"isCorrect":false},
+        {"id":"c","content":{"text":"between the orbits of Mars and Jupiter"},"isCorrect":true},
+        {"id":"d","content":{"text":"between the orbits of Earth and Venus"},"isCorrect":false}
+      ],
+      "explanation": {"text":"2.2 to 3.2 AU is farther out than Mars at 1.5 AU and closer in than Jupiter at 5.2 AU."},
+      "difficultyTier": "easy",
+      "tags": ["distances"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 1,
+      "hint": {"text":"Place 2.2 and 3.2 between the planets' distances."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b7b01f020126aaf4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Saturn's main rings are about 270,000 km across, but in most places they are only about 10 meters thick. Which object has about the same proportions?"},
+      "options": [
+        {"id":"a","content":{"text":"a thick book the size of a desk"},"isCorrect":false},
+        {"id":"b","content":{"text":"a ball as wide as it is tall"},"isCorrect":false},
+        {"id":"c","content":{"text":"a brick as long as a car"},"isCorrect":false},
+        {"id":"d","content":{"text":"a sheet of paper about 3 km wide"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The rings are about 27 million times wider than they are thick. A sheet of paper 0.1 mm thick would need to be about 2.7 km wide to match."},
+      "difficultyTier": "hard",
+      "tags": ["layers-features"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 3,
+      "hint": {"text":"How many times wider than thick are the rings?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e0e8d50bd3551e37",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A storm on Jupiter was measured at about 16,000 km wide. Earth is about 12,700 km wide. What can you conclude?"},
+      "options": [
+        {"id":"a","content":{"text":"The storm is about the size of a city."},"isCorrect":false},
+        {"id":"b","content":{"text":"The storm is a tenth as wide as Earth."},"isCorrect":false},
+        {"id":"c","content":{"text":"The storm is wider than the whole Earth."},"isCorrect":true},
+        {"id":"d","content":{"text":"Earth is wider than the storm."},"isCorrect":false}
+      ],
+      "explanation": {"text":"16,000 km is more than 12,700 km, so the storm could swallow Earth."},
+      "difficultyTier": "easy",
+      "tags": ["layers-features"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Compare the two widths."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ada8d88ab0067a99",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sunlight takes about 8 minutes to reach Earth, 1 AU away, and about 4 hours to reach Neptune, 30 AU away. Why does it take longer to reach Neptune?"},
+      "options": [
+        {"id":"a","content":{"text":"Light slows down as it gets colder."},"isCorrect":false},
+        {"id":"b","content":{"text":"Neptune's clouds block the light for hours."},"isCorrect":false},
+        {"id":"c","content":{"text":"Neptune is about 30 times farther from the Sun."},"isCorrect":true},
+        {"id":"d","content":{"text":"Light travels faster near Earth."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light moves at one speed, so 30 times the distance takes 30 times as long: 30 × 8 minutes = 240 minutes, or 4 hours."},
+      "difficultyTier": "medium",
+      "tags": ["distances"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Compare 1 AU with 30 AU."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_082b156449975095",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Sunlight takes about 8 minutes to travel 1 AU. Jupiter is about 5 AU from the Sun. About how many minutes does sunlight take to reach Jupiter?"},
+      "answer": {"acceptedValues":["40","40 minutes","about 40"],"displayAnswer":"40"},
+      "explanation": {"text":"Five times the distance takes five times as long: 5 × 8 = 40 minutes."},
+      "difficultyTier": "medium",
+      "tags": ["distances"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Multiply the time for 1 AU by the number of AU."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cf93905ed53d9da2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mercury, Venus, Earth and Mars are under 13,000 km wide and have rocky surfaces. Jupiter, Saturn, Uranus and Neptune are over 49,000 km wide and have no solid surface to stand on. How do these data group the planets?"},
+      "options": [
+        {"id":"a","content":{"text":"planets with rings and planets without any moons"},"isCorrect":false},
+        {"id":"b","content":{"text":"planets named in ancient times and planets named later"},"isCorrect":false},
+        {"id":"c","content":{"text":"small rocky inner planets and large outer planets of gas and ice"},"isCorrect":true},
+        {"id":"d","content":{"text":"planets with water and planets with none"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The data split the planets by size and makeup: four small rocky ones close to the Sun and four giants farther out."},
+      "difficultyTier": "medium",
+      "tags": ["patterns"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Look at both the sizes and the surfaces."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b5a2aeff3fba5867",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Earth is about 12,700 km wide, and its Moon about 3,470 km. Jupiter is about 139,800 km wide, and its largest moon, Ganymede, about 5,270 km. Which statement do the data support?"},
+      "options": [
+        {"id":"a","content":{"text":"Earth's Moon is larger compared with its planet than Ganymede is."},"isCorrect":true},
+        {"id":"b","content":{"text":"Ganymede is smaller than Earth's Moon."},"isCorrect":false},
+        {"id":"c","content":{"text":"Ganymede is larger compared with its planet than the Moon is."},"isCorrect":false},
+        {"id":"d","content":{"text":"Both moons are about half as wide as their planets."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Moon is about a quarter of Earth's width, while Ganymede is under 4 percent of Jupiter's, even though Ganymede is the bigger moon."},
+      "difficultyTier": "hard",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 3,
+      "hint": {"text":"Divide each moon's width by its planet's width."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_65dca8e023895095",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Jupiter is about 11 times as wide as Earth, yet about 1,300 Earths could fit inside it. Why is the second number so much larger?"},
+      "options": [
+        {"id":"a","content":{"text":"Jupiter is hollow, so Earths fit in the empty space."},"isCorrect":false},
+        {"id":"b","content":{"text":"Volume grows in three directions: 11 × 11 × 11 is about 1,300."},"isCorrect":true},
+        {"id":"c","content":{"text":"Scientists counted Earth-sized moons inside Jupiter."},"isCorrect":false},
+        {"id":"d","content":{"text":"Width and volume are two names for the same thing."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Volume depends on length, width and height. 11 × 11 × 11 = 1,331, about 1,300."},
+      "difficultyTier": "hard",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 3,
+      "hint": {"text":"Think about how many directions a sphere fills."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_be7e43473437bd69",
+      "questionType": "matching",
+      "prompt": {"text":"Match each kind of data about a planet with what it measures."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"orbital radius"},"rightId":"r0","rightContent":{"text":"distance from the Sun"}},
+        {"leftId":"l1","leftContent":{"text":"diameter"},"rightId":"r1","rightContent":{"text":"distance across the planet"}},
+        {"leftId":"l2","leftContent":{"text":"orbital period"},"rightId":"r2","rightContent":{"text":"time for one trip around the Sun"}},
+        {"leftId":"l3","leftContent":{"text":"density"},"rightId":"r3","rightContent":{"text":"mass packed into each unit of volume"}}
+      ],
+      "explanation": {"text":"Each scale property answers a different question about size, distance, time or makeup."},
+      "difficultyTier": "medium",
+      "tags": ["patterns"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 1,
+      "hint": {"text":"Orbit words are about the path around the Sun."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c1fce0bde4952077",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Earth's crust averages about 35 km thick under continents, and its mantle is about 2,900 km thick. If you drew the mantle as a band 29 cm thick, how thick would the crust band be?"},
+      "options": [
+        {"id":"a","content":{"text":"about 35 cm"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 3.5 cm"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 3.5 mm"},"isCorrect":true},
+        {"id":"d","content":{"text":"about 29 cm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The scale is 1 cm for 100 km, so 35 km is 0.35 cm, or 3.5 mm."},
+      "difficultyTier": "hard",
+      "tags": ["layers-features"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"First find how many kilometers 1 cm stands for."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1d9d1ce2889749ce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Air pressure at the surface of Mars is less than 1 percent of Earth's. What does this tell you about Mars's atmosphere?"},
+      "options": [
+        {"id":"a","content":{"text":"It is much thicker than Earth's."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is much thinner than Earth's."},"isCorrect":true},
+        {"id":"c","content":{"text":"It is the same as Earth's."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is made of liquid water."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Less than 1 percent of Earth's pressure means very little air above the ground."},
+      "difficultyTier": "easy",
+      "tags": ["layers-features"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 1,
+      "hint": {"text":"Less pressure means less air pressing down."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b3b9a3e64a5ab050",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Air pressure at the surface of Venus is about 90 times Earth's, and a spacecraft that landed there lasted about two hours. What do these data suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"Venus has almost no atmosphere above its surface."},"isCorrect":false},
+        {"id":"b","content":{"text":"Venus's thick atmosphere makes its surface very harsh."},"isCorrect":true},
+        {"id":"c","content":{"text":"Venus's surface is cool, calm and gentle for landers."},"isCorrect":false},
+        {"id":"d","content":{"text":"The spacecraft simply ran out of film for its cameras."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ninety times Earth's pressure means a crushing, thick atmosphere, and the lander gave out within hours."},
+      "difficultyTier": "medium",
+      "tags": ["layers-features"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"What does 90 times the pressure say about the air?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2f3d8a3b9c1e904b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Average surface temperatures: Mercury 167°C, Venus 464°C, Earth 15°C and Mars −65°C. Venus is farther from the Sun than Mercury. What do these data suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"Something besides distance, like thick air, affects temperature."},"isCorrect":true},
+        {"id":"b","content":{"text":"Any planet closer to the Sun must be the hotter of the two."},"isCorrect":false},
+        {"id":"c","content":{"text":"Venus is really closer to the Sun than Mercury is."},"isCorrect":false},
+        {"id":"d","content":{"text":"Distance from the Sun has no effect on any planet's heat."},"isCorrect":false}
+      ],
+      "explanation": {"text":"If distance alone mattered, Mercury would be hotter. Venus is hotter, so something else, its thick atmosphere, must trap heat."},
+      "difficultyTier": "hard",
+      "tags": ["patterns"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 3,
+      "hint": {"text":"Which planet is closer to the Sun, and which is hotter?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ba144ca7b8dc4d58",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Sun's diameter is about 1.39 million km. Jupiter's is about 140,000 km. Which statement is closest to the truth?"},
+      "options": [
+        {"id":"a","content":{"text":"Jupiter is about as wide as the Sun."},"isCorrect":false},
+        {"id":"b","content":{"text":"The Sun is about 100 times as wide as Jupiter."},"isCorrect":false},
+        {"id":"c","content":{"text":"The Sun is about 10 times as wide as Jupiter."},"isCorrect":true},
+        {"id":"d","content":{"text":"Jupiter is wider than the Sun."},"isCorrect":false}
+      ],
+      "explanation": {"text":"1,390,000 ÷ 140,000 is about 10."},
+      "difficultyTier": "medium",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Write both numbers in thousands, then divide."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a74b7bbe76a432de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Pluto's distance from the Sun ranges from about 30 AU to about 49 AU during its orbit. What does this show about Pluto's orbit?"},
+      "options": [
+        {"id":"a","content":{"text":"It is stretched, so Pluto's distance changes a lot."},"isCorrect":true},
+        {"id":"b","content":{"text":"It is a perfect circle around the Sun."},"isCorrect":false},
+        {"id":"c","content":{"text":"Pluto stays the same distance from the Sun."},"isCorrect":false},
+        {"id":"d","content":{"text":"Pluto orbits Earth instead of the Sun."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A circle would keep the distance the same. A range of 30 to 49 AU means a stretched, oval orbit."},
+      "difficultyTier": "easy",
+      "tags": ["distances"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"What would a circle do to the distance?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_386fdf6a3955099b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Spacecraft photos show that Mercury's surface is covered with craters, much like Earth's Moon. What can scientists do with photos like these?"},
+      "options": [
+        {"id":"a","content":{"text":"measure Mercury's mass from the color of its rocks"},"isCorrect":false},
+        {"id":"b","content":{"text":"hear the sounds made on Mercury's surface"},"isCorrect":false},
+        {"id":"c","content":{"text":"see all the way into Mercury's iron core"},"isCorrect":false},
+        {"id":"d","content":{"text":"compare the surface features of different objects"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Photos show surface features such as craters, volcanoes and valleys, which can be compared from world to world."},
+      "difficultyTier": "easy",
+      "tags": ["layers-features"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 1,
+      "hint": {"text":"What can a picture of a surface show?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_064a6510341d5aab",
+      "questionType": "multi_select",
+      "prompt": {"text":"A table gives each planet's diameter, distance from the Sun and orbit time. Which questions can the table answer? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Which planet takes longest to orbit the Sun?"},"isCorrect":true},
+        {"id":"b","content":{"text":"Which planet is widest?"},"isCorrect":true},
+        {"id":"c","content":{"text":"Is Mars closer to the Sun than Jupiter is?"},"isCorrect":true},
+        {"id":"d","content":{"text":"What color is each planet?"},"isCorrect":false},
+        {"id":"e","content":{"text":"Which planet has the most moons?"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"The table only holds sizes, distances and orbit times, so it can't answer questions about color or moons."},
+      "difficultyTier": "medium",
+      "tags": ["patterns"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Check each question against the three columns."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_056859d75caf2fc3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a model, Earth is a basketball about 24 cm wide. The real Moon is about a quarter of Earth's width and about 30 Earth widths away. Where should the model Moon go?"},
+      "options": [
+        {"id":"a","content":{"text":"a ball about 6 cm wide, right next to it"},"isCorrect":false},
+        {"id":"b","content":{"text":"a ball about 6 cm wide, about 7 meters away"},"isCorrect":true},
+        {"id":"c","content":{"text":"a ball about 24 cm wide, about 7 meters away"},"isCorrect":false},
+        {"id":"d","content":{"text":"a ball about 1 cm wide, about 30 cm away"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A quarter of 24 cm is 6 cm, and 30 × 24 cm = 720 cm, about 7 meters."},
+      "difficultyTier": "hard",
+      "tags": ["scale-models"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 3,
+      "hint": {"text":"Work out the size and the distance separately."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d784c94a2ba581c0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Uranus is 50,724 km wide and has about 15 times Earth's mass. Neptune is 49,244 km wide and has about 17 times Earth's mass. What do these data show?"},
+      "options": [
+        {"id":"a","content":{"text":"Neptune is larger and has more mass."},"isCorrect":false},
+        {"id":"b","content":{"text":"Neptune is slightly smaller but has more mass."},"isCorrect":true},
+        {"id":"c","content":{"text":"Uranus is smaller and has less mass."},"isCorrect":false},
+        {"id":"d","content":{"text":"The two planets match in size and mass."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Neptune's diameter is a little less than Uranus's, but its mass is greater, so Neptune is denser."},
+      "difficultyTier": "medium",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Compare the sizes first, then the masses."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1cf032d712d63bd6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Sun has about 99.8 percent of all the mass in the solar system. What does this tell you about the planets, moons and asteroids together?"},
+      "options": [
+        {"id":"a","content":{"text":"Together they have about 0.2 percent of the mass."},"isCorrect":true},
+        {"id":"b","content":{"text":"Together they have more mass than the Sun."},"isCorrect":false},
+        {"id":"c","content":{"text":"Together they have about 50 percent of the mass."},"isCorrect":false},
+        {"id":"d","content":{"text":"Together they have no mass at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"100 − 99.8 = 0.2, so everything else together holds about 0.2 percent of the mass."},
+      "difficultyTier": "easy",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"What is left over from 100 percent?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_53813691c6e45332",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Earth is about 12,700 km wide, and Venus is about 12,100 km wide. What is the difference in their widths, in kilometers?"},
+      "answer": {"acceptedValues":["600","600 km","about 600"],"displayAnswer":"600"},
+      "explanation": {"text":"12,700 − 12,100 = 600 km. The two planets are close in size."},
+      "difficultyTier": "easy",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 1,
+      "hint": {"text":"Subtract the smaller width from the larger."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e3f4698586bab56c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mercury takes about 88 Earth days to orbit the Sun. About how many trips around the Sun does Mercury make in one Earth year of 365 days?"},
+      "options": [
+        {"id":"a","content":{"text":"about 1"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 4"},"isCorrect":true},
+        {"id":"c","content":{"text":"about 88"},"isCorrect":false},
+        {"id":"d","content":{"text":"about 40"},"isCorrect":false}
+      ],
+      "explanation": {"text":"365 ÷ 88 is about 4.1, so Mercury goes around about 4 times each Earth year."},
+      "difficultyTier": "medium",
+      "tags": ["distances"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 2,
+      "hint": {"text":"Divide 365 by 88."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e44a5614ef211080",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mars has two small moons: Phobos is about 22 km wide and Deimos about 12 km. Earth's Moon is about 3,470 km wide. What do the data show?"},
+      "options": [
+        {"id":"a","content":{"text":"Phobos is wider than Earth's Moon."},"isCorrect":false},
+        {"id":"b","content":{"text":"All three moons are about the same size."},"isCorrect":false},
+        {"id":"c","content":{"text":"Mars's moons are tiny compared with Earth's Moon."},"isCorrect":true},
+        {"id":"d","content":{"text":"Deimos is the largest of the three."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Phobos and Deimos are tens of kilometers wide, while Earth's Moon is thousands."},
+      "difficultyTier": "easy",
+      "tags": ["sizes"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 1,
+      "hint": {"text":"Compare 22 and 12 with 3,470."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f581975003e8e955",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mount Everest is about 8.8 km tall, and Earth is about 12,700 km wide. If Earth were shrunk to the size of a 127 mm ball, about how tall would Everest be?"},
+      "options": [
+        {"id":"a","content":{"text":"about 9 mm, like a pea"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 0.09 mm, too small to feel"},"isCorrect":true},
+        {"id":"c","content":{"text":"about 88 mm, most of the ball"},"isCorrect":false},
+        {"id":"d","content":{"text":"about 1 mm, like a grain of sand"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The scale is 1 mm for 100 km, so 8.8 km is 0.088 mm."},
+      "difficultyTier": "hard",
+      "tags": ["scale-models"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 3,
+      "hint": {"text":"First find how many kilometers 1 mm stands for."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1fa5cd19e1f663d8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Jupiter is 5.2 AU from the Sun and Saturn is 9.5 AU. About how far apart are their orbits?"},
+      "options": [
+        {"id":"a","content":{"text":"about 14.7 AU"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 1.8 AU"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 9.5 AU"},"isCorrect":false},
+        {"id":"d","content":{"text":"about 4.3 AU"},"isCorrect":true}
+      ],
+      "explanation": {"text":"9.5 − 5.2 = 4.3 AU, more than four times Earth's distance from the Sun."},
+      "difficultyTier": "easy",
+      "tags": ["distances"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 1,
+      "hint": {"text":"Subtract the smaller distance from the larger."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_33c46f2c8400607f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Planet data: Earth is 12,742 km wide and 1.0 AU from the Sun; Mars is 6,779 km wide and 1.5 AU away. A student claims that planets farther from the Sun are always larger. Which data from the table argue against this?"},
+      "options": [
+        {"id":"a","content":{"text":"Mars is farther than Earth but smaller."},"isCorrect":true},
+        {"id":"b","content":{"text":"Earth is 1.0 AU away from the Sun."},"isCorrect":false},
+        {"id":"c","content":{"text":"Mars is 1.5 AU away from the Sun."},"isCorrect":false},
+        {"id":"d","content":{"text":"Earth is 12,742 km wide at its equator."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mars is farther out than Earth yet only about half as wide, which goes against the claim."},
+      "difficultyTier": "hard",
+      "tags": ["patterns"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-ESS1-3"],
+      "dok": 3,
+      "hint": {"text":"Find a planet that is farther out but not larger."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

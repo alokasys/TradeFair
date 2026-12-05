@@ -1,0 +1,804 @@
+{
+  "skillId": "sci-2-pieces-new-objects",
+  "subject": "science",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_2fbbb9d51faf40e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sam built a house out of 20 blocks. He took it apart and built a car. How many blocks did he use for the car if he used them all? 🧱"},
+      "options": [
+        {"id":"a","content":{"text":"10"},"isCorrect":false},
+        {"id":"b","content":{"text":"30"},"isCorrect":false},
+        {"id":"c","content":{"text":"20"},"isCorrect":true},
+        {"id":"d","content":{"text":"40"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The same 20 blocks were used again. Taking an object apart doesn't make pieces appear or disappear."},
+      "difficultyTier": "easy",
+      "tags": ["same-pieces"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Did he add or lose any blocks?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_58f4ae3246b60838",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A toy tower is made of building bricks. What can you do with the bricks after taking the tower apart?"},
+      "options": [
+        {"id":"a","content":{"text":"build something new"},"isCorrect":true},
+        {"id":"b","content":{"text":"turn them into water"},"isCorrect":false},
+        {"id":"c","content":{"text":"make them disappear"},"isCorrect":false},
+        {"id":"d","content":{"text":"make them grow bigger"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The bricks are still bricks, so you can build a new object with them."},
+      "difficultyTier": "easy",
+      "tags": ["new-object"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Are the bricks still there after you take the tower apart?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b763ad48eae62350",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mia takes apart a block castle and builds a bridge with the same blocks. What is the same about the castle and the bridge?"},
+      "options": [
+        {"id":"a","content":{"text":"their shape"},"isCorrect":false},
+        {"id":"b","content":{"text":"their name"},"isCorrect":false},
+        {"id":"c","content":{"text":"what they are used for"},"isCorrect":false},
+        {"id":"d","content":{"text":"the blocks they are made of"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The shape and use changed, but the same blocks made both."},
+      "difficultyTier": "easy",
+      "tags": ["same-pieces"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"What did she build both of them with?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e888b9550a8bca33",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mia's castle became a bridge. What changed?"},
+      "options": [
+        {"id":"a","content":{"text":"the color of the blocks"},"isCorrect":false},
+        {"id":"b","content":{"text":"the shape of the object"},"isCorrect":true},
+        {"id":"c","content":{"text":"the number of blocks"},"isCorrect":false},
+        {"id":"d","content":{"text":"what the blocks are made of"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The blocks are the same; they were just put together in a new shape."},
+      "difficultyTier": "easy",
+      "tags": ["new-object"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Look at how the blocks are arranged."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a6063b7ae882982f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which object could you take apart and build into something new?"},
+      "options": [
+        {"id":"a","content":{"text":"a tower of building bricks"},"isCorrect":true},
+        {"id":"b","content":{"text":"a baked loaf of bread"},"isCorrect":false},
+        {"id":"c","content":{"text":"a cup of melted ice cream"},"isCorrect":false},
+        {"id":"d","content":{"text":"a glass of mixed juice"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Building bricks snap apart and can be used again. Bread, melted ice cream and mixed juice can't be put back into their pieces."},
+      "difficultyTier": "medium",
+      "tags": ["take-apart"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which one is made of pieces that come apart?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_899190b5fc740d7b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A puzzle of a dog has 24 pieces. Ben takes it apart. How many pieces are there now?"},
+      "options": [
+        {"id":"a","content":{"text":"12"},"isCorrect":false},
+        {"id":"b","content":{"text":"48"},"isCorrect":false},
+        {"id":"c","content":{"text":"0"},"isCorrect":false},
+        {"id":"d","content":{"text":"24"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Taking it apart doesn't change the number of pieces. There are still 24."},
+      "difficultyTier": "easy",
+      "tags": ["same-pieces"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Did any pieces get lost or added?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_11d4e955725f231f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Kim built a robot from 8 blocks. Then she used the same 8 blocks to build a dog. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Blocks can make just one thing."},"isCorrect":false},
+        {"id":"b","content":{"text":"The blocks changed into new blocks."},"isCorrect":false},
+        {"id":"c","content":{"text":"The dog has more blocks than the robot."},"isCorrect":false},
+        {"id":"d","content":{"text":"The same pieces can make different objects."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The pieces stayed the same, but they were put together to make something new."},
+      "difficultyTier": "medium",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Were the pieces new, or the same?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1fd1bc06fe7cdda3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A wooden train set has tracks that snap together. How can you make a new track shape?"},
+      "options": [
+        {"id":"a","content":{"text":"melt the tracks and pour them into a mold"},"isCorrect":false},
+        {"id":"b","content":{"text":"paint the tracks a brand-new color"},"isCorrect":false},
+        {"id":"c","content":{"text":"take the tracks apart and snap them in a new way"},"isCorrect":true},
+        {"id":"d","content":{"text":"cut each piece of track in half"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The pieces can be taken apart and put back together in a new layout."},
+      "difficultyTier": "medium",
+      "tags": ["new-object"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"How do the pieces connect?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b4de2dca0cd6f873",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Old wooden boards from a barn were taken off and used to build a table. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Old barns turn into tables by themselves."},"isCorrect":false},
+        {"id":"b","content":{"text":"Wood changes into metal when it is old."},"isCorrect":false},
+        {"id":"c","content":{"text":"Pieces of one object can make a new one."},"isCorrect":true},
+        {"id":"d","content":{"text":"Boards must stay part of a barn."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The boards are the same pieces; people used them to build something new."},
+      "difficultyTier": "medium",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What happened to the boards?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d8f2e116aa57cb53",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can you build something new from building bricks but not from a baked cake?"},
+      "options": [
+        {"id":"a","content":{"text":"Cake comes apart into eggs and flour again."},"isCorrect":false},
+        {"id":"b","content":{"text":"Bricks melt into a new shape when you pull."},"isCorrect":false},
+        {"id":"c","content":{"text":"Bricks come apart unchanged; cake can't."},"isCorrect":true},
+        {"id":"d","content":{"text":"Cake is made of many building bricks inside."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bricks come apart unchanged. Baking changes the ingredients, so a cake can't be split back into them."},
+      "difficultyTier": "hard",
+      "tags": ["take-apart"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Can you get the eggs back out of a cake?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_269914e84e8d158f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Leo made a tall tower and a short wall from the same 12 blocks, one after the other. Which used more blocks?"},
+      "options": [
+        {"id":"a","content":{"text":"They used the same number."},"isCorrect":true},
+        {"id":"b","content":{"text":"The tall tower used more."},"isCorrect":false},
+        {"id":"c","content":{"text":"The short wall used more."},"isCorrect":false},
+        {"id":"d","content":{"text":"Neither used any blocks."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Both were made from the same 12 blocks, so they used the same number."},
+      "difficultyTier": "medium",
+      "tags": ["same-pieces"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"He used the same set each time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4acd97f0fe2dd727",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A chair made of snap-together pieces is taken apart. Which is true about the pieces?"},
+      "options": [
+        {"id":"a","content":{"text":"They have turned into a new material."},"isCorrect":false},
+        {"id":"b","content":{"text":"They are smaller than they were."},"isCorrect":false},
+        {"id":"c","content":{"text":"There are more of them than before."},"isCorrect":false},
+        {"id":"d","content":{"text":"They are the same pieces as before."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Taking something apart doesn't change its pieces."},
+      "difficultyTier": "medium",
+      "tags": ["same-pieces"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Did the pieces change?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a238e041c097d549",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ava has 10 blocks: 5 red and 5 blue. She builds a house, then a boat. How many red blocks are in the boat if she uses them all?"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":true},
+        {"id":"b","content":{"text":"10"},"isCorrect":false},
+        {"id":"c","content":{"text":"0"},"isCorrect":false},
+        {"id":"d","content":{"text":"3"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The blocks don't change color. If she uses them all, the 5 red ones are in the boat."},
+      "difficultyTier": "hard",
+      "tags": ["same-pieces"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Do the blocks change color when you rebuild?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cd3fbcc3caae1241",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which objects could be taken apart and built into something new? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a block tower"},"isCorrect":true},
+        {"id":"b","content":{"text":"a frozen ice pop"},"isCorrect":false},
+        {"id":"c","content":{"text":"a puzzle"},"isCorrect":true},
+        {"id":"d","content":{"text":"a baked cookie"},"isCorrect":false},
+        {"id":"e","content":{"text":"a snap-together train track"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Blocks, tracks and puzzle pieces come apart and can be reused. A cookie and an ice pop can't be put back into pieces."},
+      "difficultyTier": "medium",
+      "tags": ["take-apart"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which ones are made of pieces that come apart?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_714b828e9db05b61",
+      "questionType": "multi_select",
+      "prompt": {"text":"Ben takes apart a block house to build a car. Which things stay the same? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"the name of the object"},"isCorrect":false},
+        {"id":"b","content":{"text":"the shape of the whole object"},"isCorrect":false},
+        {"id":"c","content":{"text":"the color of each block"},"isCorrect":true},
+        {"id":"d","content":{"text":"the size of each block"},"isCorrect":true},
+        {"id":"e","content":{"text":"the number of blocks"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Each block stays the same. Only the way they are put together changes."},
+      "difficultyTier": "hard",
+      "tags": ["same-pieces"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Think about each block, not the whole thing."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1b7897cb44cd2616",
+      "questionType": "matching",
+      "prompt": {"text":"Match each first object with a new object made from its pieces."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a block house"},"rightId":"r0","rightContent":{"text":"a block car"}},
+        {"leftId":"l1","leftContent":{"text":"a brick tower"},"rightId":"r1","rightContent":{"text":"a brick bridge"}},
+        {"leftId":"l2","leftContent":{"text":"a board fence"},"rightId":"r2","rightContent":{"text":"a board table"}},
+        {"leftId":"l3","leftContent":{"text":"a track circle"},"rightId":"r3","rightContent":{"text":"a track figure eight"}}
+      ],
+      "explanation": {"text":"Each new object is made from the same kind of pieces as the first."},
+      "difficultyTier": "medium",
+      "tags": ["new-object"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Look for the same pieces in a new shape."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f32ea1b6d7748ee6",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps for making a new object from an old one in order."},
+      "items": [
+        {"id":"a","content":{"text":"Look at the object you have."},"correctPosition":0},
+        {"id":"b","content":{"text":"Take it apart into pieces."},"correctPosition":1},
+        {"id":"c","content":{"text":"Plan a new shape."},"correctPosition":2},
+        {"id":"d","content":{"text":"Build the new object."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Look, take apart, plan, then build."},
+      "difficultyTier": "medium",
+      "tags": ["new-object"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"You need the pieces before you can build."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dff570aeda55acca",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the story in order."},
+      "items": [
+        {"id":"a","content":{"text":"Jay builds a block tower."},"correctPosition":0},
+        {"id":"b","content":{"text":"He takes the tower apart."},"correctPosition":1},
+        {"id":"c","content":{"text":"He sorts the blocks by size."},"correctPosition":2},
+        {"id":"d","content":{"text":"He builds a bridge with them."},"correctPosition":3}
+      ],
+      "explanation": {"text":"He builds, takes it apart, sorts the pieces, then rebuilds something new."},
+      "difficultyTier": "easy",
+      "tags": ["new-object"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"What does he build first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_51920588bffbcb09",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class builds a model house from 30 craft sticks. Then they take it apart and build a raft. Which is the best evidence they used the same sticks?"},
+      "options": [
+        {"id":"a","content":{"text":"The raft can float on water."},"isCorrect":false},
+        {"id":"b","content":{"text":"The house looked very nice."},"isCorrect":false},
+        {"id":"c","content":{"text":"The raft is a different shape."},"isCorrect":false},
+        {"id":"d","content":{"text":"They counted 30 sticks in the raft."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Counting 30 sticks in both shows the same pieces were used."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 3,
+      "hint": {"text":"What could they count?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fec9e7ca0d4ec9a6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are building bricks a good material for making many different toys?"},
+      "options": [
+        {"id":"a","content":{"text":"They melt into any shape you want."},"isCorrect":false},
+        {"id":"b","content":{"text":"They snap apart and together again and again."},"isCorrect":true},
+        {"id":"c","content":{"text":"They grow into new shapes by themselves."},"isCorrect":false},
+        {"id":"d","content":{"text":"They stick together and stay stuck."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Because bricks can be taken apart and reused, the same set can become many objects."},
+      "difficultyTier": "medium",
+      "tags": ["take-apart"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What can bricks do that glue can't?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_83c8ab27864b785e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can't you rebuild a sandcastle after the waves wash it away, using the same \"pieces\"?"},
+      "options": [
+        {"id":"a","content":{"text":"The sand turned into ocean water."},"isCorrect":false},
+        {"id":"b","content":{"text":"The grains of sand are spread all over."},"isCorrect":true},
+        {"id":"c","content":{"text":"The sand grew into a big tree."},"isCorrect":false},
+        {"id":"d","content":{"text":"The sand changed into hard bricks."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The sand grains are still sand, but they are scattered, so it's hard to collect the same pieces."},
+      "difficultyTier": "hard",
+      "tags": ["take-apart"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Where did the sand go?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_eb5a79b7f14e40de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Kai has 6 big blocks and 6 small blocks. He wants to build a tall tower that stands up well. Which blocks should go at the bottom?"},
+      "options": [
+        {"id":"a","content":{"text":"the 6 small blocks"},"isCorrect":false},
+        {"id":"b","content":{"text":"one small block"},"isCorrect":false},
+        {"id":"c","content":{"text":"no blocks at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"the 6 big blocks"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Big blocks at the bottom make a wide, steady base for a tall tower."},
+      "difficultyTier": "hard",
+      "tags": ["new-object"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 3,
+      "hint": {"text":"What makes a tower steady?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_143f850c9a411cd3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shows taking something apart to make something new?"},
+      "options": [
+        {"id":"a","content":{"text":"turning a box fort into a cardboard robot"},"isCorrect":true},
+        {"id":"b","content":{"text":"eating an apple as an afternoon snack"},"isCorrect":false},
+        {"id":"c","content":{"text":"pouring cold milk into a cereal bowl"},"isCorrect":false},
+        {"id":"d","content":{"text":"drawing a picture of a cat with crayons"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The cardboard from the fort is reused to build a robot."},
+      "difficultyTier": "easy",
+      "tags": ["new-object"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Which one reuses the same pieces?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f859d2d9ca9aec21",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A toy set has 15 pieces. After building a plane, Zoe has 3 pieces left over. How many pieces are in the plane?"},
+      "options": [
+        {"id":"a","content":{"text":"15"},"isCorrect":false},
+        {"id":"b","content":{"text":"12"},"isCorrect":true},
+        {"id":"c","content":{"text":"18"},"isCorrect":false},
+        {"id":"d","content":{"text":"3"},"isCorrect":false}
+      ],
+      "explanation": {"text":"15 pieces minus 3 left over means 12 are in the plane."},
+      "difficultyTier": "hard",
+      "tags": ["same-pieces"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Take away the pieces she did not use."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1b669d5b57104ee5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ella builds a house with 10 blocks. She takes it apart and builds a tower, but uses only 7 blocks. Where are the other 3 blocks?"},
+      "options": [
+        {"id":"a","content":{"text":"inside the tower, hidden"},"isCorrect":false},
+        {"id":"b","content":{"text":"gone forever"},"isCorrect":false},
+        {"id":"c","content":{"text":"still in the pile, unused"},"isCorrect":true},
+        {"id":"d","content":{"text":"turned into dust"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The 3 blocks didn't vanish; they just weren't used in the tower."},
+      "difficultyTier": "medium",
+      "tags": ["same-pieces"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Can blocks disappear?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_69064cde2a018e75",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bike is taken apart. Its wheels, seat and handlebars are used to build a cart. What kind of change is this?"},
+      "options": [
+        {"id":"a","content":{"text":"metal melted into a new shape"},"isCorrect":false},
+        {"id":"b","content":{"text":"pieces used to build a new object"},"isCorrect":true},
+        {"id":"c","content":{"text":"the bike turned into food"},"isCorrect":false},
+        {"id":"d","content":{"text":"nothing happened at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The pieces of the bike were reused to make a new object."},
+      "difficultyTier": "medium",
+      "tags": ["new-object"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What happened to the pieces?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_531bebd4bfd3cbdc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two kids have the same set of 12 blocks. One builds a car and one builds a house. Why are the objects different?"},
+      "options": [
+        {"id":"a","content":{"text":"The blocks are arranged in different ways."},"isCorrect":true},
+        {"id":"b","content":{"text":"They each have different kinds of blocks."},"isCorrect":false},
+        {"id":"c","content":{"text":"One set has more blocks than the other."},"isCorrect":false},
+        {"id":"d","content":{"text":"The blocks change shape for each kid."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Same pieces, different arrangement, different object."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Are the sets of blocks the same?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a0c8c8d1e7edc891",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best plan for turning a block wall into a block bridge?"},
+      "options": [
+        {"id":"a","content":{"text":"glue all the blocks in the wall tightly"},"isCorrect":false},
+        {"id":"b","content":{"text":"take the wall apart and build the bridge"},"isCorrect":true},
+        {"id":"c","content":{"text":"paint the wall a bright new color"},"isCorrect":false},
+        {"id":"d","content":{"text":"throw all the blocks into the trash"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Taking the wall apart frees the blocks to be built into a bridge."},
+      "difficultyTier": "easy",
+      "tags": ["new-object"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"The blocks need to come apart first."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2584b19a47df05ba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A necklace is made of 20 beads on a string. It breaks. What can you make with the beads?"},
+      "options": [
+        {"id":"a","content":{"text":"a glass of fruit juice"},"isCorrect":false},
+        {"id":"b","content":{"text":"a new bracelet or necklace"},"isCorrect":true},
+        {"id":"c","content":{"text":"a bowl of soup"},"isCorrect":false},
+        {"id":"d","content":{"text":"a loaf of bread"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The beads are still beads, so they can be strung into a new piece of jewelry."},
+      "difficultyTier": "easy",
+      "tags": ["new-object"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Are the beads still beads?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_45478c3a95f19827",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do some toy companies make pieces that fit many different sets?"},
+      "options": [
+        {"id":"a","content":{"text":"so the pieces melt together"},"isCorrect":false},
+        {"id":"b","content":{"text":"so the pieces get bigger"},"isCorrect":false},
+        {"id":"c","content":{"text":"so kids can build just one thing"},"isCorrect":false},
+        {"id":"d","content":{"text":"so kids can build many new things"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pieces that fit together in many ways can be rebuilt into many objects."},
+      "difficultyTier": "hard",
+      "tags": ["take-apart"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What can you do with pieces that fit together lots of ways?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7582d699f1db0080",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Tom built a tall tower that kept falling over. He used the same blocks to build a wider, shorter tower. It stayed up. What changed?"},
+      "options": [
+        {"id":"a","content":{"text":"what the blocks were made of"},"isCorrect":false},
+        {"id":"b","content":{"text":"how the blocks were put together"},"isCorrect":true},
+        {"id":"c","content":{"text":"the number of blocks he had"},"isCorrect":false},
+        {"id":"d","content":{"text":"the color of every block"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Same blocks, new arrangement: the shape changed, and that made it steadier."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 3,
+      "hint": {"text":"Did the blocks themselves change?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fc4a3c78ef746241",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which object CANNOT be taken apart into its pieces and rebuilt?"},
+      "options": [
+        {"id":"a","content":{"text":"a puzzle"},"isCorrect":false},
+        {"id":"b","content":{"text":"a scrambled egg"},"isCorrect":true},
+        {"id":"c","content":{"text":"a block house"},"isCorrect":false},
+        {"id":"d","content":{"text":"a bead bracelet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cooking the egg changed it, so it can't be turned back into a raw egg."},
+      "difficultyTier": "medium",
+      "tags": ["take-apart"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which one was changed by cooking?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_18480527d8b0a883",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Liz took apart a block car and counted 14 blocks. She built a boat and counted 14 blocks again. What did she find out?"},
+      "options": [
+        {"id":"a","content":{"text":"The boat needed many more blocks."},"isCorrect":false},
+        {"id":"b","content":{"text":"The blocks got smaller in the boat."},"isCorrect":false},
+        {"id":"c","content":{"text":"The number of blocks stayed the same."},"isCorrect":true},
+        {"id":"d","content":{"text":"Some blocks turned into new blocks."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Counting both times showed the same 14 blocks were used."},
+      "difficultyTier": "medium",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Compare the two counts."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8a1d5aa6bdc67f36",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A house is torn down. Its bricks are cleaned and used to build a garden wall. Why is this a good idea?"},
+      "options": [
+        {"id":"a","content":{"text":"The bricks turned into stronger stones."},"isCorrect":false},
+        {"id":"b","content":{"text":"The bricks are a different material now."},"isCorrect":false},
+        {"id":"c","content":{"text":"The bricks are still good, so less is wasted."},"isCorrect":true},
+        {"id":"d","content":{"text":"The bricks grew bigger when cleaned."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Reusing bricks means new ones don't have to be made, and old ones aren't thrown away."},
+      "difficultyTier": "hard",
+      "tags": ["new-object"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Are the old bricks still bricks?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_140ba018b0ad732c",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: Ben built a house from 16 blocks, took it apart and built a truck from all of them. The truck has ____ blocks."},
+      "answer": {"acceptedValues":["16","sixteen"],"displayAnswer":"16"},
+      "explanation": {"text":"All 16 blocks were used again, so the truck has 16 blocks."},
+      "difficultyTier": "medium",
+      "tags": ["same-pieces"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"He used every block from the house."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_63a759de63668dd2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the same about a block tower and a block house made from the same set?"},
+      "options": [
+        {"id":"a","content":{"text":"the pieces they are made of"},"isCorrect":true},
+        {"id":"b","content":{"text":"how tall they are"},"isCorrect":false},
+        {"id":"c","content":{"text":"what shape they are"},"isCorrect":false},
+        {"id":"d","content":{"text":"what they are called"},"isCorrect":false}
+      ],
+      "explanation": {"text":"They look different, but they are made of the same pieces."},
+      "difficultyTier": "easy",
+      "tags": ["same-pieces"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Think about what both are built from."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_67e7d56954888dbf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class made a model city from blocks. Then they built a model farm. Why didn't they need new blocks?"},
+      "options": [
+        {"id":"a","content":{"text":"They reused the blocks from the city."},"isCorrect":true},
+        {"id":"b","content":{"text":"The farm needed no blocks at all."},"isCorrect":false},
+        {"id":"c","content":{"text":"The blocks grew back by themselves."},"isCorrect":false},
+        {"id":"d","content":{"text":"The teacher made more blocks appear."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The city's blocks were taken apart and used again for the farm."},
+      "difficultyTier": "medium",
+      "tags": ["new-object"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Where did the farm's blocks come from?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e07d76426ec24523",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which statement about taking objects apart is true?"},
+      "options": [
+        {"id":"a","content":{"text":"You get pieces you can use again."},"isCorrect":true},
+        {"id":"b","content":{"text":"The pieces turn into something else."},"isCorrect":false},
+        {"id":"c","content":{"text":"The pieces cannot be used again."},"isCorrect":false},
+        {"id":"d","content":{"text":"You get more pieces than you had."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Taking apart an object made of pieces leaves the same pieces, ready to reuse."},
+      "difficultyTier": "medium",
+      "tags": ["take-apart"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What happens to the pieces?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5e8afb219b90bb33",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ana builds a tower with 9 blocks: 3 red, 3 yellow, 3 green. She rebuilds them into a wall. What can she say about the wall?"},
+      "options": [
+        {"id":"a","content":{"text":"It has 9 red blocks."},"isCorrect":false},
+        {"id":"b","content":{"text":"It has no green blocks."},"isCorrect":false},
+        {"id":"c","content":{"text":"It has 3 of each color."},"isCorrect":true},
+        {"id":"d","content":{"text":"It has 6 yellow blocks."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The blocks didn't change, so the wall has the same 3 of each color."},
+      "difficultyTier": "hard",
+      "tags": ["same-pieces"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"Blocks don't change color."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b980eb2d5890b95f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can a set of blocks build a castle, a car and a dog?"},
+      "options": [
+        {"id":"a","content":{"text":"The blocks change into new kinds of blocks."},"isCorrect":false},
+        {"id":"b","content":{"text":"Each object needs a brand-new set of blocks."},"isCorrect":false},
+        {"id":"c","content":{"text":"The blocks change color for each object."},"isCorrect":false},
+        {"id":"d","content":{"text":"The pieces can be put together in many ways."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The same pieces arranged in different ways make different objects."},
+      "difficultyTier": "medium",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 2,
+      "hint": {"text":"What changes from one object to the next?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a914a9e1c71fd5b9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question could you answer by building two objects from the same blocks?"},
+      "options": [
+        {"id":"a","content":{"text":"What did the blocks cost at the store?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Who invented blocks a long time ago?"},"isCorrect":false},
+        {"id":"c","content":{"text":"What is the tallest building in town?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Do both objects use the same number of blocks?"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Building both and counting shows whether the number of blocks stays the same."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 3,
+      "hint": {"text":"What could you count?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5b11536f328b69ae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Lily takes apart a toy made of snap-together pieces. Can she build a new toy with the same pieces?"},
+      "options": [
+        {"id":"a","content":{"text":"no"},"isCorrect":false},
+        {"id":"b","content":{"text":"not with these pieces"},"isCorrect":false},
+        {"id":"c","content":{"text":"yes"},"isCorrect":true},
+        {"id":"d","content":{"text":"just after they melt"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Snap-together pieces come apart unchanged, so they can be built into a new toy."},
+      "difficultyTier": "easy",
+      "tags": ["take-apart"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-PS1-3"],
+      "dok": 1,
+      "hint": {"text":"Did the pieces change when they came apart?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

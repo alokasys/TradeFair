@@ -1,0 +1,103 @@
+{
+  "skillId": "math-8-scatter-plots",
+  "subject": "math",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_85a54684aa4b2f1d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A scatter plot showing points trending upward from left to right shows:"},
+      "options": [
+        {"id":"a","content":{"text":"No association"},"isCorrect":false},
+        {"id":"b","content":{"text":"Positive association"},"isCorrect":true},
+        {"id":"c","content":{"text":"Negative association"},"isCorrect":false},
+        {"id":"d","content":{"text":"Random association"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Points trending upward together indicate a positive association."},
+      "difficultyTier": "easy",
+      "tags": ["scatter-plots"],
+      "irt": {"a":1,"b":-0.9,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_76d31d5011249e81",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A scatter plot showing points trending downward from left to right shows:"},
+      "options": [
+        {"id":"a","content":{"text":"No association"},"isCorrect":false},
+        {"id":"b","content":{"text":"Positive association"},"isCorrect":false},
+        {"id":"c","content":{"text":"Negative association"},"isCorrect":true},
+        {"id":"d","content":{"text":"Perfect association"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Points trending downward together indicate a negative association."},
+      "difficultyTier": "easy",
+      "tags": ["scatter-plots"],
+      "irt": {"a":1,"b":-0.8,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7077cb665ac03c5e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a scatter plot, what is a line of best fit used for?"},
+      "options": [
+        {"id":"a","content":{"text":"Connecting every point exactly"},"isCorrect":false},
+        {"id":"b","content":{"text":"Modeling the overall trend"},"isCorrect":true},
+        {"id":"c","content":{"text":"Making the graph colorful"},"isCorrect":false},
+        {"id":"d","content":{"text":"Marking the highest data point"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A line of best fit approximates the overall trend in the data, not every individual point."},
+      "difficultyTier": "medium",
+      "tags": ["scatter-plots","line-of-best-fit"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_59f80fa7eadde23d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A scatter plot of study hours vs. test scores shows a strong positive association. This means:"},
+      "options": [
+        {"id":"a","content":{"text":"More study hours relate to lower scores"},"isCorrect":false},
+        {"id":"b","content":{"text":"More study hours relate to higher scores"},"isCorrect":true},
+        {"id":"c","content":{"text":"There is no relationship"},"isCorrect":false},
+        {"id":"d","content":{"text":"Scores are random"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A positive association means as one variable increases, the other tends to increase too."},
+      "difficultyTier": "medium",
+      "tags": ["scatter-plots","interpretation"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_1759c9ae946b1a91",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cluster of points scattered with no clear pattern shows:"},
+      "options": [
+        {"id":"a","content":{"text":"Strong positive association"},"isCorrect":false},
+        {"id":"b","content":{"text":"Strong negative association"},"isCorrect":false},
+        {"id":"c","content":{"text":"No association"},"isCorrect":true},
+        {"id":"d","content":{"text":"Perfect association"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When points show no consistent upward or downward trend, there is no association."},
+      "difficultyTier": "medium",
+      "tags": ["scatter-plots"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c7d270980190e541",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A line of best fit has the equation y = 2x + 10. What does the value 2 represent?"},
+      "options": [
+        {"id":"a","content":{"text":"The y-intercept (starting value)"},"isCorrect":false},
+        {"id":"b","content":{"text":"The slope (rate of change)"},"isCorrect":true},
+        {"id":"c","content":{"text":"The x-intercept (where y = 0)"},"isCorrect":false},
+        {"id":"d","content":{"text":"The maximum value of y"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In y = mx + b form, the coefficient of x (here, 2) is the slope."},
+      "difficultyTier": "hard",
+      "tags": ["scatter-plots","line-of-best-fit"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

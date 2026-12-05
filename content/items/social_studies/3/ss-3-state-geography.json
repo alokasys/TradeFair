@@ -1,0 +1,149 @@
+{
+  "skillId": "ss-3-state-geography",
+  "subject": "social_studies",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_0967bd7ffdc377f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many states are in the United States?"},
+      "options": [
+        {"id":"a","content":{"text":"48"},"isCorrect":false},
+        {"id":"b","content":{"text":"49"},"isCorrect":false},
+        {"id":"c","content":{"text":"50"},"isCorrect":true},
+        {"id":"d","content":{"text":"52"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There are 50 states in the United States."},
+      "difficultyTier": "easy",
+      "tags": ["geography","US"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_794369d5bb11d432",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the capital of the United States?"},
+      "options": [
+        {"id":"a","content":{"text":"New York City"},"isCorrect":false},
+        {"id":"b","content":{"text":"Los Angeles"},"isCorrect":false},
+        {"id":"c","content":{"text":"Chicago"},"isCorrect":false},
+        {"id":"d","content":{"text":"Washington, D.C."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Washington, D.C. is the capital of the United States and the seat of the federal government."},
+      "difficultyTier": "easy",
+      "tags": ["geography","capitals"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d849d73a5b6e673b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A state’s capital city is:"},
+      "options": [
+        {"id":"a","content":{"text":"Where the state’s government is based"},"isCorrect":true},
+        {"id":"b","content":{"text":"The oldest city founded in the state"},"isCorrect":false},
+        {"id":"c","content":{"text":"Where the most farms are"},"isCorrect":false},
+        {"id":"d","content":{"text":"Chosen by a different state"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The capital is where the governor and legislature work. It often isn't the biggest city: Albany, not New York City, is New York's capital."},
+      "difficultyTier": "easy",
+      "tags": ["geography","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_678894e9677a0404",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a natural border between some U.S. states?"},
+      "options": [
+        {"id":"a","content":{"text":"A highway sign"},"isCorrect":false},
+        {"id":"b","content":{"text":"A river"},"isCorrect":true},
+        {"id":"c","content":{"text":"A shopping mall"},"isCorrect":false},
+        {"id":"d","content":{"text":"A school zone"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rivers often form borders. The Mississippi River separates several states, like Illinois and Missouri."},
+      "difficultyTier": "easy",
+      "tags": ["geography","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c870b4fce61e73c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A region is:"},
+      "options": [
+        {"id":"a","content":{"text":"A single city and its suburbs"},"isCorrect":false},
+        {"id":"b","content":{"text":"Exactly one state, with its own borders"},"isCorrect":false},
+        {"id":"c","content":{"text":"An area with shared features, like climate"},"isCorrect":true},
+        {"id":"d","content":{"text":"A type of government"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A region is an area whose places share features, like the hot, dry Southwest or the Great Lakes region."},
+      "difficultyTier": "easy",
+      "tags": ["geography","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5b9d38098c1d7152",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What are the two states not connected to the other 48 states by land?"},
+      "options": [
+        {"id":"a","content":{"text":"Texas and Florida"},"isCorrect":false},
+        {"id":"b","content":{"text":"Alaska and Hawaii"},"isCorrect":true},
+        {"id":"c","content":{"text":"California and Oregon"},"isCorrect":false},
+        {"id":"d","content":{"text":"Maine and Vermont"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Alaska is separated from the other states by Canada, and Hawaii is a chain of islands in the Pacific Ocean."},
+      "difficultyTier": "easy",
+      "tags": ["geography","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_11c47398ee920700",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A peninsula state almost entirely surrounded by water, in the southeast U.S., is:"},
+      "options": [
+        {"id":"a","content":{"text":"Kansas"},"isCorrect":false},
+        {"id":"b","content":{"text":"Nevada"},"isCorrect":false},
+        {"id":"c","content":{"text":"Florida"},"isCorrect":true},
+        {"id":"d","content":{"text":"Ohio"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Florida sticks out into the sea with water on three sides, which makes it a peninsula."},
+      "difficultyTier": "easy",
+      "tags": ["geography","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8c779ee9b26f3aee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which U.S. region is generally known for its very cold winters and the Great Lakes?"},
+      "options": [
+        {"id":"a","content":{"text":"The Pacific Islands"},"isCorrect":false},
+        {"id":"b","content":{"text":"The Southwest"},"isCorrect":false},
+        {"id":"c","content":{"text":"The Deep South"},"isCorrect":false},
+        {"id":"d","content":{"text":"The Midwest"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Midwest borders most of the Great Lakes and has cold, snowy winters."},
+      "difficultyTier": "easy",
+      "tags": ["geography","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_76d51597268a8475",
+      "questionType": "true_false",
+      "prompt": {"text":"Every U.S. state has its own capital city."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — each of the 50 states has its own capital city where the state government is based."},
+      "difficultyTier": "easy",
+      "tags": ["geography","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

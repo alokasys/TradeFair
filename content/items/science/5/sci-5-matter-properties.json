@@ -1,0 +1,379 @@
+{
+  "skillId": "sci-5-matter-properties",
+  "subject": "science",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_ad83a8fe153a3c88",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mass is best described as:"},
+      "options": [
+        {"id":"a","content":{"text":"The size of an object"},"isCorrect":false},
+        {"id":"b","content":{"text":"The amount of matter in an object"},"isCorrect":true},
+        {"id":"c","content":{"text":"How heavy something feels"},"isCorrect":false},
+        {"id":"d","content":{"text":"How much space an object takes up"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mass is the amount of matter in an object. It is measured in grams or kilograms."},
+      "difficultyTier": "medium",
+      "tags": ["matter","mass"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8f6283d770af651c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Volume is:"},
+      "options": [
+        {"id":"a","content":{"text":"The weight of an object"},"isCorrect":false},
+        {"id":"b","content":{"text":"The amount of matter in an object"},"isCorrect":false},
+        {"id":"c","content":{"text":"The amount of space an object occupies"},"isCorrect":true},
+        {"id":"d","content":{"text":"The color of an object"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Volume is the amount of three-dimensional space an object occupies. It is measured in cubic units or liters."},
+      "difficultyTier": "medium",
+      "tags": ["matter","volume"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_fc87a88b4593c365",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Density = mass ÷ volume. Which object is denser: Object A (mass 10g, volume 2cm³) or Object B (mass 6g, volume 3cm³)?"},
+      "options": [
+        {"id":"a","content":{"text":"Object A (density = 5)"},"isCorrect":true},
+        {"id":"b","content":{"text":"Object B (density = 2)"},"isCorrect":false},
+        {"id":"c","content":{"text":"They are equally dense"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cannot determine"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Object A: 10 ÷ 2 = 5 g/cm³. Object B: 6 ÷ 3 = 2 g/cm³. Object A is denser."},
+      "difficultyTier": "hard",
+      "tags": ["matter","density"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_627629ad144c2ef8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is mass?"},
+      "options": [
+        {"id":"a","content":{"text":"how much mass is packed into a given volume"},"isCorrect":false},
+        {"id":"b","content":{"text":"the amount of space an object takes up"},"isCorrect":false},
+        {"id":"c","content":{"text":"the amount of matter in an object"},"isCorrect":true},
+        {"id":"d","content":{"text":"whether an object is attracted to a magnet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mass is the amount of matter in an object."},
+      "difficultyTier": "medium",
+      "tags": ["matter","properties","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3e1612a1af8908cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is volume?"},
+      "options": [
+        {"id":"a","content":{"text":"the amount of space an object takes up"},"isCorrect":true},
+        {"id":"b","content":{"text":"how much mass is packed into a given volume"},"isCorrect":false},
+        {"id":"c","content":{"text":"whether an object is attracted to a magnet"},"isCorrect":false},
+        {"id":"d","content":{"text":"whether a substance can dissolve in another substance, like water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Volume is the amount of space an object takes up."},
+      "difficultyTier": "medium",
+      "tags": ["matter","properties","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_64d0248c86205368",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is density?"},
+      "options": [
+        {"id":"a","content":{"text":"whether an object is attracted to a magnet"},"isCorrect":false},
+        {"id":"b","content":{"text":"how much mass is packed into a given volume"},"isCorrect":true},
+        {"id":"c","content":{"text":"whether a substance can dissolve in another substance, like water"},"isCorrect":false},
+        {"id":"d","content":{"text":"whether a material allows electricity or heat to pass through it easily"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Density is how much mass is packed into a given volume."},
+      "difficultyTier": "medium",
+      "tags": ["matter","properties","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6cddf0a745aa0290",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is magnetism?"},
+      "options": [
+        {"id":"a","content":{"text":"whether a substance can dissolve in another substance, like water"},"isCorrect":false},
+        {"id":"b","content":{"text":"whether an object is attracted to a magnet"},"isCorrect":true},
+        {"id":"c","content":{"text":"whether a material allows electricity or heat to pass through it easily"},"isCorrect":false},
+        {"id":"d","content":{"text":"the amount of matter in an object"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Magnetism is whether an object is attracted to a magnet."},
+      "difficultyTier": "medium",
+      "tags": ["matter","properties","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_58c5143dba6f03c7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is solubility?"},
+      "options": [
+        {"id":"a","content":{"text":"whether a material allows electricity or heat to pass through it easily"},"isCorrect":false},
+        {"id":"b","content":{"text":"whether a substance can dissolve in another substance, like water"},"isCorrect":true},
+        {"id":"c","content":{"text":"the amount of matter in an object"},"isCorrect":false},
+        {"id":"d","content":{"text":"the amount of space an object takes up"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Solubility is whether a substance can dissolve in another substance, like water."},
+      "difficultyTier": "medium",
+      "tags": ["matter","properties","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5b63b421f18a903f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is conductivity?"},
+      "options": [
+        {"id":"a","content":{"text":"how much mass is packed into a given volume"},"isCorrect":false},
+        {"id":"b","content":{"text":"the amount of matter in an object"},"isCorrect":false},
+        {"id":"c","content":{"text":"the amount of space an object takes up"},"isCorrect":false},
+        {"id":"d","content":{"text":"how easily heat or electricity moves through it"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Conductivity is whether a material allows electricity or heat to pass through it easily."},
+      "difficultyTier": "medium",
+      "tags": ["matter","properties","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_69e521d6dde196f8",
+      "questionType": "true_false",
+      "prompt": {"text":"Ice melting into water is an example of a PHYSICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — ice melting into water is a physical change — the water is still H₂O — only its state changed, not what it is made of."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_057c1c6a8ab1b4da",
+      "questionType": "true_false",
+      "prompt": {"text":"Paper being torn into pieces is an example of a PHYSICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — paper being torn into pieces is a physical change — it is still paper, just in smaller pieces."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_475aaa6236df1848",
+      "questionType": "true_false",
+      "prompt": {"text":"Wood burning into ash and smoke is an example of a CHEMICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — wood burning into ash and smoke is a chemical change — burning creates entirely new substances (ash, smoke, gases) that were not there before."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f2696791c075eebf",
+      "questionType": "true_false",
+      "prompt": {"text":"Iron rusting is an example of a CHEMICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — iron rusting is a chemical change — rust (iron oxide) is a new substance formed when iron reacts with oxygen."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8888c4530aa4330a",
+      "questionType": "true_false",
+      "prompt": {"text":"Mixing baking soda and vinegar is an example of a CHEMICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — mixing baking soda and vinegar is a chemical change — the fizzing reaction creates a new gas (carbon dioxide) that was not there before."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0c0d8f7c9ecd6fe3",
+      "questionType": "true_false",
+      "prompt": {"text":"Bending a paperclip is an example of a PHYSICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — bending a paperclip is a physical change — it is still the same metal, just a different shape."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_77bd90b8d6ece033",
+      "questionType": "true_false",
+      "prompt": {"text":"Freezing water into ice is an example of a PHYSICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — freezing water into ice is a physical change — the water is still H₂O — only its state changed."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9e45e760e4e4d232",
+      "questionType": "true_false",
+      "prompt": {"text":"Cooking an egg is an example of a CHEMICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — cooking an egg is a chemical change — cooking permanently changes the egg’s proteins into something new that cannot be undone."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f6b55196dc973417",
+      "questionType": "true_false",
+      "prompt": {"text":"Dissolving sugar in water is an example of a PHYSICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — dissolving sugar in water is a physical change — the sugar is still sugar — it can be gotten back by letting the water evaporate."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2d60ee5eec1cf2a3",
+      "questionType": "true_false",
+      "prompt": {"text":"A nail rusting in the rain is an example of a CHEMICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a nail rusting in the rain is a chemical change — rust is a new substance formed from a chemical reaction with oxygen and water."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fcce8d4f5a070fd6",
+      "questionType": "true_false",
+      "prompt": {"text":"Crushing a cracker into crumbs is an example of a PHYSICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — crushing a cracker into crumbs is a physical change — it is still cracker — just smaller pieces of the same substance."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_03f705242e9c5a41",
+      "questionType": "true_false",
+      "prompt": {"text":"A firework exploding is an example of a CHEMICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a firework exploding is a chemical change — burning chemicals create new gases, light, and sound that were not there before."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_665e7ddcea09879b",
+      "questionType": "true_false",
+      "prompt": {"text":"Chopping vegetables is an example of a PHYSICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — chopping vegetables is a physical change — the vegetables are still the same substance, just a different size and shape."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b868181b42921eaf",
+      "questionType": "true_false",
+      "prompt": {"text":"Milk turning sour (spoiling) is an example of a CHEMICAL change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — milk turning sour (spoiling) is a chemical change — bacteria change the milk into new substances with a different taste and smell."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-chemical-change","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b2bdd5def004e1c2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A physical change:"},
+      "options": [
+        {"id":"a","content":{"text":"Involves burning, like wood in a fire"},"isCorrect":false},
+        {"id":"b","content":{"text":"Creates a brand-new substance"},"isCorrect":false},
+        {"id":"c","content":{"text":"Cannot be undone in any way"},"isCorrect":false},
+        {"id":"d","content":{"text":"Changes shape or form but not the substance"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A physical change alters appearance, state, or shape, but the substance itself stays the same."},
+      "difficultyTier": "medium",
+      "tags": ["matter","physical-change","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f0d6543ffafd7dc8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A chemical change:"},
+      "options": [
+        {"id":"a","content":{"text":"Is easy to undo, like melting ice"},"isCorrect":false},
+        {"id":"b","content":{"text":"Changes shape but not the substance"},"isCorrect":false},
+        {"id":"c","content":{"text":"Happens to liquids but not solids"},"isCorrect":false},
+        {"id":"d","content":{"text":"Makes a new substance with new properties"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A chemical change produces new substances through a chemical reaction, often impossible to reverse."},
+      "difficultyTier": "medium",
+      "tags": ["matter","chemical-change","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

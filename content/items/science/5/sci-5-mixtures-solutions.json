@@ -1,0 +1,229 @@
+{
+  "skillId": "sci-5-mixtures-solutions",
+  "subject": "science",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_4a4f04b20bdc9384",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When you stir sugar into water and it disappears, this is a:"},
+      "options": [
+        {"id":"a","content":{"text":"Mixture"},"isCorrect":false},
+        {"id":"b","content":{"text":"Chemical reaction"},"isCorrect":false},
+        {"id":"c","content":{"text":"Solution"},"isCorrect":true},
+        {"id":"d","content":{"text":"Compound"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A solution is a homogeneous mixture where one substance (solute) dissolves into another (solvent). Sugar dissolves in water."},
+      "difficultyTier": "medium",
+      "tags": ["mixtures","solutions"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_946fd145a0711bc4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best way to separate sand from water?"},
+      "options": [
+        {"id":"a","content":{"text":"Evaporation"},"isCorrect":false},
+        {"id":"b","content":{"text":"Filtration"},"isCorrect":true},
+        {"id":"c","content":{"text":"Dissolving"},"isCorrect":false},
+        {"id":"d","content":{"text":"Boiling"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Filtration uses a filter to physically separate larger solid particles (like sand) from a liquid."},
+      "difficultyTier": "medium",
+      "tags": ["mixtures","separation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_867bcf3767385889",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Trail mix (nuts, raisins, and seeds mixed together) is an example of a:"},
+      "options": [
+        {"id":"a","content":{"text":"Solution"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pure substance"},"isCorrect":false},
+        {"id":"c","content":{"text":"Mixture"},"isCorrect":true},
+        {"id":"d","content":{"text":"Compound"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Trail mix is a mixture — the parts can be seen and separated, and each keeps its own properties."},
+      "difficultyTier": "easy",
+      "tags": ["mixtures"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c97ba924bbfd7e5c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A mixture is:"},
+      "options": [
+        {"id":"a","content":{"text":"A single substance that is a solid"},"isCorrect":false},
+        {"id":"b","content":{"text":"Substances that join to make a new substance"},"isCorrect":false},
+        {"id":"c","content":{"text":"A substance that cannot be separated"},"isCorrect":false},
+        {"id":"d","content":{"text":"Substances mixed that keep their own properties"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In a mixture, like trail mix or sand and water, each part keeps its own properties and can be separated again."},
+      "difficultyTier": "medium",
+      "tags": ["mixtures-solutions","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8285e09c5a2f234e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A solution is:"},
+      "options": [
+        {"id":"a","content":{"text":"A mixture where one substance dissolves evenly"},"isCorrect":true},
+        {"id":"b","content":{"text":"A mixture that cannot be separated again"},"isCorrect":false},
+        {"id":"c","content":{"text":"A single pure substance"},"isCorrect":false},
+        {"id":"d","content":{"text":"Any mixture that is made with water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a solution, like sugar water, one substance dissolves and spreads evenly through another, so you can't see the separate parts."},
+      "difficultyTier": "medium",
+      "tags": ["mixtures-solutions","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f1a8a7c4e21db15b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which method separates sand from water?"},
+      "options": [
+        {"id":"a","content":{"text":"Melting"},"isCorrect":false},
+        {"id":"b","content":{"text":"Dissolving"},"isCorrect":false},
+        {"id":"c","content":{"text":"Magnetism"},"isCorrect":false},
+        {"id":"d","content":{"text":"Filtration"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Sand doesn't dissolve in water, so a filter holds back the sand grains while the water passes through."},
+      "difficultyTier": "medium",
+      "tags": ["mixtures-solutions","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_68d74f63c7a2a250",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which method separates salt dissolved in water?"},
+      "options": [
+        {"id":"a","content":{"text":"Freezing"},"isCorrect":false},
+        {"id":"b","content":{"text":"Filtration"},"isCorrect":false},
+        {"id":"c","content":{"text":"Using a magnet"},"isCorrect":false},
+        {"id":"d","content":{"text":"Evaporation"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Dissolved salt passes right through a filter, but when the water evaporates the salt is left behind."},
+      "difficultyTier": "medium",
+      "tags": ["mixtures-solutions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e0b93b6b935116e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which method could separate iron filings mixed with sand?"},
+      "options": [
+        {"id":"a","content":{"text":"Evaporation"},"isCorrect":false},
+        {"id":"b","content":{"text":"Using a magnet"},"isCorrect":true},
+        {"id":"c","content":{"text":"Filtration"},"isCorrect":false},
+        {"id":"d","content":{"text":"Taste testing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Iron is magnetic and sand is not, so a magnet pulls out the iron filings and leaves the sand."},
+      "difficultyTier": "medium",
+      "tags": ["mixtures-solutions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_88d2f8b09a9b91dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these would make sugar dissolve FASTER in water?"},
+      "options": [
+        {"id":"a","content":{"text":"Using colder water and not stirring"},"isCorrect":false},
+        {"id":"b","content":{"text":"Stirring and using warmer water"},"isCorrect":true},
+        {"id":"c","content":{"text":"Adding more sugar"},"isCorrect":false},
+        {"id":"d","content":{"text":"Using a bigger cup"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Warm water and stirring both help the sugar spread into the water faster, so it dissolves sooner."},
+      "difficultyTier": "medium",
+      "tags": ["mixtures-solutions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d82dfbc77aecc6e5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A solution where no more of a substance can dissolve is called:"},
+      "options": [
+        {"id":"a","content":{"text":"Pure"},"isCorrect":false},
+        {"id":"b","content":{"text":"Empty"},"isCorrect":false},
+        {"id":"c","content":{"text":"Frozen"},"isCorrect":false},
+        {"id":"d","content":{"text":"Saturated"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A saturated solution holds as much of a substance as it can; any more just sinks to the bottom without dissolving."},
+      "difficultyTier": "medium",
+      "tags": ["mixtures-solutions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6a08186b0fbd2a3a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Salt water is an example of a:"},
+      "options": [
+        {"id":"a","content":{"text":"Pure substance"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solution"},"isCorrect":true},
+        {"id":"c","content":{"text":"Chemical compound"},"isCorrect":false},
+        {"id":"d","content":{"text":"Element"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The salt dissolves and spreads evenly through the water, which makes salt water a solution."},
+      "difficultyTier": "medium",
+      "tags": ["mixtures-solutions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_863d793e135f72ec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A mixture of oil and water is unusual because:"},
+      "options": [
+        {"id":"a","content":{"text":"They form a perfect solution"},"isCorrect":false},
+        {"id":"b","content":{"text":"They separate into layers instead of mixing"},"isCorrect":true},
+        {"id":"c","content":{"text":"They react to form a brand-new substance"},"isCorrect":false},
+        {"id":"d","content":{"text":"The water dissolves into the oil"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Oil doesn't dissolve in water. Even after shaking, the lighter oil floats back up and forms a separate layer."},
+      "difficultyTier": "medium",
+      "tags": ["mixtures-solutions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eb3df864da8b1570",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Air is an example of a:"},
+      "options": [
+        {"id":"a","content":{"text":"Solution of gases, mainly nitrogen and oxygen"},"isCorrect":true},
+        {"id":"b","content":{"text":"Single pure element: oxygen"},"isCorrect":false},
+        {"id":"c","content":{"text":"Solid mixture of dust and ice"},"isCorrect":false},
+        {"id":"d","content":{"text":"Chemical compound of hydrogen and oxygen"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Air is several gases, mostly nitrogen and oxygen, mixed evenly together, so it is a solution of gases."},
+      "difficultyTier": "medium",
+      "tags": ["mixtures-solutions","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dff27c9cb4358c9e",
+      "questionType": "true_false",
+      "prompt": {"text":"In a mixture, each substance keeps its own properties and can usually be separated again."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — unlike a chemical reaction, mixing does not change what the substances are."},
+      "difficultyTier": "medium",
+      "tags": ["mixtures-solutions","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,1751 @@
+{
+  "skillId": "ela-K-phonemic-awareness",
+  "subject": "ela",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_7f8118d993c8d4c1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"cat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"1"},"isCorrect":false},
+        {"id":"b","content":{"text":"2"},"isCorrect":false},
+        {"id":"c","content":{"text":"3"},"isCorrect":true},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cat has 3 sounds: /k/ /æ/ /t/."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_83c3786495205622",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What sound do you hear at the END of \"dog\"?"},
+      "options": [
+        {"id":"a","content":{"text":"D"},"isCorrect":false},
+        {"id":"b","content":{"text":"O"},"isCorrect":false},
+        {"id":"c","content":{"text":"G"},"isCorrect":true},
+        {"id":"d","content":{"text":"Do"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Dog\" ends with the /g/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","final-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3e574b53e2031cc1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has 3 sounds: \"in\", \"sit\", or \"the\"?"},
+      "options": [
+        {"id":"a","content":{"text":"in"},"isCorrect":false},
+        {"id":"b","content":{"text":"sit"},"isCorrect":true},
+        {"id":"c","content":{"text":"the"},"isCorrect":false},
+        {"id":"d","content":{"text":"all have 3"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Sit\" has 3 sounds: /s/ /ɪ/ /t/. \"In\" has 2 sounds. \"The\" has 2 sounds."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b4524516a132d4e6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"cat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/b/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/d/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/c/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cat\" starts with the /c/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ac27df132be833d4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"cat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/t/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/c/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/d/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/f/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" ends with the /t/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d4aa57322ce3e63b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"dog\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/c/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/d/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/g/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"dog\" starts with the /d/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dd5889ef6c204300",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"dog\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/d/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/g/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/h/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"dog\" ends with the /g/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_14996f45f907babb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/d/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/s/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"sun\" starts with the /s/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0713806873ad8b83",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/n/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/h/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"sun\" ends with the /n/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f329a02420b509d0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"hat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/h/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/j/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hat\" starts with the /h/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4cf12d2c61f5ba2b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"hat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/t/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/h/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/j/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hat\" ends with the /t/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_20e1c9b701173835",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"pig\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/p/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/h/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/j/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pig\" starts with the /p/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f0d12abe83ab99c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"pig\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/g/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/j/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/k/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/l/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pig\" ends with the /g/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7bf12494600c62f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"bed\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/b/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/j/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/k/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/l/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bed\" starts with the /b/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5f44910cca5acdb9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"bed\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/d/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/k/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/l/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/m/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bed\" ends with the /d/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eb4a1a662912cb30",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"cup\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/c/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/k/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/l/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/m/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cup\" starts with the /c/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d79e0473fc57f94a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"cup\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/p/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/k/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/l/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/m/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cup\" ends with the /p/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0fb45eda831853ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"fox\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/f/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/l/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/m/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/n/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"fox\" starts with the /f/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_125abd670be30c2c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"fox\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/m/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/l/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/x/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/n/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"fox\" ends with the /x/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3ad5bbb4d9493852",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"bus\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/p/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/m/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/n/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/b/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"bus\" starts with the /b/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_556e6661f4f6bd5d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"bus\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/p/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/m/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/n/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/s/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"bus\" ends with the /s/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d650bae72b8f1cfb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"map\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/m/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/n/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/p/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/q/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"map\" starts with the /m/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3254ec7396d32ad1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"map\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/q/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/n/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/p/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/r/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"map\" ends with the /p/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_36fe1fade8514e21",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"hen\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/r/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/p/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/q/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/h/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"hen\" starts with the /h/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_338f43ff2ec7df04",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"hen\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/n/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/q/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/r/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/s/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hen\" ends with the /n/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ed01cda0e329abc3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"log\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/l/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/q/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/r/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/s/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"log\" starts with the /l/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5119eb2160e14548",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"log\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/r/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/g/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/s/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/t/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"log\" ends with the /g/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4290ccd58fc1a90f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"net\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/s/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/r/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/n/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/t/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"net\" starts with the /n/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8ca355aa3a566293",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"net\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/t/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/r/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/s/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/v/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"net\" ends with the /t/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_db0a3debfb5be746",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"pen\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/p/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/s/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/t/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/v/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pen\" starts with the /p/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5b4219da23d7f337",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"pen\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/w/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/t/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/v/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/n/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"pen\" ends with the /n/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f62b033a3a72638c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"rug\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/r/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/t/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/v/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/w/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"rug\" starts with the /r/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0dc35d3793188e25",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"rug\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/w/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/v/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/g/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/x/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"rug\" ends with the /g/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6225bb7d412a4d37",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"bag\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/w/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/v/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/b/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/x/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bag\" starts with the /b/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6db073d3b502f7e1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"bag\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/y/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/w/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/x/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/g/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"bag\" ends with the /g/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ed8375ce51327279",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"fin\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/f/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/w/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/x/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/y/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"fin\" starts with the /f/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0816136b5ff397db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"fin\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/z/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/x/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/y/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/n/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"fin\" ends with the /n/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_84073c5ed0d7b636",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"hop\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/z/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/x/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/y/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/h/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"hop\" starts with the /h/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_abcd7667d8676185",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"hop\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/y/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/p/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/z/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/b/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hop\" ends with the /p/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f59d7d09a755bbe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"jam\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/j/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/y/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/z/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/b/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"jam\" starts with the /j/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_98df4a9da4d68f92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"jam\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/c/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/z/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/b/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/m/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"jam\" ends with the /m/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_17c4e4cf60756a9f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"kit\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/c/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/z/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/b/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/k/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"kit\" starts with the /k/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ec07a19109c86bf5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"kit\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/t/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/b/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/c/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/d/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"kit\" ends with the /t/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_30b10c9f08d77bd7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"lip\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/d/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/b/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/c/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/l/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"lip\" starts with the /l/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_575df26ffb780ba4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"lip\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/c/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/p/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/d/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/f/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"lip\" ends with the /p/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_17cf652e24312905",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"mud\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/c/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/m/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/d/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/f/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"mud\" starts with the /m/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_62249e100fff7cb2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"mud\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/d/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/h/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"mud\" ends with the /d/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d7c6dd0fdbb91b8f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"nap\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/d/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/n/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/g/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"nap\" starts with the /n/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_78734d4ec7dd2d92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"nap\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/h/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/p/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"nap\" ends with the /p/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4a0016b569fff847",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"pot\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/h/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/p/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"pot\" starts with the /p/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_86aa226b297c75a3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"pot\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/j/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/h/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/t/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"pot\" ends with the /t/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5d6c3d16a879bbd0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"run\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/r/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/h/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/j/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"run\" starts with the /r/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8eb1b026d73dea0d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"run\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/n/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/h/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/j/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/k/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"run\" ends with the /n/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5f004467b8ceec55",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"sit\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/j/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/h/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/s/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/k/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"sit\" starts with the /s/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_07584201c5802a20",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"sit\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/k/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/j/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/t/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/l/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"sit\" ends with the /t/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2d7cf1bbcf9d0642",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"top\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/j/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/t/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/k/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/l/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"top\" starts with the /t/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_10a98188a59854c5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"top\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/l/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/k/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/p/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/m/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"top\" ends with the /p/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7ffd8ff593688dd8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"van\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/v/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/k/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/l/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/m/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"van\" starts with the /v/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c7939814300d5008",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"van\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/m/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/l/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/n/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/p/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"van\" ends with the /n/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9775515ed8945931",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"wax\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/n/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/l/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/m/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/w/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"wax\" starts with the /w/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b23f28636784c2b7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"wax\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/m/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/x/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/n/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/p/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"wax\" ends with the /x/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c03260f5d4c1c383",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"zip\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/z/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/m/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/n/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/p/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"zip\" starts with the /z/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_86b749b1324fa309",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"zip\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/n/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/p/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/q/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/r/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"zip\" ends with the /p/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dd0747f03c6e47cf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"bat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/r/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/p/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/q/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/b/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"bat\" starts with the /b/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bb42e16342c4b895",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"bat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/q/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/p/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/t/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/r/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bat\" ends with the /t/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_44b61e9441b92b66",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"cab\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/q/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/c/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/r/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/s/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cab\" starts with the /c/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2cbe545efb1ef87f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"cab\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/s/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/r/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/b/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/t/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cab\" ends with the /b/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6309fab9b0d8a1b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"dot\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/r/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/d/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/s/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/t/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"dot\" starts with the /d/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_40e5833df3cbd6af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"dot\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/r/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/t/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/s/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/v/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"dot\" ends with the /t/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bae9850b664ab2d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"fan\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/v/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/s/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/t/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/f/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"fan\" starts with the /f/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_41f7dab92796f63e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"fan\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/n/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/t/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/v/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/w/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"fan\" ends with the /n/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_638d48869387a88c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"gap\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/g/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/t/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/v/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/w/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"gap\" starts with the /g/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6646accdf293d540",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"gap\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/w/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/v/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/p/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/x/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"gap\" ends with the /p/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d3d46c43e6538465",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"hid\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/x/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/v/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/w/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/h/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"hid\" starts with the /h/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c36996f5c66b8a87",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"hid\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/d/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/w/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/x/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/y/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hid\" ends with the /d/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8b4a50941c64ed96",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"jet\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/y/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/w/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/x/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/j/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"jet\" starts with the /j/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4c1529d72ff9c314",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"jet\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/x/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/t/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/y/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/z/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"jet\" ends with the /t/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_136700545eb43fec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"leg\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/z/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/x/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/y/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/l/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"leg\" starts with the /l/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_27461c04e0206483",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"leg\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/y/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/g/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/z/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/b/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"leg\" ends with the /g/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9ef127159bf39694",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"mat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/m/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/y/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/z/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/b/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"mat\" starts with the /m/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_19cdf0422c99847e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"mat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/b/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/z/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/t/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/c/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"mat\" ends with the /t/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7172aa4b9860de1e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"nod\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/c/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/z/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/b/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/n/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"nod\" starts with the /n/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_24bfcebc77d3ebb7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"nod\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/d/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/b/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/c/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/f/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"nod\" ends with the /d/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3a3b8bcb98f6a220",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"pan\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/c/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/b/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/p/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/d/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pan\" starts with the /p/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7829c5f9de63b7b4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"pan\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/n/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/c/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/d/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/f/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pan\" ends with the /n/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_25b55d627d87ce64",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"rat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/c/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/d/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/r/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"rat\" starts with the /r/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2a5824c3bb4a0c67",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"rat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/d/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/t/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"rat\" ends with the /t/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_96fe5997eb484187",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"sob\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/d/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/s/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/g/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"sob\" starts with the /s/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1173b1654de76d48",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"sob\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/b/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/h/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/j/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"sob\" ends with the /b/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3d9411845b90942f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"tan\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/f/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/t/"},"isCorrect":true},
+        {"id":"c","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/h/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"tan\" starts with the /t/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_05ebf039702ff146",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"tan\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/h/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/n/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/j/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"tan\" ends with the /n/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_34e768b735364ab0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"web\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/w/"},"isCorrect":true},
+        {"id":"b","content":{"text":"/g/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/h/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/j/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"web\" starts with the /w/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ce6f1704cded112b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"web\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/k/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/j/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/b/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/l/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"web\" ends with the /b/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8d052a9879372f98",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST sound you hear in the word \"yes\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/j/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/h/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/y/"},"isCorrect":true},
+        {"id":"d","content":{"text":"/k/"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"yes\" starts with the /y/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","first-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b7f15e8e193d8c04",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the LAST sound you hear in the word \"yes\"?"},
+      "options": [
+        {"id":"a","content":{"text":"/l/"},"isCorrect":false},
+        {"id":"b","content":{"text":"/j/"},"isCorrect":false},
+        {"id":"c","content":{"text":"/k/"},"isCorrect":false},
+        {"id":"d","content":{"text":"/s/"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"yes\" ends with the /s/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonemic-awareness","last-sound","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a637c04c3bac0346",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"hat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"1"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":true},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hat\" has 3 sounds: /h/ /a/ /t/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d8fd4b194b3e0b65",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"cup\"?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"3"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cup\" has 3 sounds: /c/ /u/ /p/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2acd9f86f387eb83",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"map\"?"},
+      "options": [
+        {"id":"a","content":{"text":"1"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":true},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"map\" has 3 sounds: /m/ /a/ /p/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9a5aec97d194a2f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"net\"?"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"3"},"isCorrect":true},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"net\" has 3 sounds: /n/ /e/ /t/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8f0cd535e2fe6c2c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"bag\"?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":true},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bag\" has 3 sounds: /b/ /a/ /g/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_81d72c83d4361ce8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"jam\"?"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"3"},"isCorrect":true},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"jam\" has 3 sounds: /j/ /a/ /m/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8599e4aea3477b53",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"mud\"?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":true},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"mud\" has 3 sounds: /m/ /u/ /d/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1acafaa79a8bffbb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"run\"?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"3"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"run\" has 3 sounds: /r/ /u/ /n/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_65f45247707b309d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"van\"?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"3"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"van\" has 3 sounds: /v/ /a/ /n/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f61f7fe4c416af98",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"bat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"3"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"bat\" has 3 sounds: /b/ /a/ /t/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9c59c34e5bf8c7bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"fan\"?"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"3"},"isCorrect":true},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"fan\" has 3 sounds: /f/ /a/ /n/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e80b114b2a21971a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"jet\"?"},
+      "options": [
+        {"id":"a","content":{"text":"1"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":true},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"jet\" has 3 sounds: /j/ /e/ /t/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ed2847b4184afbe7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"nod\"?"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"3"},"isCorrect":true},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"nod\" has 3 sounds: /n/ /o/ /d/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e0fe3c2fb0b2b52e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sounds do you hear in the word \"sob\"?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":true},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"sob\" has 3 sounds: /s/ /o/ /b/."},
+      "difficultyTier": "medium",
+      "tags": ["phonemic-awareness","counting-sounds","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

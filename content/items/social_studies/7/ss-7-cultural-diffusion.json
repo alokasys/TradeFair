@@ -1,0 +1,122 @@
+{
+  "skillId": "ss-7-cultural-diffusion",
+  "subject": "social_studies",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_dc14a98f6870f16e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How is the Silk Road an example of cultural diffusion?"},
+      "options": [
+        {"id":"a","content":{"text":"It stayed inside one country's borders"},"isCorrect":false},
+        {"id":"b","content":{"text":"It was invented in every country at once"},"isCorrect":false},
+        {"id":"c","content":{"text":"It moved soldiers but no goods or ideas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Trade along it spread goods, religions, and ideas"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Silk Road is an example of cultural diffusion: an ancient trade route that spread goods like silk and spices, as well as religions and ideas, between Asia, the Middle East, and Europe."},
+      "difficultyTier": "easy",
+      "tags": ["cultural-diffusion","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c92bd338c36ff7cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How is the spread of coffee an example of cultural diffusion?"},
+      "options": [
+        {"id":"a","content":{"text":"Coffee was invented everywhere at once"},"isCorrect":false},
+        {"id":"b","content":{"text":"Trade carried coffee from Ethiopia to the world"},"isCorrect":true},
+        {"id":"c","content":{"text":"Coffee stayed in the country it came from"},"isCorrect":false},
+        {"id":"d","content":{"text":"Coffee spread by itself, with no trade"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The spread of coffee is an example of cultural diffusion: coffee drinking spread from Ethiopia and the Middle East to Europe and eventually the whole world through trade."},
+      "difficultyTier": "easy",
+      "tags": ["cultural-diffusion","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f8541e695dc076e5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How is the spread of pizza an example of cultural diffusion?"},
+      "options": [
+        {"id":"a","content":{"text":"Pizza stayed in the country it came from"},"isCorrect":false},
+        {"id":"b","content":{"text":"Italian immigrants brought it to new countries"},"isCorrect":true},
+        {"id":"c","content":{"text":"Pizza was invented everywhere at once"},"isCorrect":false},
+        {"id":"d","content":{"text":"Pizza spread with no trade or migration"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The spread of pizza is an example of cultural diffusion: a dish that began in Italy and became popular worldwide as Italian immigrants moved to new countries."},
+      "difficultyTier": "easy",
+      "tags": ["cultural-diffusion","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b9a19d9ca488e4ba",
+      "questionType": "true_false",
+      "prompt": {"text":"The spread of soccer (football) spread between cultures because a sport that began in England and spread globally through trade, colonization, and migration."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sport that began in England and spread globally through trade, colonization, and migration."},
+      "difficultyTier": "medium",
+      "tags": ["cultural-diffusion","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4d781bfa3936f14e",
+      "questionType": "true_false",
+      "prompt": {"text":"The printing press spread between cultures because an invention that spread from Europe and dramatically increased how quickly ideas and books could spread between cultures."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An invention that spread from Europe and dramatically increased how quickly ideas and books could spread between cultures."},
+      "difficultyTier": "medium",
+      "tags": ["cultural-diffusion","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e9bd3e50848e503b",
+      "questionType": "true_false",
+      "prompt": {"text":"The spread of numerals spread between cultures because the number system we use today originated in India and spread through the Islamic world to Europe, which is why they are called \"Arabic numerals\"."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The number system we use today originated in India and spread through the Islamic world to Europe, which is why they are called \"Arabic numerals\"."},
+      "difficultyTier": "medium",
+      "tags": ["cultural-diffusion","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_99cb8bc6498860e0",
+      "questionType": "true_false",
+      "prompt": {"text":"The spread of paper spread between cultures because papermaking began in China and spread along trade routes to the Middle East and eventually Europe."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Papermaking began in China and spread along trade routes to the Middle East and eventually Europe."},
+      "difficultyTier": "medium",
+      "tags": ["cultural-diffusion","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_59e6309554c89555",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The spreading of ideas, goods, and customs between cultures, often through trade or migration, is called cultural ____."},
+      "answer": {"acceptedValues":["diffusion"],"displayAnswer":"diffusion"},
+      "explanation": {"text":"Cultural diffusion is the spread of ideas, goods, and customs between cultures."},
+      "difficultyTier": "medium",
+      "tags": ["cultural-diffusion","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "skillId": "math-8-slope",
+  "subject": "math",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_90a96e895ac05081",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does slope measure?"},
+      "options": [
+        {"id":"a","content":{"text":"The y-intercept"},"isCorrect":false},
+        {"id":"b","content":{"text":"The steepness of a line"},"isCorrect":true},
+        {"id":"c","content":{"text":"The x-intercept"},"isCorrect":false},
+        {"id":"d","content":{"text":"The area under a line"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Slope measures how steep a line is — the rate of change of y with respect to x."},
+      "difficultyTier": "easy",
+      "tags": ["slope"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a9f5f0a3dd73f151",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A line passes through (0,0) and (2,6). What is the slope?"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":true},
+        {"id":"c","content":{"text":"4"},"isCorrect":false},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Slope = rise/run = (6-0)/(2-0) = 3."},
+      "difficultyTier": "easy",
+      "tags": ["slope","graphing"],
+      "irt": {"a":1,"b":-0.8,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_57e95ed50fc694da",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A line has slope 4 and passes through the origin. What is y when x = 3?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":false},
+        {"id":"c","content":{"text":"12"},"isCorrect":true},
+        {"id":"d","content":{"text":"16"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Using y = 4x: y = 4 × 3 = 12."},
+      "difficultyTier": "medium",
+      "tags": ["slope","proportional-relationships"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9d3718bb5215fa56",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Line A has slope 2, Line B has slope 5. Which line is steeper?"},
+      "options": [
+        {"id":"a","content":{"text":"Line A"},"isCorrect":false},
+        {"id":"b","content":{"text":"Line B"},"isCorrect":true},
+        {"id":"c","content":{"text":"They are equal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cannot tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A larger slope value means a steeper line, so Line B is steeper."},
+      "difficultyTier": "medium",
+      "tags": ["slope","comparing"],
+      "irt": {"a":1,"b":-0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c4c1b2c6c9a32470",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A proportional relationship has unit rate 1.5. What is the slope of its graph?"},
+      "options": [
+        {"id":"a","content":{"text":"0.5"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"1.5"},"isCorrect":true},
+        {"id":"d","content":{"text":"3"},"isCorrect":false}
+      ],
+      "explanation": {"text":"For a proportional relationship, the slope equals the unit rate: 1.5."},
+      "difficultyTier": "medium",
+      "tags": ["slope","unit-rate"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6fe3953061f3a2a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A line passes through (1,3) and (4,15). What is its slope?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":true},
+        {"id":"c","content":{"text":"5"},"isCorrect":false},
+        {"id":"d","content":{"text":"12"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Slope = (15-3)/(4-1) = 12/3 = 4."},
+      "difficultyTier": "hard",
+      "tags": ["slope","graphing"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

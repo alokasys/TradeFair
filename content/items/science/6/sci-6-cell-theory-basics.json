@@ -1,0 +1,181 @@
+{
+  "skillId": "sci-6-cell-theory-basics",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_5a72a38e0d83facb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Cell theory states that:"},
+      "options": [
+        {"id":"a","content":{"text":"Animals are made of cells, but plants and fungi are not"},"isCorrect":false},
+        {"id":"b","content":{"text":"All living things are made of cells, and cells come from cells"},"isCorrect":true},
+        {"id":"c","content":{"text":"Cells can form from nonliving matter like dust"},"isCorrect":false},
+        {"id":"d","content":{"text":"Every cell in a body is the same size and shape"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cell theory: all living things are made of cells, cells are the basic unit of life, and new cells come from existing cells."},
+      "difficultyTier": "medium",
+      "tags": ["cell-theory","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c7480a58e0f188ae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A unicellular organism is made up of:"},
+      "options": [
+        {"id":"a","content":{"text":"Just one cell"},"isCorrect":true},
+        {"id":"b","content":{"text":"Exactly two cells"},"isCorrect":false},
+        {"id":"c","content":{"text":"Millions of cells"},"isCorrect":false},
+        {"id":"d","content":{"text":"No cells at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Unicellular means \"one cell\" — the entire organism is a single cell, like a bacterium or amoeba."},
+      "difficultyTier": "easy",
+      "tags": ["cell-theory","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_44f28be02697bf7c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A multicellular organism is made up of:"},
+      "options": [
+        {"id":"a","content":{"text":"Just one cell"},"isCorrect":false},
+        {"id":"b","content":{"text":"Many cells working together"},"isCorrect":true},
+        {"id":"c","content":{"text":"No cells at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cells with no nucleus"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Multicellular organisms, like humans and trees, are made of many specialized cells working together."},
+      "difficultyTier": "easy",
+      "tags": ["cell-theory","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_034add6af1c6b0f1",
+      "questionType": "true_false",
+      "prompt": {"text":"A(n) amoeba is a unicellular organism."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a(n) amoeba is unicellular."},
+      "difficultyTier": "medium",
+      "tags": ["cell-theory","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4c77b2900a75c037",
+      "questionType": "true_false",
+      "prompt": {"text":"A(n) bacteria is a unicellular organism."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a(n) bacteria is unicellular."},
+      "difficultyTier": "medium",
+      "tags": ["cell-theory","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9767f01032caca93",
+      "questionType": "true_false",
+      "prompt": {"text":"A(n) human is a multicellular organism."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a(n) human is multicellular."},
+      "difficultyTier": "medium",
+      "tags": ["cell-theory","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_26613fad119391ca",
+      "questionType": "true_false",
+      "prompt": {"text":"A(n) oak tree is a multicellular organism."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a(n) oak tree is multicellular."},
+      "difficultyTier": "medium",
+      "tags": ["cell-theory","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e12660a09b44a92c",
+      "questionType": "true_false",
+      "prompt": {"text":"A(n) dog is a multicellular organism."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a(n) dog is multicellular."},
+      "difficultyTier": "medium",
+      "tags": ["cell-theory","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_19be8f49918da9b7",
+      "questionType": "true_false",
+      "prompt": {"text":"A(n) yeast is a unicellular organism."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a(n) yeast is unicellular."},
+      "difficultyTier": "medium",
+      "tags": ["cell-theory","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_62b1bb5defd8e95a",
+      "questionType": "true_false",
+      "prompt": {"text":"A(n) paramecium is a unicellular organism."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a(n) paramecium is unicellular."},
+      "difficultyTier": "medium",
+      "tags": ["cell-theory","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a4ff7224595794f4",
+      "questionType": "true_false",
+      "prompt": {"text":"A(n) mushroom is a multicellular organism."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a(n) mushroom is multicellular."},
+      "difficultyTier": "medium",
+      "tags": ["cell-theory","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_03143a5ff0ae339e",
+      "questionType": "true_false",
+      "prompt": {"text":"A(n) jellyfish is a multicellular organism."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — a(n) jellyfish is multicellular."},
+      "difficultyTier": "medium",
+      "tags": ["cell-theory","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

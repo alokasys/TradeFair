@@ -1,0 +1,71 @@
+{
+  "skillId": "math-2-picture-graphs",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_6295ed820769f852",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A picture graph shows 4 apple pictures for \"Monday,\" where each picture = 2 apples sold. How many apples were sold on Monday?"},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":false},
+        {"id":"c","content":{"text":"6"},"isCorrect":false},
+        {"id":"d","content":{"text":"8"},"isCorrect":true}
+      ],
+      "explanation": {"text":"4 pictures × 2 apples each = 8 apples."},
+      "difficultyTier": "medium",
+      "tags": ["data","picture-graphs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d45c9cb2c59f1db3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bar graph shows: Red=5, Blue=8, Green=3. Which color has the most votes?"},
+      "options": [
+        {"id":"a","content":{"text":"Red"},"isCorrect":false},
+        {"id":"b","content":{"text":"Blue"},"isCorrect":true},
+        {"id":"c","content":{"text":"Green"},"isCorrect":false},
+        {"id":"d","content":{"text":"They are tied"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Blue has 8 votes, which is more than Red (5) or Green (3)."},
+      "difficultyTier": "easy",
+      "tags": ["data","bar-graphs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_53cec93a82b33e5f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Using the bar graph Red=5, Blue=8, Green=3, how many more votes does Blue have than Green?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"5"},"isCorrect":false},
+        {"id":"c","content":{"text":"8"},"isCorrect":true},
+        {"id":"d","content":{"text":"13"},"isCorrect":false}
+      ],
+      "explanation": {"text":"8 - 3 = 5 more votes."},
+      "difficultyTier": "medium",
+      "tags": ["data","bar-graphs","comparison"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_07fbeb3095774e6c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A picture graph uses one star to represent 5 books read. If a row shows 3 stars, how many books does that represent?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"8"},"isCorrect":false},
+        {"id":"c","content":{"text":"15"},"isCorrect":true},
+        {"id":"d","content":{"text":"20"},"isCorrect":false}
+      ],
+      "explanation": {"text":"3 stars × 5 books each = 15 books."},
+      "difficultyTier": "hard",
+      "tags": ["data","picture-graphs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "skillId": "ss-2-government-basics",
+  "subject": "social_studies",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_291677822f421b93",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the purpose of government?"},
+      "options": [
+        {"id":"a","content":{"text":"To make people do what leaders want"},"isCorrect":false},
+        {"id":"b","content":{"text":"To make rules that keep people safe"},"isCorrect":true},
+        {"id":"c","content":{"text":"To collect money from people"},"isCorrect":false},
+        {"id":"d","content":{"text":"To build houses for every family"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Government creates and enforces laws, provides services, and helps organize society for the public good."},
+      "difficultyTier": "medium",
+      "tags": ["government"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_dac3726540756357",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What are the three branches of the U.S. government?"},
+      "options": [
+        {"id":"a","content":{"text":"State, local, and national"},"isCorrect":false},
+        {"id":"b","content":{"text":"Executive, Legislative, Judicial"},"isCorrect":true},
+        {"id":"c","content":{"text":"President, Army, Navy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Courts, Schools, Police"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The U.S. has three branches: Executive (President), Legislative (Congress), and Judicial (Supreme Court)."},
+      "difficultyTier": "medium",
+      "tags": ["government","branches"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_0a80c5beabbfcd05",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Laws are made in the United States by:"},
+      "options": [
+        {"id":"a","content":{"text":"The President (the Executive branch)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Judges (the Judicial branch)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Congress (the Legislative branch)"},"isCorrect":true},
+        {"id":"d","content":{"text":"The police in each city"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Congress (the Senate and House of Representatives) writes and passes laws in the United States."},
+      "difficultyTier": "hard",
+      "tags": ["government","laws"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_705919aaf892255b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who makes laws in the United States?"},
+      "options": [
+        {"id":"a","content":{"text":"Judges (the Judicial branch)"},"isCorrect":false},
+        {"id":"b","content":{"text":"The President (the Executive branch)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Congress (the Legislative branch)"},"isCorrect":true},
+        {"id":"d","content":{"text":"The police in each city"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Congress, the legislative branch, writes and passes laws. The President signs or vetoes them, and courts decide what they mean."},
+      "difficultyTier": "hard",
+      "tags": ["government","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_491e70ef961fadda",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who leads the Executive branch of the U.S. government?"},
+      "options": [
+        {"id":"a","content":{"text":"A Governor"},"isCorrect":false},
+        {"id":"b","content":{"text":"The Chief Justice"},"isCorrect":false},
+        {"id":"c","content":{"text":"A Senator"},"isCorrect":false},
+        {"id":"d","content":{"text":"The President"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The President leads the executive branch, which carries out the laws Congress passes."},
+      "difficultyTier": "hard",
+      "tags": ["government","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a29a30869d0cd0d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which branch of government decides what laws mean, through courts?"},
+      "options": [
+        {"id":"a","content":{"text":"The Legislative branch"},"isCorrect":false},
+        {"id":"b","content":{"text":"The Executive branch"},"isCorrect":false},
+        {"id":"c","content":{"text":"The Judicial branch"},"isCorrect":true},
+        {"id":"d","content":{"text":"The Local branch"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The judicial branch, the courts led by the Supreme Court, decides what laws mean and whether they follow the Constitution."},
+      "difficultyTier": "hard",
+      "tags": ["government","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_646c8d5cdbae5e67",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A mayor is the leader of a:"},
+      "options": [
+        {"id":"a","content":{"text":"State"},"isCorrect":false},
+        {"id":"b","content":{"text":"Country"},"isCorrect":false},
+        {"id":"c","content":{"text":"City or town"},"isCorrect":true},
+        {"id":"d","content":{"text":"School"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mayor leads a city or town government, the way a governor leads a state."},
+      "difficultyTier": "hard",
+      "tags": ["government","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b4f1eb054ed7ac3a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A governor is the leader of a:"},
+      "options": [
+        {"id":"a","content":{"text":"City"},"isCorrect":false},
+        {"id":"b","content":{"text":"State"},"isCorrect":true},
+        {"id":"c","content":{"text":"School"},"isCorrect":false},
+        {"id":"d","content":{"text":"Neighborhood"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A governor leads a state's government. Each of the 50 states has its own governor."},
+      "difficultyTier": "hard",
+      "tags": ["government","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c93583bf196a2396",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Voting lets citizens:"},
+      "options": [
+        {"id":"a","content":{"text":"Skip school on election day"},"isCorrect":false},
+        {"id":"b","content":{"text":"Avoid paying taxes"},"isCorrect":false},
+        {"id":"c","content":{"text":"Choose their leaders"},"isCorrect":true},
+        {"id":"d","content":{"text":"Travel for free"},"isCorrect":false}
+      ],
+      "explanation": {"text":"By voting, citizens choose who leads and represents them, which gives them a say in how they're governed."},
+      "difficultyTier": "hard",
+      "tags": ["government","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e6b5be6d8f9f84a6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A law is:"},
+      "options": [
+        {"id":"a","content":{"text":"A rule that police must follow but no one else"},"isCorrect":false},
+        {"id":"b","content":{"text":"A suggestion you can ignore"},"isCorrect":false},
+        {"id":"c","content":{"text":"A rule that children must follow but not adults"},"isCorrect":false},
+        {"id":"d","content":{"text":"A rule made by government that everyone must follow"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Laws are rules made by the government, and they apply to everyone in the community, adults and children alike."},
+      "difficultyTier": "hard",
+      "tags": ["government","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_335c5c3e68c5f4f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Taxes that people pay mainly help pay for:"},
+      "options": [
+        {"id":"a","content":{"text":"Schools, roads, police, and other services"},"isCorrect":true},
+        {"id":"b","content":{"text":"The President's own house, car, and clothes"},"isCorrect":false},
+        {"id":"c","content":{"text":"Toys for government workers"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nothing important"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Taxes pool everyone's money to pay for things we all share, like public schools, roads, parks, and firefighters."},
+      "difficultyTier": "hard",
+      "tags": ["government","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2564282e4c52715a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The place where the U.S. President lives and works is called:"},
+      "options": [
+        {"id":"a","content":{"text":"The Supreme Court"},"isCorrect":false},
+        {"id":"b","content":{"text":"The Capitol"},"isCorrect":false},
+        {"id":"c","content":{"text":"The White House"},"isCorrect":true},
+        {"id":"d","content":{"text":"City Hall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The President lives and works in the White House in Washington, D.C. Congress meets in the Capitol."},
+      "difficultyTier": "hard",
+      "tags": ["government","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f7b879a2152426d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The U.S. Constitution is:"},
+      "options": [
+        {"id":"a","content":{"text":"The plan that sets up the U.S. government"},"isCorrect":true},
+        {"id":"b","content":{"text":"A list of the capitals of every state"},"isCorrect":false},
+        {"id":"c","content":{"text":"A map that shows all fifty states"},"isCorrect":false},
+        {"id":"d","content":{"text":"The announcement that the colonies were free"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Constitution is the nation's highest law. It sets up the three branches of government and protects people's rights."},
+      "difficultyTier": "hard",
+      "tags": ["government","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5a5640a6c1c80602",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A citizen is someone who:"},
+      "options": [
+        {"id":"a","content":{"text":"Is over 100 years old"},"isCorrect":false},
+        {"id":"b","content":{"text":"Visits a country on vacation"},"isCorrect":false},
+        {"id":"c","content":{"text":"Works for the government"},"isCorrect":false},
+        {"id":"d","content":{"text":"Is an official member of a country"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A citizen is an official member of a country. Citizens have rights, like voting as adults, and responsibilities, like obeying laws."},
+      "difficultyTier": "hard",
+      "tags": ["government","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a1fbecc5712b9ef3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"One responsibility of a citizen is to:"},
+      "options": [
+        {"id":"a","content":{"text":"Avoid learning about government"},"isCorrect":false},
+        {"id":"b","content":{"text":"Obey the laws of their country"},"isCorrect":true},
+        {"id":"c","content":{"text":"Ignore rules they don't like"},"isCorrect":false},
+        {"id":"d","content":{"text":"Stay away from their neighbors"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Citizens have responsibilities as well as rights, and obeying laws is one of them. Others include voting and helping the community."},
+      "difficultyTier": "hard",
+      "tags": ["government","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_153bf72a893c63d5",
+      "questionType": "true_false",
+      "prompt": {"text":"In the United States, citizens get to vote for many of their leaders."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — voting is a key way U.S. citizens participate in government."},
+      "difficultyTier": "easy",
+      "tags": ["government","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

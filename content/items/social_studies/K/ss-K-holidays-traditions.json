@@ -1,0 +1,1063 @@
+{
+  "skillId": "ss-K-holidays-traditions",
+  "subject": "social_studies",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_38776f2749cc2fb4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Thanksgiving is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"dressing up in costumes and trick-or-treating for candy"},"isCorrect":false},
+        {"id":"b","content":{"text":"celebrating the day the United States became its own country, often with fireworks"},"isCorrect":false},
+        {"id":"c","content":{"text":"celebrating the start of a new year"},"isCorrect":false},
+        {"id":"d","content":{"text":"giving thanks and sharing a meal with family"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Thanksgiving is a time for giving thanks and sharing a meal with family."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dd516a6f4de60a8d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Thanksgiving?"},
+      "options": [
+        {"id":"a","content":{"text":"October 31st"},"isCorrect":false},
+        {"id":"b","content":{"text":"July 4th"},"isCorrect":false},
+        {"id":"c","content":{"text":"January 1st"},"isCorrect":false},
+        {"id":"d","content":{"text":"late November"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Thanksgiving is celebrated in late November."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_33b1f70ddb45a43d",
+      "questionType": "true_false",
+      "prompt": {"text":"Thanksgiving is a time for giving thanks and sharing a meal with family."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Thanksgiving is a time for giving thanks and sharing a meal with family."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f84c86c9a61ebb79",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Independence Day (the Fourth of July) is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"dressing up in costumes and trick-or-treating for candy"},"isCorrect":false},
+        {"id":"b","content":{"text":"celebrating the start of a new year"},"isCorrect":false},
+        {"id":"c","content":{"text":"celebrating the day our country began, with fireworks"},"isCorrect":true},
+        {"id":"d","content":{"text":"sharing cards and showing love and friendship"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Independence Day (the Fourth of July) is a time for celebrating the day the United States became its own country, often with fireworks."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_63e4e4c2afe38a4b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Independence Day (the Fourth of July)?"},
+      "options": [
+        {"id":"a","content":{"text":"October 31st"},"isCorrect":false},
+        {"id":"b","content":{"text":"January 1st"},"isCorrect":false},
+        {"id":"c","content":{"text":"July 4th"},"isCorrect":true},
+        {"id":"d","content":{"text":"February 14th"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Independence Day (the Fourth of July) is celebrated in July 4th."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_13fd57cd9cf4d290",
+      "questionType": "true_false",
+      "prompt": {"text":"Independence Day (the Fourth of July) is a time for celebrating the day the United States became its own country, often with fireworks."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Independence Day (the Fourth of July) is a time for celebrating the day the United States became its own country, often with fireworks."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_730adc4ca3e1e5a9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"New Year's Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"remembering a leader who worked peacefully for equal rights for all people"},"isCorrect":false},
+        {"id":"b","content":{"text":"dressing up in costumes and trick-or-treating for candy"},"isCorrect":false},
+        {"id":"c","content":{"text":"sharing cards and showing love and friendship"},"isCorrect":false},
+        {"id":"d","content":{"text":"celebrating the start of a new year"},"isCorrect":true}
+      ],
+      "explanation": {"text":"New Year's Day is a time for celebrating the start of a new year."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_deb472d1b8549013",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is New Year's Day?"},
+      "options": [
+        {"id":"a","content":{"text":"a Monday in January"},"isCorrect":false},
+        {"id":"b","content":{"text":"October 31st"},"isCorrect":false},
+        {"id":"c","content":{"text":"February 14th"},"isCorrect":false},
+        {"id":"d","content":{"text":"January 1st"},"isCorrect":true}
+      ],
+      "explanation": {"text":"New Year's Day is celebrated in January 1st."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cc02589bc24837c0",
+      "questionType": "true_false",
+      "prompt": {"text":"New Year's Day is a time for celebrating the start of a new year."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — New Year's Day is a time for celebrating the start of a new year."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_586a7767d00112c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Halloween is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"remembering a leader who worked peacefully for equal rights for all people"},"isCorrect":false},
+        {"id":"b","content":{"text":"sharing cards and showing love and friendship"},"isCorrect":false},
+        {"id":"c","content":{"text":"dressing up in costumes and trick-or-treating for candy"},"isCorrect":true},
+        {"id":"d","content":{"text":"learning how to take care of our planet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Halloween is a time for dressing up in costumes and trick-or-treating for candy."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8e5dccb64f5690a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Halloween?"},
+      "options": [
+        {"id":"a","content":{"text":"April 22nd"},"isCorrect":false},
+        {"id":"b","content":{"text":"February 14th"},"isCorrect":false},
+        {"id":"c","content":{"text":"a Monday in January"},"isCorrect":false},
+        {"id":"d","content":{"text":"October 31st"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Halloween is celebrated in October 31st."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bd270659638965f5",
+      "questionType": "true_false",
+      "prompt": {"text":"Halloween is a time for dressing up in costumes and trick-or-treating for candy."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Halloween is a time for dressing up in costumes and trick-or-treating for candy."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_714a5535e8d4a364",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Valentine's Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"learning how to take care of our planet"},"isCorrect":false},
+        {"id":"b","content":{"text":"remembering a leader who worked peacefully for equal rights for all people"},"isCorrect":false},
+        {"id":"c","content":{"text":"sharing cards and showing love and friendship"},"isCorrect":true},
+        {"id":"d","content":{"text":"showing appreciation for mothers and mother figures"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Valentine's Day is a time for sharing cards and showing love and friendship."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7b0cb450868fb8de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Valentine's Day?"},
+      "options": [
+        {"id":"a","content":{"text":"February 14th"},"isCorrect":true},
+        {"id":"b","content":{"text":"a Monday in January"},"isCorrect":false},
+        {"id":"c","content":{"text":"April 22nd"},"isCorrect":false},
+        {"id":"d","content":{"text":"a Sunday in May"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Valentine's Day is celebrated in February 14th."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c80b797634044e2c",
+      "questionType": "true_false",
+      "prompt": {"text":"Valentine's Day is a time for sharing cards and showing love and friendship."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Valentine's Day is a time for sharing cards and showing love and friendship."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_056a0921ae88a3f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Martin Luther King Jr. Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"showing appreciation for fathers and father figures"},"isCorrect":false},
+        {"id":"b","content":{"text":"learning how to take care of our planet"},"isCorrect":false},
+        {"id":"c","content":{"text":"showing appreciation for mothers and mother figures"},"isCorrect":false},
+        {"id":"d","content":{"text":"remembering a leader who worked for equal rights"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Martin Luther King Jr. Day is a time for remembering a leader who worked peacefully for equal rights for all people."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3b4465feafa915c5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Martin Luther King Jr. Day?"},
+      "options": [
+        {"id":"a","content":{"text":"a Sunday in May"},"isCorrect":false},
+        {"id":"b","content":{"text":"April 22nd"},"isCorrect":false},
+        {"id":"c","content":{"text":"a Monday in January"},"isCorrect":true},
+        {"id":"d","content":{"text":"a Sunday in June"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Martin Luther King Jr. Day is celebrated in a Monday in January."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1b1cf22ce149d210",
+      "questionType": "true_false",
+      "prompt": {"text":"Martin Luther King Jr. Day is a time for remembering a leader who worked peacefully for equal rights for all people."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Martin Luther King Jr. Day is a time for remembering a leader who worked peacefully for equal rights for all people."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_45051b095dc89dd2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Earth Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"remembering and honoring members of the military who died while serving"},"isCorrect":false},
+        {"id":"b","content":{"text":"showing appreciation for mothers and mother figures"},"isCorrect":false},
+        {"id":"c","content":{"text":"showing appreciation for fathers and father figures"},"isCorrect":false},
+        {"id":"d","content":{"text":"learning how to take care of our planet"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Earth Day is a time for learning how to take care of our planet."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3869161c4372ef94",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Earth Day?"},
+      "options": [
+        {"id":"a","content":{"text":"the last Monday in May"},"isCorrect":false},
+        {"id":"b","content":{"text":"a Sunday in May"},"isCorrect":false},
+        {"id":"c","content":{"text":"a Sunday in June"},"isCorrect":false},
+        {"id":"d","content":{"text":"April 22nd"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Earth Day is celebrated in April 22nd."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_523c06d3ae404c9d",
+      "questionType": "true_false",
+      "prompt": {"text":"Earth Day is a time for learning how to take care of our planet."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Earth Day is a time for learning how to take care of our planet."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_45eb2c512f9ab7a2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mother's Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"honoring people who have served in the military"},"isCorrect":false},
+        {"id":"b","content":{"text":"showing appreciation for fathers and father figures"},"isCorrect":false},
+        {"id":"c","content":{"text":"remembering and honoring members of the military who died while serving"},"isCorrect":false},
+        {"id":"d","content":{"text":"showing appreciation for mothers and mother figures"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Mother's Day is a time for showing appreciation for mothers and mother figures."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_63a1687fe0bcd570",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Mother's Day?"},
+      "options": [
+        {"id":"a","content":{"text":"the last Monday in May"},"isCorrect":false},
+        {"id":"b","content":{"text":"a Sunday in June"},"isCorrect":false},
+        {"id":"c","content":{"text":"a Sunday in May"},"isCorrect":true},
+        {"id":"d","content":{"text":"November 11th"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mother's Day is celebrated in a Sunday in May."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d44c7e7d1e5015fc",
+      "questionType": "true_false",
+      "prompt": {"text":"Mother's Day is a time for showing appreciation for mothers and mother figures."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Mother's Day is a time for showing appreciation for mothers and mother figures."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7fcbb974ac6aafd0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Father's Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"honoring people who have served in the military"},"isCorrect":false},
+        {"id":"b","content":{"text":"remembering and honoring members of the military who died while serving"},"isCorrect":false},
+        {"id":"c","content":{"text":"showing appreciation for fathers and father figures"},"isCorrect":true},
+        {"id":"d","content":{"text":"honoring workers and the contributions they make"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Father's Day is a time for showing appreciation for fathers and father figures."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7cdf0c19f7a77ef1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Father's Day?"},
+      "options": [
+        {"id":"a","content":{"text":"the first Monday in September"},"isCorrect":false},
+        {"id":"b","content":{"text":"the last Monday in May"},"isCorrect":false},
+        {"id":"c","content":{"text":"November 11th"},"isCorrect":false},
+        {"id":"d","content":{"text":"a Sunday in June"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Father's Day is celebrated in a Sunday in June."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c2945552de17dd26",
+      "questionType": "true_false",
+      "prompt": {"text":"Father's Day is a time for showing appreciation for fathers and father figures."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Father's Day is a time for showing appreciation for fathers and father figures."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2772842d51a63c59",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Memorial Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"honoring people who have served in the military"},"isCorrect":false},
+        {"id":"b","content":{"text":"honoring military members who died serving"},"isCorrect":true},
+        {"id":"c","content":{"text":"honoring workers and the contributions they make"},"isCorrect":false},
+        {"id":"d","content":{"text":"honoring the past presidents of the United States"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Memorial Day is a time for remembering and honoring members of the military who died while serving."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_259593f399d3ef4f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Memorial Day?"},
+      "options": [
+        {"id":"a","content":{"text":"the first Monday in September"},"isCorrect":false},
+        {"id":"b","content":{"text":"November 11th"},"isCorrect":false},
+        {"id":"c","content":{"text":"the last Monday in May"},"isCorrect":true},
+        {"id":"d","content":{"text":"a Monday in February"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Memorial Day is celebrated in the last Monday in May."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_04bfebc9c0d495b1",
+      "questionType": "true_false",
+      "prompt": {"text":"Memorial Day is a time for remembering and honoring members of the military who died while serving."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Memorial Day is a time for remembering and honoring members of the military who died while serving."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_34fc83500cc8e2b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Veterans Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"honoring people who have served in the military"},"isCorrect":true},
+        {"id":"b","content":{"text":"honoring workers and the contributions they make"},"isCorrect":false},
+        {"id":"c","content":{"text":"honoring the past presidents of the United States"},"isCorrect":false},
+        {"id":"d","content":{"text":"celebrating Irish culture, often with the color green"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Veterans Day is a time for honoring people who have served in the military."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5c9c64fc410978fd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Veterans Day?"},
+      "options": [
+        {"id":"a","content":{"text":"a Monday in February"},"isCorrect":false},
+        {"id":"b","content":{"text":"the first Monday in September"},"isCorrect":false},
+        {"id":"c","content":{"text":"November 11th"},"isCorrect":true},
+        {"id":"d","content":{"text":"March 17th"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Veterans Day is celebrated in November 11th."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4e05c0f5f542ffe7",
+      "questionType": "true_false",
+      "prompt": {"text":"Veterans Day is a time for honoring people who have served in the military."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Veterans Day is a time for honoring people who have served in the military."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_68da78ac44748c26",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Labor Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"honoring workers and the contributions they make"},"isCorrect":true},
+        {"id":"b","content":{"text":"honoring the past presidents of the United States"},"isCorrect":false},
+        {"id":"c","content":{"text":"celebrating Irish culture, often with the color green"},"isCorrect":false},
+        {"id":"d","content":{"text":"a playful tradition where a groundhog’s shadow is said to predict more winter weather"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Labor Day is a time for honoring workers and the contributions they make."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d6e044ccbf9448ef",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Labor Day?"},
+      "options": [
+        {"id":"a","content":{"text":"the second Sunday in May"},"isCorrect":false},
+        {"id":"b","content":{"text":"a Monday in February"},"isCorrect":false},
+        {"id":"c","content":{"text":"March 17th"},"isCorrect":false},
+        {"id":"d","content":{"text":"the first Monday in September"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Labor Day is celebrated on the first Monday in September."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_83061be8bd90b1ac",
+      "questionType": "true_false",
+      "prompt": {"text":"Labor Day is a time for honoring workers and the contributions they make."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Labor Day is a time for honoring workers and the contributions they make."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aaf6acc8ac9e73a5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Presidents' Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"celebrating Mexican culture and heritage"},"isCorrect":false},
+        {"id":"b","content":{"text":"celebrating Irish culture, often with the color green"},"isCorrect":false},
+        {"id":"c","content":{"text":"a playful tradition where a groundhog’s shadow is said to predict more winter weather"},"isCorrect":false},
+        {"id":"d","content":{"text":"honoring the past presidents of the United States"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Presidents' Day is a time for honoring the past presidents of the United States."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ec053be769a4391b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Presidents' Day?"},
+      "options": [
+        {"id":"a","content":{"text":"the second Sunday in May"},"isCorrect":false},
+        {"id":"b","content":{"text":"March 17th"},"isCorrect":false},
+        {"id":"c","content":{"text":"February 2nd"},"isCorrect":false},
+        {"id":"d","content":{"text":"a Monday in February"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Presidents' Day is celebrated on the third Monday in February."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bf652de917250358",
+      "questionType": "true_false",
+      "prompt": {"text":"Presidents' Day is a time for honoring the past presidents of the United States."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Presidents' Day is a time for honoring the past presidents of the United States."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_21c737cdf79cb055",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"St. Patrick's Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"celebrating light overcoming darkness, important in Hindu and some other cultures"},"isCorrect":false},
+        {"id":"b","content":{"text":"a playful tradition where a groundhog’s shadow is said to predict more winter weather"},"isCorrect":false},
+        {"id":"c","content":{"text":"celebrating Mexican culture and heritage"},"isCorrect":false},
+        {"id":"d","content":{"text":"celebrating Irish culture, often with the color green"},"isCorrect":true}
+      ],
+      "explanation": {"text":"St. Patrick's Day is a time for celebrating Irish culture, often with the color green."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6afa5b6b4972d9a8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is St. Patrick's Day?"},
+      "options": [
+        {"id":"a","content":{"text":"February 2nd"},"isCorrect":false},
+        {"id":"b","content":{"text":"March 17th"},"isCorrect":true},
+        {"id":"c","content":{"text":"May 5th"},"isCorrect":false},
+        {"id":"d","content":{"text":"October or November, depending on the year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"St. Patrick's Day is celebrated in March 17th."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0b60106cc6401c99",
+      "questionType": "true_false",
+      "prompt": {"text":"St. Patrick's Day is a time for celebrating Irish culture, often with the color green."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — St. Patrick's Day is a time for celebrating Irish culture, often with the color green."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1dc9592bb3a1b705",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Groundhog Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"celebrating light overcoming darkness, important in Hindu and some other cultures"},"isCorrect":false},
+        {"id":"b","content":{"text":"celebrating Mexican culture and heritage"},"isCorrect":false},
+        {"id":"c","content":{"text":"a playful tradition where a groundhog’s shadow is said to predict more winter weather"},"isCorrect":true},
+        {"id":"d","content":{"text":"an eight-day Jewish celebration involving lighting a menorah"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Groundhog Day is a time for a playful tradition where a groundhog’s shadow is said to predict more winter weather."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6f997279c9932d63",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Groundhog Day?"},
+      "options": [
+        {"id":"a","content":{"text":"October or November, depending on the year"},"isCorrect":false},
+        {"id":"b","content":{"text":"May 5th"},"isCorrect":false},
+        {"id":"c","content":{"text":"February 2nd"},"isCorrect":true},
+        {"id":"d","content":{"text":"late November or December, depending on the year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Groundhog Day is celebrated in February 2nd."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5935836e78ce95b5",
+      "questionType": "true_false",
+      "prompt": {"text":"Groundhog Day is a time for a playful tradition where a groundhog’s shadow is said to predict more winter weather."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Groundhog Day is a time for a playful tradition where a groundhog’s shadow is said to predict more winter weather."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e55a01c528a9bb4c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Cinco de Mayo is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"an eight-day Jewish celebration involving lighting a menorah"},"isCorrect":false},
+        {"id":"b","content":{"text":"celebrating light overcoming darkness, important in Hindu and some other cultures"},"isCorrect":false},
+        {"id":"c","content":{"text":"celebrating Mexican culture and heritage"},"isCorrect":true},
+        {"id":"d","content":{"text":"celebrating African American heritage and culture"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cinco de Mayo is a time for celebrating Mexican culture and heritage."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_64b1c68e1febe38d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Cinco de Mayo?"},
+      "options": [
+        {"id":"a","content":{"text":"December 26th through January 1st"},"isCorrect":false},
+        {"id":"b","content":{"text":"October or November, depending on the year"},"isCorrect":false},
+        {"id":"c","content":{"text":"late November or December, depending on the year"},"isCorrect":false},
+        {"id":"d","content":{"text":"May 5th"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Cinco de Mayo is celebrated in May 5th."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d35e481e62ba4184",
+      "questionType": "true_false",
+      "prompt": {"text":"Cinco de Mayo is a time for celebrating Mexican culture and heritage."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Cinco de Mayo is a time for celebrating Mexican culture and heritage."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4566b70dcaff40c0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Diwali (the Festival of Lights) is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"celebrating the start of the new year in many Asian cultures, often with parades and fireworks"},"isCorrect":false},
+        {"id":"b","content":{"text":"an eight-day Jewish celebration involving lighting a menorah"},"isCorrect":false},
+        {"id":"c","content":{"text":"celebrating African American heritage and culture"},"isCorrect":false},
+        {"id":"d","content":{"text":"celebrating light overcoming darkness, important in Hindu and some other cultures"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Diwali (the Festival of Lights) is a time for celebrating light overcoming darkness, important in Hindu and some other cultures."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b7d401cca55d440b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Diwali (the Festival of Lights)?"},
+      "options": [
+        {"id":"a","content":{"text":"late November or December, depending on the year"},"isCorrect":false},
+        {"id":"b","content":{"text":"October or November, depending on the year"},"isCorrect":true},
+        {"id":"c","content":{"text":"December 26th through January 1st"},"isCorrect":false},
+        {"id":"d","content":{"text":"January or February, depending on the year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Diwali (the Festival of Lights) is celebrated in October or November, depending on the year."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b9c9bf0f74293a10",
+      "questionType": "true_false",
+      "prompt": {"text":"Diwali (the Festival of Lights) is a time for celebrating light overcoming darkness, important in Hindu and some other cultures."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Diwali (the Festival of Lights) is a time for celebrating light overcoming darkness, important in Hindu and some other cultures."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_42645e38e40ef23e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Hanukkah is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"celebrating African American heritage and culture"},"isCorrect":false},
+        {"id":"b","content":{"text":"an eight-day Jewish celebration involving lighting a menorah"},"isCorrect":true},
+        {"id":"c","content":{"text":"celebrating the start of the new year in many Asian cultures, often with parades and fireworks"},"isCorrect":false},
+        {"id":"d","content":{"text":"celebrating trees and encouraging people to plant more of them"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hanukkah is a time for an eight-day Jewish celebration involving lighting a menorah."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e0d3b5647cc33de3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Hanukkah?"},
+      "options": [
+        {"id":"a","content":{"text":"late November or December, depending on the year"},"isCorrect":true},
+        {"id":"b","content":{"text":"December 26th through January 1st"},"isCorrect":false},
+        {"id":"c","content":{"text":"January or February, depending on the year"},"isCorrect":false},
+        {"id":"d","content":{"text":"the last Friday in April"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hanukkah is celebrated in late November or December, depending on the year."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ed0150d33ed13d09",
+      "questionType": "true_false",
+      "prompt": {"text":"Hanukkah is a time for an eight-day Jewish celebration involving lighting a menorah."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Hanukkah is a time for an eight-day Jewish celebration involving lighting a menorah."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9d29a5a7c9f596c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Kwanzaa is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"celebrating the adoption of the United States flag"},"isCorrect":false},
+        {"id":"b","content":{"text":"celebrating the start of the new year in many Asian cultures, often with parades and fireworks"},"isCorrect":false},
+        {"id":"c","content":{"text":"celebrating trees and encouraging people to plant more of them"},"isCorrect":false},
+        {"id":"d","content":{"text":"celebrating African American heritage and culture"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Kwanzaa is a time for celebrating African American heritage and culture."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5c0eea91f18ba325",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Kwanzaa?"},
+      "options": [
+        {"id":"a","content":{"text":"June 14th"},"isCorrect":false},
+        {"id":"b","content":{"text":"January or February, depending on the year"},"isCorrect":false},
+        {"id":"c","content":{"text":"the last Friday in April"},"isCorrect":false},
+        {"id":"d","content":{"text":"December 26th through January 1st"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Kwanzaa is celebrated in December 26th through January 1st."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_809f569cd676b05e",
+      "questionType": "true_false",
+      "prompt": {"text":"Kwanzaa is a time for celebrating African American heritage and culture."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Kwanzaa is a time for celebrating African American heritage and culture."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_77f61900aa0602d3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Lunar New Year (Chinese New Year) is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"celebrating trees and encouraging people to plant more of them"},"isCorrect":false},
+        {"id":"b","content":{"text":"celebrating the new year in many Asian cultures"},"isCorrect":true},
+        {"id":"c","content":{"text":"celebrating the adoption of the United States flag"},"isCorrect":false},
+        {"id":"d","content":{"text":"giving thanks and sharing a meal with family"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lunar New Year (Chinese New Year) is a time for celebrating the start of the new year in many Asian cultures, often with parades and fireworks."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5b7ec9ae9460f15c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Lunar New Year (Chinese New Year)?"},
+      "options": [
+        {"id":"a","content":{"text":"the last Friday in April"},"isCorrect":false},
+        {"id":"b","content":{"text":"January or February, depending on the year"},"isCorrect":true},
+        {"id":"c","content":{"text":"June or July, depending on the year"},"isCorrect":false},
+        {"id":"d","content":{"text":"late November, after the harvest"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lunar New Year follows the moon, so it falls on a different day in January or February each year."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1adbc4f84449b007",
+      "questionType": "true_false",
+      "prompt": {"text":"Lunar New Year (Chinese New Year) is a time for celebrating the start of the new year in many Asian cultures, often with parades and fireworks."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Lunar New Year (Chinese New Year) is a time for celebrating the start of the new year in many Asian cultures, often with parades and fireworks."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_387e88b2f8d16cb6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Arbor Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"celebrating the adoption of the United States flag"},"isCorrect":false},
+        {"id":"b","content":{"text":"celebrating trees and encouraging people to plant more of them"},"isCorrect":true},
+        {"id":"c","content":{"text":"giving thanks and sharing a meal with family"},"isCorrect":false},
+        {"id":"d","content":{"text":"celebrating the day the United States became its own country, often with fireworks"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Arbor Day is a time for celebrating trees and encouraging people to plant more of them."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_206bc7d117c8e2b7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Arbor Day?"},
+      "options": [
+        {"id":"a","content":{"text":"the fourth Thursday in November"},"isCorrect":false},
+        {"id":"b","content":{"text":"June 14th"},"isCorrect":false},
+        {"id":"c","content":{"text":"the last Friday in April"},"isCorrect":true},
+        {"id":"d","content":{"text":"July 4th"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Arbor Day is celebrated on the last Friday in April."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8badc161fee338ae",
+      "questionType": "true_false",
+      "prompt": {"text":"Arbor Day is a time for celebrating trees and encouraging people to plant more of them."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Arbor Day is a time for celebrating trees and encouraging people to plant more of them."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e6fee5b65eb0cd03",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Flag Day is mainly a time for:"},
+      "options": [
+        {"id":"a","content":{"text":"celebrating the adoption of the United States flag"},"isCorrect":true},
+        {"id":"b","content":{"text":"giving thanks and sharing a meal with family"},"isCorrect":false},
+        {"id":"c","content":{"text":"celebrating the day the United States became its own country, often with fireworks"},"isCorrect":false},
+        {"id":"d","content":{"text":"celebrating the start of a new year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Flag Day is a time for celebrating the adoption of the United States flag."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_86dc0f1d0e6ef139",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When is Flag Day?"},
+      "options": [
+        {"id":"a","content":{"text":"late November"},"isCorrect":false},
+        {"id":"b","content":{"text":"June 14th"},"isCorrect":true},
+        {"id":"c","content":{"text":"July 4th"},"isCorrect":false},
+        {"id":"d","content":{"text":"January 1st"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Flag Day is celebrated in June 14th."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ff7d30f69981455d",
+      "questionType": "true_false",
+      "prompt": {"text":"Flag Day is a time for celebrating the adoption of the United States flag."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — Flag Day is a time for celebrating the adoption of the United States flag."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1359990f915a3220",
+      "questionType": "true_false",
+      "prompt": {"text":"Family traditions can be different from family to family."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — different families celebrate in different ways, and that is something to respect."},
+      "difficultyTier": "easy",
+      "tags": ["holidays","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_05ee0ba6d84d6f60",
+      "questionType": "true_false",
+      "prompt": {"text":"Everyone around the world celebrates the exact same holidays in the exact same way."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — different countries and cultures celebrate different holidays, and even the same holiday can be celebrated differently."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2f8974070750c096",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A tradition is:"},
+      "options": [
+        {"id":"a","content":{"text":"A rule made by the government"},"isCorrect":false},
+        {"id":"b","content":{"text":"Something that happens just one time"},"isCorrect":false},
+        {"id":"c","content":{"text":"A kind of food"},"isCorrect":false},
+        {"id":"d","content":{"text":"Something a family does again and again"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A tradition is a custom or activity that is passed down and repeated, often within a family or culture."},
+      "difficultyTier": "medium",
+      "tags": ["holidays","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

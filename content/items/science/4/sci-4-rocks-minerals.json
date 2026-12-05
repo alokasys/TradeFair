@@ -1,0 +1,306 @@
+{
+  "skillId": "sci-4-rocks-minerals",
+  "subject": "science",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_738e5eebef1e72d7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the difference between a rock and a mineral?"},
+      "options": [
+        {"id":"a","content":{"text":"Minerals are made of rocks"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rocks are made of minerals"},"isCorrect":true},
+        {"id":"c","content":{"text":"A rock is rarer than a mineral"},"isCorrect":false},
+        {"id":"d","content":{"text":"Minerals are shiny, and rocks are dull"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mineral is a naturally occurring, non-living substance with a specific chemical composition. Rocks are made of minerals."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_dc85c148771c3431",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which type of rock is formed from cooled lava or magma?"},
+      "options": [
+        {"id":"a","content":{"text":"Sedimentary"},"isCorrect":false},
+        {"id":"b","content":{"text":"Metamorphic"},"isCorrect":false},
+        {"id":"c","content":{"text":"Igneous"},"isCorrect":true},
+        {"id":"d","content":{"text":"Fossil"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Igneous rocks form when magma (underground) or lava (above ground) cools and solidifies."},
+      "difficultyTier": "medium",
+      "tags": ["rock-cycle","igneous"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ee7513bee152db18",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does igneous rock form?"},
+      "options": [
+        {"id":"a","content":{"text":"Layers of sand pressed together"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rock changed by heat and pressure"},"isCorrect":false},
+        {"id":"c","content":{"text":"Bits of shell cemented together"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cooled and hardened magma or lava"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Igneous rock forms from cooled and hardened magma or lava. Examples include granite or obsidian."},
+      "difficultyTier": "easy",
+      "tags": ["rocks-minerals","rock-cycle","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8c2772d2d0bd0b4d",
+      "questionType": "true_false",
+      "prompt": {"text":"Granite or obsidian are examples of igneous rock."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Granite or obsidian are igneous rock, which forms from cooled and hardened magma or lava."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","examples","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b3bd9a1bca0818a5",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Rock that forms from cooled and hardened magma or lava is called ____ rock."},
+      "answer": {"acceptedValues":["igneous"],"displayAnswer":"igneous"},
+      "explanation": {"text":"Igneous rock forms from cooled and hardened magma or lava."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","vocabulary","standard"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3efa9f5732300f76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"granite or obsidian formed from cooled and hardened magma or lava. What TYPE of rock is this?"},
+      "options": [
+        {"id":"a","content":{"text":"Fossil"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sedimentary"},"isCorrect":false},
+        {"id":"c","content":{"text":"Metamorphic"},"isCorrect":false},
+        {"id":"d","content":{"text":"Igneous"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Since it formed from cooled and hardened magma or lava, this is igneous rock."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","classification","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_69bb72fe46e92ab0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does sedimentary rock form?"},
+      "options": [
+        {"id":"a","content":{"text":"Magma that cools and hardens"},"isCorrect":false},
+        {"id":"b","content":{"text":"It grows from seeds like a plant"},"isCorrect":false},
+        {"id":"c","content":{"text":"Layers of sediment pressed together"},"isCorrect":true},
+        {"id":"d","content":{"text":"Lava that cools on Earth's surface"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sedimentary rock forms from layers of sediment pressed and cemented together over time. Examples include sandstone or limestone."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","rock-cycle","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cf8b34146b4f8258",
+      "questionType": "true_false",
+      "prompt": {"text":"Sandstone or limestone are examples of sedimentary rock."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sandstone or limestone are sedimentary rock, which forms from layers of sediment pressed and cemented together over time."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","examples","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dea8e3a175fb57ef",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Rock that forms from layers of sediment pressed and cemented together over time is called ____ rock."},
+      "answer": {"acceptedValues":["sedimentary"],"displayAnswer":"sedimentary"},
+      "explanation": {"text":"Sedimentary rock forms from layers of sediment pressed and cemented together over time."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_706f63e52eb209b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"sandstone or limestone formed from layers of sediment pressed and cemented together over time. What TYPE of rock is this?"},
+      "options": [
+        {"id":"a","content":{"text":"Metamorphic"},"isCorrect":false},
+        {"id":"b","content":{"text":"Igneous"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sedimentary"},"isCorrect":true},
+        {"id":"d","content":{"text":"Fossil"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Since it formed from layers of sediment pressed and cemented together over time, this is sedimentary rock."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","classification","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_545674fad0dab57f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does metamorphic rock form?"},
+      "options": [
+        {"id":"a","content":{"text":"Layers of sediment pressed together"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rock changed by heat and pressure"},"isCorrect":true},
+        {"id":"c","content":{"text":"Magma that cools and hardens"},"isCorrect":false},
+        {"id":"d","content":{"text":"Lava that cools on Earth's surface"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Metamorphic rock forms from existing rock changed by intense heat and pressure. Examples include marble or slate."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","rock-cycle","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8881bce0aa72a74f",
+      "questionType": "true_false",
+      "prompt": {"text":"Marble or slate are examples of metamorphic rock."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Marble or slate are metamorphic rock, which forms from existing rock changed by intense heat and pressure."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","examples","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b5ccf1f01e0f7a01",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Rock that forms from existing rock changed by intense heat and pressure is called ____ rock."},
+      "answer": {"acceptedValues":["metamorphic"],"displayAnswer":"metamorphic"},
+      "explanation": {"text":"Metamorphic rock forms from existing rock changed by intense heat and pressure."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","vocabulary","standard"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bfbbbd0beaaaf367",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"marble or slate formed from existing rock changed by intense heat and pressure. What TYPE of rock is this?"},
+      "options": [
+        {"id":"a","content":{"text":"Metamorphic"},"isCorrect":true},
+        {"id":"b","content":{"text":"Igneous"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sedimentary"},"isCorrect":false},
+        {"id":"d","content":{"text":"Fossil"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Since it formed from existing rock changed by intense heat and pressure, this is metamorphic rock."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","classification","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_50d35f0bbf313954",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a mineral's hardness?"},
+      "options": [
+        {"id":"a","content":{"text":"How much light its surface reflects"},"isCorrect":false},
+        {"id":"b","content":{"text":"The color of its powder"},"isCorrect":false},
+        {"id":"c","content":{"text":"How well a mineral resists being scratched"},"isCorrect":true},
+        {"id":"d","content":{"text":"How heavy it is for its size"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mineral's hardness is how well a mineral resists being scratched."},
+      "difficultyTier": "easy",
+      "tags": ["rocks-minerals","mineral-properties","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_45ee21ff3a224cd3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a mineral's luster?"},
+      "options": [
+        {"id":"a","content":{"text":"How well it resists scratches"},"isCorrect":false},
+        {"id":"b","content":{"text":"The color of its powder"},"isCorrect":false},
+        {"id":"c","content":{"text":"How its surface reflects light"},"isCorrect":true},
+        {"id":"d","content":{"text":"How heavy it is for its size"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mineral's luster is how a mineral’s surface reflects light (shiny, dull, metallic, etc.)."},
+      "difficultyTier": "easy",
+      "tags": ["rocks-minerals","mineral-properties","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_affe47ec14f21106",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a mineral's streak?"},
+      "options": [
+        {"id":"a","content":{"text":"The color of its powder when rubbed"},"isCorrect":true},
+        {"id":"b","content":{"text":"How well it resists being scratched"},"isCorrect":false},
+        {"id":"c","content":{"text":"How its surface reflects light"},"isCorrect":false},
+        {"id":"d","content":{"text":"How heavy it is for its size"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A mineral's streak is the color of the powder a mineral leaves when rubbed on a rough surface."},
+      "difficultyTier": "easy",
+      "tags": ["rocks-minerals","mineral-properties","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_42dc69930357d46f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The property that describes the visible color of a mineral, though this can vary and is not always reliable for identifying it is called ____."},
+      "answer": {"acceptedValues":["color"],"displayAnswer":"color"},
+      "explanation": {"text":"Color describes the visible color of a mineral, though this can vary and is not always reliable for identifying it."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","mineral-properties","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a43b042b215cd540",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The property that describes the way a mineral breaks along flat, smooth surfaces is called ____."},
+      "answer": {"acceptedValues":["cleavage"],"displayAnswer":"cleavage"},
+      "explanation": {"text":"Cleavage describes the way a mineral breaks along flat, smooth surfaces."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","mineral-properties","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_754b2563798c19a5",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The property that describes whether a mineral (like magnetite) is attracted to a magnet is called ____."},
+      "answer": {"acceptedValues":["magnetism"],"displayAnswer":"magnetism"},
+      "explanation": {"text":"Magnetism describes whether a mineral (like magnetite) is attracted to a magnet."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","mineral-properties","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_17503760811f0e19",
+      "questionType": "matching",
+      "prompt": {"text":"Match each rock type to how it forms."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"igneous"},"rightId":"r0","rightContent":{"text":"cooled and hardened magma or lava"}},
+        {"leftId":"l1","leftContent":{"text":"sedimentary"},"rightId":"r1","rightContent":{"text":"layers of sediment pressed and cemented together over time"}},
+        {"leftId":"l2","leftContent":{"text":"metamorphic"},"rightId":"r2","rightContent":{"text":"existing rock changed by intense heat and pressure"}}
+      ],
+      "explanation": {"text":"The three rock types are classified by how they form: from cooling magma/lava, from compressed sediment, or from heat and pressure changing existing rock."},
+      "difficultyTier": "medium",
+      "tags": ["rocks-minerals","rock-cycle","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

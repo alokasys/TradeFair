@@ -1,0 +1,103 @@
+{
+  "skillId": "ss-6-geography-tools",
+  "subject": "social_studies",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_8f67ccbc352530cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Lines of latitude run:"},
+      "options": [
+        {"id":"a","content":{"text":"East to west, measuring north or south"},"isCorrect":true},
+        {"id":"b","content":{"text":"North to south, from pole to pole"},"isCorrect":false},
+        {"id":"c","content":{"text":"Diagonally across every map"},"isCorrect":false},
+        {"id":"d","content":{"text":"They do not exist on real maps"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Latitude lines circle the globe east to west and measure how far north or south of the equator a place is."},
+      "difficultyTier": "medium",
+      "tags": ["geography-tools","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f13fa9a228376d4d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Lines of longitude run:"},
+      "options": [
+        {"id":"a","content":{"text":"East to west, parallel to the equator"},"isCorrect":false},
+        {"id":"b","content":{"text":"North to south, measuring east or west"},"isCorrect":true},
+        {"id":"c","content":{"text":"Diagonally across every map"},"isCorrect":false},
+        {"id":"d","content":{"text":"They do not exist on real maps"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Longitude lines run from pole to pole and measure how far east or west of the Prime Meridian a place is."},
+      "difficultyTier": "medium",
+      "tags": ["geography-tools","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_492952586ba52de8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A map projection is:"},
+      "options": [
+        {"id":"a","content":{"text":"A 3D model of a country"},"isCorrect":false},
+        {"id":"b","content":{"text":"A flat map with no distortion at all"},"isCorrect":false},
+        {"id":"c","content":{"text":"A map used for weather forecasts"},"isCorrect":false},
+        {"id":"d","content":{"text":"A way to show curved Earth on a flat map"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Flattening a round Earth onto paper stretches something, so every projection distorts shape, size, distance, or direction."},
+      "difficultyTier": "medium",
+      "tags": ["geography-tools","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_21855a7a94002450",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"GIS (Geographic Information Systems) technology is used to:"},
+      "options": [
+        {"id":"a","content":{"text":"Store and analyze map data on computers"},"isCorrect":true},
+        {"id":"b","content":{"text":"Draw maps by hand with ink and paper"},"isCorrect":false},
+        {"id":"c","content":{"text":"Replace all paper maps with nothing"},"isCorrect":false},
+        {"id":"d","content":{"text":"Predict changes in the stock market"},"isCorrect":false}
+      ],
+      "explanation": {"text":"GIS layers digital data, like roads, rivers, and population, on maps so people can study patterns and plan."},
+      "difficultyTier": "medium",
+      "tags": ["geography-tools","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_63599203d0bc5cee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A map scale tells you:"},
+      "options": [
+        {"id":"a","content":{"text":"Which country the map was made in"},"isCorrect":false},
+        {"id":"b","content":{"text":"How old the map is"},"isCorrect":false},
+        {"id":"c","content":{"text":"How map distances match real distances"},"isCorrect":true},
+        {"id":"d","content":{"text":"How many colors the map is printed in"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A scale like 1 inch = 100 miles lets you turn a distance measured on the map into the real distance."},
+      "difficultyTier": "medium",
+      "tags": ["geography-tools","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3111db4a97a5b03a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Satellite imagery is useful to geographers because it:"},
+      "options": [
+        {"id":"a","content":{"text":"Shows the weather but not the land"},"isCorrect":false},
+        {"id":"b","content":{"text":"Shows large areas from above, revealing patterns"},"isCorrect":true},
+        {"id":"c","content":{"text":"Cannot be used to make or update maps"},"isCorrect":false},
+        {"id":"d","content":{"text":"Is less accurate than maps drawn by hand"},"isCorrect":false}
+      ],
+      "explanation": {"text":"From above, satellites show patterns across huge areas, like spreading cities, shrinking forests, or flooding."},
+      "difficultyTier": "medium",
+      "tags": ["geography-tools","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

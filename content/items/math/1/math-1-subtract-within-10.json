@@ -1,0 +1,95 @@
+{
+  "skillId": "math-1-subtract-within-10",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_6eb20c144eadbe73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"9 - 4 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"5"},"isCorrect":true},
+        {"id":"c","content":{"text":"6"},"isCorrect":false},
+        {"id":"d","content":{"text":"7"},"isCorrect":false}
+      ],
+      "explanation": {"text":"9 - 4 = 5."},
+      "difficultyTier": "easy",
+      "tags": ["subtraction","within-10"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5ef7cbf724a44021",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"There are 8 apples. 3 are eaten. How many are left?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"5"},"isCorrect":true},
+        {"id":"c","content":{"text":"6"},"isCorrect":false},
+        {"id":"d","content":{"text":"7"},"isCorrect":false}
+      ],
+      "explanation": {"text":"8 - 3 = 5."},
+      "difficultyTier": "easy",
+      "tags": ["subtraction","word-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d1a6bb438137f43d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"10 - __ = 6"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":true},
+        {"id":"c","content":{"text":"5"},"isCorrect":false},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"10 - 4 = 6."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","missing-number"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f2f82957167ea7ba",
+      "questionType": "fill_blank",
+      "prompt": {"text":"7 - 3 = ___"},
+      "answer": {"acceptedValues":["4"],"displayAnswer":"4"},
+      "explanation": {"text":"7 - 3 = 4."},
+      "difficultyTier": "easy",
+      "tags": ["subtraction","within-10"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_af90b8e40e97a184",
+      "questionType": "true_false",
+      "prompt": {"text":"8 - 5 is the same as 5 - 8."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No! 8 - 5 = 3, but with numbers this small 5 - 8 does not work the same way — you cannot take away more than you have. Order matters in subtraction."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","order-matters"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2abdeb5f8428cc83",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these differences (all within 10) in order from smallest to largest."},
+      "items": [
+        {"id":"a","content":{"text":"9 - 7"},"correctPosition":0},
+        {"id":"b","content":{"text":"6 - 2"},"correctPosition":1},
+        {"id":"c","content":{"text":"8 - 1"},"correctPosition":2}
+      ],
+      "explanation": {"text":"9 - 7 = 2, 6 - 2 = 4, 8 - 1 = 7. In order: 2, 4, 7."},
+      "difficultyTier": "medium",
+      "tags": ["subtraction","within-10","ordering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "skillId": "ela-7-figurative-language",
+  "subject": "ela",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_d152574b2add986c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is this: \"Her smile was as bright as the sun.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hyperbole"},"isCorrect":false},
+        {"id":"b","content":{"text":"metaphor"},"isCorrect":false},
+        {"id":"c","content":{"text":"personification"},"isCorrect":false},
+        {"id":"d","content":{"text":"Simile"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Her smile was as bright as the sun.\" is an example of simile — a comparison using \"like\" or \"as\"."},
+      "difficultyTier": "easy",
+      "tags": ["figurative-language","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6d6402c7542029e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is this: \"The classroom was a zoo during the fire drill.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hyperbole"},"isCorrect":false},
+        {"id":"b","content":{"text":"simile"},"isCorrect":false},
+        {"id":"c","content":{"text":"personification"},"isCorrect":false},
+        {"id":"d","content":{"text":"Metaphor"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"The classroom was a zoo during the fire drill.\" is an example of metaphor — a direct comparison without \"like\" or \"as,\" saying one thing IS another."},
+      "difficultyTier": "easy",
+      "tags": ["figurative-language","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f87d6d9cbf944b11",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of figurative language is this: \"The wind whispered through the trees.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"metaphor"},"isCorrect":false},
+        {"id":"b","content":{"text":"simile"},"isCorrect":false},
+        {"id":"c","content":{"text":"Personification"},"isCorrect":true},
+        {"id":"d","content":{"text":"hyperbole"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The wind whispered through the trees.\" is an example of personification — giving human qualities to something non-human."},
+      "difficultyTier": "easy",
+      "tags": ["figurative-language","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7a31bc8fab2df320",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"I’ve told you a million times to clean your room.\" uses an extreme exaggeration not meant to be taken literally. What is this figurative language technique called?"},
+      "answer": {"acceptedValues":["hyperbole"],"displayAnswer":"hyperbole"},
+      "explanation": {"text":"This is hyperbole: an extreme exaggeration not meant to be taken literally."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b54f17f1bfb40fa7",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"It’s raining cats and dogs outside.\" uses a phrase whose meaning is different from the literal meaning of the words. What is this figurative language technique called?"},
+      "answer": {"acceptedValues":["idiom"],"displayAnswer":"idiom"},
+      "explanation": {"text":"This is idiom: a phrase whose meaning is different from the literal meaning of the words."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2e5e6d946fe1b25d",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"His courage was a shield protecting the whole team.\" uses a direct comparison without \"like\" or \"as,\" saying one thing IS another. What is this figurative language technique called?"},
+      "answer": {"acceptedValues":["metaphor"],"displayAnswer":"metaphor"},
+      "explanation": {"text":"This is metaphor: a direct comparison without \"like\" or \"as,\" saying one thing IS another."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_93b94144418bfe64",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"The old car groaned as it climbed the hill.\" uses giving human qualities to something non-human. What is this figurative language technique called?"},
+      "answer": {"acceptedValues":["personification"],"displayAnswer":"personification"},
+      "explanation": {"text":"This is personification: giving human qualities to something non-human."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_95e55fb06cc47271",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"She runs as fast as a cheetah.\" uses a comparison using \"like\" or \"as\". What is this figurative language technique called?"},
+      "answer": {"acceptedValues":["simile"],"displayAnswer":"simile"},
+      "explanation": {"text":"This is simile: a comparison using \"like\" or \"as\"."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_68fb0c5e8ebcab9a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"I’m so hungry I could eat a horse.\" uses an extreme exaggeration not meant to be taken literally. What is this figurative language technique called?"},
+      "answer": {"acceptedValues":["hyperbole"],"displayAnswer":"hyperbole"},
+      "explanation": {"text":"This is hyperbole: an extreme exaggeration not meant to be taken literally."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2e73d5b9e2c926c9",
+      "questionType": "fill_blank",
+      "prompt": {"text":"\"Break a leg at your performance tonight!\" uses a phrase whose meaning is different from the literal meaning of the words. What is this figurative language technique called?"},
+      "answer": {"acceptedValues":["idiom"],"displayAnswer":"idiom"},
+      "explanation": {"text":"This is idiom: a phrase whose meaning is different from the literal meaning of the words."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d07359c4584ae025",
+      "questionType": "matching",
+      "prompt": {"text":"Match each example to its type of figurative language."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Her smile was as bright as the sun."},"rightId":"r0","rightContent":{"text":"simile"}},
+        {"leftId":"l1","leftContent":{"text":"The wind whispered through the trees."},"rightId":"r1","rightContent":{"text":"personification"}},
+        {"leftId":"l2","leftContent":{"text":"It’s raining cats and dogs outside."},"rightId":"r2","rightContent":{"text":"idiom"}},
+        {"leftId":"l3","leftContent":{"text":"The old car groaned as it climbed the hill."},"rightId":"r3","rightContent":{"text":"personification"}},
+        {"leftId":"l4","leftContent":{"text":"I’m so hungry I could eat a horse."},"rightId":"r4","rightContent":{"text":"hyperbole"}}
+      ],
+      "explanation": {"text":"Figurative language uses words in creative, non-literal ways to add meaning and imagery to writing."},
+      "difficultyTier": "medium",
+      "tags": ["figurative-language","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

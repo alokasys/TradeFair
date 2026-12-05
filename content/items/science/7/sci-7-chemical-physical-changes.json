@@ -1,0 +1,187 @@
+{
+  "skillId": "sci-7-chemical-physical-changes",
+  "subject": "science",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_ad0cfbe94960994a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is \"ice melting into water\" a chemical change or a physical change?"},
+      "options": [
+        {"id":"a","content":{"text":"Physical change"},"isCorrect":true},
+        {"id":"b","content":{"text":"Chemical change"},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither kind of change"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both at the same time"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"ice melting into water\" is a physical change — the substance changes state but is still H₂O — no new substance is formed."},
+      "difficultyTier": "easy",
+      "tags": ["chemical-physical-changes","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2d8ce7fd91b07638",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is \"wood burning into ash and smoke\" a chemical change or a physical change?"},
+      "options": [
+        {"id":"a","content":{"text":"Physical change"},"isCorrect":false},
+        {"id":"b","content":{"text":"Chemical change"},"isCorrect":true},
+        {"id":"c","content":{"text":"Neither kind of change"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both at the same time"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"wood burning into ash and smoke\" is a chemical change — burning creates new substances (ash, smoke, gases) that are different from wood."},
+      "difficultyTier": "easy",
+      "tags": ["chemical-physical-changes","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_06f521dd50b3d971",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is \"cutting paper into smaller pieces\" a chemical change or a physical change?"},
+      "options": [
+        {"id":"a","content":{"text":"Chemical change"},"isCorrect":false},
+        {"id":"b","content":{"text":"Physical change"},"isCorrect":true},
+        {"id":"c","content":{"text":"Neither kind of change"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both at the same time"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cutting paper into smaller pieces\" is a physical change — the paper is still paper, just a different size and shape."},
+      "difficultyTier": "easy",
+      "tags": ["chemical-physical-changes","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d2f9f3b5b4059ef8",
+      "questionType": "true_false",
+      "prompt": {"text":"\"iron rusting\" is a physical change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"iron rusting\" is actually a chemical change, because iron reacts with oxygen to form a new substance, iron oxide (rust)."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-physical-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_51ff39b7f387cf68",
+      "questionType": "true_false",
+      "prompt": {"text":"\"dissolving sugar in water\" is a chemical change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"dissolving sugar in water\" is actually a physical change, because the sugar and water can be separated again (e.g. by evaporation); no new substance forms."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-physical-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9dafc4c5090b1dd6",
+      "questionType": "true_false",
+      "prompt": {"text":"\"baking a cake from batter\" is a physical change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"baking a cake from batter\" is actually a chemical change, because heat causes a reaction that creates a new substance that cannot be changed back into batter."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-physical-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_30fac944d3ae0cc1",
+      "questionType": "true_false",
+      "prompt": {"text":"\"crushing a can\" is a chemical change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"crushing a can\" is actually a physical change, because the can is still the same metal, just in a different shape."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-physical-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3444a72c76c0bcdb",
+      "questionType": "true_false",
+      "prompt": {"text":"\"milk turning sour (spoiling)\" is a physical change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"milk turning sour (spoiling)\" is actually a chemical change, because bacteria create new substances that change the milk’s taste and smell permanently."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-physical-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cd113240383d70cc",
+      "questionType": "true_false",
+      "prompt": {"text":"\"a firework exploding\" is a physical change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"a firework exploding\" is actually a chemical change, because the reaction creates new gases, light, and sound that were not there before."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-physical-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5617407567b90e7f",
+      "questionType": "true_false",
+      "prompt": {"text":"\"folding a piece of paper into an airplane\" is a chemical change."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"folding a piece of paper into an airplane\" is actually a physical change, because the paper is still paper — only its shape changed."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-physical-changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f5e6b13f44a6a6a1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is \"a silver spoon tarnishing (turning dark) over time\" a chemical change or a physical change?"},
+      "options": [
+        {"id":"a","content":{"text":"Neither kind of change"},"isCorrect":false},
+        {"id":"b","content":{"text":"Physical change"},"isCorrect":false},
+        {"id":"c","content":{"text":"Chemical change"},"isCorrect":true},
+        {"id":"d","content":{"text":"Both at the same time"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"a silver spoon tarnishing (turning dark) over time\" is a chemical change — the silver reacts with sulfur compounds in the air to form a new substance, silver sulfide."},
+      "difficultyTier": "easy",
+      "tags": ["chemical-physical-changes","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f36ca2203f2e9bde",
+      "questionType": "matching",
+      "prompt": {"text":"Sort: match each example to whether it is a chemical or physical change."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"ice melting into water"},"rightId":"r0","rightContent":{"text":"physical change"}},
+        {"leftId":"l1","leftContent":{"text":"wood burning into ash and smoke"},"rightId":"r1","rightContent":{"text":"chemical change"}},
+        {"leftId":"l2","leftContent":{"text":"iron rusting"},"rightId":"r2","rightContent":{"text":"chemical change"}},
+        {"leftId":"l3","leftContent":{"text":"baking a cake from batter"},"rightId":"r3","rightContent":{"text":"chemical change"}},
+        {"leftId":"l4","leftContent":{"text":"milk turning sour (spoiling)"},"rightId":"r4","rightContent":{"text":"chemical change"}},
+        {"leftId":"l5","leftContent":{"text":"folding a piece of paper into an airplane"},"rightId":"r5","rightContent":{"text":"physical change"}}
+      ],
+      "explanation": {"text":"A physical change alters form but not identity; a chemical change creates a new substance."},
+      "difficultyTier": "medium",
+      "tags": ["chemical-physical-changes","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

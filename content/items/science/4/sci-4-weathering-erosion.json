@@ -1,0 +1,975 @@
+{
+  "skillId": "sci-4-weathering-erosion",
+  "subject": "science",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_69719b471e6d51b2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the difference between weathering and erosion?"},
+      "options": [
+        {"id":"a","content":{"text":"Weathering carries rock away; erosion breaks it into pieces."},"isCorrect":false},
+        {"id":"b","content":{"text":"Weathering happens in rivers; erosion happens in the sky."},"isCorrect":false},
+        {"id":"c","content":{"text":"Weathering and erosion are two names for one thing."},"isCorrect":false},
+        {"id":"d","content":{"text":"Weathering breaks rock down; erosion carries the pieces away."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Weathering breaks rock into smaller pieces. Erosion moves those pieces to a new place."},
+      "difficultyTier": "medium",
+      "tags": ["weathering"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 1,
+      "hint": {"text":"One breaks, one moves."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_738598d093b5d49a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Water seeps into a crack in a rock, freezes and expands. After many winters the rock splits. What is this an example of?"},
+      "options": [
+        {"id":"a","content":{"text":"erosion by wind"},"isCorrect":false},
+        {"id":"b","content":{"text":"a volcano erupting"},"isCorrect":false},
+        {"id":"c","content":{"text":"weathering by ice"},"isCorrect":true},
+        {"id":"d","content":{"text":"an earthquake"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Freezing water widens cracks and breaks rock apart: weathering by ice."},
+      "difficultyTier": "medium",
+      "tags": ["weathering"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"The rock broke, but did it move?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_50aff3c72c44ef23",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A river carries sand and pebbles downstream. What is this an example of?"},
+      "options": [
+        {"id":"a","content":{"text":"weathering by ice"},"isCorrect":false},
+        {"id":"b","content":{"text":"erosion by water"},"isCorrect":true},
+        {"id":"c","content":{"text":"weathering by plants"},"isCorrect":false},
+        {"id":"d","content":{"text":"a rock melting"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Moving the sand and pebbles to a new place is erosion."},
+      "difficultyTier": "easy",
+      "tags": ["erosion"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 1,
+      "hint": {"text":"Are the pieces being broken or moved?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d99d027cccd48f40",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A tree root grows into a crack and slowly pushes a rock apart. What is this?"},
+      "options": [
+        {"id":"a","content":{"text":"erosion by wind"},"isCorrect":false},
+        {"id":"b","content":{"text":"erosion by ice"},"isCorrect":false},
+        {"id":"c","content":{"text":"a landslide"},"isCorrect":false},
+        {"id":"d","content":{"text":"weathering by plants"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Roots growing in cracks break rock: weathering by plants."},
+      "difficultyTier": "easy",
+      "tags": ["weathering"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 1,
+      "hint": {"text":"The root breaks the rock."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7214297ae08c8686",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Wind blows sand against a rock for many years. The rock gets smooth and pitted. What is happening?"},
+      "options": [
+        {"id":"a","content":{"text":"erosion by a river in a flood"},"isCorrect":false},
+        {"id":"b","content":{"text":"weathering by roots of trees"},"isCorrect":false},
+        {"id":"c","content":{"text":"weathering by wind-blown sand"},"isCorrect":true},
+        {"id":"d","content":{"text":"growth of new rock from lava"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sand blown by wind wears away the rock surface, like sandpaper."},
+      "difficultyTier": "medium",
+      "tags": ["weathering"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"What is the wind carrying?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_648753b3e7a6e243",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Students shake sharp rocks in a jar of water for 10 minutes. What should they observe?"},
+      "options": [
+        {"id":"a","content":{"text":"The rocks get sharper and the water stays clear."},"isCorrect":false},
+        {"id":"b","content":{"text":"The rocks get bigger and the water turns to ice."},"isCorrect":false},
+        {"id":"c","content":{"text":"The rocks get rounder and the water gets cloudy."},"isCorrect":true},
+        {"id":"d","content":{"text":"The rocks melt into the water and disappear."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bumping rocks wear each other down: corners round off, and tiny bits cloud the water."},
+      "difficultyTier": "medium",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"What happens when rocks bump together?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dbec07e2c5c7a376",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Rocks shaken in a jar for 5 minutes lost 2 grams. Rocks shaken for 20 minutes lost 8 grams. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"More shaking caused less weathering."},"isCorrect":false},
+        {"id":"b","content":{"text":"Shaking made the rocks heavier."},"isCorrect":false},
+        {"id":"c","content":{"text":"More shaking caused more weathering."},"isCorrect":true},
+        {"id":"d","content":{"text":"Time did not change the result."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The longer the rocks tumbled, the more mass they lost, so more weathering happened."},
+      "difficultyTier": "medium",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Compare 5 and 20 minutes."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_da6b31cf99b78a3c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a stream table, water flows down a steep slope and a gentle slope. The steep slope loses 30 spoons of sand; the gentle one loses 10. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Gentler slopes erode faster."},"isCorrect":false},
+        {"id":"b","content":{"text":"Slope does not change erosion."},"isCorrect":false},
+        {"id":"c","content":{"text":"Steeper slopes erode faster."},"isCorrect":true},
+        {"id":"d","content":{"text":"Water does not move sand."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Faster water on a steep slope carries away more sand."},
+      "difficultyTier": "medium",
+      "tags": ["erosion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Which slope lost more sand?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dfcd94aeaed441d3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two trays of soil get the same rain. One is bare; one has grass. The bare tray loses much more soil. What variable caused the difference?"},
+      "options": [
+        {"id":"a","content":{"text":"the amount of rain"},"isCorrect":false},
+        {"id":"b","content":{"text":"the size of the trays"},"isCorrect":false},
+        {"id":"c","content":{"text":"the color of the trays"},"isCorrect":false},
+        {"id":"d","content":{"text":"the plants on the soil"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Everything was the same except the grass, so the plants caused the difference."},
+      "difficultyTier": "hard",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 3,
+      "hint": {"text":"What was different between the trays?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6f3dd38004992aa1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is it important to use the same amount of water on both trays in an erosion test?"},
+      "options": [
+        {"id":"a","content":{"text":"so the trays look the same in a photo"},"isCorrect":false},
+        {"id":"b","content":{"text":"so only one thing changes and the test is fair"},"isCorrect":true},
+        {"id":"c","content":{"text":"so the soil turns into mud faster"},"isCorrect":false},
+        {"id":"d","content":{"text":"so the water stays nice and warm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A fair test changes just one variable, so you know what caused the result."},
+      "difficultyTier": "hard",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 3,
+      "hint": {"text":"What makes a test fair?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9e455c94695779b4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A chalk stick is left in a cup of vinegar. Bubbles form and the chalk gets smaller. What kind of weathering does this model?"},
+      "options": [
+        {"id":"a","content":{"text":"rock moving away from the wind blowing"},"isCorrect":false},
+        {"id":"b","content":{"text":"rock breaking down from acid in water"},"isCorrect":true},
+        {"id":"c","content":{"text":"rock growing bigger from cold ice"},"isCorrect":false},
+        {"id":"d","content":{"text":"rock cracking apart from tree roots"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Some rocks, like limestone, slowly dissolve in slightly acidic rainwater. Vinegar and chalk model this."},
+      "difficultyTier": "hard",
+      "tags": ["weathering"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"What does the vinegar do to the chalk?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_65886f8397d6dc8d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which tool would help you measure how much soil washed away in a test?"},
+      "options": [
+        {"id":"a","content":{"text":"a scale or measuring cup"},"isCorrect":true},
+        {"id":"b","content":{"text":"a thermometer in the air"},"isCorrect":false},
+        {"id":"c","content":{"text":"a compass that points north"},"isCorrect":false},
+        {"id":"d","content":{"text":"a magnet on a string"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Measuring the mass or volume of soil that washed away gives evidence of how much erosion happened."},
+      "difficultyTier": "easy",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 1,
+      "hint": {"text":"You need to measure an amount."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_acac4e031b159722",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Photos of a riverbank taken 10 years apart show the bank moved 2 meters back. What is the evidence of?"},
+      "options": [
+        {"id":"a","content":{"text":"weathering by roots"},"isCorrect":false},
+        {"id":"b","content":{"text":"erosion by the river"},"isCorrect":true},
+        {"id":"c","content":{"text":"a new volcano"},"isCorrect":false},
+        {"id":"d","content":{"text":"the bank growing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The bank losing land over time shows the river carried soil away."},
+      "difficultyTier": "medium",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"What happened to the bank?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_13f258587778aa3c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A sidewalk has cracks that get a little wider every winter. What is the most likely cause?"},
+      "options": [
+        {"id":"a","content":{"text":"water freezing in the cracks"},"isCorrect":true},
+        {"id":"b","content":{"text":"sunlight shining on hot days"},"isCorrect":false},
+        {"id":"c","content":{"text":"birds walking across it each day"},"isCorrect":false},
+        {"id":"d","content":{"text":"wind blowing dust over it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Water in cracks freezes and expands each winter, widening them."},
+      "difficultyTier": "medium",
+      "tags": ["weathering"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"What happens to water in winter?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_10e2bc374365ecfc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best evidence that wind causes erosion in a desert?"},
+      "options": [
+        {"id":"a","content":{"text":"Cactus plants grow very slowly."},"isCorrect":false},
+        {"id":"b","content":{"text":"The desert is hot in the daytime."},"isCorrect":false},
+        {"id":"c","content":{"text":"Sand dunes move a few meters each year."},"isCorrect":true},
+        {"id":"d","content":{"text":"It rarely rains in the desert."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Moving dunes show wind carrying sand from place to place."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 3,
+      "hint": {"text":"Erosion means moving material."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_64eed213e5f09774",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A glacier moves slowly down a valley, scraping and carrying rocks. What is this?"},
+      "options": [
+        {"id":"a","content":{"text":"weathering by plants"},"isCorrect":false},
+        {"id":"b","content":{"text":"erosion by wind"},"isCorrect":false},
+        {"id":"c","content":{"text":"erosion by ice"},"isCorrect":true},
+        {"id":"d","content":{"text":"a volcano erupting"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Glaciers pick up and move rock: erosion by ice."},
+      "difficultyTier": "easy",
+      "tags": ["erosion"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 1,
+      "hint": {"text":"What is the glacier doing to the rocks?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_006fb4ce0861bfc3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are rocks in a fast river usually rounder than rocks on a dry hillside?"},
+      "options": [
+        {"id":"a","content":{"text":"Water tumbles them and wears off their edges."},"isCorrect":true},
+        {"id":"b","content":{"text":"Dry hillsides have rounder rocks than rivers."},"isCorrect":false},
+        {"id":"c","content":{"text":"River water makes rocks grow round."},"isCorrect":false},
+        {"id":"d","content":{"text":"People sand the river rocks smooth."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rocks in rivers bump and roll, wearing their edges round."},
+      "difficultyTier": "easy",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"What happens to rocks tumbling in water?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e947b20acae9c12e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A test compared erosion with slow and fast water. Slow: 5 g of soil moved. Fast: 25 g moved. How many times more soil did fast water move?"},
+      "options": [
+        {"id":"a","content":{"text":"2 times as much"},"isCorrect":false},
+        {"id":"b","content":{"text":"20 times as much"},"isCorrect":false},
+        {"id":"c","content":{"text":"the same amount"},"isCorrect":false},
+        {"id":"d","content":{"text":"5 times as much"},"isCorrect":true}
+      ],
+      "explanation": {"text":"25 g ÷ 5 g = 5, so fast water moved 5 times as much soil."},
+      "difficultyTier": "hard",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Divide the two amounts."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0a5897075e272680",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shows erosion by water?"},
+      "options": [
+        {"id":"a","content":{"text":"a gully forming on a bare hill"},"isCorrect":true},
+        {"id":"b","content":{"text":"a tree root splitting a rock"},"isCorrect":false},
+        {"id":"c","content":{"text":"ice cracking a rock in winter"},"isCorrect":false},
+        {"id":"d","content":{"text":"wind smoothing a desert rock"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A gully forms when running water carries soil away."},
+      "difficultyTier": "medium",
+      "tags": ["erosion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Which one is about moving soil with water?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5dc3561fd35a44e1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Leo puts two sugar cubes in jars. He shakes one jar hard and leaves the other still. The shaken cube breaks into small pieces. What does this model?"},
+      "options": [
+        {"id":"a","content":{"text":"rocks growing from new crystals"},"isCorrect":false},
+        {"id":"b","content":{"text":"rocks wearing down by tumbling"},"isCorrect":true},
+        {"id":"c","content":{"text":"rocks melting in hot lava"},"isCorrect":false},
+        {"id":"d","content":{"text":"rocks being made by plants"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The shaken cube models rocks breaking as they bump together, like in a river."},
+      "difficultyTier": "medium",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"What does shaking do to the cube?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7e47bb12f5180c5d",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are causes of weathering? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a river carrying pebbles away"},"isCorrect":false},
+        {"id":"b","content":{"text":"ice freezing in cracks"},"isCorrect":true},
+        {"id":"c","content":{"text":"roots growing into rock"},"isCorrect":true},
+        {"id":"d","content":{"text":"a glacier moving rocks"},"isCorrect":false},
+        {"id":"e","content":{"text":"sand blown by wind"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Ice, roots and wind-blown sand break rock. A river and a glacier carrying rock is erosion."},
+      "difficultyTier": "hard",
+      "tags": ["weathering"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Which ones break rock rather than move it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c161cfe0d0d10b8d",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are examples of erosion? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a root splitting a stone"},"isCorrect":false},
+        {"id":"b","content":{"text":"wind blowing soil off a field"},"isCorrect":true},
+        {"id":"c","content":{"text":"a river carrying sand"},"isCorrect":true},
+        {"id":"d","content":{"text":"ice cracking a rock"},"isCorrect":false},
+        {"id":"e","content":{"text":"a glacier dragging rocks"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Erosion moves material. Cracking and splitting are weathering."},
+      "difficultyTier": "medium",
+      "tags": ["erosion"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Which ones move material?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_269ae22a42b62762",
+      "questionType": "matching",
+      "prompt": {"text":"Match each cause with what it does to rock or soil."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"ice in cracks"},"rightId":"r0","rightContent":{"text":"splits rock"}},
+        {"leftId":"l1","leftContent":{"text":"roots"},"rightId":"r1","rightContent":{"text":"push rock apart"}},
+        {"leftId":"l2","leftContent":{"text":"running water"},"rightId":"r2","rightContent":{"text":"carries soil away"}},
+        {"leftId":"l3","leftContent":{"text":"wind"},"rightId":"r3","rightContent":{"text":"blows sand and dust"}}
+      ],
+      "explanation": {"text":"Ice and roots weather rock; water and wind erode it."},
+      "difficultyTier": "medium",
+      "tags": ["weathering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Does each one break or move?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4eaf8a601099a7de",
+      "questionType": "matching",
+      "prompt": {"text":"Match each observation with what it is evidence of."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"rounded river pebbles"},"rightId":"r0","rightContent":{"text":"tumbling in water"}},
+        {"leftId":"l1","leftContent":{"text":"a moving sand dune"},"rightId":"r1","rightContent":{"text":"wind erosion"}},
+        {"leftId":"l2","leftContent":{"text":"a split boulder with a tree in the crack"},"rightId":"r2","rightContent":{"text":"weathering by roots"}},
+        {"leftId":"l3","leftContent":{"text":"a widening gully"},"rightId":"r3","rightContent":{"text":"water erosion"}}
+      ],
+      "explanation": {"text":"Each observation is evidence of a particular kind of weathering or erosion."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 3,
+      "hint": {"text":"What could cause each one?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7a2de463ea0efe92",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of an erosion investigation in order."},
+      "items": [
+        {"id":"a","content":{"text":"Ask a question about slope and erosion."},"correctPosition":0},
+        {"id":"b","content":{"text":"Set up trays with different slopes."},"correctPosition":1},
+        {"id":"c","content":{"text":"Pour the same water on each tray."},"correctPosition":2},
+        {"id":"d","content":{"text":"Measure the soil that washed off."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Question, set up, test fairly, then measure."},
+      "difficultyTier": "medium",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"What do you do before setting up?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f6602a7651133102",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the story of a boulder becoming sand in order."},
+      "items": [
+        {"id":"a","content":{"text":"A big boulder sits on a mountain."},"correctPosition":0},
+        {"id":"b","content":{"text":"Ice and roots crack it into rocks."},"correctPosition":1},
+        {"id":"c","content":{"text":"A stream tumbles the rocks into pebbles."},"correctPosition":2},
+        {"id":"d","content":{"text":"The pebbles wear down into sand."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Weathering breaks the boulder, and erosion and tumbling wear the pieces down further."},
+      "difficultyTier": "hard",
+      "tags": ["weathering"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"What has to break the boulder first?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_84613bc44c773d0e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two hills are side by side. One is covered with trees; one was cleared. After a big storm, which hill most likely lost more soil?"},
+      "options": [
+        {"id":"a","content":{"text":"the tree-covered hill"},"isCorrect":false},
+        {"id":"b","content":{"text":"the cleared hill"},"isCorrect":true},
+        {"id":"c","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither hill"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Tree roots hold soil, so the cleared hill erodes more."},
+      "difficultyTier": "easy",
+      "tags": ["erosion"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"What holds the soil on the tree-covered hill?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_96aea6496be6e74d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student says, \"Weathering and erosion happen fast.\" What evidence could show this is often not true?"},
+      "options": [
+        {"id":"a","content":{"text":"A sandcastle washed away in one wave today."},"isCorrect":false},
+        {"id":"b","content":{"text":"A mudslide moved a hillside in an hour."},"isCorrect":false},
+        {"id":"c","content":{"text":"Old stone walls wear just a bit each century."},"isCorrect":true},
+        {"id":"d","content":{"text":"A flood carried soil away in a day."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Slow wearing of stone over centuries shows that weathering is often very slow."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 3,
+      "hint": {"text":"Find the very slow example."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c1bc034a52e8703c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question could you test with ice cubes and clay?"},
+      "options": [
+        {"id":"a","content":{"text":"Does freezing water make cracks in clay bigger?"},"isCorrect":true},
+        {"id":"b","content":{"text":"What color is clay when it is wet?"},"isCorrect":false},
+        {"id":"c","content":{"text":"How heavy is one ice cube in grams?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Where does clay come from in the world?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Freezing water in a clay crack models ice weathering, so you can test that question."},
+      "difficultyTier": "hard",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 3,
+      "hint": {"text":"What does freezing water do to cracks?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_261a466454566ea1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A coastline loses about 1 meter of land each year to waves. How much land will it lose in 15 years?"},
+      "options": [
+        {"id":"a","content":{"text":"about 1 meter"},"isCorrect":false},
+        {"id":"b","content":{"text":"about 150 meters"},"isCorrect":false},
+        {"id":"c","content":{"text":"no land at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"about 15 meters"},"isCorrect":true}
+      ],
+      "explanation": {"text":"1 meter each year for 15 years is about 15 meters."},
+      "difficultyTier": "easy",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Multiply by the years."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e2792b2d5befb14e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which kind of rock would weather fastest in rainwater?"},
+      "options": [
+        {"id":"a","content":{"text":"hard rock like granite"},"isCorrect":false},
+        {"id":"b","content":{"text":"soft rock like limestone"},"isCorrect":true},
+        {"id":"c","content":{"text":"a steel block"},"isCorrect":false},
+        {"id":"d","content":{"text":"a glass marble"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Soft rocks like limestone wear and dissolve faster than hard rocks like granite."},
+      "difficultyTier": "hard",
+      "tags": ["weathering"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Softer rock wears faster."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_392d927474a934a2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do farmers plant rows of crops across a slope instead of up and down?"},
+      "options": [
+        {"id":"a","content":{"text":"to make the water run faster downhill"},"isCorrect":false},
+        {"id":"b","content":{"text":"to make the soil harder and drier"},"isCorrect":false},
+        {"id":"c","content":{"text":"to slow water and reduce erosion"},"isCorrect":true},
+        {"id":"d","content":{"text":"to make the slope even steeper"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rows across the slope catch water and soil, so less washes away."},
+      "difficultyTier": "hard",
+      "tags": ["erosion"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Which way would water run down the rows?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b71b96dc3a67e2ee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which observation is evidence of weathering, not erosion?"},
+      "options": [
+        {"id":"a","content":{"text":"sand piled at the bottom of a hill"},"isCorrect":false},
+        {"id":"b","content":{"text":"mud carried by a flooded river"},"isCorrect":false},
+        {"id":"c","content":{"text":"dust blown into a distant field"},"isCorrect":false},
+        {"id":"d","content":{"text":"a rock with a crack full of ice"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The cracked rock is still in place; it is being broken. The others show material that moved."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 3,
+      "hint": {"text":"Was the rock moved or just broken?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7e71b541a2fe233f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does erosion do to a canyon over a very long time?"},
+      "options": [
+        {"id":"a","content":{"text":"makes it shorter and narrower"},"isCorrect":false},
+        {"id":"b","content":{"text":"fills it with new mountains"},"isCorrect":false},
+        {"id":"c","content":{"text":"turns it into a lake of lava"},"isCorrect":false},
+        {"id":"d","content":{"text":"makes it deeper and wider"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Rivers keep carrying away rock, so canyons get deeper and wider."},
+      "difficultyTier": "easy",
+      "tags": ["erosion"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 1,
+      "hint": {"text":"What does the river keep doing?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cb8190828ecc81e1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student shakes three jars of rocks: one for 1 minute, one for 5 minutes, one for 10 minutes. What is the variable being tested?"},
+      "options": [
+        {"id":"a","content":{"text":"what kind of jar is used"},"isCorrect":false},
+        {"id":"b","content":{"text":"how long the rocks are shaken"},"isCorrect":true},
+        {"id":"c","content":{"text":"how much water is in each jar"},"isCorrect":false},
+        {"id":"d","content":{"text":"what color the rocks are"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Only the shaking time changes, so that is the variable being tested."},
+      "difficultyTier": "medium",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"What is different for each jar?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_256de66aacd14ad0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do mountains with sharp peaks tend to be younger than rounded ones?"},
+      "options": [
+        {"id":"a","content":{"text":"Sharp peaks have been weathered much longer."},"isCorrect":false},
+        {"id":"b","content":{"text":"Rounded mountains grow from the bottom."},"isCorrect":false},
+        {"id":"c","content":{"text":"Rounded ones have been weathered much longer."},"isCorrect":true},
+        {"id":"d","content":{"text":"Sharp peaks are made of soft rock."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Weathering slowly rounds sharp peaks, so rounded mountains have usually been worn down longer."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 3,
+      "hint": {"text":"What does weathering do to sharp edges?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ac376196c01645ae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is weathering by animals?"},
+      "options": [
+        {"id":"a","content":{"text":"gophers digging tunnels in rocky soil"},"isCorrect":true},
+        {"id":"b","content":{"text":"a river carrying fish downstream"},"isCorrect":false},
+        {"id":"c","content":{"text":"birds flying high over a deep canyon"},"isCorrect":false},
+        {"id":"d","content":{"text":"a cow grazing on grass in a field"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Burrowing animals break up rock and loosen soil."},
+      "difficultyTier": "medium",
+      "tags": ["weathering"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Which animal breaks up the ground?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_eb5ade44c69c4782",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A test shows bare sand loses 40 g in a wind test, and sand with a fence in front loses 10 g. What can you conclude?"},
+      "options": [
+        {"id":"a","content":{"text":"The fence increased erosion by wind."},"isCorrect":false},
+        {"id":"b","content":{"text":"Wind does not move sand."},"isCorrect":false},
+        {"id":"c","content":{"text":"Fences make more sand."},"isCorrect":false},
+        {"id":"d","content":{"text":"The fence reduced erosion by wind."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Less sand moved with the fence, so it reduced wind erosion."},
+      "difficultyTier": "medium",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Which lost less sand?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_049b30103731e1a0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What should you record in an erosion investigation?"},
+      "options": [
+        {"id":"a","content":{"text":"measurements like the mass of soil that moved"},"isCorrect":true},
+        {"id":"b","content":{"text":"your favorite color of soil in the tray"},"isCorrect":false},
+        {"id":"c","content":{"text":"the names of everyone who is in the room"},"isCorrect":false},
+        {"id":"d","content":{"text":"the weather in a city far away from you"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Measurements are evidence you can compare."},
+      "difficultyTier": "easy",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 1,
+      "hint": {"text":"What is evidence?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_704b4abc09f72625",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: Breaking rock into smaller pieces is called ____."},
+      "answer": {"acceptedValues":["weathering"],"displayAnswer":"weathering"},
+      "explanation": {"text":"Weathering breaks rock down. Erosion moves the pieces."},
+      "difficultyTier": "medium",
+      "tags": ["weathering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 1,
+      "hint": {"text":"It starts with \"w.\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_34a7506008dac3af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hillside path has deep grooves after many rainstorms. Which plan would give the best evidence of how fast it is eroding?"},
+      "options": [
+        {"id":"a","content":{"text":"take one photo of the path today"},"isCorrect":false},
+        {"id":"b","content":{"text":"ask a friend if the path looks deep"},"isCorrect":false},
+        {"id":"c","content":{"text":"paint the path a bright color"},"isCorrect":false},
+        {"id":"d","content":{"text":"measure the groove depth every month"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Measuring the same thing over time shows the rate of erosion."},
+      "difficultyTier": "hard",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 3,
+      "hint": {"text":"You need to measure change over time."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_afb4bcba1de6a8e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which kind of erosion makes a beach lose sand during a storm?"},
+      "options": [
+        {"id":"a","content":{"text":"erosion by glaciers"},"isCorrect":false},
+        {"id":"b","content":{"text":"weathering by roots"},"isCorrect":false},
+        {"id":"c","content":{"text":"weathering by ice"},"isCorrect":false},
+        {"id":"d","content":{"text":"erosion by waves"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Storm waves carry sand away from the beach."},
+      "difficultyTier": "easy",
+      "tags": ["erosion"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 1,
+      "hint": {"text":"What hits the beach in a storm?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_662d059afd18a3db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do old gravestones have harder-to-read writing than new ones?"},
+      "options": [
+        {"id":"a","content":{"text":"Rain and wind weathered the stone over many years."},"isCorrect":true},
+        {"id":"b","content":{"text":"People painted over the words on purpose."},"isCorrect":false},
+        {"id":"c","content":{"text":"New stones are made of softer rock."},"isCorrect":false},
+        {"id":"d","content":{"text":"The words faded because of moonlight."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rain and wind slowly wear away the surface, blurring the letters."},
+      "difficultyTier": "medium",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"What happens to stone outside for many years?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8e580411211c12b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a stream table, what happens to sand that erodes from the top of the slope?"},
+      "options": [
+        {"id":"a","content":{"text":"It vanishes into nothing."},"isCorrect":false},
+        {"id":"b","content":{"text":"It settles somewhere lower down."},"isCorrect":true},
+        {"id":"c","content":{"text":"It flies up into the air."},"isCorrect":false},
+        {"id":"d","content":{"text":"It turns into solid rock."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Eroded sand is deposited, or dropped, in a new place downhill."},
+      "difficultyTier": "medium",
+      "tags": ["erosion"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Where does moving water drop its sand?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d38c23029b6cf93e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best way to show that plants reduce erosion?"},
+      "options": [
+        {"id":"a","content":{"text":"compare soil loss from trays with and without plants"},"isCorrect":true},
+        {"id":"b","content":{"text":"grow some plants in a dark closet for a week"},"isCorrect":false},
+        {"id":"c","content":{"text":"count all the leaves on one plant in a pot"},"isCorrect":false},
+        {"id":"d","content":{"text":"measure how tall one plant grows in its soil"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Comparing trays with and without plants, with everything else the same, tests the idea."},
+      "difficultyTier": "hard",
+      "tags": ["investigation"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 3,
+      "hint": {"text":"You need two trays to compare."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b5c90e5b69689f55",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best evidence that water caused the shape of a valley?"},
+      "options": [
+        {"id":"a","content":{"text":"tall trees growing along both of its sides"},"isCorrect":false},
+        {"id":"b","content":{"text":"rounded pebbles and a river at its bottom"},"isCorrect":true},
+        {"id":"c","content":{"text":"snow on the tall mountains all around it"},"isCorrect":false},
+        {"id":"d","content":{"text":"birds nesting high up in its steep cliffs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A river and water-rounded pebbles show water carved the valley."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 3,
+      "hint": {"text":"What would water leave behind?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ad82bdbad6d3ff90",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens to rock edges as they weather over time?"},
+      "options": [
+        {"id":"a","content":{"text":"They get rounder and smoother."},"isCorrect":true},
+        {"id":"b","content":{"text":"They get sharper and rougher."},"isCorrect":false},
+        {"id":"c","content":{"text":"They grow longer and pointier."},"isCorrect":false},
+        {"id":"d","content":{"text":"They stay exactly the same."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Weathering wears away corners and edges."},
+      "difficultyTier": "easy",
+      "tags": ["weathering"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 1,
+      "hint": {"text":"Think about pebbles in a stream."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c31eba2ac8c44efe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is NOT weathering or erosion?"},
+      "options": [
+        {"id":"a","content":{"text":"wind wearing down a rock"},"isCorrect":false},
+        {"id":"b","content":{"text":"a river carrying away mud"},"isCorrect":false},
+        {"id":"c","content":{"text":"ice splitting a boulder"},"isCorrect":false},
+        {"id":"d","content":{"text":"a volcano erupting new lava"},"isCorrect":true}
+      ],
+      "explanation": {"text":"An eruption builds new land. The others break down or move rock."},
+      "difficultyTier": "medium",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Which one makes new rock?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_94c6dafd3b35be90",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do some rocks have holes and hollows on the side that faces the wind?"},
+      "options": [
+        {"id":"a","content":{"text":"Wind-blown sand wore those spots away."},"isCorrect":true},
+        {"id":"b","content":{"text":"Rain makes holes on the sheltered side."},"isCorrect":false},
+        {"id":"c","content":{"text":"Animals carved the holes for fun."},"isCorrect":false},
+        {"id":"d","content":{"text":"The rocks grew the holes from inside."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sand carried by wind wears away the side of the rock that faces it."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 2,
+      "hint": {"text":"Which side gets hit by sand?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c5119665c3b62add",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these moves soil from one place to another?"},
+      "options": [
+        {"id":"a","content":{"text":"a still rock"},"isCorrect":false},
+        {"id":"b","content":{"text":"running water"},"isCorrect":true},
+        {"id":"c","content":{"text":"a fence post"},"isCorrect":false},
+        {"id":"d","content":{"text":"a stone wall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Running water picks up soil and carries it away: that is erosion."},
+      "difficultyTier": "easy",
+      "tags": ["erosion"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 1,
+      "hint": {"text":"Which one moves?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c7e1a462f27dbabf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens to a bare hill of loose soil in a heavy rainstorm?"},
+      "options": [
+        {"id":"a","content":{"text":"The soil turns into rock."},"isCorrect":false},
+        {"id":"b","content":{"text":"The hill grows much taller."},"isCorrect":false},
+        {"id":"c","content":{"text":"Some soil washes downhill."},"isCorrect":true},
+        {"id":"d","content":{"text":"The soil stays perfectly still."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rain running down a bare hill carries loose soil away."},
+      "difficultyTier": "easy",
+      "tags": ["erosion"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.4-ESS2-1"],
+      "dok": 1,
+      "hint": {"text":"Where does rainwater go on a hill?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

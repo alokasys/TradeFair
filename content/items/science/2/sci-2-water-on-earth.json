@@ -1,0 +1,956 @@
+{
+  "skillId": "sci-2-water-on-earth",
+  "subject": "science",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_0e688fc190bcd4ba",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where is most of Earth's water? 🌊"},
+      "options": [
+        {"id":"a","content":{"text":"in the rivers"},"isCorrect":false},
+        {"id":"b","content":{"text":"in the ponds"},"isCorrect":false},
+        {"id":"c","content":{"text":"in the oceans"},"isCorrect":true},
+        {"id":"d","content":{"text":"in the puddles"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Oceans hold almost all of Earth's water."},
+      "difficultyTier": "easy",
+      "tags": ["where"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Think about the biggest bodies of water."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6ca104e59245c477",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a glacier made of? 🧊"},
+      "options": [
+        {"id":"a","content":{"text":"sand"},"isCorrect":false},
+        {"id":"b","content":{"text":"rock"},"isCorrect":false},
+        {"id":"c","content":{"text":"mud"},"isCorrect":false},
+        {"id":"d","content":{"text":"ice"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A glacier is a huge body of ice that moves very slowly."},
+      "difficultyTier": "easy",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"It is frozen water."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c321a5bdf18d2f5a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ocean water tastes salty. What about the water in most lakes and rivers?"},
+      "options": [
+        {"id":"a","content":{"text":"It is saltier than the sea."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is sweet like juice."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is fresh, not salty."},"isCorrect":true},
+        {"id":"d","content":{"text":"It is frozen all year."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Most lakes and rivers hold fresh water. The oceans are salty."},
+      "difficultyTier": "easy",
+      "tags": ["liquid"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Which water do people drink after it is cleaned?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8fb2b9d09ca73c4b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these holds water that is solid?"},
+      "options": [
+        {"id":"a","content":{"text":"an iceberg"},"isCorrect":true},
+        {"id":"b","content":{"text":"a river"},"isCorrect":false},
+        {"id":"c","content":{"text":"a lake in summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"a rain puddle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An iceberg is a big piece of ice floating in the sea. Ice is solid water."},
+      "difficultyTier": "easy",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Which one is frozen?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8be52f3d08d7b05c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these holds water that is liquid?"},
+      "options": [
+        {"id":"a","content":{"text":"a river"},"isCorrect":true},
+        {"id":"b","content":{"text":"a glacier"},"isCorrect":false},
+        {"id":"c","content":{"text":"an ice cap"},"isCorrect":false},
+        {"id":"d","content":{"text":"a snowbank"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A river has flowing liquid water. The others are frozen."},
+      "difficultyTier": "easy",
+      "tags": ["liquid"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Which one flows?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f208f7735a813c5e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Snow sits on top of a tall mountain all year. What kind of water is it?"},
+      "options": [
+        {"id":"a","content":{"text":"liquid water"},"isCorrect":false},
+        {"id":"b","content":{"text":"salty water"},"isCorrect":false},
+        {"id":"c","content":{"text":"solid water"},"isCorrect":true},
+        {"id":"d","content":{"text":"warm water"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Snow is frozen water, so it is solid."},
+      "difficultyTier": "easy",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Is snow frozen or flowing?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2fb52afcd66c9c23",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pond freezes in winter. What happens to the water on top? ❄️"},
+      "options": [
+        {"id":"a","content":{"text":"It turns to sand."},"isCorrect":false},
+        {"id":"b","content":{"text":"It gets hotter."},"isCorrect":false},
+        {"id":"c","content":{"text":"It turns to ice."},"isCorrect":true},
+        {"id":"d","content":{"text":"It flows away."},"isCorrect":false}
+      ],
+      "explanation": {"text":"When it gets cold enough, liquid water freezes into solid ice."},
+      "difficultyTier": "easy",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"What happens to water when it gets very cold?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1c0e42a81c6597a6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where is there a lot of solid water on Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"in hot, sandy deserts far inland"},"isCorrect":false},
+        {"id":"b","content":{"text":"near the North and South Poles"},"isCorrect":true},
+        {"id":"c","content":{"text":"in warm, wet rain forests"},"isCorrect":false},
+        {"id":"d","content":{"text":"in sunny city parks in summer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The poles are so cold that most of their water is frozen into huge sheets of ice."},
+      "difficultyTier": "medium",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Where is it coldest on Earth?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_531615fb3719ef20",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A map shows Earth with blue for water and green and brown for land. Which color covers most of the map? 🗺️"},
+      "options": [
+        {"id":"a","content":{"text":"green"},"isCorrect":false},
+        {"id":"b","content":{"text":"brown"},"isCorrect":false},
+        {"id":"c","content":{"text":"white"},"isCorrect":false},
+        {"id":"d","content":{"text":"blue"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Water covers most of Earth's surface, so blue covers most of a map of the whole world."},
+      "difficultyTier": "medium",
+      "tags": ["information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Does Earth have more land or more water?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ef304cfb0f06ae58",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a large body of salt water?"},
+      "options": [
+        {"id":"a","content":{"text":"a pond"},"isCorrect":false},
+        {"id":"b","content":{"text":"an ocean"},"isCorrect":true},
+        {"id":"c","content":{"text":"a stream"},"isCorrect":false},
+        {"id":"d","content":{"text":"a puddle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Oceans are huge and salty. Ponds, streams and puddles are small and fresh."},
+      "difficultyTier": "easy",
+      "tags": ["where"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Which one is biggest and salty?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5fc1b410bc934093",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a river?"},
+      "options": [
+        {"id":"a","content":{"text":"a frozen sheet of ice on a hill"},"isCorrect":false},
+        {"id":"b","content":{"text":"water flowing across the land"},"isCorrect":true},
+        {"id":"c","content":{"text":"a salty sea far away from land"},"isCorrect":false},
+        {"id":"d","content":{"text":"a deep hole full of dry sand"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A river is fresh water flowing across the land, usually toward a lake or the ocean."},
+      "difficultyTier": "easy",
+      "tags": ["liquid"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Rivers move."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7f672de9466d5b0e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the difference between a lake and an ocean?"},
+      "options": [
+        {"id":"a","content":{"text":"A lake is smaller and usually fresh."},"isCorrect":true},
+        {"id":"b","content":{"text":"A lake is bigger and very salty."},"isCorrect":false},
+        {"id":"c","content":{"text":"A lake is frozen all year round."},"isCorrect":false},
+        {"id":"d","content":{"text":"A lake is made of sand and rock."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lakes are smaller than oceans, and most lakes hold fresh water."},
+      "difficultyTier": "hard",
+      "tags": ["where"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Think about size and salt."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_63e948f4ed7ceb12",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Water is found in many places. Which place has water you cannot see?"},
+      "options": [
+        {"id":"a","content":{"text":"under the ground"},"isCorrect":true},
+        {"id":"b","content":{"text":"in an open lake"},"isCorrect":false},
+        {"id":"c","content":{"text":"in a flowing river"},"isCorrect":false},
+        {"id":"d","content":{"text":"in a sea at the beach"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Some water is stored underground in soil and rock. People reach it by digging wells."},
+      "difficultyTier": "hard",
+      "tags": ["where"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Where does a well get its water?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e92e3f7e206e40b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can you walk on a frozen pond in deep winter but not in summer?"},
+      "options": [
+        {"id":"a","content":{"text":"In winter the water is warmer."},"isCorrect":false},
+        {"id":"b","content":{"text":"In summer the water is solid."},"isCorrect":false},
+        {"id":"c","content":{"text":"In summer the pond is empty."},"isCorrect":false},
+        {"id":"d","content":{"text":"In winter the water is solid ice."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Thick solid ice can hold you up. Liquid water cannot."},
+      "difficultyTier": "medium",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"What is the water like in winter?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bf6c61f1a457f0f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ice cubes melt on a sunny table. What does this show about water?"},
+      "options": [
+        {"id":"a","content":{"text":"It can change from liquid to sand."},"isCorrect":false},
+        {"id":"b","content":{"text":"It stays solid no matter what."},"isCorrect":false},
+        {"id":"c","content":{"text":"It can change from solid to liquid."},"isCorrect":true},
+        {"id":"d","content":{"text":"It turns into rock when warm."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Water can be solid ice or liquid water. Warming ice melts it into liquid."},
+      "difficultyTier": "medium",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"What was the ice, and what did it become?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f48fedba544d2820",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A river flows from snowy mountains. In spring, the river gets much fuller. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"The ocean flows up the hill."},"isCorrect":false},
+        {"id":"b","content":{"text":"The fish make more water."},"isCorrect":false},
+        {"id":"c","content":{"text":"Snow on the mountains melts."},"isCorrect":true},
+        {"id":"d","content":{"text":"The rocks turn into water."},"isCorrect":false}
+      ],
+      "explanation": {"text":"In spring, mountain snow melts into liquid water that flows into the river."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"What happens to snow as it gets warmer?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_33f3dbc1ccd794a7",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which places hold liquid water? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a glacier"},"isCorrect":false},
+        {"id":"b","content":{"text":"a lake"},"isCorrect":true},
+        {"id":"c","content":{"text":"an ice cap"},"isCorrect":false},
+        {"id":"d","content":{"text":"an ocean"},"isCorrect":true},
+        {"id":"e","content":{"text":"a river"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Lakes, rivers and oceans hold liquid water. Glaciers and ice caps are solid."},
+      "difficultyTier": "easy",
+      "tags": ["liquid"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Which ones can you swim in?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_32c883f5cb049427",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which places hold solid water? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a stream"},"isCorrect":false},
+        {"id":"b","content":{"text":"snow on a mountain"},"isCorrect":true},
+        {"id":"c","content":{"text":"a pond in summer"},"isCorrect":false},
+        {"id":"d","content":{"text":"an iceberg"},"isCorrect":true},
+        {"id":"e","content":{"text":"a glacier"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Glaciers, icebergs and snow are frozen water. Streams and summer ponds are liquid."},
+      "difficultyTier": "medium",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Which ones are frozen?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3f04bc1dce9c2371",
+      "questionType": "matching",
+      "prompt": {"text":"Match each body of water with what it is like."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"ocean"},"rightId":"r0","rightContent":{"text":"huge and salty"}},
+        {"leftId":"l1","leftContent":{"text":"river"},"rightId":"r1","rightContent":{"text":"flowing fresh water"}},
+        {"leftId":"l2","leftContent":{"text":"glacier"},"rightId":"r2","rightContent":{"text":"a slow river of ice"}},
+        {"leftId":"l3","leftContent":{"text":"pond"},"rightId":"r3","rightContent":{"text":"small and still"}}
+      ],
+      "explanation": {"text":"Bodies of water are different in size, saltiness and whether they are solid or liquid."},
+      "difficultyTier": "medium",
+      "tags": ["where"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Think about each one's size and what it is made of."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_92eefd40524eee22",
+      "questionType": "matching",
+      "prompt": {"text":"Match each kind of water with whether it is solid or liquid."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"snow"},"rightId":"r0","rightContent":{"text":"solid"}},
+        {"leftId":"l1","leftContent":{"text":"rain"},"rightId":"r1","rightContent":{"text":"liquid"}},
+        {"leftId":"l2","leftContent":{"text":"an iceberg"},"rightId":"r2","rightContent":{"text":"solid, floating"}},
+        {"leftId":"l3","leftContent":{"text":"a waterfall"},"rightId":"r3","rightContent":{"text":"liquid, falling"}}
+      ],
+      "explanation": {"text":"Frozen water is solid. Water that flows or falls is liquid."},
+      "difficultyTier": "hard",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Is each one frozen or flowing?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ac9c764166ccea27",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these bodies of water in order from smallest to largest."},
+      "items": [
+        {"id":"a","content":{"text":"a puddle"},"correctPosition":0},
+        {"id":"b","content":{"text":"a pond"},"correctPosition":1},
+        {"id":"c","content":{"text":"a lake"},"correctPosition":2},
+        {"id":"d","content":{"text":"an ocean"},"correctPosition":3}
+      ],
+      "explanation": {"text":"A puddle is tiny, a pond is small, a lake is bigger and an ocean is huge."},
+      "difficultyTier": "medium",
+      "tags": ["where"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Which one could you step over?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5c3172aed908fbb0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Antarctica is covered by a sheet of ice more than a mile thick.\" What does this tell you about Antarctica's water?"},
+      "options": [
+        {"id":"a","content":{"text":"Most of it is liquid and warm."},"isCorrect":false},
+        {"id":"b","content":{"text":"It has no water anywhere."},"isCorrect":false},
+        {"id":"c","content":{"text":"Most of it is frozen solid."},"isCorrect":true},
+        {"id":"d","content":{"text":"All of it is in rivers."},"isCorrect":false}
+      ],
+      "explanation": {"text":"An ice sheet over a mile thick means most of the water there is solid ice."},
+      "difficultyTier": "medium",
+      "tags": ["information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"What is the ice sheet made of?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_23eed0c71bc42dbf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The Pacific is the largest ocean on Earth. Its water is salty.\" What two facts does the text give?"},
+      "options": [
+        {"id":"a","content":{"text":"It is the smallest ocean and is fresh."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is the largest ocean and it is salty."},"isCorrect":true},
+        {"id":"c","content":{"text":"It is a lake and its water is frozen."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is a river and its water is sweet."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The text says the Pacific is the largest ocean and its water is salty."},
+      "difficultyTier": "medium",
+      "tags": ["information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Read each sentence again."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_45280aeac904691d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Lake Superior is one of the largest freshwater lakes in the world. In very cold winters, parts of it freeze.\" What can you say about its water?"},
+      "options": [
+        {"id":"a","content":{"text":"It is fresh and can be liquid or solid."},"isCorrect":true},
+        {"id":"b","content":{"text":"It is salty and stays liquid all year."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is fresh and stays frozen all year."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is salty and stays frozen all year."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The text says it is fresh water, and that parts freeze in cold winters, so it can be liquid or solid."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 3,
+      "hint": {"text":"Read what the text says about freezing."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4ccf0585caa8c703",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A globe shows a lot of white at the top and bottom. What does the white show?"},
+      "options": [
+        {"id":"a","content":{"text":"ice and snow at the poles"},"isCorrect":true},
+        {"id":"b","content":{"text":"sand in the deserts"},"isCorrect":false},
+        {"id":"c","content":{"text":"clouds over the oceans"},"isCorrect":false},
+        {"id":"d","content":{"text":"cities full of people"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Globes often show the frozen poles in white because they are covered with ice and snow."},
+      "difficultyTier": "medium",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"What is white and cold?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9eed0dfe6a4360a5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which body of water can be solid in winter and liquid in summer?"},
+      "options": [
+        {"id":"a","content":{"text":"an ocean near the equator"},"isCorrect":false},
+        {"id":"b","content":{"text":"a puddle in a hot desert"},"isCorrect":false},
+        {"id":"c","content":{"text":"a pond in a cold place"},"isCorrect":true},
+        {"id":"d","content":{"text":"a river in a rain forest"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In places with cold winters, ponds freeze solid and then melt in summer."},
+      "difficultyTier": "hard",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Which place has cold winters?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a52f697fe0e50af0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"People in a town get their drinking water from a lake. What kind of water does the lake have?"},
+      "options": [
+        {"id":"a","content":{"text":"salt water"},"isCorrect":false},
+        {"id":"b","content":{"text":"frozen water"},"isCorrect":false},
+        {"id":"c","content":{"text":"muddy sand"},"isCorrect":false},
+        {"id":"d","content":{"text":"fresh water"},"isCorrect":true}
+      ],
+      "explanation": {"text":"People drink fresh water. Most lakes have fresh water."},
+      "difficultyTier": "medium",
+      "tags": ["liquid"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Can people drink ocean water?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_333f6adc3efb5e4a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why can't people drink ocean water?"},
+      "options": [
+        {"id":"a","content":{"text":"It is too cold."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is too thick."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is too blue."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is too salty."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Ocean water has a lot of salt, which makes people more thirsty and can make them sick."},
+      "difficultyTier": "easy",
+      "tags": ["liquid"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"How does ocean water taste?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b9e31cf4473f0a5a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A stream runs into a river, and the river runs into the ocean. Where does the stream's water end up?"},
+      "options": [
+        {"id":"a","content":{"text":"back in the stream"},"isCorrect":false},
+        {"id":"b","content":{"text":"up on a mountain"},"isCorrect":false},
+        {"id":"c","content":{"text":"in a glacier"},"isCorrect":false},
+        {"id":"d","content":{"text":"in the ocean"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Water flows downhill from streams to rivers and then to the ocean."},
+      "difficultyTier": "medium",
+      "tags": ["where"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Follow where the water flows."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7791d2c074ed9671",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which place on Earth has the least liquid water?"},
+      "options": [
+        {"id":"a","content":{"text":"a big lake"},"isCorrect":false},
+        {"id":"b","content":{"text":"a wide river"},"isCorrect":false},
+        {"id":"c","content":{"text":"the ocean"},"isCorrect":false},
+        {"id":"d","content":{"text":"a dry desert"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Deserts get very little rain, so they have little liquid water."},
+      "difficultyTier": "easy",
+      "tags": ["where"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Which place is dry?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_028938ec2449ae24",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is an ice cap?"},
+      "options": [
+        {"id":"a","content":{"text":"a hat you wear on cold days"},"isCorrect":false},
+        {"id":"b","content":{"text":"a lake full of warm water"},"isCorrect":false},
+        {"id":"c","content":{"text":"a river flowing into the sea"},"isCorrect":false},
+        {"id":"d","content":{"text":"a thick layer of ice covering land"},"isCorrect":true}
+      ],
+      "explanation": {"text":"An ice cap is a large, thick sheet of ice that covers land, like near the poles."},
+      "difficultyTier": "medium",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"It is frozen and covers a lot of land."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f4d6d6b19b380b55",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mia says, \"All of Earth's water is liquid.\" Which fact shows she is wrong?"},
+      "options": [
+        {"id":"a","content":{"text":"Rivers flow to the sea."},"isCorrect":false},
+        {"id":"b","content":{"text":"Rain falls from clouds."},"isCorrect":false},
+        {"id":"c","content":{"text":"Glaciers are made of ice."},"isCorrect":true},
+        {"id":"d","content":{"text":"Lakes have fresh water."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Glaciers are solid ice, so not all of Earth's water is liquid."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 3,
+      "hint": {"text":"Find water that is not liquid."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dc36947781b5bc7a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Leo says, \"Water is found only in oceans.\" Which fact shows he is wrong?"},
+      "options": [
+        {"id":"a","content":{"text":"Oceans are very large and deep."},"isCorrect":false},
+        {"id":"b","content":{"text":"Oceans have salty water in them."},"isCorrect":false},
+        {"id":"c","content":{"text":"Fish live in the oceans too."},"isCorrect":false},
+        {"id":"d","content":{"text":"Rivers and lakes hold water too."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Water is also in rivers, lakes, ponds, glaciers and underground."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 3,
+      "hint": {"text":"Find another place with water."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_26e6ffd3ff7ee706",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A book says, \"Most fresh water on Earth is frozen.\" Where is most of this frozen water?"},
+      "options": [
+        {"id":"a","content":{"text":"in warm rivers and streams"},"isCorrect":false},
+        {"id":"b","content":{"text":"in puddles on the street"},"isCorrect":false},
+        {"id":"c","content":{"text":"in ice sheets and glaciers"},"isCorrect":true},
+        {"id":"d","content":{"text":"in the salty oceans"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Most fresh water is locked up in ice sheets and glaciers, mainly near the poles."},
+      "difficultyTier": "hard",
+      "tags": ["information"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Where is fresh water frozen?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_811af78c6d1d31d3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which tool would best help you find where water is on Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"a ruler"},"isCorrect":false},
+        {"id":"b","content":{"text":"a map or globe"},"isCorrect":true},
+        {"id":"c","content":{"text":"a thermometer"},"isCorrect":false},
+        {"id":"d","content":{"text":"a magnet"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Maps and globes show where oceans, lakes, rivers and ice are."},
+      "difficultyTier": "easy",
+      "tags": ["information"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Which one shows places on Earth?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_34c99211d6c61200",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A river in the mountains is frozen in winter. What will happen to it in spring?"},
+      "options": [
+        {"id":"a","content":{"text":"It will melt and flow again."},"isCorrect":true},
+        {"id":"b","content":{"text":"It will turn into rock."},"isCorrect":false},
+        {"id":"c","content":{"text":"It will stay frozen forever."},"isCorrect":false},
+        {"id":"d","content":{"text":"It will become an ocean."},"isCorrect":false}
+      ],
+      "explanation": {"text":"As the weather warms, the ice melts and the river becomes liquid and flows again."},
+      "difficultyTier": "medium",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"What does warm weather do to ice?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fc61db885a1f147e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do icebergs float in the ocean?"},
+      "options": [
+        {"id":"a","content":{"text":"Ice is much heavier than the water."},"isCorrect":false},
+        {"id":"b","content":{"text":"Ice is lighter than the same amount of water."},"isCorrect":true},
+        {"id":"c","content":{"text":"Icebergs have big air balloons inside."},"isCorrect":false},
+        {"id":"d","content":{"text":"Fish swim under and hold the icebergs up."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ice takes up a little more space than the water it came from, so it floats."},
+      "difficultyTier": "hard",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Ice cubes float in a glass of water too."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7f897432dc7c391f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about Earth's water is true?"},
+      "options": [
+        {"id":"a","content":{"text":"Water is found as a liquid and nothing else."},"isCorrect":false},
+        {"id":"b","content":{"text":"Water is found in the oceans and nowhere else."},"isCorrect":false},
+        {"id":"c","content":{"text":"Water can be found as a solid or a liquid."},"isCorrect":true},
+        {"id":"d","content":{"text":"Water on Earth does not freeze."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth has liquid water in oceans, lakes and rivers, and solid water in ice and snow."},
+      "difficultyTier": "medium",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Think about rivers and glaciers."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_af621e18c5ea2c3b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A picture shows a waterfall in summer and the same waterfall frozen in winter. What does it show?"},
+      "options": [
+        {"id":"a","content":{"text":"Water can be liquid or solid."},"isCorrect":true},
+        {"id":"b","content":{"text":"Water can turn into stone."},"isCorrect":false},
+        {"id":"c","content":{"text":"Waterfalls stop being water."},"isCorrect":false},
+        {"id":"d","content":{"text":"Water is the same all year."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The same water is liquid in summer and frozen solid in winter."},
+      "difficultyTier": "medium",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Compare summer and winter."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3838fc23db16cf16",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where would you look for a spring, where water comes up from the ground?"},
+      "options": [
+        {"id":"a","content":{"text":"on top of a cloud"},"isCorrect":false},
+        {"id":"b","content":{"text":"at the bottom of a hill"},"isCorrect":true},
+        {"id":"c","content":{"text":"inside a glacier"},"isCorrect":false},
+        {"id":"d","content":{"text":"in the middle of an ocean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Springs bubble up where underground water reaches the surface, often at the bottom of hills."},
+      "difficultyTier": "hard",
+      "tags": ["where"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Underground water comes up where the land is low."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_667d0f10c927a2f7",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: Frozen water is called ____."},
+      "answer": {"acceptedValues":["ice"],"displayAnswer":"ice"},
+      "explanation": {"text":"When water freezes, it becomes solid ice."},
+      "difficultyTier": "easy",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"It is what is in a freezer tray."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2117241471ad69ef",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sam looks at a map. He sees a long, thin, wiggly blue line. What is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"an ocean"},"isCorrect":false},
+        {"id":"b","content":{"text":"a river"},"isCorrect":true},
+        {"id":"c","content":{"text":"a mountain"},"isCorrect":false},
+        {"id":"d","content":{"text":"a desert"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rivers are long and thin on a map. Oceans are huge."},
+      "difficultyTier": "medium",
+      "tags": ["information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"What kind of water is long and thin?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b51fb8076b7f1bec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sam sees a big blue shape with land all around it on a map. What is it most likely?"},
+      "options": [
+        {"id":"a","content":{"text":"a river"},"isCorrect":false},
+        {"id":"b","content":{"text":"a lake"},"isCorrect":true},
+        {"id":"c","content":{"text":"an ocean"},"isCorrect":false},
+        {"id":"d","content":{"text":"a mountain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A lake is water with land all around it."},
+      "difficultyTier": "medium",
+      "tags": ["information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Land surrounds this water."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_02a6a135a418edab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A park ranger says the ground under the forest holds water. How can people get it?"},
+      "options": [
+        {"id":"a","content":{"text":"by climbing a tree"},"isCorrect":false},
+        {"id":"b","content":{"text":"by digging a well"},"isCorrect":true},
+        {"id":"c","content":{"text":"by waiting for snow"},"isCorrect":false},
+        {"id":"d","content":{"text":"by looking at a map"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A well reaches down to water stored in the ground."},
+      "difficultyTier": "medium",
+      "tags": ["where"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"People dig down to reach it."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_37a372fccdec7c3a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is NOT a place where water is found on Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"in a big lake"},"isCorrect":false},
+        {"id":"b","content":{"text":"in a glacier"},"isCorrect":false},
+        {"id":"c","content":{"text":"under the ground"},"isCorrect":false},
+        {"id":"d","content":{"text":"on a dry desert rock"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Lakes, glaciers and the ground all hold water. A dry rock in the desert does not."},
+      "difficultyTier": "hard",
+      "tags": ["where"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Which one is dry?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c416fe4f82381279",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Puddles form on the playground after rain. Are they solid or liquid water?"},
+      "options": [
+        {"id":"a","content":{"text":"liquid"},"isCorrect":true},
+        {"id":"b","content":{"text":"solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"neither one"},"isCorrect":false},
+        {"id":"d","content":{"text":"both at once"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rain puddles are liquid water, unless it is cold enough to freeze."},
+      "difficultyTier": "easy",
+      "tags": ["liquid"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Can you splash in them?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2c6f94249383e978",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do maps show oceans as the biggest shapes of water?"},
+      "options": [
+        {"id":"a","content":{"text":"Oceans are the largest bodies of water."},"isCorrect":true},
+        {"id":"b","content":{"text":"Oceans are the smallest bodies of water."},"isCorrect":false},
+        {"id":"c","content":{"text":"Oceans are just painted blue for fun."},"isCorrect":false},
+        {"id":"d","content":{"text":"Oceans are found just near the poles."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Oceans are much bigger than lakes, rivers and ponds."},
+      "difficultyTier": "medium",
+      "tags": ["information"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Which body of water is biggest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_263ab32bb6aeb975",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class lists places with water: ocean, lake, river, glacier, snowfield. Which two are solid?"},
+      "options": [
+        {"id":"a","content":{"text":"the ocean and the lake"},"isCorrect":false},
+        {"id":"b","content":{"text":"the glacier and the snowfield"},"isCorrect":true},
+        {"id":"c","content":{"text":"the lake and the river"},"isCorrect":false},
+        {"id":"d","content":{"text":"the river and the ocean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Glaciers and snowfields are frozen. Oceans, lakes and rivers are liquid."},
+      "difficultyTier": "medium",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Which ones are frozen?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_70626a58003f9662",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a good question to ask when finding out about water on Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"Where is water frozen, and where is it liquid?"},"isCorrect":true},
+        {"id":"b","content":{"text":"What color is the sky on a Tuesday morning?"},"isCorrect":false},
+        {"id":"c","content":{"text":"How many legs does a spider have on its body?"},"isCorrect":false},
+        {"id":"d","content":{"text":"What time does the school bus leave each day?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Asking where water is solid or liquid helps you learn about Earth's water."},
+      "difficultyTier": "easy",
+      "tags": ["information"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 1,
+      "hint": {"text":"Which question is about water?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1e843792155139ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The top of a tall mountain is white all year, but the bottom is green. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"It is warmer at the top of the mountain."},"isCorrect":false},
+        {"id":"b","content":{"text":"The snow is painted on the top of it."},"isCorrect":false},
+        {"id":"c","content":{"text":"The grass at the top turns white."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is cold enough for snow at the top."},"isCorrect":true}
+      ],
+      "explanation": {"text":"It is colder high up, so snow stays frozen at the top while the bottom melts."},
+      "difficultyTier": "hard",
+      "tags": ["solid"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.2-ESS2-3"],
+      "dok": 2,
+      "hint": {"text":"Is it warmer or colder high on a mountain?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

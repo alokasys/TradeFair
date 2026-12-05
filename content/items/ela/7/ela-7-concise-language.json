@@ -1,0 +1,1157 @@
+{
+  "skillId": "ela-7-concise-language",
+  "subject": "ela",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_f23ad693a4bcbc11",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word can replace \"at this point in time\" to make the sentence more concise? \"At this point in time, the library is closed.\""},
+      "options": [
+        {"id":"a","content":{"text":"At the present point in time"},"isCorrect":false},
+        {"id":"b","content":{"text":"At this time in point"},"isCorrect":false},
+        {"id":"c","content":{"text":"Now"},"isCorrect":true},
+        {"id":"d","content":{"text":"Currently at present"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"At this point in time\" means \"now.\" One word says the same thing."},
+      "hint": {"text":"Which choice is one short word with the same meaning?"},
+      "difficultyTier": "easy",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_23339a87c2f1ecfa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word can replace \"in order to\"? \"We left early in order to catch the bus.\""},
+      "options": [
+        {"id":"a","content":{"text":"so that we could be able to"},"isCorrect":false},
+        {"id":"b","content":{"text":"for the reason to"},"isCorrect":false},
+        {"id":"c","content":{"text":"in order so to"},"isCorrect":false},
+        {"id":"d","content":{"text":"to"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"In order to\" usually means just \"to\": \"We left early to catch the bus.\""},
+      "hint": {"text":"Try the sentence with just one small word."},
+      "difficultyTier": "easy",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_98ed6edca59cd850",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word can replace \"in the event that\"? \"In the event that it rains, the game will move inside.\""},
+      "options": [
+        {"id":"a","content":{"text":"Should it be the event that"},"isCorrect":false},
+        {"id":"b","content":{"text":"In the possible event that"},"isCorrect":false},
+        {"id":"c","content":{"text":"If"},"isCorrect":true},
+        {"id":"d","content":{"text":"In case of the event that"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"In the event that\" means \"if.\" \"If it rains, the game will move inside\" says the same thing."},
+      "hint": {"text":"Which short word introduces a condition?"},
+      "difficultyTier": "medium",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_76c4ff85332cb33e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the most concise way to say \"has the ability to\"? \"My cousin has the ability to juggle five balls.\""},
+      "options": [
+        {"id":"a","content":{"text":"can"},"isCorrect":true},
+        {"id":"b","content":{"text":"has the skill and ability to"},"isCorrect":false},
+        {"id":"c","content":{"text":"is able to be able to"},"isCorrect":false},
+        {"id":"d","content":{"text":"possesses the ability to"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Has the ability to\" means \"can\": \"My cousin can juggle five balls.\""},
+      "hint": {"text":"Which one word means \"is able to\"?"},
+      "difficultyTier": "medium",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_17268c241535f5f2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word can replace \"a large number of\"? \"A large number of students joined the club.\""},
+      "options": [
+        {"id":"a","content":{"text":"Many"},"isCorrect":true},
+        {"id":"b","content":{"text":"A great many large number of"},"isCorrect":false},
+        {"id":"c","content":{"text":"A big large number of"},"isCorrect":false},
+        {"id":"d","content":{"text":"A numerous number of"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"A large number of\" means \"many.\" The other choices add even more words."},
+      "hint": {"text":"Which single word means \"lots of\"?"},
+      "difficultyTier": "medium",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0a10d098b009a393",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word can replace \"in spite of the fact that\" without changing the meaning? \"In spite of the fact that it was cold, we swam.\""},
+      "options": [
+        {"id":"a","content":{"text":"Unless"},"isCorrect":false},
+        {"id":"b","content":{"text":"So that"},"isCorrect":false},
+        {"id":"c","content":{"text":"Because"},"isCorrect":false},
+        {"id":"d","content":{"text":"Although"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"In spite of the fact that\" means \"although.\" \"Because,\" \"so that\" and \"unless\" are shorter but change the meaning."},
+      "hint": {"text":"Being concise must not change the meaning. Which word shows a contrast?"},
+      "difficultyTier": "hard",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e5df06e940407b60",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision removes the redundancy? \"We received a free gift with our order.\""},
+      "options": [
+        {"id":"a","content":{"text":"We received a gift with our order."},"isCorrect":true},
+        {"id":"b","content":{"text":"We received a free, free gift with our order."},"isCorrect":false},
+        {"id":"c","content":{"text":"We received a free gift that was free with our order."},"isCorrect":false},
+        {"id":"d","content":{"text":"We received with our order a free gift item."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A gift is already free, so \"free gift\" repeats the idea."},
+      "hint": {"text":"Does a gift ever cost money?"},
+      "difficultyTier": "medium",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8abccc8f90924cae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is unnecessary in \"Let's join together for a group photo\"?"},
+      "options": [
+        {"id":"a","content":{"text":"photo"},"isCorrect":false},
+        {"id":"b","content":{"text":"join"},"isCorrect":false},
+        {"id":"c","content":{"text":"together"},"isCorrect":true},
+        {"id":"d","content":{"text":"group"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Join\" already means come together, so \"together\" repeats the idea."},
+      "hint": {"text":"Which word repeats what \"join\" already says?"},
+      "difficultyTier": "medium",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ffe3f25fa5227d4d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is unnecessary in \"The past history of our town is interesting\"?"},
+      "options": [
+        {"id":"a","content":{"text":"history"},"isCorrect":false},
+        {"id":"b","content":{"text":"interesting"},"isCorrect":false},
+        {"id":"c","content":{"text":"past"},"isCorrect":true},
+        {"id":"d","content":{"text":"town"},"isCorrect":false}
+      ],
+      "explanation": {"text":"History is always about the past, so \"past\" repeats the idea."},
+      "hint": {"text":"When does history happen?"},
+      "difficultyTier": "medium",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cfc184447e331d10",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision removes the redundancy? \"Each and every student must bring a pencil.\""},
+      "options": [
+        {"id":"a","content":{"text":"Each student and every student must bring a pencil."},"isCorrect":false},
+        {"id":"b","content":{"text":"Every student must bring a pencil."},"isCorrect":true},
+        {"id":"c","content":{"text":"Each and every single student must bring a pencil."},"isCorrect":false},
+        {"id":"d","content":{"text":"Each, and every, student must bring a pencil."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Each\" and \"every\" mean the same thing here, so one is enough."},
+      "hint": {"text":"Do \"each\" and \"every\" mean different things here?"},
+      "difficultyTier": "hard",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_055a96b54c254234",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision removes the redundancy? \"Her visit was an unexpected surprise.\""},
+      "options": [
+        {"id":"a","content":{"text":"Her visit was a surprise that we did not expect."},"isCorrect":false},
+        {"id":"b","content":{"text":"Her unexpected visit was an unexpected surprise."},"isCorrect":false},
+        {"id":"c","content":{"text":"Her visit was an unexpected and surprising surprise."},"isCorrect":false},
+        {"id":"d","content":{"text":"Her visit was a surprise."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A surprise is by definition unexpected, so \"unexpected surprise\" repeats the idea."},
+      "hint": {"text":"Can a surprise be expected?"},
+      "difficultyTier": "medium",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8f690395b832065e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the meeting is the most concise without losing any meaning?"},
+      "options": [
+        {"id":"a","content":{"text":"The meeting will begin to start at 3:00 p.m."},"isCorrect":false},
+        {"id":"b","content":{"text":"At 3:00 p.m., the meeting will start, beginning then."},"isCorrect":false},
+        {"id":"c","content":{"text":"The meeting will start at 3:00 p.m. in the afternoon."},"isCorrect":false},
+        {"id":"d","content":{"text":"The meeting will start at 3:00 p.m."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"P.m.\" already means afternoon, and \"begin to start\" repeats itself. The first choice says it all once."},
+      "hint": {"text":"Look for words that repeat what others already say."},
+      "difficultyTier": "hard",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3353f87f86aea485",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision is concise but keeps all the important information? \"In my personal opinion, I think that the new park, which is located on Elm Street, is really very nice and pleasant.\""},
+      "options": [
+        {"id":"a","content":{"text":"In my opinion, I think the new park on Elm Street is really very nice."},"isCorrect":false},
+        {"id":"b","content":{"text":"I think the park is nice and pleasant and really very good."},"isCorrect":false},
+        {"id":"c","content":{"text":"The park is nice."},"isCorrect":false},
+        {"id":"d","content":{"text":"I think the new park on Elm Street is pleasant."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The best revision keeps the opinion, \"new,\" and \"Elm Street,\" but cuts repeats like \"in my personal opinion, I think.\" \"The park is nice\" cuts too much."},
+      "hint": {"text":"Keep the facts; cut only the words that repeat or add nothing."},
+      "difficultyTier": "hard",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0f790ab7977d8ddf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the dog uses the most precise words?"},
+      "options": [
+        {"id":"a","content":{"text":"The animal made something by the fence."},"isCorrect":false},
+        {"id":"b","content":{"text":"The terrier dug a deep hole under the fence."},"isCorrect":true},
+        {"id":"c","content":{"text":"The dog did a thing near the fence."},"isCorrect":false},
+        {"id":"d","content":{"text":"The dog was doing stuff at the fence."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Terrier,\" \"dug\" and \"deep hole under the fence\" tell exactly what happened. \"A thing,\" \"something\" and \"stuff\" are vague."},
+      "hint": {"text":"Which sentence lets you picture exactly what happened?"},
+      "difficultyTier": "medium",
+      "tags": ["style","precise-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_69c0b1547552e724",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is more precise than \"went\" in \"The cheetah went across the plain\"?"},
+      "options": [
+        {"id":"a","content":{"text":"moved"},"isCorrect":false},
+        {"id":"b","content":{"text":"sprinted"},"isCorrect":true},
+        {"id":"c","content":{"text":"traveled"},"isCorrect":false},
+        {"id":"d","content":{"text":"got"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Sprinted\" tells exactly how the cheetah moved: very fast. \"Moved,\" \"traveled\" and \"got\" are as vague as \"went.\""},
+      "hint": {"text":"How does a cheetah move?"},
+      "difficultyTier": "medium",
+      "tags": ["style","precise-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c060ccd9a98b11a8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is more precise than \"said\" to show that Mr. Ruiz was angry? \"Stop that right now,\" Mr. Ruiz said."},
+      "options": [
+        {"id":"a","content":{"text":"remarked"},"isCorrect":false},
+        {"id":"b","content":{"text":"mentioned"},"isCorrect":false},
+        {"id":"c","content":{"text":"snapped"},"isCorrect":true},
+        {"id":"d","content":{"text":"stated"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Snapped\" shows he spoke sharply and angrily. \"Remarked,\" \"stated\" and \"mentioned\" are calm."},
+      "hint": {"text":"Which word sounds sharp and annoyed?"},
+      "difficultyTier": "medium",
+      "tags": ["style","precise-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b668f5791f8ffe2a",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which phrases are redundant? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"advance planning"},"isCorrect":true},
+        {"id":"b","content":{"text":"close friends"},"isCorrect":false},
+        {"id":"c","content":{"text":"true facts"},"isCorrect":true},
+        {"id":"d","content":{"text":"useful facts"},"isCorrect":false},
+        {"id":"e","content":{"text":"close proximity"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Facts are true, proximity means closeness and planning happens in advance, so each phrase repeats itself. \"Useful facts\" and \"close friends\" add new meaning."},
+      "hint": {"text":"In each phrase, does the first word add anything new?"},
+      "difficultyTier": "hard",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_53e993bbea32b766",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which revisions make \"The reason why I am late is because the bus was late\" more concise? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"The reason why is because the bus was late, making me late."},"isCorrect":false},
+        {"id":"b","content":{"text":"I am late because the bus was late."},"isCorrect":true},
+        {"id":"c","content":{"text":"The late bus made me late."},"isCorrect":true},
+        {"id":"d","content":{"text":"Because the bus was late is the reason why I am late."},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"\"The reason why ... is because\" says the reason twice. The correct revisions say it once."},
+      "hint": {"text":"Which choices state the reason just once?"},
+      "difficultyTier": "hard",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_606c844d06e9f8af",
+      "questionType": "true_false",
+      "prompt": {"text":"Wordiness means using more words than you need to say something."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Wordy writing hides the main idea in extra words. Concise writing says it directly."},
+      "hint": {"text":"What does \"wordy\" sound like it means?"},
+      "difficultyTier": "easy",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_405844c8734ca08a",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Circle around\" is redundant because circling already means going around."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"To circle is to go around, so \"circle\" alone is enough."},
+      "hint": {"text":"What does \"circle\" mean as a verb?"},
+      "difficultyTier": "medium",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c31d401ca5f67014",
+      "questionType": "true_false",
+      "prompt": {"text":"The shortest sentence is the best choice even when it leaves out important details."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Concise writing cuts extra words, not needed information. A sentence that loses important details is too short."},
+      "hint": {"text":"What is lost if you cut too much?"},
+      "difficultyTier": "hard",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a58e9a3501e2ae65",
+      "questionType": "matching",
+      "prompt": {"text":"Match each wordy phrase with a concise replacement."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"due to the fact that"},"rightId":"r0","rightContent":{"text":"because"}},
+        {"leftId":"l1","leftContent":{"text":"at this point in time"},"rightId":"r1","rightContent":{"text":"now"}},
+        {"leftId":"l2","leftContent":{"text":"in the event that"},"rightId":"r2","rightContent":{"text":"if"}},
+        {"leftId":"l3","leftContent":{"text":"a large number of"},"rightId":"r3","rightContent":{"text":"many"}}
+      ],
+      "explanation": {"text":"Each long phrase can be replaced by one word with the same meaning."},
+      "hint": {"text":"Read each phrase in a sentence, then try the short word."},
+      "difficultyTier": "medium",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_37a281067ea92e17",
+      "questionType": "matching",
+      "prompt": {"text":"Match each redundant phrase with a concise version."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"free gift"},"rightId":"r0","rightContent":{"text":"gift"}},
+        {"leftId":"l1","leftContent":{"text":"final outcome"},"rightId":"r1","rightContent":{"text":"outcome"}},
+        {"leftId":"l2","leftContent":{"text":"basic fundamentals"},"rightId":"r2","rightContent":{"text":"fundamentals"}},
+        {"leftId":"l3","leftContent":{"text":"revert back"},"rightId":"r3","rightContent":{"text":"revert"}}
+      ],
+      "explanation": {"text":"In each phrase, one word already contains the meaning of the other."},
+      "hint": {"text":"Which word in each phrase already says it all?"},
+      "difficultyTier": "medium",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_128e3d071975cbf7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision of \"The book was very, very good\" is more precise?"},
+      "options": [
+        {"id":"a","content":{"text":"The book was gripping."},"isCorrect":true},
+        {"id":"b","content":{"text":"The book was good, really good."},"isCorrect":false},
+        {"id":"c","content":{"text":"The book was a good book."},"isCorrect":false},
+        {"id":"d","content":{"text":"The book was very, very, very good."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Gripping\" tells exactly how the book was good: it held your attention. Repeating \"very\" adds words, not meaning."},
+      "hint": {"text":"Which choice replaces \"very good\" with one exact word?"},
+      "difficultyTier": "easy",
+      "tags": ["style","precise-words"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_780a7fab15accdd8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about the science fair is concise and precise?"},
+      "options": [
+        {"id":"a","content":{"text":"Maya won."},"isCorrect":false},
+        {"id":"b","content":{"text":"Maya's volcano won first place at the science fair."},"isCorrect":true},
+        {"id":"c","content":{"text":"At the science fair, Maya's project, the volcano, won first place, which was the top prize."},"isCorrect":false},
+        {"id":"d","content":{"text":"Maya made a thing, and it did really well at the fair."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The best sentence names the project and the prize without extra words. \"Maya won\" cuts needed details, and the long one repeats itself."},
+      "hint": {"text":"Look for the sentence with all the facts and nothing repeated."},
+      "difficultyTier": "hard",
+      "tags": ["style","precise-words"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0cd921fc944d9e3b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision cuts the wordy opening? \"It is important to note that the store closes at nine.\""},
+      "options": [
+        {"id":"a","content":{"text":"It is important that the store closes at nine."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is important to note that the store closes."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is important to note that at nine."},"isCorrect":false},
+        {"id":"d","content":{"text":"The store closes at nine."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"It is important to note that\" adds nothing. The fact itself is the point."},
+      "hint": {"text":"Which choice keeps only the fact?"},
+      "difficultyTier": "medium",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0db06699f3c76f2e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word can replace \"a lot of\" in a formal sentence? \"The flood caused a lot of damage.\""},
+      "options": [
+        {"id":"a","content":{"text":"extensive"},"isCorrect":true},
+        {"id":"b","content":{"text":"heaps of"},"isCorrect":false},
+        {"id":"c","content":{"text":"tons of"},"isCorrect":false},
+        {"id":"d","content":{"text":"a bunch of"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Extensive damage\" is precise and formal. The other choices are just as vague and informal as \"a lot of.\""},
+      "hint": {"text":"Which choice is one formal word?"},
+      "difficultyTier": "easy",
+      "tags": ["style","precise-words"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fea17a99c51d3a87",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision is most concise? \"The fact of the matter is that we need more volunteers.\""},
+      "options": [
+        {"id":"a","content":{"text":"In fact, the matter is that we need volunteers."},"isCorrect":false},
+        {"id":"b","content":{"text":"The fact is that we need more volunteers."},"isCorrect":false},
+        {"id":"c","content":{"text":"We need more volunteers."},"isCorrect":true},
+        {"id":"d","content":{"text":"The matter of fact is we need more volunteers."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The fact of the matter is that\" adds nothing. State the point directly."},
+      "hint": {"text":"What is the actual point of the sentence?"},
+      "difficultyTier": "hard",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_396a92566593186f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision of \"She is a person who is kind\" is most concise?"},
+      "options": [
+        {"id":"a","content":{"text":"She is a kind person who is kind."},"isCorrect":false},
+        {"id":"b","content":{"text":"She is kind."},"isCorrect":true},
+        {"id":"c","content":{"text":"She is a person, kind."},"isCorrect":false},
+        {"id":"d","content":{"text":"She is someone who is a kind person."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"A person who is kind\" can be cut to just \"kind.\""},
+      "hint": {"text":"What is the one important describing word?"},
+      "difficultyTier": "medium",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d709f02e108433dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word more precisely explains why the storm knocked down power lines? \"The big storm knocked down power lines.\""},
+      "options": [
+        {"id":"a","content":{"text":"large"},"isCorrect":false},
+        {"id":"b","content":{"text":"powerful"},"isCorrect":true},
+        {"id":"c","content":{"text":"wide"},"isCorrect":false},
+        {"id":"d","content":{"text":"long"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Powerful\" explains the force that knocked down the lines. \"Large,\" \"wide\" and \"long\" describe size, not force."},
+      "hint": {"text":"What made the storm able to knock down power lines?"},
+      "difficultyTier": "medium",
+      "tags": ["style","precise-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b29844112be3d8eb",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Small in size\" is wordy because \"small\" already describes size."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The box was small\" says the same as \"small in size\" with fewer words."},
+      "hint": {"text":"What does \"small\" describe?"},
+      "difficultyTier": "medium",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c40427eca5201905",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which phrase is redundant?"},
+      "options": [
+        {"id":"a","content":{"text":"hot soup"},"isCorrect":false},
+        {"id":"b","content":{"text":"cold soup"},"isCorrect":false},
+        {"id":"c","content":{"text":"cold ice"},"isCorrect":true},
+        {"id":"d","content":{"text":"thin ice"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ice is always cold, so \"cold ice\" repeats the idea. Soup can be hot or cold, and ice can be thick or thin."},
+      "hint": {"text":"Which describing word adds nothing new?"},
+      "difficultyTier": "easy",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_25bd78da94522f0d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these phrases repeats an idea?"},
+      "options": [
+        {"id":"a","content":{"text":"big circle"},"isCorrect":false},
+        {"id":"b","content":{"text":"red circle"},"isCorrect":false},
+        {"id":"c","content":{"text":"round circle"},"isCorrect":true},
+        {"id":"d","content":{"text":"round table"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every circle is round, so \"round circle\" repeats itself. A table can be round or square."},
+      "hint": {"text":"Which describing word is already part of the noun's meaning?"},
+      "difficultyTier": "easy",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4d2e680aca4c4009",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision is concise and keeps the meaning? \"Because of the fact that the bridge was being repaired, cars had to use a different, alternative route.\""},
+      "options": [
+        {"id":"a","content":{"text":"Cars had to use an alternative, different route because of the fact of repairs."},"isCorrect":false},
+        {"id":"b","content":{"text":"The bridge was being repaired."},"isCorrect":false},
+        {"id":"c","content":{"text":"Because of the fact that the bridge was being repaired, cars used a different, alternative route."},"isCorrect":false},
+        {"id":"d","content":{"text":"Because the bridge was being repaired, cars had to use another route."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Because of the fact that\" becomes \"because,\" and \"different, alternative\" repeats an idea. The short choice \"The bridge was being repaired\" loses the detour."},
+      "hint": {"text":"Cut the repeats, but keep both facts."},
+      "difficultyTier": "hard",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_700a9d5fd0ed293b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence avoids wordiness?"},
+      "options": [
+        {"id":"a","content":{"text":"Please reply back to us by Friday."},"isCorrect":false},
+        {"id":"b","content":{"text":"Please respond and reply by Friday."},"isCorrect":false},
+        {"id":"c","content":{"text":"Please reply by Friday."},"isCorrect":true},
+        {"id":"d","content":{"text":"Please make a reply by the day of Friday."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Reply back,\" \"make a reply by the day of\" and \"respond and reply\" all add words without adding meaning."},
+      "hint": {"text":"Which choice says it in the fewest words?"},
+      "difficultyTier": "easy",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_27131e6f51f8f00d",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which words could replace \"things\" to make \"We packed things for the camping trip\" more precise? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"items"},"isCorrect":false},
+        {"id":"b","content":{"text":"flashlights"},"isCorrect":true},
+        {"id":"c","content":{"text":"stuff"},"isCorrect":false},
+        {"id":"d","content":{"text":"snacks"},"isCorrect":true},
+        {"id":"e","content":{"text":"sleeping bags"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Naming the actual objects is precise. \"Stuff\" and \"items\" are just as vague as \"things.\""},
+      "hint": {"text":"Which choices name real objects?"},
+      "difficultyTier": "easy",
+      "tags": ["style","precise-words"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_75418806de285808",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision replaces vague words with precise ones? \"The food at the party was good and there was a lot of it.\""},
+      "options": [
+        {"id":"a","content":{"text":"There was food, and it was good, at the party."},"isCorrect":false},
+        {"id":"b","content":{"text":"The party food was good, good, good."},"isCorrect":false},
+        {"id":"c","content":{"text":"The party had plenty of tacos, fruit and cupcakes."},"isCorrect":true},
+        {"id":"d","content":{"text":"The food at the party was really good, and there was a lot."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Naming the foods and using \"plenty\" is precise. The other choices keep the vague words \"good\" and \"a lot.\""},
+      "hint": {"text":"Which choice names the food?"},
+      "difficultyTier": "medium",
+      "tags": ["style","precise-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_16984802e22a5e9d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence about homework is wordy?"},
+      "options": [
+        {"id":"a","content":{"text":"In my opinion, I personally believe that homework is useful."},"isCorrect":true},
+        {"id":"b","content":{"text":"I believe that homework is useful for most students."},"isCorrect":false},
+        {"id":"c","content":{"text":"I think homework helps students learn and remember."},"isCorrect":false},
+        {"id":"d","content":{"text":"Homework is useful in my view, since it builds skills."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"In my opinion,\" \"I personally\" and \"believe\" all say the same thing. One is enough."},
+      "hint": {"text":"Which sentence says \"I think\" more than once?"},
+      "difficultyTier": "hard",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5099b551671ac424",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Advance warning\" is redundant, because a warning comes before something happens."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A warning is given in advance by definition, so \"advance\" adds nothing."},
+      "hint": {"text":"Can you warn someone after something happens?"},
+      "difficultyTier": "medium",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cf970350bf60c18f",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the sentences in order from the wordiest to the most concise."},
+      "items": [
+        {"id":"a","content":{"text":"Due to the fact that it was raining, we stayed inside."},"correctPosition":0},
+        {"id":"b","content":{"text":"Because it was raining, we stayed inside."},"correctPosition":1},
+        {"id":"c","content":{"text":"Rain kept us inside."},"correctPosition":2}
+      ],
+      "explanation": {"text":"Each version keeps the meaning with fewer words: \"due to the fact that\" becomes \"because,\" then the sentence is restructured."},
+      "hint": {"text":"Count the words in each sentence."},
+      "difficultyTier": "medium",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c520699cc0e5cc5e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word can replace \"at the present time\"? \"At the present time, the pool is open.\""},
+      "options": [
+        {"id":"a","content":{"text":"Currently"},"isCorrect":true},
+        {"id":"b","content":{"text":"Presently at this time"},"isCorrect":false},
+        {"id":"c","content":{"text":"At the present now"},"isCorrect":false},
+        {"id":"d","content":{"text":"At the time of present"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"At the present time\" means \"currently\" or \"now.\""},
+      "hint": {"text":"Which one word means \"now\"?"},
+      "difficultyTier": "easy",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5cd2a60956f8999b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision cuts \"for the purpose of\"? \"We met for the purpose of planning the trip.\""},
+      "options": [
+        {"id":"a","content":{"text":"We met with the purpose for planning the trip."},"isCorrect":false},
+        {"id":"b","content":{"text":"We met for the purpose of to plan the trip."},"isCorrect":false},
+        {"id":"c","content":{"text":"We met for planning the purpose of the trip."},"isCorrect":false},
+        {"id":"d","content":{"text":"We met to plan the trip."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"For the purpose of planning\" means \"to plan.\""},
+      "hint": {"text":"Which choice uses \"to\" with the verb?"},
+      "difficultyTier": "medium",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c8e426516d0feeb0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision removes the redundancy? \"The two twins look alike.\""},
+      "options": [
+        {"id":"a","content":{"text":"The twins look alike."},"isCorrect":true},
+        {"id":"b","content":{"text":"The twins, both two of them, look alike."},"isCorrect":false},
+        {"id":"c","content":{"text":"The pair of two twins look alike."},"isCorrect":false},
+        {"id":"d","content":{"text":"The two twins look alike to each other."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Twins are always two people, so \"two\" repeats the idea."},
+      "hint": {"text":"How many people are twins?"},
+      "difficultyTier": "easy",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3918596983a4b95b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision is most concise without changing the meaning? \"Jamal, who is my brother, is a person who loves to cook.\""},
+      "options": [
+        {"id":"a","content":{"text":"Jamal, my brother, is a person who loves to cook."},"isCorrect":false},
+        {"id":"b","content":{"text":"Jamal loves to cook."},"isCorrect":false},
+        {"id":"c","content":{"text":"Jamal is a person who loves cooking."},"isCorrect":false},
+        {"id":"d","content":{"text":"My brother Jamal loves to cook."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The best revision keeps that Jamal is the brother and cuts \"is a person who.\" \"Jamal loves to cook\" drops the brother detail."},
+      "hint": {"text":"Keep every fact, cut every extra word."},
+      "difficultyTier": "hard",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_49a938b2fa1f8124",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word most precisely replaces \"looked at\" in \"The scientist looked at the cells under a microscope\"?"},
+      "options": [
+        {"id":"a","content":{"text":"examined"},"isCorrect":true},
+        {"id":"b","content":{"text":"glanced at"},"isCorrect":false},
+        {"id":"c","content":{"text":"noticed"},"isCorrect":false},
+        {"id":"d","content":{"text":"saw"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Examined\" shows careful, close study. \"Glanced at\" is quick, and \"saw\" and \"noticed\" don't show effort."},
+      "hint": {"text":"How does a scientist study cells?"},
+      "difficultyTier": "medium",
+      "tags": ["style","precise-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_667d632bf8a1238d",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are signs of wordy writing? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"using precise nouns"},"isCorrect":false},
+        {"id":"b","content":{"text":"using long phrases where one word works"},"isCorrect":true},
+        {"id":"c","content":{"text":"giving important details"},"isCorrect":false},
+        {"id":"d","content":{"text":"saying the same idea twice"},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Repeats and long phrases make writing wordy. Precise nouns and needed details make it clearer."},
+      "hint": {"text":"Which choices add words without adding meaning?"},
+      "difficultyTier": "easy",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fdc9d456790d598a",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Very unique\" is wordy, because \"unique\" already means one of a kind."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Something can't be more or less one of a kind, so formal writing drops \"very.\""},
+      "hint": {"text":"What does \"unique\" mean?"},
+      "difficultyTier": "medium",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_89c3f4ee3a69008c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word is more precise than \"nice\" in \"We had a nice time at the carnival\"?"},
+      "options": [
+        {"id":"a","content":{"text":"good"},"isCorrect":false},
+        {"id":"b","content":{"text":"thrilling"},"isCorrect":true},
+        {"id":"c","content":{"text":"fine"},"isCorrect":false},
+        {"id":"d","content":{"text":"okay"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Thrilling\" tells exactly what kind of time it was. \"Good,\" \"fine\" and \"okay\" are just as vague as \"nice.\""},
+      "hint": {"text":"Which word tells you how the carnival felt?"},
+      "difficultyTier": "easy",
+      "tags": ["style","precise-words"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_521f78bd704f7191",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision cuts wordiness but keeps every fact? \"The museum, which opened in 1990, has a collection of fossils that is large.\""},
+      "options": [
+        {"id":"a","content":{"text":"Opened in 1990, the museum has a collection of fossils that is really quite large."},"isCorrect":false},
+        {"id":"b","content":{"text":"The museum, which opened in 1990, has a large fossil collection."},"isCorrect":true},
+        {"id":"c","content":{"text":"The museum has a collection of fossils that is large."},"isCorrect":false},
+        {"id":"d","content":{"text":"The museum has fossils."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"A collection of fossils that is large\" becomes \"a large fossil collection,\" and the date stays. The shorter choices drop facts."},
+      "hint": {"text":"Which choice keeps the date and the size but uses fewer words?"},
+      "difficultyTier": "hard",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_24a71a822fde1156",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision of \"He shouted loudly\" is concise?"},
+      "options": [
+        {"id":"a","content":{"text":"He shouted in a loud way."},"isCorrect":false},
+        {"id":"b","content":{"text":"He shouted."},"isCorrect":true},
+        {"id":"c","content":{"text":"He shouted, loudly and noisily."},"isCorrect":false},
+        {"id":"d","content":{"text":"He loudly shouted out loud."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Shouting is already loud, so \"loudly\" repeats the idea."},
+      "hint": {"text":"Is there a quiet way to shout?"},
+      "difficultyTier": "easy",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_33dd5e61e0253231",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision is concise? \"Our class collaborated together on the mural.\""},
+      "options": [
+        {"id":"a","content":{"text":"Our class collaborated together jointly on the mural."},"isCorrect":false},
+        {"id":"b","content":{"text":"Our class worked and collaborated together on the mural."},"isCorrect":false},
+        {"id":"c","content":{"text":"Together, our class collaborated together on the mural."},"isCorrect":false},
+        {"id":"d","content":{"text":"Our class collaborated on the mural."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Collaborate\" already means work together, so \"together\" repeats it."},
+      "hint": {"text":"What does \"collaborate\" mean?"},
+      "difficultyTier": "medium",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7625b84809223611",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which sentence keeps all the needed details while cutting wordiness? \"There are many students who want to join the robotics club.\""},
+      "options": [
+        {"id":"a","content":{"text":"Students want to join."},"isCorrect":false},
+        {"id":"b","content":{"text":"Many students who want to join the robotics club exist."},"isCorrect":false},
+        {"id":"c","content":{"text":"There are many students who want to join."},"isCorrect":false},
+        {"id":"d","content":{"text":"Many students want to join the robotics club."},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"There are ... who\" can be cut, and \"many\" and \"robotics club\" stay. \"Students want to join\" drops needed details."},
+      "hint": {"text":"Cut \"There are ... who,\" and keep the rest."},
+      "difficultyTier": "hard",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_41061c7f1eb9fb92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word in \"The tall skyscraper towered over the city\" could be cut?"},
+      "options": [
+        {"id":"a","content":{"text":"tall"},"isCorrect":true},
+        {"id":"b","content":{"text":"city"},"isCorrect":false},
+        {"id":"c","content":{"text":"skyscraper"},"isCorrect":false},
+        {"id":"d","content":{"text":"towered"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A skyscraper is tall by definition, so \"tall\" adds nothing."},
+      "hint": {"text":"Which word repeats part of another word's meaning?"},
+      "difficultyTier": "medium",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_35688c27ead41f1e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision is more precise? \"Sam ate some fruit.\""},
+      "options": [
+        {"id":"a","content":{"text":"Sam ate some fruit stuff."},"isCorrect":false},
+        {"id":"b","content":{"text":"Sam ate three green apples."},"isCorrect":true},
+        {"id":"c","content":{"text":"Sam ate some kind of fruit."},"isCorrect":false},
+        {"id":"d","content":{"text":"Sam ate a few fruit things."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Three green apples\" tells exactly what and how much. The others stay vague."},
+      "hint": {"text":"Which choice names the fruit and the amount?"},
+      "difficultyTier": "easy",
+      "tags": ["style","precise-words"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1eef4aa069db45f3",
+      "questionType": "true_false",
+      "prompt": {"text":"Concise writing says what it means in as few words as needed."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Concise writing is clear and direct, with no extra words, but it keeps all the needed meaning."},
+      "hint": {"text":"What does \"concise\" mean?"},
+      "difficultyTier": "easy",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_74090ccf97ef0235",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision is most concise? \"I am writing this letter to ask you if you would be willing to speak at our school.\""},
+      "options": [
+        {"id":"a","content":{"text":"This letter is to ask you to be willing to ask to speak at our school."},"isCorrect":false},
+        {"id":"b","content":{"text":"I am writing this letter that asks you to speak if willing at our school."},"isCorrect":false},
+        {"id":"c","content":{"text":"Would you be willing to speak at our school?"},"isCorrect":true},
+        {"id":"d","content":{"text":"I am writing to ask if you would be willing to speak at our school, if you are willing."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A direct question says it best. The others repeat words like \"willing\" and \"ask\" or tangle the sentence."},
+      "hint": {"text":"What is the writer really asking?"},
+      "difficultyTier": "medium",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ed99d9062df11c7e",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which sentences contain a redundant phrase? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"We met at noon in the park."},"isCorrect":false},
+        {"id":"b","content":{"text":"The puppy was small and shy."},"isCorrect":false},
+        {"id":"c","content":{"text":"We met at noon in the middle of the day."},"isCorrect":true},
+        {"id":"d","content":{"text":"The puppy slept all afternoon."},"isCorrect":false},
+        {"id":"e","content":{"text":"The puppy was small in size."},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"\"Small in size\" and \"noon in the middle of the day\" repeat an idea. The others add new information."},
+      "hint": {"text":"Look for a phrase that repeats what a word already says."},
+      "difficultyTier": "hard",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8f234bd8f43f85e6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision is precise and concise? \"The thing about the experiment that was a problem was that the results were kind of not clear.\""},
+      "options": [
+        {"id":"a","content":{"text":"The experiment's results were unclear."},"isCorrect":true},
+        {"id":"b","content":{"text":"The thing was the results were not very clear at all."},"isCorrect":false},
+        {"id":"c","content":{"text":"There was a problem thing with the results."},"isCorrect":false},
+        {"id":"d","content":{"text":"The experiment had a problem, kind of, with results."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Unclear\" replaces \"kind of not clear,\" and \"the thing about ... was that\" disappears."},
+      "hint": {"text":"Which choice says the problem in one clear statement?"},
+      "difficultyTier": "hard",
+      "tags": ["style","precise-words"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_fb074f992c7ff555",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word can replace \"in close proximity to\"? \"We live in close proximity to the school.\""},
+      "options": [
+        {"id":"a","content":{"text":"in the close proximity of"},"isCorrect":false},
+        {"id":"b","content":{"text":"near"},"isCorrect":true},
+        {"id":"c","content":{"text":"closely nearby to"},"isCorrect":false},
+        {"id":"d","content":{"text":"near to close by"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"In close proximity to\" means \"near\": \"We live near the school.\""},
+      "hint": {"text":"Which short word means close by?"},
+      "difficultyTier": "medium",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_cdcf3cbd863dcf66",
+      "questionType": "true_false",
+      "prompt": {"text":"\"Each and every\" is a concise way to say \"every.\""},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Each and every\" repeats one idea with two words. \"Every\" alone is concise."},
+      "hint": {"text":"Do you need both words?"},
+      "difficultyTier": "hard",
+      "tags": ["style","redundancy"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_331acc8c3e3fff73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which revision of \"The cat sat on the mat, and the cat was sleeping\" is more concise?"},
+      "options": [
+        {"id":"a","content":{"text":"The cat slept on the mat."},"isCorrect":true},
+        {"id":"b","content":{"text":"The cat sat on the mat, and the cat slept."},"isCorrect":false},
+        {"id":"c","content":{"text":"The cat sat and the cat was sleeping on the mat."},"isCorrect":false},
+        {"id":"d","content":{"text":"On the mat the cat sat, sleeping, the cat."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Combining the ideas and naming the cat once says everything in six words."},
+      "hint": {"text":"How many times do you need to say \"the cat\"?"},
+      "difficultyTier": "medium",
+      "tags": ["style","wordiness"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.L.7.3.A"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

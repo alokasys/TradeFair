@@ -1,0 +1,103 @@
+{
+  "skillId": "math-6-one-step-equations",
+  "subject": "math",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_91f07bcbb52e2e57",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve: x + 5 = 12"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":true},
+        {"id":"c","content":{"text":"12"},"isCorrect":false},
+        {"id":"d","content":{"text":"17"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Subtract 5 from both sides: x = 12 - 5 = 7."},
+      "difficultyTier": "easy",
+      "tags": ["equations"],
+      "irt": {"a":1,"b":-1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_129e3d3da78261d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve: x - 4 = 9"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"9"},"isCorrect":false},
+        {"id":"c","content":{"text":"13"},"isCorrect":true},
+        {"id":"d","content":{"text":"36"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Add 4 to both sides: x = 9 + 4 = 13."},
+      "difficultyTier": "easy",
+      "tags": ["equations"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b56bb9252792d9d9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve: 3x = 21"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":true},
+        {"id":"c","content":{"text":"18"},"isCorrect":false},
+        {"id":"d","content":{"text":"63"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Divide both sides by 3: x = 21 ÷ 3 = 7."},
+      "difficultyTier": "medium",
+      "tags": ["equations"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d0b0767b964d3edb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve: x/4 = 6"},
+      "options": [
+        {"id":"a","content":{"text":"1.5"},"isCorrect":false},
+        {"id":"b","content":{"text":"2"},"isCorrect":false},
+        {"id":"c","content":{"text":"10"},"isCorrect":false},
+        {"id":"d","content":{"text":"24"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Multiply both sides by 4: x = 6 × 4 = 24."},
+      "difficultyTier": "medium",
+      "tags": ["equations"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3ad114066cc1dce8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve: x + 8 = 3"},
+      "options": [
+        {"id":"a","content":{"text":"-5"},"isCorrect":true},
+        {"id":"b","content":{"text":"5"},"isCorrect":false},
+        {"id":"c","content":{"text":"11"},"isCorrect":false},
+        {"id":"d","content":{"text":"-11"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Subtract 8 from both sides: x = 3 - 8 = -5."},
+      "difficultyTier": "medium",
+      "tags": ["equations","negative-numbers"],
+      "irt": {"a":1,"b":0.3,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f546ae6433660007",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Solve: 5x - 2 = 18"},
+      "options": [
+        {"id":"a","content":{"text":"3.2"},"isCorrect":false},
+        {"id":"b","content":{"text":"4"},"isCorrect":true},
+        {"id":"c","content":{"text":"16"},"isCorrect":false},
+        {"id":"d","content":{"text":"20"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Add 2: 5x = 20. Divide by 5: x = 4."},
+      "difficultyTier": "hard",
+      "tags": ["equations","two-step"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

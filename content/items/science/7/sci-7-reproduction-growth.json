@@ -1,0 +1,953 @@
+{
+  "skillId": "sci-7-reproduction-growth",
+  "subject": "science",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_a424fec9d8ee5591",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A male peacock spreads his long, colorful tail feathers in front of females. How does this help him reproduce?"},
+      "options": [
+        {"id":"a","content":{"text":"It attracts a female to mate with him."},"isCorrect":true},
+        {"id":"b","content":{"text":"It scares away predators from his nest."},"isCorrect":false},
+        {"id":"c","content":{"text":"It keeps his eggs warm in cold weather."},"isCorrect":false},
+        {"id":"d","content":{"text":"It helps him fly faster to find food."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bright displays catch females' attention. Males with impressive displays are more likely to mate."},
+      "hint": {"text":"Who is watching the display?"},
+      "difficultyTier": "easy",
+      "tags": ["reproductive-behavior"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2264659e6420bd22",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do many birds build nests before laying eggs?"},
+      "options": [
+        {"id":"a","content":{"text":"to make the eggs hatch into different species"},"isCorrect":false},
+        {"id":"b","content":{"text":"to store food for the winter months ahead"},"isCorrect":false},
+        {"id":"c","content":{"text":"to show other birds where water can be found"},"isCorrect":false},
+        {"id":"d","content":{"text":"to protect the eggs and young from cold and predators"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A nest keeps eggs warm and hidden, so more of them hatch and the chicks survive."},
+      "hint": {"text":"What dangers do eggs face?"},
+      "difficultyTier": "easy",
+      "tags": ["reproductive-behavior"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6507f561f3c1f20c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Male frogs call loudly near ponds on spring nights. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"to attract females for mating"},"isCorrect":true},
+        {"id":"b","content":{"text":"to scare insects into the water"},"isCorrect":false},
+        {"id":"c","content":{"text":"to help them see in the dark"},"isCorrect":false},
+        {"id":"d","content":{"text":"to warn other frogs about rain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Calls let females find males. Calling is a behavior that raises the chance of reproducing."},
+      "hint": {"text":"What happens in spring?"},
+      "difficultyTier": "easy",
+      "tags": ["reproductive-behavior"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4ee273bb2b870ad0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When wolves come near, musk oxen form a tight circle with their calves in the middle. How does this behavior affect reproduction?"},
+      "options": [
+        {"id":"a","content":{"text":"More calves survive to grow up and have young of their own."},"isCorrect":true},
+        {"id":"b","content":{"text":"The wolves learn to protect the calves from other wolves."},"isCorrect":false},
+        {"id":"c","content":{"text":"The adults have more calves because they stand closer."},"isCorrect":false},
+        {"id":"d","content":{"text":"The calves grow up faster in the middle of the circle."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Protecting the young from predators means more of them reach adulthood and reproduce."},
+      "hint": {"text":"What does the circle protect?"},
+      "difficultyTier": "medium",
+      "tags": ["reproductive-behavior"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6133349b105cdcce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Male bowerbirds build and decorate elaborate structures with colorful objects. What is the purpose?"},
+      "options": [
+        {"id":"a","content":{"text":"to store seeds for the winter"},"isCorrect":false},
+        {"id":"b","content":{"text":"to attract a female to mate"},"isCorrect":true},
+        {"id":"c","content":{"text":"to hide from hawks and snakes"},"isCorrect":false},
+        {"id":"d","content":{"text":"to keep their feathers dry"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Females visit bowers and choose males with the most impressive ones, so this behavior increases mating success."},
+      "hint": {"text":"Who is the bower meant to impress?"},
+      "difficultyTier": "medium",
+      "tags": ["reproductive-behavior"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a41f114ab3c8c1ed",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which animal behaviors increase the chance that young survive? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a mother bear defending her cubs"},"isCorrect":true},
+        {"id":"b","content":{"text":"penguins taking turns keeping an egg warm"},"isCorrect":true},
+        {"id":"c","content":{"text":"a bird leaving its eggs uncovered in the snow"},"isCorrect":false},
+        {"id":"d","content":{"text":"a fish laying its eggs on dry rocks in the sun"},"isCorrect":false},
+        {"id":"e","content":{"text":"elephants keeping calves in the middle of the herd"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Keeping eggs warm, surrounding young and defending them all help more offspring survive. The other two would harm the young."},
+      "hint": {"text":"Which ones protect the young?"},
+      "difficultyTier": "medium",
+      "tags": ["reproductive-behavior"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a1c18816c466c91b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scientists compare nests of the same bird species. Nests in tree holes raised an average of 4.1 chicks, and nests on open ground raised 1.8. What argument does this data support?"},
+      "options": [
+        {"id":"a","content":{"text":"Birds nesting on open ground lay larger eggs than others."},"isCorrect":false},
+        {"id":"b","content":{"text":"Nest location has no effect on how many chicks survive."},"isCorrect":false},
+        {"id":"c","content":{"text":"Nesting in a protected spot increases reproductive success."},"isCorrect":true},
+        {"id":"d","content":{"text":"Tree holes make chicks hatch faster than open ground does."},"isCorrect":false}
+      ],
+      "explanation": {"text":"More than twice as many chicks survived in sheltered nests, which is evidence that the nesting behavior matters."},
+      "hint": {"text":"Compare the two averages."},
+      "difficultyTier": "hard",
+      "tags": ["reproductive-behavior"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_431b870ff3d97d25",
+      "questionType": "true_false",
+      "prompt": {"text":"Behaviors that help animals attract mates, like singing or dancing, can increase the chance that their traits are passed on."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Animals that attract mates have more offspring, so their traits, including the behavior, become more common."},
+      "hint": {"text":"What happens to traits in animals that reproduce more?"},
+      "difficultyTier": "hard",
+      "tags": ["reproductive-behavior"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f16de9de84953d85",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Salmon swim far upstream to the stream where they hatched before laying their eggs. How might this behavior help?"},
+      "options": [
+        {"id":"a","content":{"text":"Swimming upstream makes the salmon grow larger eggs."},"isCorrect":false},
+        {"id":"b","content":{"text":"The upstream water is saltier, which the eggs need."},"isCorrect":false},
+        {"id":"c","content":{"text":"Their eggs are laid where conditions let eggs survive before."},"isCorrect":true},
+        {"id":"d","content":{"text":"The stream is closer to the ocean, so the young are safe."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Returning to a known good spawning stream raises the chance the eggs hatch and the young survive."},
+      "hint": {"text":"Why would that stream be a good place?"},
+      "difficultyTier": "medium",
+      "tags": ["reproductive-behavior"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e6fc45312ce2dc20",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Many mammals care for their young for months or years. How does this help their reproduction?"},
+      "options": [
+        {"id":"a","content":{"text":"The young are protected and learn skills, so more survive to reproduce."},"isCorrect":true},
+        {"id":"b","content":{"text":"The young leave sooner, so predators can't find them."},"isCorrect":false},
+        {"id":"c","content":{"text":"The parents have more babies while caring for their young."},"isCorrect":false},
+        {"id":"d","content":{"text":"The young stay small, so they need less food to survive."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Long care means young are fed, protected and taught, raising their chances of surviving to adulthood."},
+      "hint": {"text":"What do young animals gain from parents?"},
+      "difficultyTier": "medium",
+      "tags": ["reproductive-behavior"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1a3e5cf95f15b805",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Some birds, like the killdeer, pretend to have a broken wing and limp away when a predator nears their nest. How does this behavior help them reproduce?"},
+      "options": [
+        {"id":"a","content":{"text":"It attracts a mate to help guard the nest."},"isCorrect":false},
+        {"id":"b","content":{"text":"It makes the predator feel sorry and leave."},"isCorrect":false},
+        {"id":"c","content":{"text":"It leads the predator away from the eggs or chicks."},"isCorrect":true},
+        {"id":"d","content":{"text":"It helps the bird practice flying for later."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The predator follows the \"easy prey\" away from the nest, and the parent flies off once it is safe, so the young survive."},
+      "hint": {"text":"Where does the predator go?"},
+      "difficultyTier": "hard",
+      "tags": ["reproductive-behavior"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_58b620847e2c4a57",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Bees visit flowers to drink nectar. How does this help the flowers reproduce?"},
+      "options": [
+        {"id":"a","content":{"text":"The bees water the flowers as they drink nectar."},"isCorrect":false},
+        {"id":"b","content":{"text":"Pollen sticks to the bees and is carried to other flowers."},"isCorrect":true},
+        {"id":"c","content":{"text":"The bees keep insects from eating the flowers."},"isCorrect":false},
+        {"id":"d","content":{"text":"The bees eat the flower's seeds and plant them."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bees carry pollen between flowers, which lets the flowers make seeds. Nectar is the flower's reward."},
+      "hint": {"text":"What gets on a bee's fuzzy body?"},
+      "difficultyTier": "easy",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4e40745ef09714b9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do many flowers have bright colors and sweet smells?"},
+      "options": [
+        {"id":"a","content":{"text":"to keep the flowers warm at night"},"isCorrect":false},
+        {"id":"b","content":{"text":"to attract insects that carry their pollen"},"isCorrect":true},
+        {"id":"c","content":{"text":"to make the flowers grow taller"},"isCorrect":false},
+        {"id":"d","content":{"text":"to scare away animals that eat leaves"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bright colors and scents draw pollinators, which move pollen from flower to flower."},
+      "hint": {"text":"Who do flowers want to visit them?"},
+      "difficultyTier": "easy",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_73b88b39763f2411",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Grasses and many trees are pollinated by the wind and have small, dull flowers with no scent. Why don't they need bright petals?"},
+      "options": [
+        {"id":"a","content":{"text":"Their pollen is too heavy for insects to carry, so it stays put."},"isCorrect":false},
+        {"id":"b","content":{"text":"Their flowers are hidden underground where light can't reach."},"isCorrect":false},
+        {"id":"c","content":{"text":"They make seeds without needing any pollen from other plants."},"isCorrect":false},
+        {"id":"d","content":{"text":"They don't need to attract animals, since wind carries their pollen."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Flower structures match the pollinator. Wind-pollinated plants put their energy into lots of light pollen instead of showy petals."},
+      "hint": {"text":"What carries their pollen?"},
+      "difficultyTier": "hard",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2ec8f7b51875a918",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bird eats berries and later drops the seeds far away. How does this help the plant?"},
+      "options": [
+        {"id":"a","content":{"text":"Its seeds are spread to new places where they can grow."},"isCorrect":true},
+        {"id":"b","content":{"text":"Its seeds grow faster inside the bird's stomach."},"isCorrect":false},
+        {"id":"c","content":{"text":"Its seeds are destroyed so no new plants compete."},"isCorrect":false},
+        {"id":"d","content":{"text":"Its seeds return to grow right under the parent."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fruit tempts animals to carry seeds away, so new plants don't compete with the parent for light and water."},
+      "hint": {"text":"Where do the seeds end up?"},
+      "difficultyTier": "easy",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b7ff40840c00bf0f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Squirrels bury acorns to eat later but forget where some are. How does this affect oak trees?"},
+      "options": [
+        {"id":"a","content":{"text":"Buried acorns are destroyed, so fewer oaks can grow."},"isCorrect":false},
+        {"id":"b","content":{"text":"Forgotten acorns can sprout into new trees away from the parent."},"isCorrect":true},
+        {"id":"c","content":{"text":"The acorns turn into soil that feeds the parent tree."},"isCorrect":false},
+        {"id":"d","content":{"text":"Squirrels plant just the best acorns on purpose."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The hard-shelled acorn survives being buried. Forgotten ones are effectively planted, spreading oaks to new places."},
+      "hint": {"text":"What happens to an acorn left in the ground?"},
+      "difficultyTier": "hard",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ee2937ac8a852b6b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Dandelion seeds have fluffy parachutes. How does this help the plant reproduce?"},
+      "options": [
+        {"id":"a","content":{"text":"The fluff keeps the seeds warm all winter."},"isCorrect":false},
+        {"id":"b","content":{"text":"The wind carries the seeds to new places."},"isCorrect":true},
+        {"id":"c","content":{"text":"The fluff attracts bees to the seeds."},"isCorrect":false},
+        {"id":"d","content":{"text":"The fluff helps the seeds sink into water."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Light parachutes let seeds float on the breeze, spreading dandelions far from the parent plant."},
+      "hint": {"text":"What happens when you blow on a dandelion?"},
+      "difficultyTier": "easy",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_7f744347d5c27e55",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Burrs have tiny hooks that stick to animal fur. What is this structure for?"},
+      "options": [
+        {"id":"a","content":{"text":"attracting bees and butterflies to the flowers"},"isCorrect":false},
+        {"id":"b","content":{"text":"protecting the plant's leaves from being eaten"},"isCorrect":false},
+        {"id":"c","content":{"text":"spreading seeds by hitching rides on animals"},"isCorrect":true},
+        {"id":"d","content":{"text":"holding water inside the seed during dry weather"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hooked burrs catch on fur and fall off somewhere else, carrying seeds to new places."},
+      "hint": {"text":"Where does the burr end up?"},
+      "difficultyTier": "medium",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_9c447ff50e2aad20",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Some orchids look and smell like female bees. Male bees try to mate with the flowers and carry pollen to other orchids. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Orchids make seeds without being pollinated at all."},"isCorrect":false},
+        {"id":"b","content":{"text":"A specialized flower structure raises the chance of pollination."},"isCorrect":true},
+        {"id":"c","content":{"text":"Bees prefer orchids to all other kinds of flowers."},"isCorrect":false},
+        {"id":"d","content":{"text":"Male bees are the ones that make the orchid's seeds."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The flower's shape and scent trick bees into carrying pollen, which helps the orchid reproduce."},
+      "hint": {"text":"What does the bee carry away?"},
+      "difficultyTier": "hard",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d32d7b564f44a03b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In an experiment, some flowers are covered with mesh bags so insects can't reach them. They make very few seeds, while uncovered flowers make many. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Flowers make more seeds when they are kept warmer."},"isCorrect":false},
+        {"id":"b","content":{"text":"Insect visits are needed for these flowers to make most of their seeds."},"isCorrect":true},
+        {"id":"c","content":{"text":"Mesh bags give flowers too much sunlight to make seeds."},"isCorrect":false},
+        {"id":"d","content":{"text":"Insects eat the seeds of the flowers that aren't covered."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Blocking pollinators cut seed production, which is evidence that insect pollination helps these plants reproduce."},
+      "hint": {"text":"What did the bags keep away?"},
+      "difficultyTier": "hard",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1c2683b3f40a5d27",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Hummingbird-pollinated flowers are often red and tube-shaped, with little scent. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"Hummingbirds see red well, have long beaks, and rely little on smell."},"isCorrect":true},
+        {"id":"b","content":{"text":"Tube-shaped flowers keep hummingbirds from reaching nectar."},"isCorrect":false},
+        {"id":"c","content":{"text":"Red flowers keep bees away, so hummingbirds starve."},"isCorrect":false},
+        {"id":"d","content":{"text":"Hummingbirds are colorblind and find flowers mainly by smell."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Flower shape and color match the pollinator. Long tubes fit long beaks, and red stands out to birds."},
+      "hint": {"text":"Think about a hummingbird's beak and eyes."},
+      "difficultyTier": "hard",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e7812e4ebd350c69",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A coconut has a thick husk that is waterproof and floats. How does this help coconut palms reproduce?"},
+      "options": [
+        {"id":"a","content":{"text":"The husk helps the palm attract pollinating insects."},"isCorrect":false},
+        {"id":"b","content":{"text":"The husk keeps animals from carrying the seeds away."},"isCorrect":false},
+        {"id":"c","content":{"text":"The seeds can float across the sea to grow on new beaches."},"isCorrect":true},
+        {"id":"d","content":{"text":"The husk makes the seed sink to the ocean floor to grow."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Floating coconuts can drift for weeks and wash up far away, spreading palms to new islands."},
+      "hint": {"text":"What can floating things do?"},
+      "difficultyTier": "hard",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d511341eb56c71fc",
+      "questionType": "true_false",
+      "prompt": {"text":"Some plants grow sweet fruit so animals will eat it and spread the seeds."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Animals eat the fruit and drop the seeds elsewhere, often with a little fertilizer."},
+      "hint": {"text":"Why would a plant give away food?"},
+      "difficultyTier": "easy",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2ff321b21f9283bb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do some trees make huge numbers of seeds each year?"},
+      "options": [
+        {"id":"a","content":{"text":"Seeds stay on the tree to make its branches stronger in the wind."},"isCorrect":false},
+        {"id":"b","content":{"text":"Many seeds are eaten or land in poor spots, so more seeds raise the chance some grow."},"isCorrect":true},
+        {"id":"c","content":{"text":"All of the seeds will grow, so the tree spreads across the forest fast."},"isCorrect":false},
+        {"id":"d","content":{"text":"Each tree needs thousands of seeds just to keep its leaves on the branches."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Producing many seeds increases the odds that at least a few reach good places and survive."},
+      "hint": {"text":"Do all seeds grow into trees?"},
+      "difficultyTier": "medium",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d6c3b2b0a49ef28a",
+      "questionType": "matching",
+      "prompt": {"text":"Match each structure or behavior with how it helps reproduction."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"bright flower petals"},"rightId":"r0","rightContent":{"text":"attract pollinators"}},
+        {"leftId":"l1","leftContent":{"text":"nectar"},"rightId":"r1","rightContent":{"text":"rewards animals that carry pollen"}},
+        {"leftId":"l2","leftContent":{"text":"hooked burrs"},"rightId":"r2","rightContent":{"text":"carry seeds on animal fur"}},
+        {"leftId":"l3","leftContent":{"text":"a bird's nest"},"rightId":"r3","rightContent":{"text":"keeps eggs warm and hidden"}}
+      ],
+      "explanation": {"text":"Each trait increases the chance that pollen reaches another flower, seeds spread, or young survive."},
+      "hint": {"text":"Which one is a reward?"},
+      "difficultyTier": "medium",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2f8fefc7cb05c18c",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which plant structures help spread seeds? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"thick bark"},"isCorrect":false},
+        {"id":"b","content":{"text":"juicy fruit around seeds"},"isCorrect":true},
+        {"id":"c","content":{"text":"the wings on maple seeds"},"isCorrect":true},
+        {"id":"d","content":{"text":"the hooks on burrs"},"isCorrect":true},
+        {"id":"e","content":{"text":"deep roots"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Wings let seeds spin away on the wind, hooks catch fur, and fruit is eaten and carried off. Roots and bark don't spread seeds."},
+      "hint": {"text":"Which ones move seeds to new places?"},
+      "difficultyTier": "hard",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e3a873b4e61e8a4e",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these steps in order to show how a bee helps an apple tree make apples."},
+      "items": [
+        {"id":"a","content":{"text":"A bee drinks nectar from an apple blossom."},"correctPosition":0},
+        {"id":"b","content":{"text":"Pollen sticks to the bee's fuzzy body."},"correctPosition":1},
+        {"id":"c","content":{"text":"The bee flies to a blossom on another apple tree."},"correctPosition":2},
+        {"id":"d","content":{"text":"Pollen rubs off on that blossom, which can then grow into an apple with seeds."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Nectar draws the bee, the bee carries pollen, and the pollinated blossom develops into fruit with seeds."},
+      "hint": {"text":"Start with the bee arriving for nectar."},
+      "difficultyTier": "medium",
+      "tags": ["plant-structures"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS1-4"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ca3154af62133cf4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is an environmental factor that affects how big a plant grows?"},
+      "options": [
+        {"id":"a","content":{"text":"the variety printed on the seed packet"},"isCorrect":false},
+        {"id":"b","content":{"text":"the species of plant that it is"},"isCorrect":false},
+        {"id":"c","content":{"text":"the genes it got from its parent plants"},"isCorrect":false},
+        {"id":"d","content":{"text":"the amount of sunlight it gets"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Environmental factors come from the surroundings: light, water, nutrients, space and temperature."},
+      "hint": {"text":"Which one comes from its surroundings?"},
+      "difficultyTier": "easy",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_ca90ee2ead51d894",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Factors from an organism's surroundings, such as food, water and light, are called ____ factors."},
+      "answer": {"acceptedValues":["environmental"],"displayAnswer":"environmental"},
+      "explanation": {"text":"Environmental factors come from the surroundings. Genetic factors are inherited from parents."},
+      "hint": {"text":"They come from the environment."},
+      "difficultyTier": "easy",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4a745dacb3e0786a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a genetic factor that affects how big a dog grows?"},
+      "options": [
+        {"id":"a","content":{"text":"how much exercise it gets every week"},"isCorrect":false},
+        {"id":"b","content":{"text":"how often it visits the vet for checkups"},"isCorrect":false},
+        {"id":"c","content":{"text":"its breed, inherited from its parents"},"isCorrect":true},
+        {"id":"d","content":{"text":"the amount of food it eats each day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Breed is passed down from parents in the dog's genes. Food and exercise are environmental."},
+      "hint": {"text":"Which one is inherited?"},
+      "difficultyTier": "easy",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4fa829b7ef89bcca",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are environmental factors that affect growth? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"food"},"isCorrect":true},
+        {"id":"b","content":{"text":"the kind of species it is"},"isCorrect":false},
+        {"id":"c","content":{"text":"water"},"isCorrect":true},
+        {"id":"d","content":{"text":"light"},"isCorrect":true},
+        {"id":"e","content":{"text":"space"},"isCorrect":true},
+        {"id":"f","content":{"text":"genes inherited from parents"},"isCorrect":false}
+      ],
+      "minCorrect": 4,
+      "explanation": {"text":"Water, light, space and food come from the surroundings. Genes and species are inherited."},
+      "hint": {"text":"Which ones come from the surroundings?"},
+      "difficultyTier": "medium",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_19a6f0dfe6330785",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Bean plants of the same variety are grown with the same water and soil. Those in a sunny window grow 20 cm in a month, and those in a dim corner grow 8 cm. What explains the difference?"},
+      "options": [
+        {"id":"a","content":{"text":"the plants' genes, a genetic factor"},"isCorrect":false},
+        {"id":"b","content":{"text":"nothing; the difference is random"},"isCorrect":false},
+        {"id":"c","content":{"text":"the amount of light, an environmental factor"},"isCorrect":true},
+        {"id":"d","content":{"text":"the plants' species, a genetic factor"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Everything else was the same, so the difference in light is the best explanation."},
+      "hint": {"text":"What was different between the two groups?"},
+      "difficultyTier": "medium",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_93fe934fd7822f67",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two varieties of tomato grow side by side in the same garden, with the same water and sunlight. Variety A grows 2 meters tall, and variety B grows half a meter. What best explains the difference?"},
+      "options": [
+        {"id":"a","content":{"text":"genetic differences between the two varieties"},"isCorrect":true},
+        {"id":"b","content":{"text":"different amounts of water in the soil"},"isCorrect":false},
+        {"id":"c","content":{"text":"different temperatures on each side"},"isCorrect":false},
+        {"id":"d","content":{"text":"different amounts of sunlight on each plant"},"isCorrect":false}
+      ],
+      "explanation": {"text":"With the same environment, the difference must come from what is inherited: the varieties' genes."},
+      "hint": {"text":"What was different, if not the environment?"},
+      "difficultyTier": "hard",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bfde99a9aedc6a9a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Goldfish of the same kind grow larger in a big pond than in a small bowl. Which kind of factor is at work?"},
+      "options": [
+        {"id":"a","content":{"text":"the color of the goldfish living in each of the places"},"isCorrect":false},
+        {"id":"b","content":{"text":"the age of the people who feed the fish each morning"},"isCorrect":false},
+        {"id":"c","content":{"text":"genetic factors passed down from the parent fish to them"},"isCorrect":false},
+        {"id":"d","content":{"text":"environmental factors like space, food and water quality"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Same kind of fish, different surroundings: space, food and clean water let fish in the pond grow bigger."},
+      "hint": {"text":"What is different about where they live?"},
+      "difficultyTier": "medium",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3814840db850c1da",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"During a long drought, a farmer's corn grows much shorter than usual. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"The plants got less water, an environmental factor."},"isCorrect":true},
+        {"id":"b","content":{"text":"The corn decided to save energy for next year."},"isCorrect":false},
+        {"id":"c","content":{"text":"The corn grew shorter to make room for weeds."},"isCorrect":false},
+        {"id":"d","content":{"text":"The corn's genes changed during the dry summer."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Plants need water to grow. Drought limits growth even when the genes are the same as usual."},
+      "hint": {"text":"What did the plants lack?"},
+      "difficultyTier": "easy",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d5e1734739ceef5e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A farmer adds fertilizer to half of a field of the same crop. Plants on that half grow bigger. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Fertilizer makes plants need less sunlight."},"isCorrect":false},
+        {"id":"b","content":{"text":"Plants grow bigger on the left side of fields."},"isCorrect":false},
+        {"id":"c","content":{"text":"Fertilizer changes the genes of the plants."},"isCorrect":false},
+        {"id":"d","content":{"text":"Nutrients in the soil affect how much plants grow."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Fertilizer adds nutrients, an environmental factor. The bigger plants show that nutrients were limiting growth."},
+      "hint": {"text":"What did the fertilizer add?"},
+      "difficultyTier": "medium",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f48446f1d4d1226b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Identical twins have the same genes. When raised in different places, they can end up at different heights. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Twins are not really identical, so their genes must be different."},"isCorrect":false},
+        {"id":"b","content":{"text":"Genes change when a child moves to a new place to live."},"isCorrect":false},
+        {"id":"c","content":{"text":"The environment, like food and health, affects growth even with the same genes."},"isCorrect":true},
+        {"id":"d","content":{"text":"Height has nothing at all to do with the genes from parents."},"isCorrect":false}
+      ],
+      "explanation": {"text":"With genes held the same, any difference comes from environmental factors like nutrition and illness."},
+      "hint": {"text":"What is the same, and what is different?"},
+      "difficultyTier": "hard",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_82fa3f4bd2b742a6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On average, children today are taller than children 150 years ago, even though people's genes haven't changed much. What is the best explanation?"},
+      "options": [
+        {"id":"a","content":{"text":"better nutrition and health care"},"isCorrect":true},
+        {"id":"b","content":{"text":"gravity was stronger 150 years ago"},"isCorrect":false},
+        {"id":"c","content":{"text":"children today sleep more each night"},"isCorrect":false},
+        {"id":"d","content":{"text":"children today have different genes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Improved food and medicine let more people reach the height their genes allow."},
+      "hint": {"text":"What has changed in 150 years?"},
+      "difficultyTier": "hard",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_81b4ac64adb3227b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Large-breed and small-breed cattle eat the same food on the same farm, but the large breed grows much heavier. What explains this?"},
+      "options": [
+        {"id":"a","content":{"text":"environmental factors: the large breed got more food"},"isCorrect":false},
+        {"id":"b","content":{"text":"the weather: the large breed lives in warmer air"},"isCorrect":false},
+        {"id":"c","content":{"text":"genetic factors: the breeds inherit different traits"},"isCorrect":true},
+        {"id":"d","content":{"text":"luck: the difference is random each year"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Same environment, different breeds, so the difference comes from inherited genetic factors."},
+      "hint": {"text":"What is different between the cattle?"},
+      "difficultyTier": "hard",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_dcb9df485cbfd3e7",
+      "questionType": "true_false",
+      "prompt": {"text":"Both genes and the environment affect how large an organism grows."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Genes set a range of possible sizes, and environmental factors like food and water affect where in that range it ends up."},
+      "hint": {"text":"Can a well-fed and a starving puppy of the same breed grow the same?"},
+      "difficultyTier": "easy",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_75ae21ac2720e817",
+      "questionType": "true_false",
+      "prompt": {"text":"An organism's genes alone decide exactly how big it will grow."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Genes matter, but food, water, light, space and temperature also affect growth."},
+      "hint": {"text":"What happens to a plant with no water?"},
+      "difficultyTier": "hard",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_dfeecc441e792732",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A tall variety of sunflower grown in poor soil with little water grows much shorter than the same variety grown in rich, well-watered soil. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"All sunflower varieties grow to the very same height wherever they are planted."},"isCorrect":false},
+        {"id":"b","content":{"text":"The sunflower's genes changed into short ones while it grew in the poor soil."},"isCorrect":false},
+        {"id":"c","content":{"text":"Soil and water have no effect at all on how tall sunflowers are able to grow."},"isCorrect":false},
+        {"id":"d","content":{"text":"Genes set the potential, but the environment affects how much of it is reached."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The same genes produced different heights in different conditions, so the environment limited growth."},
+      "hint": {"text":"The variety was the same. What was different?"},
+      "difficultyTier": "hard",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_db83974eb1a2cb95",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Seeds of the same variety planted close together grow into smaller plants than seeds planted far apart. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"Plants grow smaller when they touch."},"isCorrect":false},
+        {"id":"b","content":{"text":"Crowded seeds get different genes."},"isCorrect":false},
+        {"id":"c","content":{"text":"Far-apart seeds get less sunlight."},"isCorrect":false},
+        {"id":"d","content":{"text":"They compete for light, water and nutrients."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Crowded plants share limited resources, so each gets less and grows less."},
+      "hint": {"text":"What do the plants need to share?"},
+      "difficultyTier": "medium",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3fc104aefab466c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student tests whether fertilizer affects plant growth. Which conditions should be the same for both groups of plants?"},
+      "options": [
+        {"id":"a","content":{"text":"just the color of the pots used"},"isCorrect":false},
+        {"id":"b","content":{"text":"nothing, so the results are interesting"},"isCorrect":false},
+        {"id":"c","content":{"text":"seed variety, water, light and pot size"},"isCorrect":true},
+        {"id":"d","content":{"text":"fertilizer, so both groups get the same"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In a fair test, only the factor being tested changes. Keeping the variety the same also rules out genetic differences."},
+      "hint": {"text":"What is being tested, and what should stay the same?"},
+      "difficultyTier": "hard",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2ec21e5dcf1efbbd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a test of how light affects growth, why should all the plants be the same variety?"},
+      "options": [
+        {"id":"a","content":{"text":"so the test can be finished in less time"},"isCorrect":false},
+        {"id":"b","content":{"text":"so genetic differences don't affect the results"},"isCorrect":true},
+        {"id":"c","content":{"text":"so the plants all need different amounts of light"},"isCorrect":false},
+        {"id":"d","content":{"text":"so the plants grow at different speeds on purpose"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Different varieties could grow differently because of their genes, which would hide the effect of light."},
+      "hint": {"text":"What else could cause a difference?"},
+      "difficultyTier": "hard",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0300393a5c7364fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why might tomato plants grow slowly during a cold spring?"},
+      "options": [
+        {"id":"a","content":{"text":"Cold air adds extra nutrients to soil."},"isCorrect":false},
+        {"id":"b","content":{"text":"Cold temperatures slow the plants' growth."},"isCorrect":true},
+        {"id":"c","content":{"text":"Tomatoes grow faster in the snow."},"isCorrect":false},
+        {"id":"d","content":{"text":"Cold weather changes the tomatoes' genes."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Temperature is an environmental factor. Most plants grow slowly when it is too cold."},
+      "hint": {"text":"Is temperature part of the environment?"},
+      "difficultyTier": "easy",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0c8d233a01019405",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which observations show genetic factors affecting growth? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Plants in shade grow less than plants in sun."},"isCorrect":false},
+        {"id":"b","content":{"text":"Corn grows less in a drought year."},"isCorrect":false},
+        {"id":"c","content":{"text":"Fish in a crowded tank stay smaller."},"isCorrect":false},
+        {"id":"d","content":{"text":"Two grass species in the same lawn grow at different rates."},"isCorrect":true},
+        {"id":"e","content":{"text":"Dogs of different breeds fed the same diet reach very different sizes."},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"When the environment is the same and growth differs, genetic factors are the cause. The others show environmental factors."},
+      "hint": {"text":"Look for the same environment and different growth."},
+      "difficultyTier": "hard",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_89537a8af99c7b3c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A puppy that gets too little food grows up smaller than its littermates. Which kind of factor limited its growth?"},
+      "options": [
+        {"id":"a","content":{"text":"a genetic factor: its breed"},"isCorrect":false},
+        {"id":"b","content":{"text":"no factor; size is random"},"isCorrect":false},
+        {"id":"c","content":{"text":"a genetic factor: its parents' size"},"isCorrect":false},
+        {"id":"d","content":{"text":"an environmental factor: the amount of food"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Littermates share similar genes. Less food is an environmental factor that held this puppy back."},
+      "hint": {"text":"What was different for this puppy?"},
+      "difficultyTier": "medium",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_244c322e83813c6c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Fish in a crowded pond grow slowly. Some are moved to an uncrowded pond and soon grow faster. What changed?"},
+      "options": [
+        {"id":"a","content":{"text":"the color of the water in each pond"},"isCorrect":false},
+        {"id":"b","content":{"text":"the species of the fish that were moved"},"isCorrect":false},
+        {"id":"c","content":{"text":"the genes of the fish that were moved"},"isCorrect":false},
+        {"id":"d","content":{"text":"the space and food available to each fish"},"isCorrect":true}
+      ],
+      "explanation": {"text":"With fewer fish, each one has more space and food, environmental factors that affect growth."},
+      "hint": {"text":"What do crowded fish have to share?"},
+      "difficultyTier": "medium",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_86e866a3f2e71b86",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Plants of the same variety are grown at 10°C, 20°C and 30°C with the same light and water. They grow 3 cm, 12 cm and 9 cm. What can the student conclude?"},
+      "options": [
+        {"id":"a","content":{"text":"Temperature affects growth, and 20°C worked best of the three."},"isCorrect":true},
+        {"id":"b","content":{"text":"Warmer temperatures are better, so 30°C worked best of the three."},"isCorrect":false},
+        {"id":"c","content":{"text":"The genes of the plants caused the differences in growth."},"isCorrect":false},
+        {"id":"d","content":{"text":"Temperature has no effect on how quickly these plants grow."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Growth rose from 10°C to 20°C and fell at 30°C, so there is a best temperature in the middle."},
+      "hint": {"text":"Which temperature gave the most growth?"},
+      "difficultyTier": "hard",
+      "tags": ["growth-factors"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-LS1-5"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

@@ -1,0 +1,993 @@
+{
+  "skillId": "ela-1-phonics-long-vowels",
+  "subject": "ela",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_9743cd14ac922f26",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word has the long A sound?"},
+      "options": [
+        {"id":"a","content":{"text":"hat"},"isCorrect":false},
+        {"id":"b","content":{"text":"bat"},"isCorrect":false},
+        {"id":"c","content":{"text":"cake"},"isCorrect":true},
+        {"id":"d","content":{"text":"black"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Cake\" has the long A sound because of the silent E pattern (a_e)."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_10ed24c997c19d6c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The word \"bike\" has a long ___ sound."},
+      "options": [
+        {"id":"a","content":{"text":"A"},"isCorrect":false},
+        {"id":"b","content":{"text":"E"},"isCorrect":false},
+        {"id":"c","content":{"text":"I"},"isCorrect":true},
+        {"id":"d","content":{"text":"O"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Bike\" follows the i_e pattern, giving the long I sound /aɪ/."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_95d0291aa5b23a2a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which two words have the same vowel sound: \"note\" and ___?"},
+      "options": [
+        {"id":"a","content":{"text":"hot"},"isCorrect":false},
+        {"id":"b","content":{"text":"not"},"isCorrect":false},
+        {"id":"c","content":{"text":"bone"},"isCorrect":true},
+        {"id":"d","content":{"text":"clock"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Note\" and \"bone\" both have the long O sound (o_e pattern)."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8cc3a382bc4ab68f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"cake\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"long a"},"isCorrect":true},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"cake\" ends in a silent e, which makes the a say its name — the long a sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fdad2c34bc8f4c39",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"lake\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"long a"},"isCorrect":true},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"lake\" ends in a silent e, which makes the a say its name — the long a sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c6e08e3cd1e26287",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"make\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short i"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"long a"},"isCorrect":true},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"make\" ends in a silent e, which makes the a say its name — the long a sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e792e1c7977cf237",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"gate\" makes the a say its own name (the long a sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"gate\" makes the a say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2945a1bbdc086aac",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"late\" makes the a say its own name (the long a sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"late\" makes the a say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_70e1c28136b811e5",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"game\" makes the a say its own name (the long a sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"game\" makes the a say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a7f21fbc0da11639",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"name\" makes the a say its own name (the long a sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"name\" makes the a say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3a954c296ae9e941",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"tape\" makes the a say its own name (the long a sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"tape\" makes the a say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_89faf6711a1aa13c",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"cape\" makes the a say its own name (the long a sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"cape\" makes the a say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_23340ffab5605524",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"wave\" makes the a say its own name (the long a sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"wave\" makes the a say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9064b33459bac9dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"date\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short i"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"long a"},"isCorrect":true},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"date\" ends in a silent e, which makes the a say its name — the long a sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_57c796c963379c0b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"plate\"?"},
+      "options": [
+        {"id":"a","content":{"text":"long a"},"isCorrect":true},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"plate\" ends in a silent e, which makes the a say its name — the long a sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f3ba59bac8736bf8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"skate\"?"},
+      "options": [
+        {"id":"a","content":{"text":"long a"},"isCorrect":true},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"skate\" ends in a silent e, which makes the a say its name — the long a sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_593cf77c3850e393",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"shape\" makes the a say its own name (the long a sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"shape\" makes the a say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6ba0340d381e4d3a",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"shake\" makes the a say its own name (the long a sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"shake\" makes the a say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f4b5e810188a95e4",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"snake\" makes the a say its own name (the long a sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"snake\" makes the a say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_863a9205d7979a68",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"these\" makes the e say its own name (the long e sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"these\" makes the e say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_45f325ce4b338172",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"theme\" makes the e say its own name (the long e sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"theme\" makes the e say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7cf1ac77c2b879eb",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"here\" makes the e say its own name (the long e sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"here\" makes the e say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3405154972f08b10",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"eve\" makes the e say its own name (the long e sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"eve\" makes the e say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3547dcdfb0a9196e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"scene\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"long e"},"isCorrect":true},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"scene\" ends in a silent e, which makes the e say its name — the long e sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3e184372920dc2e3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"bike\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short o"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"long i"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The word \"bike\" ends in a silent e, which makes the i say its name — the long i sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e4644e189525dff6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"like\"?"},
+      "options": [
+        {"id":"a","content":{"text":"long i"},"isCorrect":true},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"like\" ends in a silent e, which makes the i say its name — the long i sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6aece5b11349e4bb",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"time\" makes the i say its own name (the long i sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"time\" makes the i say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a30477ef10696414",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"dime\" makes the i say its own name (the long i sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"dime\" makes the i say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_681e76145a89342a",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"five\" makes the i say its own name (the long i sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"five\" makes the i say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4277398d24f07eb4",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"hive\" makes the i say its own name (the long i sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"hive\" makes the i say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_38a4d84b21fc2c28",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"kite\" makes the i say its own name (the long i sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"kite\" makes the i say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fd3e9d2d2053094e",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"bite\" makes the i say its own name (the long i sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"bite\" makes the i say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6b7f3a9a46cd3730",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"ride\" makes the i say its own name (the long i sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"ride\" makes the i say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_41d13d48c6ac7779",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"side\"?"},
+      "options": [
+        {"id":"a","content":{"text":"long i"},"isCorrect":true},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"side\" ends in a silent e, which makes the i say its name — the long i sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ab0c85b2cc61980e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"mine\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short i"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"long i"},"isCorrect":true},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"mine\" ends in a silent e, which makes the i say its name — the long i sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_954321cfd4faa599",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"pine\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short i"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"long i"},"isCorrect":true},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"pine\" ends in a silent e, which makes the i say its name — the long i sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_63b7752201524086",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"line\" makes the i say its own name (the long i sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"line\" makes the i say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d3a0c7e1642780ed",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"nine\" makes the i say its own name (the long i sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"nine\" makes the i say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_04c13237f52f75bb",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"wipe\" makes the i say its own name (the long i sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"wipe\" makes the i say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ac6bb8d694bf0ba9",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"pipe\" makes the i say its own name (the long i sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"pipe\" makes the i say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ac2d0f38f380e889",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"home\" makes the o say its own name (the long o sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"home\" makes the o say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_06063a8733caebba",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"bone\" makes the o say its own name (the long o sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"bone\" makes the o say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ce3bb54bbd0fe744",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"rope\" makes the o say its own name (the long o sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"rope\" makes the o say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e67b6feb68e326d0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"hope\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short o"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"long o"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The word \"hope\" ends in a silent e, which makes the o say its name — the long o sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0560c63b8d3f7497",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"note\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"long o"},"isCorrect":true},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"note\" ends in a silent e, which makes the o say its name — the long o sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5fdcf269da7db697",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"vote\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"long o"},"isCorrect":true},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"vote\" ends in a silent e, which makes the o say its name — the long o sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f0cb0081ced3e983",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"rose\" makes the o say its own name (the long o sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"rose\" makes the o say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d504ed38993de056",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"nose\" makes the o say its own name (the long o sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"nose\" makes the o say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_302e93338ab0010e",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"joke\" makes the o say its own name (the long o sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"joke\" makes the o say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4df042521f54d0c4",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"poke\" makes the o say its own name (the long o sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"poke\" makes the o say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_820df6113378fc3a",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"code\" makes the o say its own name (the long o sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"code\" makes the o say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_13c4d213369ad4a9",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"mole\" makes the o say its own name (the long o sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"mole\" makes the o say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_48ca71cfa15e7021",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"pole\" makes the o say its own name (the long o sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"pole\" makes the o say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ab87a35ccb3ec461",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"role\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short o"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"long o"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The word \"role\" ends in a silent e, which makes the o say its name — the long o sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_98dfa1a5b8301618",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"rode\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short i"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"long o"},"isCorrect":true},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"rode\" ends in a silent e, which makes the o say its name — the long o sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9113ebf3d978452b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"tone\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"long o"},"isCorrect":true},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"tone\" ends in a silent e, which makes the o say its name — the long o sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7dd5036545f2af81",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"cute\" makes the u say its own name (the long u sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"cute\" makes the u say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1c9fbc35f5346a4a",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"mute\" makes the u say its own name (the long u sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"mute\" makes the u say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c34f08cea8e5fdad",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"tube\" makes the u say its own name (the long u sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"tube\" makes the u say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b1b09392be8e60e2",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"cube\" makes the u say its own name (the long u sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"cube\" makes the u say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1aaba813af97d89f",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"rule\" makes the u say its own name (the long u sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"rule\" makes the u say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3c9221ba0a86a163",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"mule\" makes the u say its own name (the long u sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"mule\" makes the u say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_04b8b466e8e7ece4",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"dune\" makes the u say its own name (the long u sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"dune\" makes the u say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_71547bee1e8ece40",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"June\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"long u"},"isCorrect":true},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"June\" ends in a silent e, which makes the u say its name — the long u sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4bea4aa80f0410d0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"flute\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short a"},"isCorrect":false},
+        {"id":"b","content":{"text":"long u"},"isCorrect":true},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"short o"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"flute\" ends in a silent e, which makes the u say its name — the long u sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e5ac36c6c713bf94",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the vowel sound in the word \"prune\"?"},
+      "options": [
+        {"id":"a","content":{"text":"short o"},"isCorrect":false},
+        {"id":"b","content":{"text":"short a"},"isCorrect":false},
+        {"id":"c","content":{"text":"short i"},"isCorrect":false},
+        {"id":"d","content":{"text":"long u"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The word \"prune\" ends in a silent e, which makes the u say its name — the long u sound."},
+      "difficultyTier": "easy",
+      "tags": ["phonics","long-vowels","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2fe52200d0949a12",
+      "questionType": "true_false",
+      "prompt": {"text":"The silent \"e\" at the end of \"fuse\" makes the u say its own name (the long u sound)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The silent e at the end of \"fuse\" makes the u say its name."},
+      "difficultyTier": "medium",
+      "tags": ["phonics","long-vowels","silent-e","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

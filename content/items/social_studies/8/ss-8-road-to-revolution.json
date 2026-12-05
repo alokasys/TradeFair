@@ -1,0 +1,103 @@
+{
+  "skillId": "ss-8-road-to-revolution",
+  "subject": "social_studies",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_9c39412554cdfe9b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What did The Stamp Act do?"},
+      "options": [
+        {"id":"a","content":{"text":"a set of harsh laws passed to punish Massachusetts after the Boston Tea Party"},"isCorrect":false},
+        {"id":"b","content":{"text":"gave a British company special rights to sell tea, leading to the Boston Tea Party protest"},"isCorrect":false},
+        {"id":"c","content":{"text":"required colonists to pay a tax on printed materials, like newspapers and legal documents"},"isCorrect":true},
+        {"id":"d","content":{"text":"It granted the colonies full independence peacefully"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Stamp Act required colonists to pay a tax on printed materials, like newspapers and legal documents."},
+      "difficultyTier": "medium",
+      "tags": ["road-to-revolution","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a2fb42f38c5937e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What did The Tea Act do?"},
+      "options": [
+        {"id":"a","content":{"text":"required colonists to pay a tax on printed materials, like newspapers and legal documents"},"isCorrect":false},
+        {"id":"b","content":{"text":"a set of harsh laws passed to punish Massachusetts after the Boston Tea Party"},"isCorrect":false},
+        {"id":"c","content":{"text":"gave a British company special rights to sell tea, leading to the Boston Tea Party protest"},"isCorrect":true},
+        {"id":"d","content":{"text":"It granted the colonies full independence peacefully"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Tea Act gave a British company special rights to sell tea, leading to the Boston Tea Party protest."},
+      "difficultyTier": "medium",
+      "tags": ["road-to-revolution","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3810168c7af5eb0f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What did The Intolerable Acts do?"},
+      "options": [
+        {"id":"a","content":{"text":"gave a British company special rights to sell tea, leading to the Boston Tea Party protest"},"isCorrect":false},
+        {"id":"b","content":{"text":"required colonists to pay a tax on printed materials, like newspapers and legal documents"},"isCorrect":false},
+        {"id":"c","content":{"text":"a set of harsh laws passed to punish Massachusetts after the Boston Tea Party"},"isCorrect":true},
+        {"id":"d","content":{"text":"It granted the colonies full independence peacefully"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Intolerable Acts a set of harsh laws passed to punish Massachusetts after the Boston Tea Party."},
+      "difficultyTier": "medium",
+      "tags": ["road-to-revolution","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0384cf0dc1d9f941",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The phrase \"taxation without representation\" refers to colonists’ complaint that:"},
+      "options": [
+        {"id":"a","content":{"text":"Britain did not tax them at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"Their taxes were far too low"},"isCorrect":false},
+        {"id":"c","content":{"text":"They wanted Britain to tax them more"},"isCorrect":false},
+        {"id":"d","content":{"text":"They were taxed without a vote in Parliament"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Colonists were angry that Britain taxed them without giving them any voice or vote in Parliament."},
+      "difficultyTier": "medium",
+      "tags": ["road-to-revolution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_094c1abb71661cd0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Boston Massacre (1770) was significant because it:"},
+      "options": [
+        {"id":"a","content":{"text":"Ended all tension between Britain and the colonies"},"isCorrect":false},
+        {"id":"b","content":{"text":"Was a peaceful celebration"},"isCorrect":false},
+        {"id":"c","content":{"text":"Made colonists angrier after soldiers killed colonists"},"isCorrect":true},
+        {"id":"d","content":{"text":"Happened after the war had already ended"},"isCorrect":false}
+      ],
+      "explanation": {"text":"British soldiers firing into a crowd and killing colonists became a powerful symbol used to fuel anti-British sentiment."},
+      "difficultyTier": "medium",
+      "tags": ["road-to-revolution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_97caf099dcaeb3a5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The First Continental Congress (1774) was formed to:"},
+      "options": [
+        {"id":"a","content":{"text":"Let colonial leaders plan a shared response"},"isCorrect":true},
+        {"id":"b","content":{"text":"Formally declare war on Great Britain"},"isCorrect":false},
+        {"id":"c","content":{"text":"Officially surrender to British rule"},"isCorrect":false},
+        {"id":"d","content":{"text":"Create the U.S. Constitution"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The First Continental Congress brought colonial delegates together to discuss a coordinated response to British actions, before independence was declared."},
+      "difficultyTier": "hard",
+      "tags": ["road-to-revolution","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

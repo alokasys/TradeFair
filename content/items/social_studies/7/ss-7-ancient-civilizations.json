@@ -1,0 +1,155 @@
+{
+  "skillId": "ss-7-ancient-civilizations",
+  "subject": "social_studies",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_350d8ded55984745",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where was Ancient Egypt located?"},
+      "options": [
+        {"id":"a","content":{"text":"On the Italian peninsula in Europe"},"isCorrect":false},
+        {"id":"b","content":{"text":"Between the Tigris and Euphrates rivers"},"isCorrect":false},
+        {"id":"c","content":{"text":"Along the Nile River in northeastern Africa"},"isCorrect":true},
+        {"id":"d","content":{"text":"Along the Yellow River in China"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ancient Egypt grew along the Nile River in northeastern Africa."},
+      "difficultyTier": "easy",
+      "tags": ["ancient-civilizations","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5ecc8c33d2ad43fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where was Ancient Greece located?"},
+      "options": [
+        {"id":"a","content":{"text":"Along the Nile River in northeastern Africa"},"isCorrect":false},
+        {"id":"b","content":{"text":"Between the Tigris and Euphrates rivers"},"isCorrect":false},
+        {"id":"c","content":{"text":"A peninsula and islands in southeastern Europe"},"isCorrect":true},
+        {"id":"d","content":{"text":"Along the Yellow River in China"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ancient Greece covered the Greek peninsula and many islands in southeastern Europe."},
+      "difficultyTier": "easy",
+      "tags": ["ancient-civilizations","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0d84c8d8f741cb48",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where was Ancient Rome located?"},
+      "options": [
+        {"id":"a","content":{"text":"On the Italian peninsula in Europe"},"isCorrect":true},
+        {"id":"b","content":{"text":"Along the Nile River in northeastern Africa"},"isCorrect":false},
+        {"id":"c","content":{"text":"Between the Tigris and Euphrates rivers"},"isCorrect":false},
+        {"id":"d","content":{"text":"Along the Yellow River in China"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rome began on the Italian peninsula and grew into an empire around the Mediterranean Sea."},
+      "difficultyTier": "easy",
+      "tags": ["ancient-civilizations","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b8a4945c3238ac4b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which ancient civilization is known for this achievement: developed paper, the compass, and traded extensively along the Silk Road?"},
+      "options": [
+        {"id":"a","content":{"text":"Ancient China (Han Dynasty)"},"isCorrect":true},
+        {"id":"b","content":{"text":"Ancient Egypt (Old Kingdom)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Ancient Greece (Athens)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Ancient Rome (the Republic)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ancient China (Han Dynasty) is known for: developed paper, the compass, and traded extensively along the Silk Road."},
+      "difficultyTier": "medium",
+      "tags": ["ancient-civilizations","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_74ec4a01117f5276",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which ancient civilization is known for this achievement: built step pyramids and developed an advanced calendar and writing system?"},
+      "options": [
+        {"id":"a","content":{"text":"Ancient Greece"},"isCorrect":false},
+        {"id":"b","content":{"text":"Ancient Egypt"},"isCorrect":false},
+        {"id":"c","content":{"text":"the Maya civilization"},"isCorrect":true},
+        {"id":"d","content":{"text":"Ancient Rome"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Maya civilization is known for: built step pyramids and developed an advanced calendar and writing system."},
+      "difficultyTier": "medium",
+      "tags": ["ancient-civilizations","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e54c81b9f31acc38",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which ancient civilization is known for this achievement: developed one of the earliest writing systems, cuneiform, and early codes of law?"},
+      "options": [
+        {"id":"a","content":{"text":"Ancient Rome"},"isCorrect":false},
+        {"id":"b","content":{"text":"Ancient Egypt"},"isCorrect":false},
+        {"id":"c","content":{"text":"Ancient Greece"},"isCorrect":false},
+        {"id":"d","content":{"text":"Mesopotamia"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Mesopotamia is known for: developed one of the earliest writing systems, cuneiform, and early codes of law."},
+      "difficultyTier": "medium",
+      "tags": ["ancient-civilizations","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_724b5df5a071df94",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which ancient civilization is known for this achievement: built well-planned cities with advanced drainage and sewer systems?"},
+      "options": [
+        {"id":"a","content":{"text":"Ancient Rome"},"isCorrect":false},
+        {"id":"b","content":{"text":"Ancient Egypt"},"isCorrect":false},
+        {"id":"c","content":{"text":"Ancient Greece"},"isCorrect":false},
+        {"id":"d","content":{"text":"The Indus Valley"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Indus Valley civilization is known for: built well-planned cities with advanced drainage and sewer systems."},
+      "difficultyTier": "medium",
+      "tags": ["ancient-civilizations","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5756078e9edaf3b6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which ancient civilization is known for this achievement: built an extensive road system and governed a vast, diverse empire with relative tolerance for local customs?"},
+      "options": [
+        {"id":"a","content":{"text":"Ancient Rome"},"isCorrect":false},
+        {"id":"b","content":{"text":"Ancient Egypt"},"isCorrect":false},
+        {"id":"c","content":{"text":"Ancient Greece"},"isCorrect":false},
+        {"id":"d","content":{"text":"the Persian Empire"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Persian Empire is known for: built an extensive road system and governed a vast, diverse empire with relative tolerance for local customs."},
+      "difficultyTier": "medium",
+      "tags": ["ancient-civilizations","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0b5aada819ac43cf",
+      "questionType": "matching",
+      "prompt": {"text":"Match each ancient civilization to one of its achievements."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Ancient Egypt"},"rightId":"r0","rightContent":{"text":"built the pyramids and developed hieroglyphic writing"}},
+        {"leftId":"l1","leftContent":{"text":"Ancient Greece"},"rightId":"r1","rightContent":{"text":"developed early democracy and major advances in philosophy and theater"}},
+        {"leftId":"l2","leftContent":{"text":"Ancient Rome"},"rightId":"r2","rightContent":{"text":"built an extensive road network and developed a legal system that influences laws today"}},
+        {"leftId":"l3","leftContent":{"text":"Ancient China (Han Dynasty)"},"rightId":"r3","rightContent":{"text":"developed paper, the compass, and traded extensively along the Silk Road"}},
+        {"leftId":"l4","leftContent":{"text":"the Maya civilization"},"rightId":"r4","rightContent":{"text":"built step pyramids and developed an advanced calendar and writing system"}},
+        {"leftId":"l5","leftContent":{"text":"Mesopotamia"},"rightId":"r5","rightContent":{"text":"developed one of the earliest writing systems, cuneiform, and early codes of law"}},
+        {"leftId":"l6","leftContent":{"text":"the Indus Valley civilization"},"rightId":"r6","rightContent":{"text":"built well-planned cities with advanced drainage and sewer systems"}},
+        {"leftId":"l7","leftContent":{"text":"the Persian Empire"},"rightId":"r7","rightContent":{"text":"built an extensive road system and governed a vast, diverse empire with relative tolerance for local customs"}}
+      ],
+      "explanation": {"text":"Ancient civilizations developed innovations in writing, government, architecture, and more that still influence the world today."},
+      "difficultyTier": "medium",
+      "tags": ["ancient-civilizations","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

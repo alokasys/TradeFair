@@ -1,0 +1,167 @@
+{
+  "skillId": "ss-5-us-constitution",
+  "subject": "social_studies",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_e09864f9b36c84dc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the supreme law of the United States?"},
+      "options": [
+        {"id":"a","content":{"text":"The Declaration of Independence"},"isCorrect":false},
+        {"id":"b","content":{"text":"State laws"},"isCorrect":false},
+        {"id":"c","content":{"text":"The Constitution"},"isCorrect":true},
+        {"id":"d","content":{"text":"The Bill of Rights"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The U.S. Constitution is the supreme law of the land. All other laws must be consistent with it."},
+      "difficultyTier": "medium",
+      "tags": ["constitution","government"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_db53d01628b28f1a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Bill of Rights is the first ___ amendments to the Constitution."},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"10"},"isCorrect":true},
+        {"id":"c","content":{"text":"15"},"isCorrect":false},
+        {"id":"d","content":{"text":"20"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Bill of Rights consists of the first 10 amendments to the Constitution, protecting individual freedoms."},
+      "difficultyTier": "medium",
+      "tags": ["constitution","bill-of-rights"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_15cb3b5b61c1d9f2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The First Amendment protects:"},
+      "options": [
+        {"id":"a","content":{"text":"The right to keep and bear arms"},"isCorrect":false},
+        {"id":"b","content":{"text":"Freedom of speech, religion, and press"},"isCorrect":true},
+        {"id":"c","content":{"text":"The right to a fair trial"},"isCorrect":false},
+        {"id":"d","content":{"text":"Freedom from unreasonable searches"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The First Amendment protects freedom of speech, religion, the press, peaceful assembly, and petitioning the government."},
+      "difficultyTier": "hard",
+      "tags": ["constitution","amendments"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_400cd5b91d10fe13",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Preamble to the Constitution begins with the words:"},
+      "options": [
+        {"id":"a","content":{"text":"\"We the People\""},"isCorrect":true},
+        {"id":"b","content":{"text":"\"Four score and seven years ago\""},"isCorrect":false},
+        {"id":"c","content":{"text":"\"Life, liberty, and the pursuit of happiness\""},"isCorrect":false},
+        {"id":"d","content":{"text":"\"One nation, under God\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Preamble opens with \"We the People,\" showing that the government's power comes from the people."},
+      "difficultyTier": "medium",
+      "tags": ["constitution","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8fa25de67b5f9bd9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"\"Checks and balances\" means:"},
+      "options": [
+        {"id":"a","content":{"text":"States have no power at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"The President has power over the other branches"},"isCorrect":false},
+        {"id":"c","content":{"text":"Citizens check their bank balance before voting"},"isCorrect":false},
+        {"id":"d","content":{"text":"Each branch can limit the power of the others"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Checks and balances let each branch limit the others: the President can veto laws, and courts can strike them down."},
+      "difficultyTier": "medium",
+      "tags": ["constitution","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ab0a5892cfb267b4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"To add an amendment to the Constitution:"},
+      "options": [
+        {"id":"a","content":{"text":"The President can add one by signing it"},"isCorrect":false},
+        {"id":"b","content":{"text":"Any single citizen can add one instantly"},"isCorrect":false},
+        {"id":"c","content":{"text":"Congress and the states must approve it"},"isCorrect":true},
+        {"id":"d","content":{"text":"No amendments can be added to it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An amendment needs two-thirds of Congress to propose it and three-fourths of the states to ratify it."},
+      "difficultyTier": "medium",
+      "tags": ["constitution","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7007acb9acbf4418",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Federalism means:"},
+      "options": [
+        {"id":"a","content":{"text":"Power is shared by national and state governments"},"isCorrect":true},
+        {"id":"b","content":{"text":"The federal government holds all the power"},"isCorrect":false},
+        {"id":"c","content":{"text":"State governments hold all the power"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cities make all of the country's laws"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Under federalism, power is divided: the national government handles things like the military, and states run things like schools."},
+      "difficultyTier": "medium",
+      "tags": ["constitution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9a4f4efedfbe2fa4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Bill of Rights refers to:"},
+      "options": [
+        {"id":"a","content":{"text":"The first 10 amendments to the Constitution"},"isCorrect":true},
+        {"id":"b","content":{"text":"The whole Constitution from start to finish"},"isCorrect":false},
+        {"id":"c","content":{"text":"A list of taxes citizens must pay"},"isCorrect":false},
+        {"id":"d","content":{"text":"The President's daily schedule"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Bill of Rights is the first ten amendments, added in 1791 to protect freedoms like speech and religion."},
+      "difficultyTier": "medium",
+      "tags": ["constitution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ffcb5ec18318a173",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The three branches of government created by the Constitution are:"},
+      "options": [
+        {"id":"a","content":{"text":"Local, state, and federal"},"isCorrect":false},
+        {"id":"b","content":{"text":"Legislative, Executive, and Judicial"},"isCorrect":true},
+        {"id":"c","content":{"text":"President, Vice President, and Cabinet"},"isCorrect":false},
+        {"id":"d","content":{"text":"Military, police, and courts"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The legislative branch makes laws, the executive carries them out, and the judicial interprets them."},
+      "difficultyTier": "medium",
+      "tags": ["constitution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_03b26555bb8b80e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In 1787, delegates met at the Constitutional Convention mainly to:"},
+      "options": [
+        {"id":"a","content":{"text":"Declare independence from Britain"},"isCorrect":false},
+        {"id":"b","content":{"text":"Create a stronger plan of government"},"isCorrect":true},
+        {"id":"c","content":{"text":"End the Civil War"},"isCorrect":false},
+        {"id":"d","content":{"text":"Elect the first President by popular vote"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Articles of Confederation left the national government too weak, so delegates wrote the Constitution in 1787."},
+      "difficultyTier": "medium",
+      "tags": ["constitution","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

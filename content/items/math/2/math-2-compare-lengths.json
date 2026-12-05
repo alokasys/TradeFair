@@ -1,0 +1,71 @@
+{
+  "skillId": "math-2-compare-lengths",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_d29500c260916aee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pencil is 7 inches long. A crayon is 3 inches long. How much longer is the pencil?"},
+      "options": [
+        {"id":"a","content":{"text":"3 inches"},"isCorrect":false},
+        {"id":"b","content":{"text":"4 inches"},"isCorrect":true},
+        {"id":"c","content":{"text":"7 inches"},"isCorrect":false},
+        {"id":"d","content":{"text":"10 inches"},"isCorrect":false}
+      ],
+      "explanation": {"text":"7 - 3 = 4 inches longer."},
+      "difficultyTier": "medium",
+      "tags": ["measurement","compare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f5bc4f1967120a24",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a better estimate for the length of a school bus: 3 feet or 30 feet?"},
+      "options": [
+        {"id":"a","content":{"text":"3 feet"},"isCorrect":false},
+        {"id":"b","content":{"text":"30 feet"},"isCorrect":true},
+        {"id":"c","content":{"text":"Both are equally good"},"isCorrect":false},
+        {"id":"d","content":{"text":"Neither"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A school bus is quite long — 30 feet is a reasonable estimate, while 3 feet is far too short (about the length of a chair)."},
+      "difficultyTier": "medium",
+      "tags": ["measurement","estimation"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_883a4c48e8f47811",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ribbon is 12 cm and another ribbon is 9 cm. What is the difference in their lengths?"},
+      "options": [
+        {"id":"a","content":{"text":"3 cm"},"isCorrect":true},
+        {"id":"b","content":{"text":"9 cm"},"isCorrect":false},
+        {"id":"c","content":{"text":"12 cm"},"isCorrect":false},
+        {"id":"d","content":{"text":"21 cm"},"isCorrect":false}
+      ],
+      "explanation": {"text":"12 - 9 = 3 cm difference."},
+      "difficultyTier": "medium",
+      "tags": ["measurement","compare"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_66ef34d6b037dba7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the better estimate for the length of a paperclip: 3 centimeters or 3 meters?"},
+      "options": [
+        {"id":"a","content":{"text":"3 centimeters"},"isCorrect":true},
+        {"id":"b","content":{"text":"3 meters"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"Neither"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A paperclip is small, so centimeters (a small unit) makes sense. 3 meters would be nearly as tall as a doorway."},
+      "difficultyTier": "easy",
+      "tags": ["measurement","estimation"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

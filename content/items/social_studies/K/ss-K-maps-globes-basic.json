@@ -1,0 +1,401 @@
+{
+  "skillId": "ss-K-maps-globes-basic",
+  "subject": "social_studies",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_cb92e55ab33b023d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A globe is a model of:"},
+      "options": [
+        {"id":"a","content":{"text":"A city"},"isCorrect":false},
+        {"id":"b","content":{"text":"The school"},"isCorrect":false},
+        {"id":"c","content":{"text":"Planet Earth"},"isCorrect":true},
+        {"id":"d","content":{"text":"The solar system"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A globe is a spherical model of Earth showing the continents and oceans."},
+      "difficultyTier": "easy",
+      "tags": ["maps","globes","geography"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_aaa00705ba58fb81",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does a map show?"},
+      "options": [
+        {"id":"a","content":{"text":"The weather for tomorrow"},"isCorrect":false},
+        {"id":"b","content":{"text":"Locations of places from above"},"isCorrect":true},
+        {"id":"c","content":{"text":"How tall buildings are"},"isCorrect":false},
+        {"id":"d","content":{"text":"Pictures of people's faces"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A map is a flat drawing that shows the location of places as seen from above."},
+      "difficultyTier": "easy",
+      "tags": ["maps","geography"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_51e74c2887c737b4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The blue areas on a globe or map usually represent:"},
+      "options": [
+        {"id":"a","content":{"text":"Land (fields and farms)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Mountains (tall land)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Water (oceans, lakes, rivers)"},"isCorrect":true},
+        {"id":"d","content":{"text":"Deserts (dry sand)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Blue typically represents water bodies such as oceans, seas, lakes, and rivers on maps and globes."},
+      "difficultyTier": "easy",
+      "tags": ["maps","symbols"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7574c294463daeee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On most maps and globes, blue usually represents:"},
+      "options": [
+        {"id":"a","content":{"text":"Deserts and dry sandy land"},"isCorrect":false},
+        {"id":"b","content":{"text":"Mountains and tall hills"},"isCorrect":false},
+        {"id":"c","content":{"text":"Water, like lakes and oceans"},"isCorrect":true},
+        {"id":"d","content":{"text":"Cities and towns"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Mapmakers color water blue, like the sea, so you can spot oceans, lakes, and rivers."},
+      "difficultyTier": "easy",
+      "tags": ["maps-globes","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4eb749bffd84e72b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On most maps, green often represents:"},
+      "options": [
+        {"id":"a","content":{"text":"Oceans and lakes"},"isCorrect":false},
+        {"id":"b","content":{"text":"Land, forests, or parks"},"isCorrect":true},
+        {"id":"c","content":{"text":"Roads and highways"},"isCorrect":false},
+        {"id":"d","content":{"text":"Snow and ice"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Green on a map usually shows land with plants, like forests and parks."},
+      "difficultyTier": "easy",
+      "tags": ["maps-globes","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b7245bde8c798a90",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A map key (or legend) is used to:"},
+      "options": [
+        {"id":"a","content":{"text":"Explain what the map's symbols mean"},"isCorrect":true},
+        {"id":"b","content":{"text":"Show which way is north"},"isCorrect":false},
+        {"id":"c","content":{"text":"Tell how far apart places are"},"isCorrect":false},
+        {"id":"d","content":{"text":"Show what time it is"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A map key is a small box that lists each symbol and color and tells what it stands for."},
+      "difficultyTier": "easy",
+      "tags": ["maps-globes","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5a88d73b0c46cc37",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is flat and can fold up, showing places from above?"},
+      "options": [
+        {"id":"a","content":{"text":"A globe"},"isCorrect":false},
+        {"id":"b","content":{"text":"A map"},"isCorrect":true},
+        {"id":"c","content":{"text":"A compass"},"isCorrect":false},
+        {"id":"d","content":{"text":"A telescope"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A map is a flat drawing of places seen from above, so it can fold up. A globe is round."},
+      "difficultyTier": "easy",
+      "tags": ["maps-globes","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8653817ed1074fa5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is round like a ball and shows the whole Earth at once?"},
+      "options": [
+        {"id":"a","content":{"text":"A book"},"isCorrect":false},
+        {"id":"b","content":{"text":"A map"},"isCorrect":false},
+        {"id":"c","content":{"text":"A photograph"},"isCorrect":false},
+        {"id":"d","content":{"text":"A globe"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A globe is a round model of Earth, so it shows the whole planet at once."},
+      "difficultyTier": "easy",
+      "tags": ["maps-globes","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8163f5db7c2067ee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A compass rose on a map is used to show:"},
+      "options": [
+        {"id":"a","content":{"text":"The four directions on the map"},"isCorrect":true},
+        {"id":"b","content":{"text":"The distance between two cities"},"isCorrect":false},
+        {"id":"c","content":{"text":"How old the map is"},"isCorrect":false},
+        {"id":"d","content":{"text":"The population of a country"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A compass rose points north, south, east, and west so you can tell directions on the map."},
+      "difficultyTier": "easy",
+      "tags": ["maps-globes","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6cec37c2568d853b",
+      "questionType": "true_false",
+      "prompt": {"text":"A globe shows Earth as a flat rectangle."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — a globe is round, like a ball, showing Earth’s true shape. A flat map is the one that can be a rectangle."},
+      "difficultyTier": "medium",
+      "tags": ["maps-globes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_85f1a6f573158ef6",
+      "questionType": "true_false",
+      "prompt": {"text":"Maps can help you find your way to a new place."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — maps show locations and can help people find their way."},
+      "difficultyTier": "easy",
+      "tags": ["maps-globes","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9c647a6296d73b29",
+      "questionType": "true_false",
+      "prompt": {"text":"Every map uses the exact same symbols as every other map, with no key needed."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — different maps can use different symbols, which is why a map key (legend) is so useful."},
+      "difficultyTier": "medium",
+      "tags": ["maps-globes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_63ac316925cde796",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If you wanted to see where the oceans and continents are on the whole Earth at once, which would you use?"},
+      "options": [
+        {"id":"a","content":{"text":"A ruler"},"isCorrect":false},
+        {"id":"b","content":{"text":"A globe"},"isCorrect":true},
+        {"id":"c","content":{"text":"A clock"},"isCorrect":false},
+        {"id":"d","content":{"text":"A thermometer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A globe shows the whole Earth, including every continent and ocean, at once."},
+      "difficultyTier": "easy",
+      "tags": ["maps-globes","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4c94b03a0683e61c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a map, a symbol that looks like a small airplane usually means:"},
+      "options": [
+        {"id":"a","content":{"text":"An airport"},"isCorrect":true},
+        {"id":"b","content":{"text":"A hospital"},"isCorrect":false},
+        {"id":"c","content":{"text":"A park or campground"},"isCorrect":false},
+        {"id":"d","content":{"text":"A school"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A symbol like a small airplane usually represents an airport on a map."},
+      "difficultyTier": "easy",
+      "tags": ["maps-globes","symbols","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bc6920c4153337ad",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a map, a symbol that looks like a red cross or a small building with a cross on it usually means:"},
+      "options": [
+        {"id":"a","content":{"text":"A hospital"},"isCorrect":true},
+        {"id":"b","content":{"text":"A park or campground"},"isCorrect":false},
+        {"id":"c","content":{"text":"A school"},"isCorrect":false},
+        {"id":"d","content":{"text":"A forest"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A symbol like a red cross or a small building with a cross on it usually represents a hospital on a map."},
+      "difficultyTier": "easy",
+      "tags": ["maps-globes","symbols","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5b7e9207f8c85b9b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a map, a symbol that looks like a small tent or picnic table usually means:"},
+      "options": [
+        {"id":"a","content":{"text":"A forest of trees"},"isCorrect":false},
+        {"id":"b","content":{"text":"A school building"},"isCorrect":false},
+        {"id":"c","content":{"text":"A park or campground"},"isCorrect":true},
+        {"id":"d","content":{"text":"A lake or river"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A symbol like a small tent or picnic table usually represents a park or campground on a map."},
+      "difficultyTier": "easy",
+      "tags": ["maps-globes","symbols","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d2693ce9cdd97204",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a map, a symbol that looks like a tiny book or pencil usually means:"},
+      "options": [
+        {"id":"a","content":{"text":"A school"},"isCorrect":true},
+        {"id":"b","content":{"text":"A forest"},"isCorrect":false},
+        {"id":"c","content":{"text":"A river"},"isCorrect":false},
+        {"id":"d","content":{"text":"A mountain"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A symbol like a tiny book or pencil usually represents a school on a map."},
+      "difficultyTier": "medium",
+      "tags": ["maps-globes","symbols","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f5d9d014b4c1329",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a map, a symbol that looks like a small tree or group of trees usually means:"},
+      "options": [
+        {"id":"a","content":{"text":"A forest"},"isCorrect":true},
+        {"id":"b","content":{"text":"A river"},"isCorrect":false},
+        {"id":"c","content":{"text":"A mountain"},"isCorrect":false},
+        {"id":"d","content":{"text":"A government building"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A symbol like a small tree or group of trees usually represents a forest on a map."},
+      "difficultyTier": "medium",
+      "tags": ["maps-globes","symbols","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0338a0470e7b88cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a map, a symbol that looks like a blue wavy line usually means:"},
+      "options": [
+        {"id":"a","content":{"text":"A river"},"isCorrect":true},
+        {"id":"b","content":{"text":"A mountain"},"isCorrect":false},
+        {"id":"c","content":{"text":"A government building"},"isCorrect":false},
+        {"id":"d","content":{"text":"A gas station"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A symbol like a blue wavy line usually represents a river on a map."},
+      "difficultyTier": "medium",
+      "tags": ["maps-globes","symbols","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_af2d1e1d3c9930fa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a map, a symbol that looks like a triangle with jagged edges usually means:"},
+      "options": [
+        {"id":"a","content":{"text":"A mountain"},"isCorrect":true},
+        {"id":"b","content":{"text":"A government building"},"isCorrect":false},
+        {"id":"c","content":{"text":"A gas station"},"isCorrect":false},
+        {"id":"d","content":{"text":"A restaurant"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A symbol like a triangle with jagged edges usually represents a mountain on a map."},
+      "difficultyTier": "medium",
+      "tags": ["maps-globes","symbols","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9dadb73c43ba6ce8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a map, a symbol that looks like a small building with a flag on top usually means:"},
+      "options": [
+        {"id":"a","content":{"text":"A hotel for travelers"},"isCorrect":false},
+        {"id":"b","content":{"text":"A gas station"},"isCorrect":false},
+        {"id":"c","content":{"text":"A restaurant"},"isCorrect":false},
+        {"id":"d","content":{"text":"A government building"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A symbol like a small building with a flag on top usually represents a government building on a map."},
+      "difficultyTier": "medium",
+      "tags": ["maps-globes","symbols","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e3970e33b5c25d11",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a map, a symbol that looks like a small car or a fuel pump icon usually means:"},
+      "options": [
+        {"id":"a","content":{"text":"A gas station"},"isCorrect":true},
+        {"id":"b","content":{"text":"A restaurant"},"isCorrect":false},
+        {"id":"c","content":{"text":"A hotel"},"isCorrect":false},
+        {"id":"d","content":{"text":"A harbor or port"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A symbol like a small car or a fuel pump icon usually represents a gas station on a map."},
+      "difficultyTier": "medium",
+      "tags": ["maps-globes","symbols","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_43a81dffbfa00173",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a map, a symbol that looks like a small fork and knife usually means:"},
+      "options": [
+        {"id":"a","content":{"text":"An airport"},"isCorrect":false},
+        {"id":"b","content":{"text":"A hotel"},"isCorrect":false},
+        {"id":"c","content":{"text":"A harbor or port"},"isCorrect":false},
+        {"id":"d","content":{"text":"A restaurant"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A symbol like a small fork and knife usually represents a restaurant on a map."},
+      "difficultyTier": "medium",
+      "tags": ["maps-globes","symbols","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_259b168ab12f3928",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a map, a symbol that looks like a small bed icon usually means:"},
+      "options": [
+        {"id":"a","content":{"text":"A hospital"},"isCorrect":false},
+        {"id":"b","content":{"text":"A harbor or port"},"isCorrect":false},
+        {"id":"c","content":{"text":"An airport"},"isCorrect":false},
+        {"id":"d","content":{"text":"A hotel"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A symbol like a small bed icon usually represents a hotel on a map."},
+      "difficultyTier": "easy",
+      "tags": ["maps-globes","symbols","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d3204d4cd920a15a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On a map, a symbol that looks like a small anchor usually means:"},
+      "options": [
+        {"id":"a","content":{"text":"An airport"},"isCorrect":false},
+        {"id":"b","content":{"text":"A harbor or port"},"isCorrect":true},
+        {"id":"c","content":{"text":"A hospital"},"isCorrect":false},
+        {"id":"d","content":{"text":"A park or campground"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A symbol like a small anchor usually represents a harbor or port on a map."},
+      "difficultyTier": "easy",
+      "tags": ["maps-globes","symbols","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

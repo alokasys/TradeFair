@@ -1,0 +1,113 @@
+{
+  "id": "wynken-blynken-and-nod",
+  "skillId": "ela-4-reading-literature",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "title": "Wynken, Blynken, and Nod",
+  "kind": "poem",
+  "attribution": "A poem by Eugene Field, from Poems of Childhood (1904)",
+  "source": {"type":"public-domain","author":"Eugene Field","work":"Poems of Childhood (Charles Scribner's Sons, 1904)","published":1904,"url":"https://www.gutenberg.org/ebooks/75578"},
+  "paragraphs": [
+    "Wynken, Blynken, and Nod one night\nSailed off in a wooden shoe—\nSailed on a river of crystal light,\nInto a sea of dew.\n“Where are you going, and what do you wish?”\nThe old moon asked the three.\n“We have come to fish for the herring fish\nThat live in this beautiful sea;\nNets of silver and gold have we!”\nSaid Wynken,\nBlynken,\nAnd Nod.",
+    "The old moon laughed and sang a song,\nAs they rocked in the wooden shoe,\nAnd the wind that sped them all night long\nRuffled the waves of dew.\nThe little stars were the herring fish\nThat lived in that beautiful sea—\n“Now cast your nets wherever you wish—\nNever afeard are we”;\nSo cried the stars to the fishermen three:\nWynken,\nBlynken,\nAnd Nod.",
+    "All night long their nets they threw\nTo the stars in the twinkling foam—\nThen down from the skies came the wooden shoe,\nBringing the fishermen home;\n’Twas all so pretty a sail it seemed\nAs if it could not be,\nAnd some folks thought ’twas a dream they’d dreamed\nOf sailing that beautiful sea—\nBut I shall name you the fishermen three:\nWynken,\nBlynken,\nAnd Nod.",
+    "Wynken and Blynken are two little eyes,\nAnd Nod is a little head,\nAnd the wooden shoe that sailed the skies\nIs a wee one’s trundle-bed.\nSo shut your eyes while mother sings\nOf wonderful sights that be,\nAnd you shall see the beautiful things\nAs you rock in the misty sea,\nWhere the old shoe rocked the fishermen three:\nWynken,\nBlynken,\nAnd Nod."
+  ],
+  "items": [
+    {
+      "id": "q_c3fd782b251eb4b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do Wynken, Blynken, and Nod sail in?"},
+      "options": [
+        {"id":"a","content":{"text":"a silver net"},"isCorrect":false},
+        {"id":"b","content":{"text":"a fishing boat"},"isCorrect":false},
+        {"id":"c","content":{"text":"a wooden shoe"},"isCorrect":true},
+        {"id":"d","content":{"text":"a golden bed"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first two lines of stanza 1 say they \"Sailed off in a wooden shoe.\""},
+      "difficultyTier": "easy",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.1"],
+      "dok": 1,
+      "hint": {"text":"Read the first two lines."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6c27331ecdb1b617",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In stanza 2, what are the \"herring fish\" in this sea?"},
+      "options": [
+        {"id":"a","content":{"text":"the waves of dew"},"isCorrect":false},
+        {"id":"b","content":{"text":"the old moon"},"isCorrect":false},
+        {"id":"c","content":{"text":"the silver nets"},"isCorrect":false},
+        {"id":"d","content":{"text":"the little stars"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Stanza 2 says, \"The little stars were the herring fish / That lived in that beautiful sea.\""},
+      "difficultyTier": "easy",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.1"],
+      "dok": 1,
+      "hint": {"text":"Read the middle of stanza 2."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_984c4d433501893a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In stanza 2 the stars say, \"Never afeard are we.\" What does \"afeard\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"awake"},"isCorrect":false},
+        {"id":"b","content":{"text":"alone"},"isCorrect":false},
+        {"id":"c","content":{"text":"asleep"},"isCorrect":false},
+        {"id":"d","content":{"text":"afraid"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Afeard\" is an old word for \"afraid.\" The stars are telling the fishermen they are not scared of being caught."},
+      "difficultyTier": "medium",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.4"],
+      "dok": 2,
+      "hint": {"text":"How might a fish feel about nets?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a731ca7f25c92b3c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Stanza 4 says, \"Wynken and Blynken are two little eyes, / And Nod is a little head.\" What is the poem really about?"},
+      "options": [
+        {"id":"a","content":{"text":"three fishermen lost at sea"},"isCorrect":false},
+        {"id":"b","content":{"text":"a mother catching fish at night"},"isCorrect":false},
+        {"id":"c","content":{"text":"a shoe that floated down a river"},"isCorrect":false},
+        {"id":"d","content":{"text":"a small child falling asleep"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The last stanza explains the picture: the eyes and head belong to a little child, and the wooden shoe is a trundle-bed. The sea trip is a bedtime dream."},
+      "difficultyTier": "hard",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.4"],
+      "dok": 3,
+      "hint": {"text":"What is the wooden shoe in stanza 4?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_388ff49b32df6f64",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How does stanza 4 change the way you read stanzas 1 to 3?"},
+      "options": [
+        {"id":"a","content":{"text":"It shows the voyage was a bedtime dream."},"isCorrect":true},
+        {"id":"b","content":{"text":"It shows the fishermen caught no fish at all."},"isCorrect":false},
+        {"id":"c","content":{"text":"It tells what happened the next morning."},"isCorrect":false},
+        {"id":"d","content":{"text":"It shows the moon had tricked the sailors."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Stanzas 1 to 3 tell of a voyage in the sky. Stanza 4 says who the sailors and the boat really are, so the whole voyage becomes a lullaby about sleep."},
+      "difficultyTier": "hard",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.5"],
+      "dok": 3,
+      "hint": {"text":"Who are Wynken, Blynken and Nod, by the end?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

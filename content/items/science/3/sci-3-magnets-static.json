@@ -1,0 +1,958 @@
+{
+  "skillId": "sci-3-magnets-static",
+  "subject": "science",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_795a17710353291f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which object will a magnet pick up? 🧲"},
+      "options": [
+        {"id":"a","content":{"text":"a plastic spoon"},"isCorrect":false},
+        {"id":"b","content":{"text":"a steel paper clip"},"isCorrect":true},
+        {"id":"c","content":{"text":"a wooden pencil"},"isCorrect":false},
+        {"id":"d","content":{"text":"a rubber band"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Magnets attract iron and steel. Plastic, wood and rubber are not attracted."},
+      "difficultyTier": "easy",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 1,
+      "hint": {"text":"Which one is made of metal with iron in it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6acb81c312eb87e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two magnets are held with their north poles facing each other. What happens?"},
+      "options": [
+        {"id":"a","content":{"text":"They pull together."},"isCorrect":false},
+        {"id":"b","content":{"text":"Nothing happens."},"isCorrect":false},
+        {"id":"c","content":{"text":"They get hot."},"isCorrect":false},
+        {"id":"d","content":{"text":"They push apart."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Like poles (north and north) repel, so the magnets push apart."},
+      "difficultyTier": "easy",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 1,
+      "hint": {"text":"Like poles act one way, unlike poles another."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_93f4c1a402283a42",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A north pole and a south pole of two magnets are brought close. What happens?"},
+      "options": [
+        {"id":"a","content":{"text":"They push apart."},"isCorrect":false},
+        {"id":"b","content":{"text":"Nothing happens."},"isCorrect":false},
+        {"id":"c","content":{"text":"They pull together."},"isCorrect":true},
+        {"id":"d","content":{"text":"They lose their poles."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Opposite poles attract, so the magnets pull together."},
+      "difficultyTier": "easy",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 1,
+      "hint": {"text":"Opposites attract."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_31174ff98b44dc0b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A magnet pulls a paper clip without touching it. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Magnets must touch objects to move them."},"isCorrect":false},
+        {"id":"b","content":{"text":"Magnets can push or pull without touching."},"isCorrect":true},
+        {"id":"c","content":{"text":"Paper clips can move all by themselves."},"isCorrect":false},
+        {"id":"d","content":{"text":"Air pushes the clip toward the magnet."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Magnetic force acts across a gap, so the magnet moves the clip without touching it."},
+      "difficultyTier": "medium",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"Was the magnet touching the clip?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4d11865451d351cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is NOT attracted to a magnet?"},
+      "options": [
+        {"id":"a","content":{"text":"an aluminum can"},"isCorrect":true},
+        {"id":"b","content":{"text":"an iron nail"},"isCorrect":false},
+        {"id":"c","content":{"text":"a steel screw"},"isCorrect":false},
+        {"id":"d","content":{"text":"a steel paper clip"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Aluminum is a metal, but magnets don't attract it. Iron and steel are attracted."},
+      "difficultyTier": "medium",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"Not every metal sticks to a magnet."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_968af437dd18bd5b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A magnet is moved closer and closer to a paper clip. What happens to the pull on the clip?"},
+      "options": [
+        {"id":"a","content":{"text":"It gets stronger."},"isCorrect":true},
+        {"id":"b","content":{"text":"It gets weaker."},"isCorrect":false},
+        {"id":"c","content":{"text":"It stays the same."},"isCorrect":false},
+        {"id":"d","content":{"text":"It turns into a push."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Magnetic force is stronger when the magnet is closer."},
+      "difficultyTier": "easy",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"Does a magnet pull harder up close or far away?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_71c97a72f0afcb47",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class tested how far away a magnet could pull a paper clip. At 1 cm the clip jumped. At 3 cm it moved a little. At 6 cm nothing happened. What pattern does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"The force gets stronger as distance grows."},"isCorrect":false},
+        {"id":"b","content":{"text":"The force gets weaker as distance grows."},"isCorrect":true},
+        {"id":"c","content":{"text":"Distance does not change the force at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"The clip pulls the magnet from far away."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The farther away, the weaker the pull, until it is too weak to move the clip."},
+      "difficultyTier": "medium",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"Compare 1 cm and 6 cm."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6eae6dd37b7dc9df",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A magnet is held under a thin piece of paper with a paper clip on top. When the magnet moves, the clip moves too. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Paper is attracted to the magnet."},"isCorrect":false},
+        {"id":"b","content":{"text":"Magnetic force can pass through paper."},"isCorrect":true},
+        {"id":"c","content":{"text":"Paper blocks all magnetic force."},"isCorrect":false},
+        {"id":"d","content":{"text":"The clip is made of plastic."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The magnet pulls the clip right through the paper."},
+      "difficultyTier": "medium",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"What is between the magnet and the clip?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8c4c9d1983500ae9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ben turns one magnet around. Before, the two magnets pulled together. What happens now?"},
+      "options": [
+        {"id":"a","content":{"text":"They push apart."},"isCorrect":true},
+        {"id":"b","content":{"text":"They still pull together."},"isCorrect":false},
+        {"id":"c","content":{"text":"They stick even harder."},"isCorrect":false},
+        {"id":"d","content":{"text":"They both turn to iron."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Turning one magnet around switches which poles face each other, so attract becomes repel."},
+      "difficultyTier": "hard",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"Which poles face each other now?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_942a556d424d8da0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a compass needle point north?"},
+      "options": [
+        {"id":"a","content":{"text":"It is pushed by the wind from the north."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is a small magnet pulled by Earth's magnetism."},"isCorrect":true},
+        {"id":"c","content":{"text":"It is heavier at the end that points north."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is pulled by the light of the sun."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Earth acts like a giant magnet, and the magnetic compass needle lines up with it."},
+      "difficultyTier": "hard",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"What is a compass needle made of?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8871ac8a20ee26ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two ring magnets are slid onto a pencil. The top one floats above the bottom one. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"Their unlike poles face each other and attract."},"isCorrect":false},
+        {"id":"b","content":{"text":"The pencil is pushing the top magnet up."},"isCorrect":false},
+        {"id":"c","content":{"text":"Their like poles face each other and repel."},"isCorrect":true},
+        {"id":"d","content":{"text":"Air is blowing the top magnet upward."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The like poles push apart, which holds the top magnet up in the air."},
+      "difficultyTier": "hard",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 3,
+      "hint": {"text":"Are they pulling together or pushing apart?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cc063e57e43db094",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question asks about a cause and effect with magnets?"},
+      "options": [
+        {"id":"a","content":{"text":"What color are the magnets in the class box?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Does moving the magnet closer make the pull stronger?"},"isCorrect":true},
+        {"id":"c","content":{"text":"How many magnets are in the box on the shelf?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Who brought the magnets to school this week?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"It asks how one change (distance) causes an effect (strength)."},
+      "difficultyTier": "hard",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 3,
+      "hint": {"text":"Look for \"does … make …\"."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cc285a6a78353d66",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mia rubs a balloon on her hair. Then her hair rises toward the balloon. What causes this? 🎈"},
+      "options": [
+        {"id":"a","content":{"text":"static electricity"},"isCorrect":true},
+        {"id":"b","content":{"text":"magnetic force"},"isCorrect":false},
+        {"id":"c","content":{"text":"gravity pulling up"},"isCorrect":false},
+        {"id":"d","content":{"text":"wind from a fan"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rubbing builds up static electricity, which pulls her hair toward the balloon without touching."},
+      "difficultyTier": "easy",
+      "tags": ["static-electricity"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 1,
+      "hint": {"text":"This happens when some things are rubbed together."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2b01779b0b744bd7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rubbed balloon is held near tiny bits of paper. What happens?"},
+      "options": [
+        {"id":"a","content":{"text":"The paper bits fly far away from it."},"isCorrect":false},
+        {"id":"b","content":{"text":"Nothing happens to the paper bits."},"isCorrect":false},
+        {"id":"c","content":{"text":"The paper bits turn into a magnet."},"isCorrect":false},
+        {"id":"d","content":{"text":"The paper bits jump up to the balloon."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The charged balloon attracts the light paper bits without touching them."},
+      "difficultyTier": "easy",
+      "tags": ["static-electricity"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"What did the balloon do to Mia's hair?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bdf7ca65feb90606",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Socks come out of the dryer stuck to a shirt. What causes this?"},
+      "options": [
+        {"id":"a","content":{"text":"magnets sewn into the clothes"},"isCorrect":false},
+        {"id":"b","content":{"text":"glue left in the dryer drum"},"isCorrect":false},
+        {"id":"c","content":{"text":"water that froze the clothes"},"isCorrect":false},
+        {"id":"d","content":{"text":"static electricity from tumbling"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Clothes rubbing in the dryer build up static electricity, so they cling."},
+      "difficultyTier": "easy",
+      "tags": ["static-electricity"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"Clothes rub together in a dryer."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_29179316ecef36e3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You walk across a rug in socks and touch a doorknob. You feel a small shock. What caused it?"},
+      "options": [
+        {"id":"a","content":{"text":"a strong magnet hidden inside the door"},"isCorrect":false},
+        {"id":"b","content":{"text":"the metal doorknob was very cold"},"isCorrect":false},
+        {"id":"c","content":{"text":"the rug had a lot of water on it"},"isCorrect":false},
+        {"id":"d","content":{"text":"static electricity built up from rubbing"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Rubbing your feet on the rug builds up charge, which jumps to the metal doorknob."},
+      "difficultyTier": "medium",
+      "tags": ["static-electricity"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"What did your feet do on the rug?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_53734910bb5d480c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two balloons are both rubbed on hair. When held near each other, they push apart. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Static electricity can just pull things."},"isCorrect":false},
+        {"id":"b","content":{"text":"Balloons are made of magnets."},"isCorrect":false},
+        {"id":"c","content":{"text":"Static electricity can push as well as pull."},"isCorrect":true},
+        {"id":"d","content":{"text":"Hair is attracted to air."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Objects with the same kind of charge push each other away."},
+      "difficultyTier": "hard",
+      "tags": ["static-electricity"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"Did they pull together or push apart?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_20d5b39eba4faf1e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rubbed comb bends a thin stream of tap water without touching it. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Magnetism bends water from far away."},"isCorrect":false},
+        {"id":"b","content":{"text":"The comb is much heavier than water."},"isCorrect":false},
+        {"id":"c","content":{"text":"Static electricity acts without touching."},"isCorrect":true},
+        {"id":"d","content":{"text":"The water is attracted to plastic."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The charged comb pulls the water stream across the gap."},
+      "difficultyTier": "hard",
+      "tags": ["static-electricity"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"Did the comb touch the water?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4c7bb10204b0e77f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ella rubs a balloon on her hair 5 times and it picks up 3 paper bits. She rubs another balloon 20 times and it picks up 12 bits. What pattern does this suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"More rubbing gives a weaker pull."},"isCorrect":false},
+        {"id":"b","content":{"text":"Rubbing does not change the pull."},"isCorrect":false},
+        {"id":"c","content":{"text":"Both balloons pull the same."},"isCorrect":false},
+        {"id":"d","content":{"text":"More rubbing gives a stronger pull."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The balloon rubbed more picked up more paper, so its pull was stronger."},
+      "difficultyTier": "hard",
+      "tags": ["static-electricity"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 3,
+      "hint": {"text":"Compare 5 rubs and 20 rubs."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_69c4eac67c89408f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How are magnetism and static electricity alike?"},
+      "options": [
+        {"id":"a","content":{"text":"Both can pull or push without touching."},"isCorrect":true},
+        {"id":"b","content":{"text":"Both work just on things made of iron."},"isCorrect":false},
+        {"id":"c","content":{"text":"Both work just when objects touch."},"isCorrect":false},
+        {"id":"d","content":{"text":"Both happen just in very cold places."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Magnetic and electric forces both act across a distance."},
+      "difficultyTier": "medium",
+      "tags": ["static-electricity"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"Think about the paper clip and the balloon."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_282b57f76843c7eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How are magnetism and static electricity different?"},
+      "options": [
+        {"id":"a","content":{"text":"Magnets pull paper; a rubbed balloon pulls steel nails."},"isCorrect":false},
+        {"id":"b","content":{"text":"Magnets pull iron; a rubbed balloon pulls paper and hair."},"isCorrect":true},
+        {"id":"c","content":{"text":"Magnets need rubbing; balloons are born magnetic."},"isCorrect":false},
+        {"id":"d","content":{"text":"There is no difference between the two at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Magnets attract iron and steel. Static charge attracts light things like paper and hair."},
+      "difficultyTier": "hard",
+      "tags": ["static-electricity"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"What does each one pull?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_523ef1e778d1e6b7",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are examples of a push or pull without touching? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"two magnets pushing apart"},"isCorrect":true},
+        {"id":"b","content":{"text":"a hand pushing a door"},"isCorrect":false},
+        {"id":"c","content":{"text":"a magnet pulling a nail"},"isCorrect":true},
+        {"id":"d","content":{"text":"a foot kicking a ball"},"isCorrect":false},
+        {"id":"e","content":{"text":"a rubbed balloon lifting hair"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Magnetic and electric forces act without touching. Hands and feet push by touching."},
+      "difficultyTier": "medium",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"Which ones have a gap?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0049f25a30b7634b",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which objects would a magnet attract? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a steel pin"},"isCorrect":true},
+        {"id":"b","content":{"text":"a steel bottle cap"},"isCorrect":true},
+        {"id":"c","content":{"text":"a glass marble"},"isCorrect":false},
+        {"id":"d","content":{"text":"an iron nail"},"isCorrect":true},
+        {"id":"e","content":{"text":"a copper penny"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Magnets attract iron and steel. Copper and glass are not attracted."},
+      "difficultyTier": "easy",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 1,
+      "hint": {"text":"Look for iron and steel."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_53c608620e091096",
+      "questionType": "matching",
+      "prompt": {"text":"Match each event with its cause."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a balloon lifts hair"},"rightId":"r0","rightContent":{"text":"static electricity"}},
+        {"leftId":"l1","leftContent":{"text":"a nail jumps to a bar"},"rightId":"r1","rightContent":{"text":"magnetism"}},
+        {"leftId":"l2","leftContent":{"text":"a compass points north"},"rightId":"r2","rightContent":{"text":"Earth's magnetism"}},
+        {"leftId":"l3","leftContent":{"text":"socks stick after the dryer"},"rightId":"r3","rightContent":{"text":"static from rubbing"}}
+      ],
+      "explanation": {"text":"Magnetism and static electricity can both cause pushes and pulls without touching."},
+      "difficultyTier": "hard",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"Which ones involve a magnet?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_28298b800a15ffdd",
+      "questionType": "matching",
+      "prompt": {"text":"Match each pair of poles with what happens."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"north and south"},"rightId":"r0","rightContent":{"text":"pull together"}},
+        {"leftId":"l1","leftContent":{"text":"north and north"},"rightId":"r1","rightContent":{"text":"push apart"}},
+        {"leftId":"l2","leftContent":{"text":"south and south"},"rightId":"r2","rightContent":{"text":"push apart"}},
+        {"leftId":"l3","leftContent":{"text":"south and north"},"rightId":"r3","rightContent":{"text":"pull together"}}
+      ],
+      "explanation": {"text":"Unlike poles attract and like poles repel."},
+      "difficultyTier": "easy",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 1,
+      "hint": {"text":"Like or unlike?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f1b9334c2a639240",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these distances in order from strongest magnet pull to weakest."},
+      "items": [
+        {"id":"a","content":{"text":"1 cm away"},"correctPosition":0},
+        {"id":"b","content":{"text":"3 cm away"},"correctPosition":1},
+        {"id":"c","content":{"text":"6 cm away"},"correctPosition":2},
+        {"id":"d","content":{"text":"10 cm away"},"correctPosition":3}
+      ],
+      "explanation": {"text":"The closer the magnet, the stronger the pull."},
+      "difficultyTier": "medium",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"Which is closest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4216dc8af8e9e25e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Leo tests how many paper clips a magnet holds through layers of paper. 1 layer: 8 clips. 5 layers: 5 clips. 10 layers: 2 clips. Why does the number drop?"},
+      "options": [
+        {"id":"a","content":{"text":"Paper is attracted to the clips."},"isCorrect":false},
+        {"id":"b","content":{"text":"More layers make the magnet stronger."},"isCorrect":false},
+        {"id":"c","content":{"text":"The clips get heavier with more paper."},"isCorrect":false},
+        {"id":"d","content":{"text":"More layers put the magnet farther away."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Each layer adds distance, and the pull gets weaker with distance."},
+      "difficultyTier": "hard",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 3,
+      "hint": {"text":"What does each layer add between the magnet and the clips?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_79c2cba7b0a27cce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A magnet is put in a bowl of water. A paper clip in the water still moves toward it. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Water blocks all magnetic force."},"isCorrect":false},
+        {"id":"b","content":{"text":"The clip is made of plastic."},"isCorrect":false},
+        {"id":"c","content":{"text":"Magnetic force works through water."},"isCorrect":true},
+        {"id":"d","content":{"text":"Water is a kind of magnet."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The magnet pulls the clip even through water."},
+      "difficultyTier": "medium",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 2,
+      "hint": {"text":"What is between them?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4bab290c5f3c27c7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a magnet stick to a refrigerator door?"},
+      "options": [
+        {"id":"a","content":{"text":"The door is made of steel."},"isCorrect":true},
+        {"id":"b","content":{"text":"The door is made of wood."},"isCorrect":false},
+        {"id":"c","content":{"text":"The door is very cold."},"isCorrect":false},
+        {"id":"d","content":{"text":"The door is covered in glue."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Most fridge doors are steel, which magnets attract."},
+      "difficultyTier": "easy",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 1,
+      "hint": {"text":"What material do magnets stick to?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_215dbdd6a7956f79",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: Two north poles facing each other will ____ each other."},
+      "answer": {"acceptedValues":["repel","push","push away","push apart"],"displayAnswer":"repel"},
+      "explanation": {"text":"Like poles repel, or push each other away."},
+      "difficultyTier": "medium",
+      "tags": ["magnets"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-PS2-3"],
+      "dok": 1,
+      "hint": {"text":"Like poles do not attract."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_faa2f0d559f60e83",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cabinet door keeps swinging open. How could a magnet help? 🚪"},
+      "options": [
+        {"id":"a","content":{"text":"tape a magnet to a wooden spoon nearby"},"isCorrect":false},
+        {"id":"b","content":{"text":"put a magnet in the cabinet drawer"},"isCorrect":false},
+        {"id":"c","content":{"text":"put a magnet on the frame and steel on the door"},"isCorrect":true},
+        {"id":"d","content":{"text":"hang a magnet on the wall far away"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The magnet pulls the steel on the door and holds it shut."},
+      "difficultyTier": "medium",
+      "tags": ["design"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Where should the magnet and the steel meet?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e4b5904cffc1911e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A recycling plant must separate steel cans from aluminum cans. Which idea uses magnets?"},
+      "options": [
+        {"id":"a","content":{"text":"a big magnet that lifts out the steel cans"},"isCorrect":true},
+        {"id":"b","content":{"text":"a big fan that blows away the aluminum"},"isCorrect":false},
+        {"id":"c","content":{"text":"a big net that catches all of the cans"},"isCorrect":false},
+        {"id":"d","content":{"text":"a big sink that washes all of the cans"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Magnets attract steel but not aluminum, so they pull the steel cans out."},
+      "difficultyTier": "medium",
+      "tags": ["design"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Which cans stick to magnets?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_db4fb33d92b339da",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Tom dropped a box of steel pins in the grass. Which tool would help him pick them up?"},
+      "options": [
+        {"id":"a","content":{"text":"a plastic rake"},"isCorrect":false},
+        {"id":"b","content":{"text":"a magnet on a stick"},"isCorrect":true},
+        {"id":"c","content":{"text":"a wooden spoon"},"isCorrect":false},
+        {"id":"d","content":{"text":"a paper cup"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A magnet attracts the steel pins and pulls them out of the grass."},
+      "difficultyTier": "easy",
+      "tags": ["design"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Which tool pulls steel?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f8f3cb88c2600fe1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a problem magnets could help solve?"},
+      "options": [
+        {"id":"a","content":{"text":"keeping a cup of ice cream from melting"},"isCorrect":false},
+        {"id":"b","content":{"text":"making a bean plant grow much faster"},"isCorrect":false},
+        {"id":"c","content":{"text":"making rain fall on a dry garden"},"isCorrect":false},
+        {"id":"d","content":{"text":"keeping a toy train's cars linked together"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Magnets on each train car can pull them together so they stay linked."},
+      "difficultyTier": "medium",
+      "tags": ["design"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Which one needs a pull between two things?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cb1c4aaf5371ffa2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Kim wants a pencil case lid that stays shut but opens easily. Which design uses what she knows about magnets?"},
+      "options": [
+        {"id":"a","content":{"text":"magnets that repel placed in the lid and case"},"isCorrect":false},
+        {"id":"b","content":{"text":"one magnet in the lid and plastic in the case"},"isCorrect":false},
+        {"id":"c","content":{"text":"heavy glue around the edge of the lid"},"isCorrect":false},
+        {"id":"d","content":{"text":"small magnets in the lid and the case that attract"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Attracting magnets hold the lid shut but pull apart with a little force."},
+      "difficultyTier": "hard",
+      "tags": ["design"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 3,
+      "hint": {"text":"Which poles hold things together?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0bbcffb1b82776f5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class wants to make a toy car move without touching it. Which plan uses magnets?"},
+      "options": [
+        {"id":"a","content":{"text":"tape a magnet to the car and push the car with a finger"},"isCorrect":false},
+        {"id":"b","content":{"text":"tie a long string to the car and pull it slowly along"},"isCorrect":false},
+        {"id":"c","content":{"text":"blow on the car through a straw to make it move"},"isCorrect":false},
+        {"id":"d","content":{"text":"tape a magnet to the car and push it with another magnet's like pole"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Like poles repel, so a second magnet can push the car without touching it."},
+      "difficultyTier": "hard",
+      "tags": ["design"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 3,
+      "hint": {"text":"Which way pushes without touching?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8cd3400ced096a6d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Before building a magnetic latch, what should a designer decide first?"},
+      "options": [
+        {"id":"a","content":{"text":"what color the latch should be painted"},"isCorrect":false},
+        {"id":"b","content":{"text":"what the latch needs to do and the limits"},"isCorrect":true},
+        {"id":"c","content":{"text":"how many friends will see the latch"},"isCorrect":false},
+        {"id":"d","content":{"text":"what music to play while building"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Designers define the problem first: what success looks like (criteria) and the limits (constraints)."},
+      "difficultyTier": "hard",
+      "tags": ["design"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Start with the problem."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cdf7cbf3a3421693",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ava's magnetic door latch must hold the door shut in a breeze but open with a gentle pull. What is this?"},
+      "options": [
+        {"id":"a","content":{"text":"the criteria for success"},"isCorrect":true},
+        {"id":"b","content":{"text":"the cost of the magnet"},"isCorrect":false},
+        {"id":"c","content":{"text":"the color of the door"},"isCorrect":false},
+        {"id":"d","content":{"text":"the name of the latch"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Criteria are what a design must do to succeed."},
+      "difficultyTier": "hard",
+      "tags": ["design"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"It says what the latch must do."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e14108896bc34070",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ava's latch can only use magnets from the class box and must be finished in one hour. What are these?"},
+      "options": [
+        {"id":"a","content":{"text":"constraints, or limits"},"isCorrect":true},
+        {"id":"b","content":{"text":"criteria for success"},"isCorrect":false},
+        {"id":"c","content":{"text":"test results"},"isCorrect":false},
+        {"id":"d","content":{"text":"the problem itself"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Constraints are limits on the design, like time and materials."},
+      "difficultyTier": "hard",
+      "tags": ["design"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"They limit what she can use and how long she has."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a64e8c641dde6003",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A magnetic latch was too weak and the door swung open. What could make it stronger?"},
+      "options": [
+        {"id":"a","content":{"text":"use a stronger magnet, closer to the steel"},"isCorrect":true},
+        {"id":"b","content":{"text":"use a weaker magnet that is smaller"},"isCorrect":false},
+        {"id":"c","content":{"text":"move the magnet farther from the steel"},"isCorrect":false},
+        {"id":"d","content":{"text":"replace the steel with a wooden block"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A stronger magnet, or less distance, gives a stronger pull."},
+      "difficultyTier": "hard",
+      "tags": ["design"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 3,
+      "hint": {"text":"What makes magnetic force stronger?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cc7b45aca9075ae7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why might a designer choose a magnet instead of a hook to close a bag?"},
+      "options": [
+        {"id":"a","content":{"text":"It weighs more and makes the bag heavy."},"isCorrect":false},
+        {"id":"b","content":{"text":"It works on aluminum, plastic and wood."},"isCorrect":false},
+        {"id":"c","content":{"text":"It closes on its own and opens easily."},"isCorrect":true},
+        {"id":"d","content":{"text":"It needs to be tied by hand each time."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Magnets snap shut by themselves and pull apart with a gentle tug."},
+      "difficultyTier": "medium",
+      "tags": ["design"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"What does a magnet do when it gets close to steel?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2ef67dacef19ebe2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A nurse wants to pick up dropped steel needles safely. Which tool would be best?"},
+      "options": [
+        {"id":"a","content":{"text":"a pair of rubber gloves"},"isCorrect":false},
+        {"id":"b","content":{"text":"a wooden ruler"},"isCorrect":false},
+        {"id":"c","content":{"text":"a magnetic wand"},"isCorrect":true},
+        {"id":"d","content":{"text":"a cotton ball"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A magnetic wand picks up steel needles without fingers touching the sharp points."},
+      "difficultyTier": "easy",
+      "tags": ["design"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Which tool pulls steel without touching it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b495de434f6a3707",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why wouldn't a magnet work as a latch on a wooden door with a wooden frame?"},
+      "options": [
+        {"id":"a","content":{"text":"Wood makes magnets stronger."},"isCorrect":false},
+        {"id":"b","content":{"text":"Wood blocks all light."},"isCorrect":false},
+        {"id":"c","content":{"text":"Magnets don't attract wood."},"isCorrect":true},
+        {"id":"d","content":{"text":"Wooden doors are too light."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A magnet needs iron or steel, or another magnet, to pull on."},
+      "difficultyTier": "medium",
+      "tags": ["design"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"What do magnets attract?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_460ee8bf09f260ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A magnetic latch won't hold a wooden door shut against its wooden frame. How could you fix it?"},
+      "options": [
+        {"id":"a","content":{"text":"add a steel plate where the door meets the magnet"},"isCorrect":true},
+        {"id":"b","content":{"text":"paint the whole door with bright blue paint"},"isCorrect":false},
+        {"id":"c","content":{"text":"make the door out of a thicker piece of wood"},"isCorrect":false},
+        {"id":"d","content":{"text":"move the magnet to the far wall of the room"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A steel plate gives the magnet something to attract."},
+      "difficultyTier": "hard",
+      "tags": ["design"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 3,
+      "hint": {"text":"What does the magnet need to pull on?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_054c087625152e80",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are good criteria for a magnetic note holder on a fridge? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"It is easy to move."},"isCorrect":true},
+        {"id":"b","content":{"text":"It does not slide down."},"isCorrect":true},
+        {"id":"c","content":{"text":"It is purple."},"isCorrect":false},
+        {"id":"d","content":{"text":"It holds a sheet of paper."},"isCorrect":true},
+        {"id":"e","content":{"text":"It is made of wood."},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Criteria describe what the design must do: hold paper, stay put and move easily."},
+      "difficultyTier": "medium",
+      "tags": ["design"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Which describe what it must do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7c1df643ec192cf6",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps for designing a magnetic latch in order."},
+      "items": [
+        {"id":"a","content":{"text":"Define the problem and limits."},"correctPosition":0},
+        {"id":"b","content":{"text":"Sketch a design."},"correctPosition":1},
+        {"id":"c","content":{"text":"Build and test it."},"correctPosition":2},
+        {"id":"d","content":{"text":"Improve it based on the test."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Define, plan, build and test, then improve."},
+      "difficultyTier": "medium",
+      "tags": ["design"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"What comes before sketching?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_859e8bc1edbb991a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which design problem could be solved with static electricity instead of a magnet?"},
+      "options": [
+        {"id":"a","content":{"text":"holding a steel door shut all day"},"isCorrect":false},
+        {"id":"b","content":{"text":"sorting steel cans from aluminum cans"},"isCorrect":false},
+        {"id":"c","content":{"text":"picking up tiny bits of paper from a table"},"isCorrect":true},
+        {"id":"d","content":{"text":"making a compass point north"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A charged balloon or comb can pick up small paper bits. The others need magnets."},
+      "difficultyTier": "hard",
+      "tags": ["static-electricity"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-PS2-3","NGSS.3-PS2-4"],
+      "dok": 3,
+      "hint": {"text":"What does a rubbed balloon pick up?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e4eccf7e737d3b1a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A train set's cars push apart when Jay tries to connect them. What should he do?"},
+      "options": [
+        {"id":"a","content":{"text":"push harder until like poles stick together"},"isCorrect":false},
+        {"id":"b","content":{"text":"remove all of the magnets from the cars"},"isCorrect":false},
+        {"id":"c","content":{"text":"paint the magnets a different color"},"isCorrect":false},
+        {"id":"d","content":{"text":"turn one car around so unlike poles meet"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Like poles repel. Turning a car around puts unlike poles together, so they attract."},
+      "difficultyTier": "medium",
+      "tags": ["design"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Which poles attract?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_783972d7f85c990f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are many cabinet latches made with magnets?"},
+      "options": [
+        {"id":"a","content":{"text":"They make the cabinet door much heavier."},"isCorrect":false},
+        {"id":"b","content":{"text":"They hold doors shut without a key or a lock."},"isCorrect":true},
+        {"id":"c","content":{"text":"They make the doors open by themselves."},"isCorrect":false},
+        {"id":"d","content":{"text":"They let wood stick to wood."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Magnets pull the door shut, so no key or lock is needed."},
+      "difficultyTier": "easy",
+      "tags": ["design"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"What does the magnet do to the door?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e5a8ee79376565f0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A tool needs to pick up steel screws but not plastic beads mixed with them. Why is a magnet a good choice?"},
+      "options": [
+        {"id":"a","content":{"text":"It attracts plastic but not steel."},"isCorrect":false},
+        {"id":"b","content":{"text":"It attracts steel but not plastic."},"isCorrect":true},
+        {"id":"c","content":{"text":"It attracts both steel and plastic."},"isCorrect":false},
+        {"id":"d","content":{"text":"It pushes away all of the steel."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Magnets attract steel only, so they separate the screws from the beads."},
+      "difficultyTier": "medium",
+      "tags": ["design"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"What does a magnet attract?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

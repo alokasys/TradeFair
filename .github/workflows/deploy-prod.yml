@@ -1,0 +1,286 @@
+name: Deploy to Production
+
+on:
+  # Manual only — deliberate click, not a side effect of pushing to main.
+  workflow_dispatch:
+    inputs:
+      baseline_through:
+        description: >-
+          One-time only: record migrations V1..N as already applied without
+          running them (production's V1–V10 were applied by hand). Leave empty.
+        required: false
+        default: ''
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false   # never cancel a live deploy mid-flight
+
+env:
+  GCP_PROJECT: mindmesh-edu
+  GCP_REGION: us-central1
+  ARTIFACT_REPO: mindmesh
+  # Teacher accounts are off in production: the API refuses teacher sign-up
+  # and sign-in, and the web build hides the teacher UI. One switch feeds
+  # both, so they can't drift apart. Local runs and CI keep teachers on.
+  TEACHER_LOGIN_ENABLED: 'false'
+  # The login page's demo lesson (a throwaway student with no sign-up): off.
+  DEMO_ENABLED: 'false'
+
+jobs:
+  build_and_deploy:
+    name: Check CI · Build · Deploy all services
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment: production
+    permissions:
+      contents: read
+      actions: read # to confirm CI passed for this commit
+
+    steps:
+      # CI (ci.yml) already ran the checks and the image boot test on this
+      # exact commit, and pre-commit ran the whole Playwright suite locally,
+      # so the deploy doesn't repeat them; it refuses a commit CI hasn't
+      # passed, and anything but main.
+      - name: Only deploy main, and only a commit CI passed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$GITHUB_REF" != "refs/heads/main" ]; then
+            echo "::error::Deploys run only from main (this run is on $GITHUB_REF)."
+            exit 1
+          fi
+          passed=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/runs?head_sha=$GITHUB_SHA&status=success&per_page=1" --jq '.total_count')
+          if [ "$passed" -lt 1 ]; then
+            echo "::error::CI hasn't passed for $GITHUB_SHA. Wait for it to finish green (gh run list --workflow ci.yml), or fix it, then deploy."
+            exit 1
+          fi
+          echo "CI passed for $GITHUB_SHA."
+
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26 # same as the API's production image (apps/api/Dockerfile)
+          cache: npm
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Build shared types
+        run: npx turbo run build --filter=@cognimesh/shared-types
+
+      # ── GCP auth ──────────────────────────────────────────────────────────
+      # Reuses the mindmesh-deploy service account key already stored for
+      # Firebase Hosting (FIREBASE_SERVICE_ACCOUNT, set 2026-09-07) — the
+      # same key authorizes any API the SA has IAM roles for, not just
+      # Firebase. It needs roles/run.admin, roles/artifactregistry.writer,
+      # and roles/iam.serviceAccountUser (scoped to the Cloud Run services'
+      # runtime SA) in addition to its existing roles/firebasehosting.admin
+      # — see CLAUDE.md "Production access" for the exact grant commands.
+
+      - name: Check required secret
+        run: |
+          if [ -z "${{ secrets.FIREBASE_SERVICE_ACCOUNT }}" ]; then
+            echo "::error title=FIREBASE_SERVICE_ACCOUNT missing::This secret (a mindmesh-deploy SA key) is required for both GCP and Firebase auth."
+            exit 1
+          fi
+
+      - name: Authenticate to GCP
+        uses: google-github-actions/auth@v3
+        with:
+          credentials_json: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+
+      - name: Set up gcloud CLI
+        uses: google-github-actions/setup-gcloud@v3
+        with:
+          project_id: ${{ env.GCP_PROJECT }}
+
+      - name: Configure Docker for Artifact Registry
+        run: gcloud auth configure-docker ${{ env.GCP_REGION }}-docker.pkg.dev --quiet
+
+      # ── Build & push images ─────────────────────────────────────────────
+
+      - name: Build & push API image
+        run: |
+          IMAGE=${{ env.GCP_REGION }}-docker.pkg.dev/${{ env.GCP_PROJECT }}/${{ env.ARTIFACT_REPO }}/api
+          docker build -f apps/api/Dockerfile -t "$IMAGE:${{ github.sha }}" -t "$IMAGE:latest" .
+          docker push "$IMAGE:${{ github.sha }}"
+          docker push "$IMAGE:latest"
+
+      - name: Build & push adaptive-engine image
+        run: |
+          IMAGE=${{ env.GCP_REGION }}-docker.pkg.dev/${{ env.GCP_PROJECT }}/${{ env.ARTIFACT_REPO }}/adaptive-engine
+          docker build -t "$IMAGE:${{ github.sha }}" -t "$IMAGE:latest" services/adaptive-engine
+          docker push "$IMAGE:${{ github.sha }}"
+          docker push "$IMAGE:latest"
+
+      # ── Database migrations ─────────────────────────────────────────────
+      # Runs before the new API deploys. A failed migration rolls back its own
+      # transaction and stops the deploy here, before anything changes. A
+      # migration that succeeds is live while the *old* API is still serving
+      # (and stays live if a later step fails), so migrations must be
+      # backward compatible with the running API: add first, remove or rename
+      # in a later deploy (see CLAUDE.md, "Migrations").
+      # The job copies the api service's network and runtime identity, so
+      # Postgres stays reachable only inside the VPC and the two can't drift.
+      # The input arrives through env and is validated, never interpolated
+      # into the script; the runner re-checks it and allows a baseline only
+      # once, on a database that has no migration history yet.
+
+      - name: Run database migrations (Cloud Run job)
+        env:
+          BASELINE_THROUGH: ${{ inputs.baseline_through }}
+          IMAGE: ${{ env.GCP_REGION }}-docker.pkg.dev/${{ env.GCP_PROJECT }}/${{ env.ARTIFACT_REPO }}/api:${{ github.sha }}
+          REGION: ${{ env.GCP_REGION }}
+          PROJECT: ${{ env.GCP_PROJECT }}
+        run: |
+          ARGS="apps/api/dist/lib/migrate.js"
+          if [ -n "$BASELINE_THROUGH" ]; then
+            if ! [[ "$BASELINE_THROUGH" =~ ^[1-9][0-9]*$ ]]; then
+              echo "::error::baseline_through must be a positive whole number"
+              exit 1
+            fi
+            ARGS="$ARGS,--baseline-through=$BASELINE_THROUGH"
+          fi
+
+          API_JSON=$(gcloud run services describe api --region="$REGION" --project="$PROJECT" --format=json)
+          SA=$(jq -r '.spec.template.spec.serviceAccountName' <<<"$API_JSON")
+          NETIF=$(jq -r '.spec.template.metadata.annotations["run.googleapis.com/network-interfaces"]' <<<"$API_JSON")
+          NETWORK=$(jq -r '.[0].network' <<<"$NETIF")
+          SUBNET=$(jq -r '.[0].subnetwork' <<<"$NETIF")
+          EGRESS=$(jq -r '.spec.template.metadata.annotations["run.googleapis.com/vpc-access-egress"]' <<<"$API_JSON")
+          for v in "$SA" "$NETWORK" "$SUBNET" "$EGRESS"; do
+            if [ -z "$v" ] || [ "$v" = "null" ]; then
+              echo "::error::Could not read the api service's network or service account; not running migrations."
+              exit 1
+            fi
+          done
+
+          gcloud run jobs deploy db-migrate \
+            --image="$IMAGE" \
+            --region="$REGION" \
+            --project="$PROJECT" \
+            --command=node \
+            --args="$ARGS" \
+            --set-secrets=DATABASE_URL=mindmesh-database-url:latest \
+            --network="$NETWORK" --subnet="$SUBNET" --vpc-egress="$EGRESS" \
+            --service-account="$SA" \
+            --max-retries=0 \
+            --task-timeout=300s \
+            --quiet
+
+          if ! gcloud run jobs execute db-migrate --region="$REGION" --project="$PROJECT" --wait; then
+            echo "::group::db-migrate output"
+            gcloud logging read 'resource.type="cloud_run_job" AND resource.labels.job_name="db-migrate"' \
+              --project="$PROJECT" --freshness=15m --limit=40 --order=asc --format='value(textPayload)' \
+              || echo "(Could not read the job's logs here; see Cloud Logging for job db-migrate.)"
+            echo "::endgroup::"
+            echo "::error::Database migration failed; nothing was deployed. See the db-migrate output above."
+            exit 1
+          fi
+
+      # ── Deploy to Cloud Run ──────────────────────────────────────────────
+      # Deploying by SHA tag (not just :latest) makes the deployed image
+      # traceable to a commit and rollback-able via `gcloud run services
+      # update-traffic` to a prior revision. Unspecified flags (env vars,
+      # secrets, memory, etc.) are inherited from each service's current
+      # revision — this only changes the image.
+
+      # The new API revision starts with no traffic, under the tag
+      # "candidate", and only gets traffic once its own /health reports every
+      # database ok. That is the revision's first cold start, the check
+      # CLAUDE.md asks for after any env or secret change. If it fails, users
+      # stay on the previous revision and the deploy stops.
+      - name: Deploy API → Cloud Run (no traffic yet)
+        run: |
+          gcloud run deploy api \
+            --image=${{ env.GCP_REGION }}-docker.pkg.dev/${{ env.GCP_PROJECT }}/${{ env.ARTIFACT_REPO }}/api:${{ github.sha }} \
+            --region=${{ env.GCP_REGION }} \
+            --project=${{ env.GCP_PROJECT }} \
+            --update-env-vars=ENABLE_TEACHER_LOGIN=${{ env.TEACHER_LOGIN_ENABLED }},ENABLE_DEMO=${{ env.DEMO_ENABLED }} \
+            --no-traffic --tag=candidate \
+            --quiet
+
+      - name: Check the new API revision before it gets traffic
+        run: |
+          URL=$(gcloud run services describe api --region=${{ env.GCP_REGION }} --project=${{ env.GCP_PROJECT }} --format=json \
+            | jq -r '.status.traffic[] | select(.tag == "candidate") | .url')
+          if [ -z "$URL" ] || [ "$URL" = "null" ]; then
+            echo "::error::Couldn't find the new revision's candidate URL."
+            exit 1
+          fi
+          for i in $(seq 1 24); do
+            body=$(curl -s --max-time 20 "$URL/health" || true)
+            if jq -e '.status == "ok"' >/dev/null 2>&1 <<<"$body"; then
+              echo "$body"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::The new API revision isn't healthy, so it got no traffic. Last /health answer: $body"
+          exit 1
+
+      - name: Deploy Adaptive Engine → Cloud Run
+        run: |
+          gcloud run deploy adaptive-engine \
+            --image=${{ env.GCP_REGION }}-docker.pkg.dev/${{ env.GCP_PROJECT }}/${{ env.ARTIFACT_REPO }}/adaptive-engine:${{ github.sha }} \
+            --region=${{ env.GCP_REGION }} \
+            --project=${{ env.GCP_PROJECT }} \
+            --quiet
+
+      - name: Send all API traffic to the new revision
+        run: |
+          gcloud run services update-traffic api --to-latest \
+            --region=${{ env.GCP_REGION }} \
+            --project=${{ env.GCP_PROJECT }} \
+            --quiet
+
+      # ── Deploy web → Firebase Hosting ───────────────────────────────────
+      # NEXT_PUBLIC_API_URL is a build-time constant for a Next.js static
+      # export (no server to read it from at runtime) — read from the
+      # Cloud Run service actually being deployed above, rather than
+      # hardcoding a URL that would silently go stale if the service were
+      # ever recreated.
+
+      - name: Resolve API URL for the web build
+        id: api_url
+        run: |
+          echo "url=$(gcloud run services describe api --region=${{ env.GCP_REGION }} --project=${{ env.GCP_PROJECT }} --format='value(status.url)')" >> "$GITHUB_OUTPUT"
+
+      - name: Build web
+        working-directory: apps/web
+        env:
+          NEXT_PUBLIC_API_URL: ${{ steps.api_url.outputs.url }}/api/v1
+          NEXT_PUBLIC_ENABLE_TEACHER_LOGIN: ${{ env.TEACHER_LOGIN_ENABLED }}
+          NEXT_PUBLIC_ENABLE_DEMO: ${{ env.DEMO_ENABLED }}
+          # firebase.json serves apps/web/out, which only a static export creates.
+          STATIC_EXPORT: '1'
+        run: npm run build
+
+      - name: Deploy web → Firebase Hosting
+        # Pinned: 15.34.1 (2026-10-21) started requiring serviceusage.services.get,
+        # which this service account doesn't have, and failed the deploy.
+        run: npx firebase-tools@15.34.0 deploy --only hosting --project ${{ env.GCP_PROJECT }} --non-interactive
+
+      - name: Check production after the deploy
+        run: |
+          API=$(gcloud run services describe api --region=${{ env.GCP_REGION }} --project=${{ env.GCP_PROJECT }} --format='value(status.url)')
+          curl -sf --max-time 20 "$API/health" | jq -e '.status == "ok"'
+          curl -sf --max-time 20 -o /dev/null https://mindmesh-edu.web.app/
+          echo "API and web answer."
+
+      # ── Summary ───────────────────────────────────────────────────────────
+
+      - name: Print deployment summary
+        run: |
+          echo ""
+          echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+          echo "  CogniMesh — Production Deployment Complete"
+          echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+          echo ""
+          echo "  Web      → https://mindmesh-edu.web.app"
+          echo "  API      → Cloud Run 'api' (${{ github.sha }})"
+          echo "  Engine   → Cloud Run 'adaptive-engine' (${{ github.sha }})"
+          echo ""

@@ -1,0 +1,133 @@
+{
+  "skillId": "math-4-lines-shapes",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_9fe321446823da93",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A line that goes on forever in both directions, with no endpoints, is called a ___."},
+      "options": [
+        {"id":"a","content":{"text":"ray"},"isCorrect":false},
+        {"id":"b","content":{"text":"line segment"},"isCorrect":false},
+        {"id":"c","content":{"text":"line"},"isCorrect":true},
+        {"id":"d","content":{"text":"point"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A line extends infinitely in both directions and has no endpoints."},
+      "difficultyTier": "easy",
+      "tags": ["geometry","lines"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4a5dfb0993270a98",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A part of a line with one endpoint that extends forever in one direction is called a ___."},
+      "options": [
+        {"id":"a","content":{"text":"ray"},"isCorrect":true},
+        {"id":"b","content":{"text":"line segment"},"isCorrect":false},
+        {"id":"c","content":{"text":"line"},"isCorrect":false},
+        {"id":"d","content":{"text":"angle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A ray has exactly one endpoint and extends forever in the other direction."},
+      "difficultyTier": "easy",
+      "tags": ["geometry","rays"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6c85ba09f17f09ff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two lines that never cross and stay the same distance apart are called ___."},
+      "options": [
+        {"id":"a","content":{"text":"perpendicular"},"isCorrect":false},
+        {"id":"b","content":{"text":"parallel"},"isCorrect":true},
+        {"id":"c","content":{"text":"intersecting"},"isCorrect":false},
+        {"id":"d","content":{"text":"rays"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Parallel lines never meet, no matter how far they extend."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","parallel-lines"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4391428dc9e60b0d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two lines that cross to form a right angle are called ___."},
+      "options": [
+        {"id":"a","content":{"text":"parallel"},"isCorrect":false},
+        {"id":"b","content":{"text":"perpendicular"},"isCorrect":true},
+        {"id":"c","content":{"text":"line segments"},"isCorrect":false},
+        {"id":"d","content":{"text":"rays"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Perpendicular lines meet at a 90° angle."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","perpendicular-lines"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b6d0944d35cf3a7e",
+      "questionType": "true_false",
+      "prompt": {"text":"A right triangle has one angle that measures exactly 90°."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — that is what makes it a \"right\" triangle: one of its three angles is a right angle."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","triangles"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_52ea84037aea80f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shape below has a pair of parallel sides on the top and bottom, like the sides of a hallway?"},
+      "options": [
+        {"id":"a","content":{"text":"A pair of railroad tracks"},"isCorrect":true},
+        {"id":"b","content":{"text":"A letter X"},"isCorrect":false},
+        {"id":"c","content":{"text":"An open pair of scissors"},"isCorrect":false},
+        {"id":"d","content":{"text":"A clock's hands at 3:00"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Railroad tracks stay the same distance apart forever — they are parallel. The other examples all show intersecting lines."},
+      "difficultyTier": "hard",
+      "tags": ["geometry","parallel-lines","real-world"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_0d5630a39d7eff6e",
+      "questionType": "matching",
+      "prompt": {"text":"Match each geometry term to its definition."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Ray"},"rightId":"r0","rightContent":{"text":"Has one endpoint and extends forever in one direction"}},
+        {"leftId":"l1","leftContent":{"text":"Line segment"},"rightId":"r1","rightContent":{"text":"Has two endpoints"}},
+        {"leftId":"l2","leftContent":{"text":"Parallel lines"},"rightId":"r2","rightContent":{"text":"Never cross and stay the same distance apart"}}
+      ],
+      "explanation": {"text":"A ray has one endpoint; a line segment has two; parallel lines never meet."},
+      "difficultyTier": "medium",
+      "tags": ["geometry","vocabulary"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_2939c9d58d65ca17",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these are types of angles? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Acute"},"isCorrect":true},
+        {"id":"b","content":{"text":"Right"},"isCorrect":true},
+        {"id":"c","content":{"text":"Square"},"isCorrect":false},
+        {"id":"d","content":{"text":"Obtuse"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Acute, right, and obtuse are all types of angles. (A square is a shape, not an angle.)"},
+      "difficultyTier": "medium",
+      "tags": ["geometry","angles"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

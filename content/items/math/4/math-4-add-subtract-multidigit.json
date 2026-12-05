@@ -1,0 +1,96 @@
+{
+  "skillId": "math-4-add-subtract-multidigit",
+  "subject": "math",
+  "gradeLevel": "4",
+  "items": [
+    {
+      "id": "q_ef8d02dfcdff18a5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"3,452 + 1,869 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"5,221"},"isCorrect":false},
+        {"id":"b","content":{"text":"5,311"},"isCorrect":false},
+        {"id":"c","content":{"text":"5,321"},"isCorrect":true},
+        {"id":"d","content":{"text":"5,421"},"isCorrect":false}
+      ],
+      "explanation": {"text":"3,452 + 1,869 = 5,321. Add place by place with regrouping: ones 2+9=11, tens 5+6+1=12, hundreds 4+8+1=13, thousands 3+1+1=5."},
+      "difficultyTier": "medium",
+      "tags": ["addition","multi-digit"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_1863135df745f115",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"6,204 - 2,758 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"3,446"},"isCorrect":true},
+        {"id":"b","content":{"text":"3,456"},"isCorrect":false},
+        {"id":"c","content":{"text":"3,546"},"isCorrect":false},
+        {"id":"d","content":{"text":"4,446"},"isCorrect":false}
+      ],
+      "explanation": {"text":"6,204 - 2,758 = 3,446. Regroup across the zero in the tens place before subtracting."},
+      "difficultyTier": "hard",
+      "tags": ["subtraction","multi-digit","regrouping"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_617cf8462c160f0b",
+      "questionType": "fill_blank",
+      "prompt": {"text":"4,187 + 2,956 = ___"},
+      "answer": {"acceptedValues":["7,143","7143"],"displayAnswer":"7,143"},
+      "explanation": {"text":"4,187 + 2,956 = 7,143."},
+      "difficultyTier": "medium",
+      "tags": ["addition","multi-digit"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_fb6aba967e499ad3",
+      "questionType": "true_false",
+      "prompt": {"text":"When subtracting multi-digit numbers, if a digit on top is smaller than the digit below it, you need to regroup (borrow) from the next place."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — that is the standard regrouping rule for subtraction."},
+      "difficultyTier": "easy",
+      "tags": ["subtraction","regrouping","rule"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7f0422a19b8eed8e",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these four-digit sums in order from smallest to largest."},
+      "items": [
+        {"id":"a","content":{"text":"1,200 + 300"},"correctPosition":0},
+        {"id":"b","content":{"text":"900 + 900"},"correctPosition":1},
+        {"id":"c","content":{"text":"2,000 + 750"},"correctPosition":2}
+      ],
+      "explanation": {"text":"1,200 + 300 = 1,500. 900 + 900 = 1,800. 2,000 + 750 = 2,750. In order: 1,500, 1,800, 2,750."},
+      "difficultyTier": "medium",
+      "tags": ["addition","ordering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_dd98acfa9267b9e6",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these equal 1,000? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"700 + 300"},"isCorrect":true},
+        {"id":"b","content":{"text":"450 + 550"},"isCorrect":true},
+        {"id":"c","content":{"text":"600 + 300"},"isCorrect":false},
+        {"id":"d","content":{"text":"250 + 750"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"700 + 300 = 1,000. 450 + 550 = 1,000. 250 + 750 = 1,000. (600 + 300 = 900, not 1,000.)"},
+      "difficultyTier": "hard",
+      "tags": ["addition","fact-families"],
+      "irt": {"a":1,"b":1,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

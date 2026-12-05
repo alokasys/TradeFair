@@ -1,0 +1,620 @@
+{
+  "skillId": "sci-1-pushes-pulls",
+  "subject": "science",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_7d97ce08739955ef",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When you open a door by pulling the handle toward you, you are using a:"},
+      "options": [
+        {"id":"a","content":{"text":"push"},"isCorrect":false},
+        {"id":"b","content":{"text":"pull"},"isCorrect":true},
+        {"id":"c","content":{"text":"spin"},"isCorrect":false},
+        {"id":"d","content":{"text":"drop"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pulling means applying force toward yourself. Opening a door handle this way is a pull."},
+      "difficultyTier": "easy",
+      "tags": ["forces","push-pull"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f15e102eb6e3c77a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A heavier object needs ___ force to move than a lighter object."},
+      "options": [
+        {"id":"a","content":{"text":"less"},"isCorrect":false},
+        {"id":"b","content":{"text":"the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"more"},"isCorrect":true},
+        {"id":"d","content":{"text":"no"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A heavier object has more mass, so it requires more force to start moving."},
+      "difficultyTier": "medium",
+      "tags": ["forces","mass"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_7e3f3be5fa95e76b",
+      "questionType": "true_false",
+      "prompt": {"text":"A push and a pull are both types of forces."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Both pushes and pulls are forces — they change the motion or shape of objects."},
+      "difficultyTier": "easy",
+      "tags": ["forces"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_063035996b352a26",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is opening a drawer a push or a pull?"},
+      "options": [
+        {"id":"a","content":{"text":"Pull"},"isCorrect":true},
+        {"id":"b","content":{"text":"Push"},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both at once"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Opening a drawer is a pull — you pull the handle toward you."},
+      "difficultyTier": "easy",
+      "tags": ["forces","push-pull","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_da0796f4e8a98992",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is closing a door a push or a pull?"},
+      "options": [
+        {"id":"a","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pull"},"isCorrect":false},
+        {"id":"c","content":{"text":"Push"},"isCorrect":true},
+        {"id":"d","content":{"text":"Both at once"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Closing a door is a push — you push the door away from you."},
+      "difficultyTier": "easy",
+      "tags": ["forces","push-pull","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_904bd4f1fa47e88f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is kicking a ball a push or a pull?"},
+      "options": [
+        {"id":"a","content":{"text":"Pull"},"isCorrect":false},
+        {"id":"b","content":{"text":"Push"},"isCorrect":true},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both at once"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Kicking a ball is a push — your foot pushes the ball forward."},
+      "difficultyTier": "easy",
+      "tags": ["forces","push-pull","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_de2772662213cb3f",
+      "questionType": "true_false",
+      "prompt": {"text":"Pulling a wagon is an example of a push."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pulling a wagon is actually a pull: you pull the handle to make the wagon follow you."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a03b3e9300b3eb0e",
+      "questionType": "true_false",
+      "prompt": {"text":"Throwing a ball is an example of a pull."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Throwing a ball is actually a push: your arm pushes the ball away from you."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cd3acef296aeb610",
+      "questionType": "true_false",
+      "prompt": {"text":"Flying a kite is an example of a push."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Flying a kite is actually a pull: you pull the string to bring the kite closer or guide it."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0d15b1d985d9437c",
+      "questionType": "true_false",
+      "prompt": {"text":"Pushing a swing is an example of a pull."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pushing a swing is actually a push: you push the swing away from you to make it move."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ed1cc3936bdc6438",
+      "questionType": "true_false",
+      "prompt": {"text":"Pulling out a chair is an example of a push."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pulling out a chair is actually a pull: you pull the chair toward you before sitting."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2a9aeefeab1acdd8",
+      "questionType": "true_false",
+      "prompt": {"text":"Pushing a shopping cart is an example of a pull."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pushing a shopping cart is actually a push: you push the cart forward as you walk."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_875f97c90ef02d2e",
+      "questionType": "true_false",
+      "prompt": {"text":"Pulling a rope in tug-of-war is an example of a push."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pulling a rope in tug-of-war is actually a pull: you pull the rope toward your team."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1d86e7d504ba5c3a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is pushing a button a push or a pull?"},
+      "options": [
+        {"id":"a","content":{"text":"Pull"},"isCorrect":false},
+        {"id":"b","content":{"text":"Push"},"isCorrect":true},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both at once"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pushing a button is a push — you push straight down on the button."},
+      "difficultyTier": "easy",
+      "tags": ["forces","push-pull","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_41e73d03b73049a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is pulling a zipper up a push or a pull?"},
+      "options": [
+        {"id":"a","content":{"text":"Both at once"},"isCorrect":false},
+        {"id":"b","content":{"text":"Push"},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Pull"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pulling a zipper up is a pull — you pull the zipper tab upward."},
+      "difficultyTier": "easy",
+      "tags": ["forces","push-pull","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_284f45f3cb6dfea6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is pushing a lawnmower a push or a pull?"},
+      "options": [
+        {"id":"a","content":{"text":"Pull"},"isCorrect":false},
+        {"id":"b","content":{"text":"Push"},"isCorrect":true},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both at once"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pushing a lawnmower is a push — you push the lawnmower forward to cut the grass."},
+      "difficultyTier": "easy",
+      "tags": ["forces","push-pull","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_baee59e915ea93ad",
+      "questionType": "true_false",
+      "prompt": {"text":"Pulling a dog on a leash is an example of a push."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pulling a dog on a leash is actually a pull: you pull the leash toward you to guide the dog."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c496f086244c1b32",
+      "questionType": "true_false",
+      "prompt": {"text":"Pushing a stroller is an example of a pull."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pushing a stroller is actually a push: you push the stroller forward as you walk."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0146dfe19fc341aa",
+      "questionType": "true_false",
+      "prompt": {"text":"Pulling open a curtain is an example of a push."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pulling open a curtain is actually a pull: you pull the curtain to the side."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a178d080e69b9524",
+      "questionType": "true_false",
+      "prompt": {"text":"Pushing down on a stapler is an example of a pull."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pushing down on a stapler is actually a push: you push straight down to staple papers together."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5a56658bde828cd7",
+      "questionType": "true_false",
+      "prompt": {"text":"Pulling up weeds in a garden is an example of a push."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pulling up weeds in a garden is actually a pull: you pull the weeds out of the ground."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5a9e3a3c9bed161f",
+      "questionType": "true_false",
+      "prompt": {"text":"Pushing a grocery cart is an example of a pull."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pushing a grocery cart is actually a push: you push the cart down the aisle."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_262f483dcb82f36c",
+      "questionType": "true_false",
+      "prompt": {"text":"Pulling a sled is an example of a push."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pulling a sled is actually a pull: you pull the rope to drag the sled behind you."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8d7f3998a3f524b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is pushing a door to open it a push or a pull?"},
+      "options": [
+        {"id":"a","content":{"text":"Push"},"isCorrect":true},
+        {"id":"b","content":{"text":"Pull"},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Both at once"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pushing a door to open it is a push — you push the door away from you to open it."},
+      "difficultyTier": "easy",
+      "tags": ["forces","push-pull","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_749a0e45b22e9465",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is pulling a drawstring on a bag a push or a pull?"},
+      "options": [
+        {"id":"a","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"b","content":{"text":"Push"},"isCorrect":false},
+        {"id":"c","content":{"text":"Pull"},"isCorrect":true},
+        {"id":"d","content":{"text":"Both at once"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Pulling a drawstring on a bag is a pull — you pull the string to close the bag."},
+      "difficultyTier": "easy",
+      "tags": ["forces","push-pull","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7e6670f58795c9f0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Is pushing off the wall while swimming a push or a pull?"},
+      "options": [
+        {"id":"a","content":{"text":"Both at once"},"isCorrect":false},
+        {"id":"b","content":{"text":"Pull"},"isCorrect":false},
+        {"id":"c","content":{"text":"Neither"},"isCorrect":false},
+        {"id":"d","content":{"text":"Push"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pushing off the wall while swimming is a push — you push against the wall to glide forward."},
+      "difficultyTier": "easy",
+      "tags": ["forces","push-pull","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c32daca178ce7365",
+      "questionType": "true_false",
+      "prompt": {"text":"Pulling a bowstring back is an example of a push."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pulling a bowstring back is actually a pull: you pull the string backward before releasing an arrow."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5980cd96af7974b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"For example, pushing a parked bike makes it start moving. What did the push or pull make the object do?"},
+      "options": [
+        {"id":"a","content":{"text":"Make a sound forever"},"isCorrect":false},
+        {"id":"b","content":{"text":"Disappear"},"isCorrect":false},
+        {"id":"c","content":{"text":"Change color"},"isCorrect":false},
+        {"id":"d","content":{"text":"Start moving"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A force like a push or pull can make an object start moving. For example, pushing a parked bike makes it start moving."},
+      "difficultyTier": "easy",
+      "tags": ["forces","effects","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bff819cc8cab5a5e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"For example, catching a rolling ball makes it stop moving. What did the push or pull make the object do?"},
+      "options": [
+        {"id":"a","content":{"text":"Stop moving"},"isCorrect":true},
+        {"id":"b","content":{"text":"Disappear"},"isCorrect":false},
+        {"id":"c","content":{"text":"Change color"},"isCorrect":false},
+        {"id":"d","content":{"text":"Make a sound forever"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A force like a push or pull can make an object stop moving. For example, catching a rolling ball makes it stop moving."},
+      "difficultyTier": "easy",
+      "tags": ["forces","effects","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0164a2497b7427a3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"For example, pedaling harder on a bike makes it speed up. What did the push or pull make the object do?"},
+      "options": [
+        {"id":"a","content":{"text":"Change color"},"isCorrect":false},
+        {"id":"b","content":{"text":"Disappear"},"isCorrect":false},
+        {"id":"c","content":{"text":"Speed up"},"isCorrect":true},
+        {"id":"d","content":{"text":"Make a sound forever"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A force like a push or pull can make an object speed up. For example, pedaling harder on a bike makes it speed up."},
+      "difficultyTier": "easy",
+      "tags": ["forces","effects","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cc6eb0ff1a3ce523",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Example: squeezing the brakes on a bike makes it slow down. This shows a force can make an object ____."},
+      "answer": {"acceptedValues":["slow down"],"displayAnswer":"slow down"},
+      "explanation": {"text":"A push or pull is a force, and a force can make an object slow down — squeezing the brakes on a bike makes it slow down."},
+      "difficultyTier": "medium",
+      "tags": ["forces","effects","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_37fe309b6341a1d5",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Example: pushing a ball from the side makes it change direction. This shows a force can make an object ____."},
+      "answer": {"acceptedValues":["change direction"],"displayAnswer":"change direction"},
+      "explanation": {"text":"A push or pull is a force, and a force can make an object change direction — pushing a ball from the side makes it change direction."},
+      "difficultyTier": "medium",
+      "tags": ["forces","effects","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_98f9a31c69408684",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Example: flicking a marble makes it start moving. This shows a force can make an object ____."},
+      "answer": {"acceptedValues":["start moving"],"displayAnswer":"start moving"},
+      "explanation": {"text":"A push or pull is a force, and a force can make an object start moving — flicking a marble makes it start moving."},
+      "difficultyTier": "medium",
+      "tags": ["forces","effects","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aaca8812fd359fd8",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Example: putting your foot down makes a rolling skateboard stop moving. This shows a force can make an object ____."},
+      "answer": {"acceptedValues":["stop moving"],"displayAnswer":"stop moving"},
+      "explanation": {"text":"A push or pull is a force, and a force can make an object stop moving — putting your foot down makes a rolling skateboard stop moving."},
+      "difficultyTier": "medium",
+      "tags": ["forces","effects","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c728729788b63676",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Example: a strong gust of wind at your back makes you speed up while biking. This shows a force can make an object ____."},
+      "answer": {"acceptedValues":["speed up"],"displayAnswer":"speed up"},
+      "explanation": {"text":"A push or pull is a force, and a force can make an object speed up — a strong gust of wind at your back makes you speed up while biking."},
+      "difficultyTier": "medium",
+      "tags": ["forces","effects","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ff7ffa7db7d01020",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Example: rolling a ball onto thick grass makes it slow down. This shows a force can make an object ____."},
+      "answer": {"acceptedValues":["slow down"],"displayAnswer":"slow down"},
+      "explanation": {"text":"A push or pull is a force, and a force can make an object slow down — rolling a ball onto thick grass makes it slow down."},
+      "difficultyTier": "medium",
+      "tags": ["forces","effects","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_851bc4fd773b51b4",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Example: a soccer player kicking the ball sideways makes it change direction. This shows a force can make an object ____."},
+      "answer": {"acceptedValues":["change direction"],"displayAnswer":"change direction"},
+      "explanation": {"text":"A push or pull is a force, and a force can make an object change direction — a soccer player kicking the ball sideways makes it change direction."},
+      "difficultyTier": "medium",
+      "tags": ["forces","effects","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_26dbcb5d8900c1b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"For example, tapping a hanging swing makes it start moving. What did the push or pull make the object do?"},
+      "options": [
+        {"id":"a","content":{"text":"Start moving"},"isCorrect":true},
+        {"id":"b","content":{"text":"Disappear"},"isCorrect":false},
+        {"id":"c","content":{"text":"Change color"},"isCorrect":false},
+        {"id":"d","content":{"text":"Make a sound forever"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A force like a push or pull can make an object start moving. For example, tapping a hanging swing makes it start moving."},
+      "difficultyTier": "easy",
+      "tags": ["forces","effects","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2466789c9accb4b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"For example, a wall in front of a rolling toy car makes it stop moving. What did the push or pull make the object do?"},
+      "options": [
+        {"id":"a","content":{"text":"Make a sound forever"},"isCorrect":false},
+        {"id":"b","content":{"text":"Disappear"},"isCorrect":false},
+        {"id":"c","content":{"text":"Change color"},"isCorrect":false},
+        {"id":"d","content":{"text":"Stop moving"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A force like a push or pull can make an object stop moving. For example, a wall in front of a rolling toy car makes it stop moving."},
+      "difficultyTier": "easy",
+      "tags": ["forces","effects","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_863421bde0630bbf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"For example, pushing a sled down a steep hill makes it speed up. What did the push or pull make the object do?"},
+      "options": [
+        {"id":"a","content":{"text":"Speed up"},"isCorrect":true},
+        {"id":"b","content":{"text":"Disappear"},"isCorrect":false},
+        {"id":"c","content":{"text":"Change color"},"isCorrect":false},
+        {"id":"d","content":{"text":"Make a sound forever"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A force like a push or pull can make an object speed up. For example, pushing a sled down a steep hill makes it speed up."},
+      "difficultyTier": "easy",
+      "tags": ["forces","effects","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0a3d7b61b42f5bf1",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Example: dragging your feet on the ground makes a scooter slow down. This shows a force can make an object ____."},
+      "answer": {"acceptedValues":["slow down"],"displayAnswer":"slow down"},
+      "explanation": {"text":"A push or pull is a force, and a force can make an object slow down — dragging your feet on the ground makes a scooter slow down."},
+      "difficultyTier": "medium",
+      "tags": ["forces","effects","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e1c3e03e9c505809",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Example: bouncing a ball off a wall makes it change direction. This shows a force can make an object ____."},
+      "answer": {"acceptedValues":["change direction"],"displayAnswer":"change direction"},
+      "explanation": {"text":"A push or pull is a force, and a force can make an object change direction — bouncing a ball off a wall makes it change direction."},
+      "difficultyTier": "medium",
+      "tags": ["forces","effects","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5caf6968b31f5b81",
+      "questionType": "matching",
+      "prompt": {"text":"Match each action to whether it is a push or a pull."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"opening a drawer"},"rightId":"r0","rightContent":{"text":"pull"}},
+        {"leftId":"l1","leftContent":{"text":"throwing a ball"},"rightId":"r1","rightContent":{"text":"push"}},
+        {"leftId":"l2","leftContent":{"text":"pushing a shopping cart"},"rightId":"r2","rightContent":{"text":"push"}},
+        {"leftId":"l3","leftContent":{"text":"pushing a lawnmower"},"rightId":"r3","rightContent":{"text":"push"}},
+        {"leftId":"l4","leftContent":{"text":"pushing down on a stapler"},"rightId":"r4","rightContent":{"text":"push"}},
+        {"leftId":"l5","leftContent":{"text":"pushing a door to open it"},"rightId":"r5","rightContent":{"text":"push"}}
+      ],
+      "explanation": {"text":"A push moves something away from you; a pull moves something toward you."},
+      "difficultyTier": "medium",
+      "tags": ["forces","push-pull","matching","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

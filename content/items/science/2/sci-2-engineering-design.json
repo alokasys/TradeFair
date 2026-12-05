@@ -1,0 +1,975 @@
+{
+  "skillId": "sci-2-engineering-design",
+  "subject": "science",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_0368e835f438dea8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does an engineer do?"},
+      "options": [
+        {"id":"a","content":{"text":"paints pictures of animals"},"isCorrect":false},
+        {"id":"b","content":{"text":"designs things to solve problems"},"isCorrect":true},
+        {"id":"c","content":{"text":"sings songs on a stage"},"isCorrect":false},
+        {"id":"d","content":{"text":"grows plants in a garden"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Engineers design new or better objects and tools to solve problems."},
+      "difficultyTier": "easy",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-1"],
+      "dok": 1,
+      "hint": {"text":"Engineers solve problems by building things."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cc6c49befb383e22",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Kids keep tripping over backpacks left on the classroom floor. What is the problem?"},
+      "options": [
+        {"id":"a","content":{"text":"The classroom has too many windows."},"isCorrect":false},
+        {"id":"b","content":{"text":"There is no place to put the backpacks."},"isCorrect":true},
+        {"id":"c","content":{"text":"The kids are too tall for the room."},"isCorrect":false},
+        {"id":"d","content":{"text":"The backpacks are a nice color."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The problem is the backpacks have nowhere to go, so they end up on the floor."},
+      "difficultyTier": "easy",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-1"],
+      "dok": 1,
+      "hint": {"text":"Why are the backpacks on the floor?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b1db651997392c2d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Small kids can't reach the sink to wash their hands. Which object could solve this problem?"},
+      "options": [
+        {"id":"a","content":{"text":"a longer towel"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sturdy step stool"},"isCorrect":true},
+        {"id":"c","content":{"text":"a bigger bar of soap"},"isCorrect":false},
+        {"id":"d","content":{"text":"a brighter light"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A step stool helps small kids reach the sink."},
+      "difficultyTier": "easy",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-1"],
+      "dok": 1,
+      "hint": {"text":"What would help them get higher?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c780f6b5af64aef2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Before designing a solution, what should an engineer do first?"},
+      "options": [
+        {"id":"a","content":{"text":"build the very first idea right away"},"isCorrect":false},
+        {"id":"b","content":{"text":"paint the solution a nice bright color"},"isCorrect":false},
+        {"id":"c","content":{"text":"find out exactly what the problem is"},"isCorrect":true},
+        {"id":"d","content":{"text":"tell everyone the problem is solved"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Engineers start by understanding the problem, so they solve the right thing."},
+      "difficultyTier": "medium",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"You can't solve a problem you don't understand."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e502c3ca35c8ab3e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class's plants droop every Monday after the weekend. Which question helps define the problem?"},
+      "options": [
+        {"id":"a","content":{"text":"What color pots would look nicer?"},"isCorrect":false},
+        {"id":"b","content":{"text":"Do the plants get water over the weekend?"},"isCorrect":true},
+        {"id":"c","content":{"text":"How many kids are in the class?"},"isCorrect":false},
+        {"id":"d","content":{"text":"Who brought the plants to school?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Asking about water over the weekend helps find out why the plants droop."},
+      "difficultyTier": "medium",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"What do plants need that they might miss on weekends?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_29cd9309528961fd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Rain keeps getting into the class pet's outdoor hutch. What problem should a new design solve?"},
+      "options": [
+        {"id":"a","content":{"text":"making the hutch a prettier color"},"isCorrect":false},
+        {"id":"b","content":{"text":"making the pet run much faster"},"isCorrect":false},
+        {"id":"c","content":{"text":"giving the pet more toys inside"},"isCorrect":false},
+        {"id":"d","content":{"text":"keeping the rain out of the hutch"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The design should solve the problem that was observed: rain getting in."},
+      "difficultyTier": "easy",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-1"],
+      "dok": 1,
+      "hint": {"text":"What is going wrong?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b694a1f8d37e34ff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ella's pencils keep rolling off her desk. Which is the best way to say the problem?"},
+      "options": [
+        {"id":"a","content":{"text":"Pencils roll off the desk and fall."},"isCorrect":true},
+        {"id":"b","content":{"text":"Pencils are too short and too blue."},"isCorrect":false},
+        {"id":"c","content":{"text":"The desk is too big for the room."},"isCorrect":false},
+        {"id":"d","content":{"text":"Ella has too many erasers."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A good problem statement says what is going wrong."},
+      "difficultyTier": "easy",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-1"],
+      "dok": 1,
+      "hint": {"text":"What keeps happening to the pencils?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9fda5202af83ddc4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a problem an engineer could solve with a new tool?"},
+      "options": [
+        {"id":"a","content":{"text":"Apples on high branches are hard to pick."},"isCorrect":true},
+        {"id":"b","content":{"text":"Apples are red, yellow or green."},"isCorrect":false},
+        {"id":"c","content":{"text":"Apples taste sweet to most people."},"isCorrect":false},
+        {"id":"d","content":{"text":"Apples grow on trees in the fall."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Hard-to-reach apples are a problem a tool, like a long picker, could solve."},
+      "difficultyTier": "medium",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"Which one is something people want to change?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2ece3441e55926b7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A school wants a safer way for kids to cross the parking lot. What should engineers do to learn more?"},
+      "options": [
+        {"id":"a","content":{"text":"paint the school building a new color"},"isCorrect":false},
+        {"id":"b","content":{"text":"count the books in the library"},"isCorrect":false},
+        {"id":"c","content":{"text":"plant flowers by the front door"},"isCorrect":false},
+        {"id":"d","content":{"text":"watch where kids walk and where cars drive"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Observing kids and cars helps engineers understand the problem before designing a solution."},
+      "difficultyTier": "hard",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"Engineers gather information about the problem."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0b38b9ac8c35edd0",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are good questions to ask when defining a problem? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Who has the problem?"},"isCorrect":true},
+        {"id":"b","content":{"text":"How old is my cat?"},"isCorrect":false},
+        {"id":"c","content":{"text":"What is my favorite song?"},"isCorrect":false},
+        {"id":"d","content":{"text":"What is going wrong?"},"isCorrect":true},
+        {"id":"e","content":{"text":"When does it happen?"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Asking what, who and when helps define a problem clearly."},
+      "difficultyTier": "medium",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.K-2-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"Which ones are about the problem?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b89b2544cf939ee3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Birds keep eating the seeds in a garden before they sprout. Which is the problem to solve?"},
+      "options": [
+        {"id":"a","content":{"text":"making the birds fly faster"},"isCorrect":false},
+        {"id":"b","content":{"text":"making the seeds bigger"},"isCorrect":false},
+        {"id":"c","content":{"text":"keeping birds away from the seeds"},"isCorrect":true},
+        {"id":"d","content":{"text":"making the garden bigger"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The problem is the birds eating the seeds, so a solution should protect the seeds."},
+      "difficultyTier": "medium",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-1"],
+      "dok": 1,
+      "hint": {"text":"What is going wrong in the garden?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0a8f5b6c1ad79975",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Jay's dog tips over its water bowl every day. What information would help Jay design a better bowl?"},
+      "options": [
+        {"id":"a","content":{"text":"what color the dog likes"},"isCorrect":false},
+        {"id":"b","content":{"text":"how old the dog is"},"isCorrect":false},
+        {"id":"c","content":{"text":"what the dog's name is"},"isCorrect":false},
+        {"id":"d","content":{"text":"how the dog tips it over"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Knowing how the dog tips the bowl helps Jay design a bowl that won't tip."},
+      "difficultyTier": "hard",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-1"],
+      "dok": 2,
+      "hint": {"text":"Watch what happens."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a05528e433146078",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is a spoon curved like a little bowl? 🥄"},
+      "options": [
+        {"id":"a","content":{"text":"so it can hold soup"},"isCorrect":true},
+        {"id":"b","content":{"text":"so it can cut meat"},"isCorrect":false},
+        {"id":"c","content":{"text":"so it can poke food"},"isCorrect":false},
+        {"id":"d","content":{"text":"so it can stir paint"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The bowl shape holds liquid, so a spoon can carry soup."},
+      "difficultyTier": "easy",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 1,
+      "hint": {"text":"What would happen to soup on a flat spoon?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e7236ccac6ac2dac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are wheels round? 🛞"},
+      "options": [
+        {"id":"a","content":{"text":"so they can stay still"},"isCorrect":false},
+        {"id":"b","content":{"text":"so they look pretty"},"isCorrect":false},
+        {"id":"c","content":{"text":"so they hold water"},"isCorrect":false},
+        {"id":"d","content":{"text":"so they can roll smoothly"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A round shape rolls smoothly. A square wheel would bump and stop."},
+      "difficultyTier": "easy",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 1,
+      "hint": {"text":"What would a square wheel do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5ced25d025fec8b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a funnel have a wide top and a narrow bottom?"},
+      "options": [
+        {"id":"a","content":{"text":"to keep the liquid from moving at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"to pour liquid into a small opening"},"isCorrect":true},
+        {"id":"c","content":{"text":"to make the liquid turn into ice"},"isCorrect":false},
+        {"id":"d","content":{"text":"to make the liquid flow back upward"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The wide top catches liquid and the narrow bottom guides it into a small opening."},
+      "difficultyTier": "medium",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"Think about pouring into a bottle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d843609af7ca30e1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a fork have points? 🍴"},
+      "options": [
+        {"id":"a","content":{"text":"to hold soup like a bowl"},"isCorrect":false},
+        {"id":"b","content":{"text":"to spread butter flat"},"isCorrect":false},
+        {"id":"c","content":{"text":"to drink juice through"},"isCorrect":false},
+        {"id":"d","content":{"text":"to stab and hold food"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Pointy tines can poke into food and hold it."},
+      "difficultyTier": "easy",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 1,
+      "hint": {"text":"What do the points do to food?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_26ccd4902c37f5c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is a straw a hollow tube?"},
+      "options": [
+        {"id":"a","content":{"text":"so liquid can move through it"},"isCorrect":true},
+        {"id":"b","content":{"text":"so it can stab pieces of food"},"isCorrect":false},
+        {"id":"c","content":{"text":"so it can hold soup like a bowl"},"isCorrect":false},
+        {"id":"d","content":{"text":"so it can cut a sheet of paper"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A hollow tube lets liquid travel from the cup to your mouth."},
+      "difficultyTier": "easy",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 1,
+      "hint": {"text":"What is inside a straw?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b8446662ec0d74cd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a shovel have a wide, flat blade with an edge?"},
+      "options": [
+        {"id":"a","content":{"text":"to dig into and scoop up dirt"},"isCorrect":true},
+        {"id":"b","content":{"text":"to let the dirt fall through"},"isCorrect":false},
+        {"id":"c","content":{"text":"to pour water into a bottle"},"isCorrect":false},
+        {"id":"d","content":{"text":"to roll along the ground"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The edge cuts into the ground and the wide blade scoops up dirt."},
+      "difficultyTier": "medium",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"What does a shovel do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_097cf1bef8c0604c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is the bottom of a boat shaped like a curved bowl? ⛵"},
+      "options": [
+        {"id":"a","content":{"text":"so it can roll along a bumpy road"},"isCorrect":false},
+        {"id":"b","content":{"text":"so it can dig deep into the sand"},"isCorrect":false},
+        {"id":"c","content":{"text":"so it can sink down to the bottom"},"isCorrect":false},
+        {"id":"d","content":{"text":"so it can push through water and float"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A curved bottom moves through water easily and helps the boat float."},
+      "difficultyTier": "hard",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"Boats move through water."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_734047c038f8016f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a coat hanger have a hook at the top?"},
+      "options": [
+        {"id":"a","content":{"text":"so it can hang on a rod"},"isCorrect":true},
+        {"id":"b","content":{"text":"so it can hold soup"},"isCorrect":false},
+        {"id":"c","content":{"text":"so it can roll away"},"isCorrect":false},
+        {"id":"d","content":{"text":"so it can cut cloth"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The hook shape lets the hanger hang from a closet rod."},
+      "difficultyTier": "easy",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 1,
+      "hint": {"text":"Where does a hanger hang?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_de82d192f3c74141",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is a ramp a slope instead of steps?"},
+      "options": [
+        {"id":"a","content":{"text":"so water can collect on it"},"isCorrect":false},
+        {"id":"b","content":{"text":"so wheels can roll up it"},"isCorrect":true},
+        {"id":"c","content":{"text":"so it can hold more books"},"isCorrect":false},
+        {"id":"d","content":{"text":"so it can roll away"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A smooth slope lets wheelchairs, strollers and carts roll up."},
+      "difficultyTier": "medium",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"What can roll up a slope but not up steps?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b5b6c56f479f50d9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bucket is a cylinder that is open at the top and closed at the bottom. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"so things fall out of the bottom"},"isCorrect":false},
+        {"id":"b","content":{"text":"so it can hold things and be filled"},"isCorrect":true},
+        {"id":"c","content":{"text":"so it can roll down the hill"},"isCorrect":false},
+        {"id":"d","content":{"text":"so it can cut things in half"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An open top lets you fill it, and a closed bottom holds things in."},
+      "difficultyTier": "medium",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"What would happen if the bottom were open too?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5bd27ac110feb16f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Mia draws a sketch of a cup with a handle on the side. Why should the handle be shaped like a loop?"},
+      "options": [
+        {"id":"a","content":{"text":"so fingers can hold it without touching hot sides"},"isCorrect":true},
+        {"id":"b","content":{"text":"so the cup can hold more hot cocoa inside"},"isCorrect":false},
+        {"id":"c","content":{"text":"so the cup can roll across the table"},"isCorrect":false},
+        {"id":"d","content":{"text":"so the cup can stack on another cup"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A loop handle gives fingers a place to hold, away from the hot cup."},
+      "difficultyTier": "hard",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"Where do your fingers go?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d2dc3a538043ef06",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are the ends of scissors blades sharp and straight?"},
+      "options": [
+        {"id":"a","content":{"text":"to hold water"},"isCorrect":false},
+        {"id":"b","content":{"text":"to roll smoothly"},"isCorrect":false},
+        {"id":"c","content":{"text":"to scoop dirt"},"isCorrect":false},
+        {"id":"d","content":{"text":"to cut paper neatly"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Sharp, straight edges slide past each other to cut."},
+      "difficultyTier": "easy",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 1,
+      "hint": {"text":"What do scissors do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cd6d6629be4de4da",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is an umbrella shaped like a dome? ☂️"},
+      "options": [
+        {"id":"a","content":{"text":"so rain runs off the sides"},"isCorrect":true},
+        {"id":"b","content":{"text":"so rain collects in the middle"},"isCorrect":false},
+        {"id":"c","content":{"text":"so it can roll in the wind"},"isCorrect":false},
+        {"id":"d","content":{"text":"so it can dig in the dirt"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A dome shape sheds rain off its edges, away from you."},
+      "difficultyTier": "medium",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"Where does rain go on a curved top?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_221e41e4be3ad648",
+      "questionType": "matching",
+      "prompt": {"text":"Match each object with how its shape helps it work."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"a spoon"},"rightId":"r0","rightContent":{"text":"bowl shape holds liquid"}},
+        {"leftId":"l1","leftContent":{"text":"a wheel"},"rightId":"r1","rightContent":{"text":"round shape rolls"}},
+        {"leftId":"l2","leftContent":{"text":"a funnel"},"rightId":"r2","rightContent":{"text":"narrow end guides liquid"}},
+        {"leftId":"l3","leftContent":{"text":"a hook"},"rightId":"r3","rightContent":{"text":"curve hangs on things"}}
+      ],
+      "explanation": {"text":"Each object's shape fits the job it does."},
+      "difficultyTier": "medium",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"What does each shape do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_71113025f23dcb2d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Leo drew two ideas for a pencil holder: a flat plate and a tall cup. Which shape holds pencils better, and why?"},
+      "options": [
+        {"id":"a","content":{"text":"the flat plate, because pencils roll off it"},"isCorrect":false},
+        {"id":"b","content":{"text":"the flat plate, because it is wider"},"isCorrect":false},
+        {"id":"c","content":{"text":"the tall cup, because pencils stand up inside"},"isCorrect":true},
+        {"id":"d","content":{"text":"the tall cup, because it can roll"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Tall sides keep pencils standing. Pencils roll off a flat plate."},
+      "difficultyTier": "hard",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 3,
+      "hint": {"text":"What keeps pencils from rolling away?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3d4295233d9d3fe5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does a bird feeder have a small ledge under the seed hole?"},
+      "options": [
+        {"id":"a","content":{"text":"so the seeds fall on the ground"},"isCorrect":false},
+        {"id":"b","content":{"text":"so squirrels can get inside"},"isCorrect":false},
+        {"id":"c","content":{"text":"so the feeder can roll away"},"isCorrect":false},
+        {"id":"d","content":{"text":"so birds have a place to stand"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The ledge gives birds a spot to stand while they eat."},
+      "difficultyTier": "medium",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"Where does the bird stand?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_38c0a411f1dc61fe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is a slide smooth and slanted?"},
+      "options": [
+        {"id":"a","content":{"text":"so kids can climb up the slope"},"isCorrect":false},
+        {"id":"b","content":{"text":"so water can collect on it"},"isCorrect":false},
+        {"id":"c","content":{"text":"so kids can slide down it"},"isCorrect":true},
+        {"id":"d","content":{"text":"so it can hold kids still"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A smooth, slanted shape lets you slide down easily."},
+      "difficultyTier": "easy",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 1,
+      "hint": {"text":"What do you do on a slide?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0e478cb945a50be9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A model shows a dustpan with a thin, flat front edge. Why that shape?"},
+      "options": [
+        {"id":"a","content":{"text":"so dirt bounces off and away"},"isCorrect":false},
+        {"id":"b","content":{"text":"so dirt can slide onto it easily"},"isCorrect":true},
+        {"id":"c","content":{"text":"so it can hold soup"},"isCorrect":false},
+        {"id":"d","content":{"text":"so it can cut paper"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A thin, flat edge sits on the floor so dirt can be swept onto it."},
+      "difficultyTier": "hard",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2"],
+      "dok": 2,
+      "hint": {"text":"How does dirt get onto a dustpan?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3dd607ef9b3f2b5d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two paper airplanes were thrown 3 times each. Plane A flew 4, 5 and 4 steps. Plane B flew 8, 9 and 8 steps. Which plane flies farther?"},
+      "options": [
+        {"id":"a","content":{"text":"Plane A"},"isCorrect":false},
+        {"id":"b","content":{"text":"they fly the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"Plane B"},"isCorrect":true},
+        {"id":"d","content":{"text":"neither plane"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Plane B flew farther every time."},
+      "difficultyTier": "easy",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"Compare the steps."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3894fc855f7cc8ce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two bridges were tested. Bridge A held 10 pennies. Bridge B held 25 pennies. Which bridge is stronger?"},
+      "options": [
+        {"id":"a","content":{"text":"Bridge A"},"isCorrect":false},
+        {"id":"b","content":{"text":"Bridge B"},"isCorrect":true},
+        {"id":"c","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither bridge"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bridge B held more pennies, so it is stronger."},
+      "difficultyTier": "easy",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 1,
+      "hint": {"text":"Which held more?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2ca4cf6ebe6786b6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Cup A kept ice frozen for 30 minutes. Cup B kept ice frozen for 60 minutes. Which cup is better at keeping things cold?"},
+      "options": [
+        {"id":"a","content":{"text":"Cup B"},"isCorrect":true},
+        {"id":"b","content":{"text":"Cup A"},"isCorrect":false},
+        {"id":"c","content":{"text":"both are the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither cup"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cup B kept the ice frozen longer, so it is better at keeping things cold."},
+      "difficultyTier": "easy",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 1,
+      "hint": {"text":"Which kept the ice longer?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e30d20ee98f3bda6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Bridge A is strong but very heavy. Bridge B is light but holds less. What is a weakness of Bridge A?"},
+      "options": [
+        {"id":"a","content":{"text":"It is very heavy."},"isCorrect":true},
+        {"id":"b","content":{"text":"It holds the least."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is not strong."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is too light."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bridge A's weakness is its weight; its strength is how much it holds."},
+      "difficultyTier": "medium",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"Read what is said about Bridge A."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_22285b75715df386",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Bridge A is strong but very heavy. Bridge B is light but holds less. What is a strength of Bridge B?"},
+      "options": [
+        {"id":"a","content":{"text":"It is the strongest."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is very heavy."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is light."},"isCorrect":true},
+        {"id":"d","content":{"text":"It holds the most."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Bridge B's strength is that it is light."},
+      "difficultyTier": "medium",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"Read what is good about Bridge B."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ef398c1f74744d1f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two umbrellas were sprayed with water. Umbrella A kept the paper under it dry. Umbrella B let some water through. Which design solves the problem better?"},
+      "options": [
+        {"id":"a","content":{"text":"Umbrella B"},"isCorrect":false},
+        {"id":"b","content":{"text":"Umbrella A"},"isCorrect":true},
+        {"id":"c","content":{"text":"both are the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither umbrella"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Umbrella A kept the paper dry, which is the umbrella's job."},
+      "difficultyTier": "medium",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which kept the paper dry?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bdd5e2bca0410cda",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two toy cars rolled down the same ramp. Car A went 50 cm. Car B went 80 cm. What should the class do to be sure of the result?"},
+      "options": [
+        {"id":"a","content":{"text":"roll each car on a new ramp"},"isCorrect":false},
+        {"id":"b","content":{"text":"paint both cars a new color"},"isCorrect":false},
+        {"id":"c","content":{"text":"stop testing after one try"},"isCorrect":false},
+        {"id":"d","content":{"text":"roll each car more times"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Testing more than once shows whether the result happens every time."},
+      "difficultyTier": "hard",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 3,
+      "hint": {"text":"One try might be a fluke."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a3230da9213a973d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two shade designs were tested. Under Shade A, the sand felt cool. Under Shade B, the sand felt warm. Shade B was easier to carry. Which statement is true?"},
+      "options": [
+        {"id":"a","content":{"text":"A is easier to carry; B keeps sand cooler."},"isCorrect":false},
+        {"id":"b","content":{"text":"A and B work exactly the same way."},"isCorrect":false},
+        {"id":"c","content":{"text":"B keeps sand cooler and is easier to carry."},"isCorrect":false},
+        {"id":"d","content":{"text":"A keeps sand cooler; B is easier to carry."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Each design has a strength: A keeps cooler, B is easier to carry."},
+      "difficultyTier": "hard",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 3,
+      "hint": {"text":"Read what was found about each shade."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_48c03a78683f112a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do engineers test two different designs for the same problem?"},
+      "options": [
+        {"id":"a","content":{"text":"to make the problem much bigger"},"isCorrect":false},
+        {"id":"b","content":{"text":"to use up more materials"},"isCorrect":false},
+        {"id":"c","content":{"text":"to see which one works better"},"isCorrect":true},
+        {"id":"d","content":{"text":"to make both designs look the same"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Comparing test results shows which design solves the problem better."},
+      "difficultyTier": "medium",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"What can you learn from comparing?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3c50139fb9ee30f7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two lunch boxes were dropped from a table with an egg inside. Box A: the egg cracked. Box B: the egg was fine. Which box protects better?"},
+      "options": [
+        {"id":"a","content":{"text":"Box A"},"isCorrect":false},
+        {"id":"b","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"neither box"},"isCorrect":false},
+        {"id":"d","content":{"text":"Box B"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The egg in Box B didn't crack, so Box B protects better."},
+      "difficultyTier": "easy",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 1,
+      "hint": {"text":"Which egg was fine?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_56e04ef5696f2946",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Box A protected the egg but was big and heavy. Box B was small and light but the egg cracked. What could make a better design?"},
+      "options": [
+        {"id":"a","content":{"text":"a heavy box with no padding"},"isCorrect":false},
+        {"id":"b","content":{"text":"a light box with padding inside"},"isCorrect":true},
+        {"id":"c","content":{"text":"a box with no lid at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"a box made of thin paper"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Combining the strengths, light weight and protection, could make a better design."},
+      "difficultyTier": "hard",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 3,
+      "hint": {"text":"Keep the good parts of each."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ade3c27e44a48f69",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two paper towel brands were tested. Brand A soaked up 20 drops. Brand B soaked up 35 drops. Which is better for big spills?"},
+      "options": [
+        {"id":"a","content":{"text":"Brand B"},"isCorrect":true},
+        {"id":"b","content":{"text":"Brand A"},"isCorrect":false},
+        {"id":"c","content":{"text":"both the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"neither brand"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Brand B soaked up more water, so it's better for big spills."},
+      "difficultyTier": "medium",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which soaked up more?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_facae473fbc1f063",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two ramps were tested for a toy car. Ramp A was steep and the car went fast but tipped over. Ramp B was gentle and the car rolled safely. What is a weakness of Ramp A?"},
+      "options": [
+        {"id":"a","content":{"text":"The car rolled safely."},"isCorrect":false},
+        {"id":"b","content":{"text":"The car went slowly."},"isCorrect":false},
+        {"id":"c","content":{"text":"The car tipped over."},"isCorrect":true},
+        {"id":"d","content":{"text":"The ramp was gentle."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Tipping over is a weakness of Ramp A, even though the car went fast."},
+      "difficultyTier": "hard",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"What went wrong on Ramp A?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_768b08b4a26f071c",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are ways to compare two designs? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"write down the results"},"isCorrect":true},
+        {"id":"b","content":{"text":"measure how well each works"},"isCorrect":true},
+        {"id":"c","content":{"text":"test only one of them"},"isCorrect":false},
+        {"id":"d","content":{"text":"test both the same way"},"isCorrect":true},
+        {"id":"e","content":{"text":"change the test for each one"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"A fair comparison tests both the same way, measures and records results."},
+      "difficultyTier": "hard",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which ones make the test fair?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9d6ca14bb072779a",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps of comparing two designs in order."},
+      "items": [
+        {"id":"a","content":{"text":"Build both designs."},"correctPosition":0},
+        {"id":"b","content":{"text":"Test them the same way."},"correctPosition":1},
+        {"id":"c","content":{"text":"Write down the results."},"correctPosition":2},
+        {"id":"d","content":{"text":"Decide which works better."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Build, test fairly, record, then decide."},
+      "difficultyTier": "medium",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"You need results before you decide."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2b1184f8662c9966",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the engineering steps in order."},
+      "items": [
+        {"id":"a","content":{"text":"Find a problem."},"correctPosition":0},
+        {"id":"b","content":{"text":"Sketch an idea."},"correctPosition":1},
+        {"id":"c","content":{"text":"Build and test it."},"correctPosition":2},
+        {"id":"d","content":{"text":"Make it better."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Engineers find a problem, plan a design, build and test it, and improve it."},
+      "difficultyTier": "medium",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.K-2-ETS1-1","NGSS.K-2-ETS1-2","NGSS.K-2-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"What comes before sketching?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e6c633fe21adf031",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class made two bird feeders. Feeder A had 12 bird visits in a day. Feeder B had 3 visits. Feeder B kept seeds dry in the rain. Which is a strength of Feeder B?"},
+      "options": [
+        {"id":"a","content":{"text":"It had more visits."},"isCorrect":false},
+        {"id":"b","content":{"text":"It had 12 visits."},"isCorrect":false},
+        {"id":"c","content":{"text":"It kept seeds dry."},"isCorrect":true},
+        {"id":"d","content":{"text":"It let in more rain."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Feeder B had fewer visits, but its strength was keeping seeds dry."},
+      "difficultyTier": "hard",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"What did Feeder B do well?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_13ab5a64a837a73d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two kites were tested. Kite A flew high but broke in strong wind. Kite B flew lower but did not break. Which kite is better on a very windy day?"},
+      "options": [
+        {"id":"a","content":{"text":"Kite A"},"isCorrect":false},
+        {"id":"b","content":{"text":"both kites"},"isCorrect":false},
+        {"id":"c","content":{"text":"Kite B"},"isCorrect":true},
+        {"id":"d","content":{"text":"neither kite"},"isCorrect":false}
+      ],
+      "explanation": {"text":"In strong wind, Kite B holds up while Kite A breaks."},
+      "difficultyTier": "medium",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"Which one survived strong wind?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8d963d958081462a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: A person who designs things to solve problems is an ____."},
+      "answer": {"acceptedValues":["engineer"],"displayAnswer":"engineer"},
+      "explanation": {"text":"Engineers design new and better objects and tools to solve problems."},
+      "difficultyTier": "medium",
+      "tags": ["define-problem"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.K-2-ETS1-1"],
+      "dok": 1,
+      "hint": {"text":"It starts with \"en.\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cf6b7ca22d36dc28",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two cups were tested for spills. Cup A has a wide bottom and did not tip. Cup B has a narrow bottom and tipped over. How did the shape matter?"},
+      "options": [
+        {"id":"a","content":{"text":"The wide bottom kept Cup A steady."},"isCorrect":true},
+        {"id":"b","content":{"text":"The narrow bottom kept Cup B steady."},"isCorrect":false},
+        {"id":"c","content":{"text":"Shape did not matter in the test."},"isCorrect":false},
+        {"id":"d","content":{"text":"The wide bottom made Cup A tip."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A wide bottom makes a cup more stable, so shape helped Cup A work better."},
+      "difficultyTier": "hard",
+      "tags": ["shape-and-function"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-2","NGSS.K-2-ETS1-3"],
+      "dok": 3,
+      "hint": {"text":"Which bottom is harder to tip?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dca668383369b42a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"After testing, a design didn't work well. What should the engineer do next?"},
+      "options": [
+        {"id":"a","content":{"text":"give up and stop trying anything new"},"isCorrect":false},
+        {"id":"b","content":{"text":"say it worked when it did not"},"isCorrect":false},
+        {"id":"c","content":{"text":"change the design and test it again"},"isCorrect":true},
+        {"id":"d","content":{"text":"throw away the problem and forget it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Engineers use test results to improve their designs."},
+      "difficultyTier": "medium",
+      "tags": ["compare-designs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.K-2-ETS1-3"],
+      "dok": 2,
+      "hint": {"text":"Engineers keep improving."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "skillId": "math-7-add-subtract-rational",
+  "subject": "math",
+  "gradeLevel": "7",
+  "items": [
+    {
+      "id": "q_b7a365bda232433a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"-3 + 7 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-10"},"isCorrect":false},
+        {"id":"b","content":{"text":"-4"},"isCorrect":false},
+        {"id":"c","content":{"text":"4"},"isCorrect":true},
+        {"id":"d","content":{"text":"10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"-3 + 7 moves 7 units right from -3, landing on 4."},
+      "difficultyTier": "easy",
+      "tags": ["integers","addition"],
+      "irt": {"a":1,"b":-1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b8822e2bc84f0572",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"5 + (-8) = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-13"},"isCorrect":false},
+        {"id":"b","content":{"text":"-3"},"isCorrect":true},
+        {"id":"c","content":{"text":"3"},"isCorrect":false},
+        {"id":"d","content":{"text":"13"},"isCorrect":false}
+      ],
+      "explanation": {"text":"5 + (-8) is the same as 5 - 8 = -3."},
+      "difficultyTier": "easy",
+      "tags": ["integers","addition"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a9008b9f45118d25",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"-4 - (-6) = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-10"},"isCorrect":false},
+        {"id":"b","content":{"text":"-2"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":true},
+        {"id":"d","content":{"text":"10"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Subtracting a negative is the same as adding: -4 + 6 = 2."},
+      "difficultyTier": "medium",
+      "tags": ["integers","subtraction"],
+      "irt": {"a":1,"b":0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e59c7b219e47c9ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"-2.5 + (-3.5) = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-6"},"isCorrect":true},
+        {"id":"b","content":{"text":"-1"},"isCorrect":false},
+        {"id":"c","content":{"text":"1"},"isCorrect":false},
+        {"id":"d","content":{"text":"6"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Adding two negatives: -2.5 + -3.5 = -6."},
+      "difficultyTier": "medium",
+      "tags": ["rational-numbers","decimals"],
+      "irt": {"a":1,"b":0.2,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_30c26b265d7670be",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"7 - 12 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-19"},"isCorrect":false},
+        {"id":"b","content":{"text":"-5"},"isCorrect":true},
+        {"id":"c","content":{"text":"5"},"isCorrect":false},
+        {"id":"d","content":{"text":"19"},"isCorrect":false}
+      ],
+      "explanation": {"text":"7 - 12 = -5."},
+      "difficultyTier": "medium",
+      "tags": ["integers","subtraction"],
+      "irt": {"a":1,"b":-0.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9b431a3fa4ab417e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"-3/4 + 1/2 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"-5/4"},"isCorrect":false},
+        {"id":"b","content":{"text":"-1/4"},"isCorrect":true},
+        {"id":"c","content":{"text":"1/4"},"isCorrect":false},
+        {"id":"d","content":{"text":"5/4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Common denominator 4: -3/4 + 2/4 = -1/4."},
+      "difficultyTier": "hard",
+      "tags": ["rational-numbers","fractions"],
+      "irt": {"a":1,"b":1.1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

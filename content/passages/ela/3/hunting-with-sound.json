@@ -1,0 +1,134 @@
+{
+  "id": "hunting-with-sound",
+  "skillId": "ela-3-reading-informational",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "title": "Hunting with Sound",
+  "kind": "informational",
+  "source": {"type":"original","author":"mindmesh-ca","aiAssisted":true},
+  "paragraphs": [
+    "When the sun goes down, many bats wake up and fly out to hunt. Bats are the only mammals that can truly fly. Most bats eat insects, such as moths, beetles and mosquitoes.",
+    "But how does a bat find a tiny moth in the dark? It uses sound. As it flies, the bat makes quick, high squeaks. Most of these sounds are too high for people to hear.",
+    "When a squeak hits something, the sound bounces back to the bat. A sound that bounces back is called an echo. The bat listens closely to each echo. The echo tells the bat where the moth is, how big it is and which way it is moving. Using echoes to find things is called echolocation.",
+    "As the bat gets closer to the moth, it squeaks faster and faster. Then, snap! It catches the moth, sometimes by scooping it up with its wing or tail.",
+    "One bat can eat hundreds of insects in a single night. That helps farmers, because many of those insects eat crops. Some bats that live in warm places eat fruit or sip nectar instead. They help spread seeds and carry pollen from flower to flower.",
+    "Many people think bats are scary, but bats are some of the most helpful animals on Earth. The next time you see one swooping through the evening sky, remember that it is hard at work."
+  ],
+  "items": [
+    {
+      "id": "q_1e4047d5acbcea42",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When do many bats fly out to hunt?"},
+      "options": [
+        {"id":"a","content":{"text":"early in the morning"},"isCorrect":false},
+        {"id":"b","content":{"text":"when the sun goes down"},"isCorrect":true},
+        {"id":"c","content":{"text":"in the middle of the day"},"isCorrect":false},
+        {"id":"d","content":{"text":"on cold winter days"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 1 says that when the sun goes down, many bats wake up and fly out to hunt."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.1"],
+      "dok": 1,
+      "hint": {"text":"Read the first sentence."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b8bdc60a5d03d908",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is an echo?"},
+      "options": [
+        {"id":"a","content":{"text":"a very high squeak"},"isCorrect":false},
+        {"id":"b","content":{"text":"a moth that flies at night"},"isCorrect":false},
+        {"id":"c","content":{"text":"a sound that bounces back"},"isCorrect":true},
+        {"id":"d","content":{"text":"a way of flying fast"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 3 says a sound that bounces back is called an echo."},
+      "difficultyTier": "easy",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.4"],
+      "dok": 1,
+      "hint": {"text":"Look at paragraph 3."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0cb9228e9518193c",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the steps a bat uses to catch a moth in order."},
+      "items": [
+        {"id":"a","content":{"text":"The bat makes high squeaks as it flies."},"correctPosition":0},
+        {"id":"b","content":{"text":"A squeak hits the moth and bounces back."},"correctPosition":1},
+        {"id":"c","content":{"text":"The bat listens to the echo to find the moth."},"correctPosition":2},
+        {"id":"d","content":{"text":"The bat squeaks faster as it gets closer."},"correctPosition":3},
+        {"id":"e","content":{"text":"The bat catches the moth."},"correctPosition":4}
+      ],
+      "explanation": {"text":"Paragraphs 2 to 4 give the steps: squeak, the echo bounces back, listen, squeak faster while closing in, and catch."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.3"],
+      "dok": 2,
+      "hint": {"text":"Start with the sound the bat makes."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_eb4d4270ecd83a23",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In paragraph 5, why does the author say bats help farmers?"},
+      "options": [
+        {"id":"a","content":{"text":"Bats eat insects that eat crops."},"isCorrect":true},
+        {"id":"b","content":{"text":"Bats plant seeds in farmers' fields."},"isCorrect":false},
+        {"id":"c","content":{"text":"Bats scare birds away from crops."},"isCorrect":false},
+        {"id":"d","content":{"text":"Bats make the crops grow taller."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 5 says one bat eats hundreds of insects, and many of those insects eat crops. That is a cause and its effect."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.8"],
+      "dok": 2,
+      "hint": {"text":"What do many of the insects eat?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0e0dd1b86d33ba57",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the author's point of view about bats?"},
+      "options": [
+        {"id":"a","content":{"text":"They are helpful animals, not something to fear."},"isCorrect":true},
+        {"id":"b","content":{"text":"They are scary animals that people should avoid."},"isCorrect":false},
+        {"id":"c","content":{"text":"They are pests that harm farmers' crops."},"isCorrect":false},
+        {"id":"d","content":{"text":"They are interesting, but they do not help people."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 6 says many people think bats are scary, but bats are some of the most helpful animals on Earth."},
+      "difficultyTier": "hard",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.6"],
+      "dok": 3,
+      "hint": {"text":"Read the last paragraph."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fbe0d2d7fc781d9b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is paragraph 3 mostly about?"},
+      "options": [
+        {"id":"a","content":{"text":"how a bat uses echoes to find things"},"isCorrect":true},
+        {"id":"b","content":{"text":"how bats sleep during the day"},"isCorrect":false},
+        {"id":"c","content":{"text":"which insects bats like to eat"},"isCorrect":false},
+        {"id":"d","content":{"text":"why people think bats are scary"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Paragraph 3 explains what an echo is and how a bat uses echoes to tell where a moth is. This is called echolocation."},
+      "difficultyTier": "medium",
+      "tags": ["reading-informational"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RI.3.2"],
+      "dok": 2,
+      "hint": {"text":"What word does paragraph 3 end with?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

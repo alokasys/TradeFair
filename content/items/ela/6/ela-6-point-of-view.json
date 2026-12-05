@@ -1,0 +1,103 @@
+{
+  "skillId": "ela-6-point-of-view",
+  "subject": "ela",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_36cc9b8a944bb35c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What point of view is this sentence written in: \"I ran as fast as I could, my heart pounding.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Second-person (narrator addresses \"you\")"},"isCorrect":false},
+        {"id":"b","content":{"text":"Third-person limited (narrator outside the story, focused on one character)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Third-person omniscient (narrator knows all characters’ thoughts)"},"isCorrect":false},
+        {"id":"d","content":{"text":"First-person (the narrator is a character in the story, using \"I\")"},"isCorrect":true}
+      ],
+      "explanation": {"text":"This is written in First-person."},
+      "difficultyTier": "hard",
+      "tags": ["point-of-view","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e3fd7cf82362fffd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What point of view is this sentence written in: \"Maya ran as fast as she could, her heart pounding, though she had no idea what Jake was thinking at that moment.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Second-person (narrator addresses \"you\")"},"isCorrect":false},
+        {"id":"b","content":{"text":"First-person (narrator is a character, using \"I\")"},"isCorrect":false},
+        {"id":"c","content":{"text":"Third-person omniscient (knows every character’s thoughts)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Third-person limited (knows one character’s thoughts)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The narrator uses she and knows Maya's feelings but not what Jake is thinking, so this is third-person limited."},
+      "difficultyTier": "hard",
+      "tags": ["point-of-view","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_63c7796276f69c2b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What point of view is this sentence written in: \"Maya ran as fast as she could, while Jake, a block away, wondered if he should turn back.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Third-person limited (narrator focused on just one character)"},"isCorrect":false},
+        {"id":"b","content":{"text":"First-person (narrator is a character, using \"I\")"},"isCorrect":false},
+        {"id":"c","content":{"text":"Third-person omniscient (narrator knows multiple characters’ thoughts)"},"isCorrect":true},
+        {"id":"d","content":{"text":"Second-person (narrator addresses \"you\")"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is written in Third-person omniscient."},
+      "difficultyTier": "hard",
+      "tags": ["point-of-view","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2080f3910b06c699",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What point of view is this sentence written in: \"We packed our bags quickly, unsure of what we would find when we arrived.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"First-person plural (the narrator is part of a group, using \"we\")"},"isCorrect":true},
+        {"id":"b","content":{"text":"Third-person limited (narrator outside the story, focused on one character)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Third-person omniscient (narrator knows all characters’ thoughts)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Second-person (narrator addresses \"you\")"},"isCorrect":false}
+      ],
+      "explanation": {"text":"This is written in First-person plural."},
+      "difficultyTier": "hard",
+      "tags": ["point-of-view","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_05f42d2172c2cf84",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What point of view is this sentence written in: \"You open the heavy door slowly, unsure of what waits on the other side.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"Third-person omniscient (narrator knows all characters’ thoughts)"},"isCorrect":false},
+        {"id":"b","content":{"text":"First-person (narrator is a character, using \"I\")"},"isCorrect":false},
+        {"id":"c","content":{"text":"Third-person limited (narrator focused on just one character)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Second-person (the narrator directly addresses the reader as \"you\")"},"isCorrect":true}
+      ],
+      "explanation": {"text":"This is written in Second-person."},
+      "difficultyTier": "hard",
+      "tags": ["point-of-view","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7bae3fb7c167c1b8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An author’s choice of point of view affects:"},
+      "options": [
+        {"id":"a","content":{"text":"What the reader knows and how close they feel to events"},"isCorrect":true},
+        {"id":"b","content":{"text":"How many chapters and pages the finished book has"},"isCorrect":false},
+        {"id":"c","content":{"text":"Which font the publisher uses to print the story"},"isCorrect":false},
+        {"id":"d","content":{"text":"The book’s title and its cover art"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Point of view shapes what the reader knows and how intimately they experience the story."},
+      "difficultyTier": "medium",
+      "tags": ["point-of-view","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

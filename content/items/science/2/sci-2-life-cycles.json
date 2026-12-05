@@ -1,0 +1,725 @@
+{
+  "skillId": "sci-2-life-cycles",
+  "subject": "science",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_2eb1a6dfb22a291e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the correct life cycle of a butterfly?"},
+      "options": [
+        {"id":"a","content":{"text":"Egg → Adult → Caterpillar → Chrysalis"},"isCorrect":false},
+        {"id":"b","content":{"text":"Egg → Caterpillar → Chrysalis → Butterfly"},"isCorrect":true},
+        {"id":"c","content":{"text":"Butterfly → Egg → Chrysalis → Caterpillar"},"isCorrect":false},
+        {"id":"d","content":{"text":"Chrysalis → Egg → Caterpillar → Butterfly"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The butterfly life cycle: Egg → Caterpillar (larva) → Chrysalis (pupa) → Adult butterfly."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","metamorphosis"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_430e4a9ab0fcd6b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"tadpole\"?"},
+      "options": [
+        {"id":"a","content":{"text":"A baby bird"},"isCorrect":false},
+        {"id":"b","content":{"text":"A baby frog"},"isCorrect":true},
+        {"id":"c","content":{"text":"A baby fish"},"isCorrect":false},
+        {"id":"d","content":{"text":"A baby turtle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A tadpole is the larval stage of a frog. It lives in water and later develops into an adult frog."},
+      "difficultyTier": "easy",
+      "tags": ["life-cycles","frogs"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ab9178d73d8bc3e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A chicken's life cycle starts with a(n):"},
+      "options": [
+        {"id":"a","content":{"text":"chick"},"isCorrect":false},
+        {"id":"b","content":{"text":"egg"},"isCorrect":true},
+        {"id":"c","content":{"text":"adult hen"},"isCorrect":false},
+        {"id":"d","content":{"text":"feather"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A chicken hatches from an egg. Egg → Chick → Adult chicken."},
+      "difficultyTier": "easy",
+      "tags": ["life-cycles","birds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ea44f1caf3689f1d",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the stages of a butterfly's life cycle in order."},
+      "items": [
+        {"id":"a","content":{"text":"Egg"},"correctPosition":0},
+        {"id":"b","content":{"text":"Caterpillar (larva)"},"correctPosition":1},
+        {"id":"c","content":{"text":"Chrysalis (pupa)"},"correctPosition":2},
+        {"id":"d","content":{"text":"Butterfly"},"correctPosition":3}
+      ],
+      "explanation": {"text":"A butterfly's life cycle goes: Egg → Caterpillar (larva) → Chrysalis (pupa) → Butterfly."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","standard"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6271aa73f21a6ee4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST stage of a butterfly's life cycle?"},
+      "options": [
+        {"id":"a","content":{"text":"Chrysalis (pupa)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Caterpillar (larva)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Egg"},"isCorrect":true},
+        {"id":"d","content":{"text":"Butterfly"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A butterfly's life begins as a(n) egg."},
+      "difficultyTier": "easy",
+      "tags": ["life-cycles","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d322c8dba28d2503",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a butterfly's life cycle, what comes right after the \"Egg\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Butterfly"},"isCorrect":false},
+        {"id":"b","content":{"text":"Egg"},"isCorrect":false},
+        {"id":"c","content":{"text":"Chrysalis (pupa)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Caterpillar (larva)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After \"Egg\" comes \"Caterpillar (larva)\" in a butterfly's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fdaa0d327e46e580",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a butterfly's life cycle, what comes right after the \"Caterpillar (larva)\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Butterfly"},"isCorrect":false},
+        {"id":"b","content":{"text":"Egg"},"isCorrect":false},
+        {"id":"c","content":{"text":"Caterpillar (larva)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Chrysalis (pupa)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After \"Caterpillar (larva)\" comes \"Chrysalis (pupa)\" in a butterfly's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_634461e9de4613e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a butterfly's life cycle, what comes right after the \"Chrysalis (pupa)\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Caterpillar (larva)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Egg"},"isCorrect":false},
+        {"id":"c","content":{"text":"Butterfly"},"isCorrect":true},
+        {"id":"d","content":{"text":"Chrysalis (pupa)"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Chrysalis (pupa)\" comes \"Butterfly\" in a butterfly's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2cdd093639861dff",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the stages of a frog's life cycle in order."},
+      "items": [
+        {"id":"a","content":{"text":"Egg"},"correctPosition":0},
+        {"id":"b","content":{"text":"Tadpole"},"correctPosition":1},
+        {"id":"c","content":{"text":"Tadpole with legs"},"correctPosition":2},
+        {"id":"d","content":{"text":"Frog"},"correctPosition":3}
+      ],
+      "explanation": {"text":"A frog's life cycle goes: Egg → Tadpole → Tadpole with legs → Frog."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","standard"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b4125405df741e33",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST stage of a frog's life cycle?"},
+      "options": [
+        {"id":"a","content":{"text":"Egg"},"isCorrect":true},
+        {"id":"b","content":{"text":"Tadpole"},"isCorrect":false},
+        {"id":"c","content":{"text":"Tadpole with legs"},"isCorrect":false},
+        {"id":"d","content":{"text":"Frog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A frog's life begins as a(n) egg."},
+      "difficultyTier": "easy",
+      "tags": ["life-cycles","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_203fb365bd6c3ae7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a frog's life cycle, what comes right after the \"Egg\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Tadpole with legs"},"isCorrect":false},
+        {"id":"b","content":{"text":"Egg"},"isCorrect":false},
+        {"id":"c","content":{"text":"Tadpole"},"isCorrect":true},
+        {"id":"d","content":{"text":"Frog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Egg\" comes \"Tadpole\" in a frog's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_90a33d0603896657",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a frog's life cycle, what comes right after the \"Tadpole\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Tadpole with legs"},"isCorrect":true},
+        {"id":"b","content":{"text":"Egg in a jelly clump"},"isCorrect":false},
+        {"id":"c","content":{"text":"Tadpole without legs"},"isCorrect":false},
+        {"id":"d","content":{"text":"Adult frog on land"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A tadpole first grows back legs, then front legs, before it loses its tail and becomes a frog."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_10beffe211128de4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a frog's life cycle, what comes right after the \"Tadpole with legs\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Egg"},"isCorrect":false},
+        {"id":"b","content":{"text":"Frog"},"isCorrect":true},
+        {"id":"c","content":{"text":"Tadpole"},"isCorrect":false},
+        {"id":"d","content":{"text":"Tadpole with legs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Tadpole with legs\" comes \"Frog\" in a frog's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_218f07bf00e55d2e",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the stages of a chicken's life cycle in order."},
+      "items": [
+        {"id":"a","content":{"text":"Egg"},"correctPosition":0},
+        {"id":"b","content":{"text":"Chick"},"correctPosition":1},
+        {"id":"c","content":{"text":"Young chicken"},"correctPosition":2},
+        {"id":"d","content":{"text":"Adult chicken"},"correctPosition":3}
+      ],
+      "explanation": {"text":"A chicken's life cycle goes: Egg → Chick → Young chicken → Adult chicken."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","standard"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_058f0887a4f7249a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST stage of a chicken's life cycle?"},
+      "options": [
+        {"id":"a","content":{"text":"Young chicken"},"isCorrect":false},
+        {"id":"b","content":{"text":"Chick"},"isCorrect":false},
+        {"id":"c","content":{"text":"Egg"},"isCorrect":true},
+        {"id":"d","content":{"text":"Adult chicken"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A chicken's life begins as a(n) egg."},
+      "difficultyTier": "easy",
+      "tags": ["life-cycles","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_647f77e7bee53ef0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a chicken's life cycle, what comes right after the \"Egg\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Chick"},"isCorrect":true},
+        {"id":"b","content":{"text":"Egg"},"isCorrect":false},
+        {"id":"c","content":{"text":"Young chicken"},"isCorrect":false},
+        {"id":"d","content":{"text":"Adult chicken"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Egg\" comes \"Chick\" in a chicken's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b56a0e3405744e66",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a chicken's life cycle, what comes right after the \"Chick\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Egg"},"isCorrect":false},
+        {"id":"b","content":{"text":"Young chicken"},"isCorrect":true},
+        {"id":"c","content":{"text":"Chick"},"isCorrect":false},
+        {"id":"d","content":{"text":"Adult chicken"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Chick\" comes \"Young chicken\" in a chicken's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_be79e6149a9f79d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a chicken's life cycle, what comes right after the \"Young chicken\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Adult chicken"},"isCorrect":true},
+        {"id":"b","content":{"text":"Egg"},"isCorrect":false},
+        {"id":"c","content":{"text":"Chick"},"isCorrect":false},
+        {"id":"d","content":{"text":"Young chicken"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Young chicken\" comes \"Adult chicken\" in a chicken's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4bae290d502fa7f1",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the stages of a flowering plant's life cycle in order."},
+      "items": [
+        {"id":"a","content":{"text":"Seed"},"correctPosition":0},
+        {"id":"b","content":{"text":"Sprout (seedling)"},"correctPosition":1},
+        {"id":"c","content":{"text":"Young plant"},"correctPosition":2},
+        {"id":"d","content":{"text":"Mature plant with flowers"},"correctPosition":3}
+      ],
+      "explanation": {"text":"A flowering plant's life cycle goes: Seed → Sprout (seedling) → Young plant → Mature plant with flowers."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_067567eb44fe2f24",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST stage of a flowering plant's life cycle?"},
+      "options": [
+        {"id":"a","content":{"text":"Sprout (seedling)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Seed"},"isCorrect":true},
+        {"id":"c","content":{"text":"Young plant"},"isCorrect":false},
+        {"id":"d","content":{"text":"Mature plant with flowers"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A flowering plant's life begins as a(n) seed."},
+      "difficultyTier": "easy",
+      "tags": ["life-cycles","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cb5006d2a30892e5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a flowering plant's life cycle, what comes right after the \"Seed\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Mature plant with flowers"},"isCorrect":false},
+        {"id":"b","content":{"text":"Seed"},"isCorrect":false},
+        {"id":"c","content":{"text":"Young plant"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sprout (seedling)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After \"Seed\" comes \"Sprout (seedling)\" in a flowering plant's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_591d1b6440cb742f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a flowering plant's life cycle, what comes right after the \"Sprout (seedling)\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Young plant"},"isCorrect":true},
+        {"id":"b","content":{"text":"Seed"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sprout (seedling)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Mature plant with flowers"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Sprout (seedling)\" comes \"Young plant\" in a flowering plant's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_759b653f600459e1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a flowering plant's life cycle, what comes right after the \"Young plant\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Seed in the soil"},"isCorrect":false},
+        {"id":"b","content":{"text":"Mature plant with flowers"},"isCorrect":true},
+        {"id":"c","content":{"text":"Sprout (seedling)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Seed inside a fruit"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Young plant\" comes \"Mature plant with flowers\" in a flowering plant's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6d40eb63d904a54b",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the stages of a ladybug's life cycle in order."},
+      "items": [
+        {"id":"a","content":{"text":"Egg"},"correctPosition":0},
+        {"id":"b","content":{"text":"Larva"},"correctPosition":1},
+        {"id":"c","content":{"text":"Pupa"},"correctPosition":2},
+        {"id":"d","content":{"text":"Adult ladybug"},"correctPosition":3}
+      ],
+      "explanation": {"text":"A ladybug's life cycle goes: Egg → Larva → Pupa → Adult ladybug."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6effaa1a739af9b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST stage of a ladybug's life cycle?"},
+      "options": [
+        {"id":"a","content":{"text":"Pupa"},"isCorrect":false},
+        {"id":"b","content":{"text":"Larva"},"isCorrect":false},
+        {"id":"c","content":{"text":"Egg"},"isCorrect":true},
+        {"id":"d","content":{"text":"Adult ladybug"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A ladybug's life begins as a(n) egg."},
+      "difficultyTier": "easy",
+      "tags": ["life-cycles","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4fd24642b3323f78",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a ladybug's life cycle, what comes right after the \"Egg\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Pupa"},"isCorrect":false},
+        {"id":"b","content":{"text":"Egg"},"isCorrect":false},
+        {"id":"c","content":{"text":"Larva"},"isCorrect":true},
+        {"id":"d","content":{"text":"Adult ladybug"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Egg\" comes \"Larva\" in a ladybug's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f9f1996e35da9cb5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a ladybug's life cycle, what comes right after the \"Larva\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Adult ladybug"},"isCorrect":false},
+        {"id":"b","content":{"text":"Egg"},"isCorrect":false},
+        {"id":"c","content":{"text":"Larva"},"isCorrect":false},
+        {"id":"d","content":{"text":"Pupa"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After \"Larva\" comes \"Pupa\" in a ladybug's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_09c0ab383f8a852f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a ladybug's life cycle, what comes right after the \"Pupa\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Ladybug egg"},"isCorrect":false},
+        {"id":"b","content":{"text":"Ladybug larva"},"isCorrect":false},
+        {"id":"c","content":{"text":"Ladybug pupa"},"isCorrect":false},
+        {"id":"d","content":{"text":"Adult ladybug"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After \"Pupa\" comes \"Adult ladybug\" in a ladybug's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8a93eb17a21a9e04",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the stages of a dragonfly's life cycle in order."},
+      "items": [
+        {"id":"a","content":{"text":"Egg"},"correctPosition":0},
+        {"id":"b","content":{"text":"Nymph (lives underwater)"},"correctPosition":1},
+        {"id":"c","content":{"text":"Nymph with wing buds"},"correctPosition":2},
+        {"id":"d","content":{"text":"Adult dragonfly"},"correctPosition":3}
+      ],
+      "explanation": {"text":"A dragonfly's life cycle goes: Egg → Nymph (lives underwater) → Nymph with wing buds → Adult dragonfly."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4abf2cfdb5c81e0d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST stage of a dragonfly's life cycle?"},
+      "options": [
+        {"id":"a","content":{"text":"Nymph with wing buds"},"isCorrect":false},
+        {"id":"b","content":{"text":"Nymph (lives underwater)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Egg"},"isCorrect":true},
+        {"id":"d","content":{"text":"Adult dragonfly"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A dragonfly's life begins as a(n) egg."},
+      "difficultyTier": "easy",
+      "tags": ["life-cycles","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9c6c0a59d8652f42",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a dragonfly's life cycle, what comes right after the \"Egg\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Adult dragonfly"},"isCorrect":false},
+        {"id":"b","content":{"text":"Egg"},"isCorrect":false},
+        {"id":"c","content":{"text":"Nymph with wing buds"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nymph (lives underwater)"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After \"Egg\" comes \"Nymph (lives underwater)\" in a dragonfly's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_393b9ce2b610271f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a dragonfly's life cycle, what comes right after the \"Nymph (lives underwater)\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Adult dragonfly"},"isCorrect":false},
+        {"id":"b","content":{"text":"Egg"},"isCorrect":false},
+        {"id":"c","content":{"text":"Nymph (lives underwater)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nymph with wing buds"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After \"Nymph (lives underwater)\" comes \"Nymph with wing buds\" in a dragonfly's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_27dc62ea0969420d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a dragonfly's life cycle, what comes right after the \"Nymph with wing buds\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Adult dragonfly"},"isCorrect":true},
+        {"id":"b","content":{"text":"Egg"},"isCorrect":false},
+        {"id":"c","content":{"text":"Nymph (lives underwater)"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nymph with wing buds"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Nymph with wing buds\" comes \"Adult dragonfly\" in a dragonfly's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d46e1d19d24fc71f",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the stages of a sea turtle's life cycle in order."},
+      "items": [
+        {"id":"a","content":{"text":"Egg (buried in sand)"},"correctPosition":0},
+        {"id":"b","content":{"text":"Hatchling"},"correctPosition":1},
+        {"id":"c","content":{"text":"Juvenile turtle"},"correctPosition":2},
+        {"id":"d","content":{"text":"Adult sea turtle"},"correctPosition":3}
+      ],
+      "explanation": {"text":"A sea turtle's life cycle goes: Egg (buried in sand) → Hatchling → Juvenile turtle → Adult sea turtle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5bf5d8581b80e370",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST stage of a sea turtle's life cycle?"},
+      "options": [
+        {"id":"a","content":{"text":"Hatchling"},"isCorrect":false},
+        {"id":"b","content":{"text":"Egg (buried in sand)"},"isCorrect":true},
+        {"id":"c","content":{"text":"Juvenile turtle"},"isCorrect":false},
+        {"id":"d","content":{"text":"Adult sea turtle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sea turtle's life begins as a(n) egg (buried in sand)."},
+      "difficultyTier": "easy",
+      "tags": ["life-cycles","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f80af34e4fe54f73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a sea turtle's life cycle, what comes right after the \"Egg (buried in sand)\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Adult sea turtle"},"isCorrect":false},
+        {"id":"b","content":{"text":"Egg (buried in sand)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Juvenile turtle"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hatchling"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After \"Egg (buried in sand)\" comes \"Hatchling\" in a sea turtle's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_239fb105dd83d5d4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a sea turtle's life cycle, what comes right after the \"Hatchling\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Juvenile turtle"},"isCorrect":true},
+        {"id":"b","content":{"text":"Egg (buried in sand)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hatchling"},"isCorrect":false},
+        {"id":"d","content":{"text":"Adult sea turtle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Hatchling\" comes \"Juvenile turtle\" in a sea turtle's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8bb293a7eac2d80e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a sea turtle's life cycle, what comes right after the \"Juvenile turtle\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Adult sea turtle"},"isCorrect":true},
+        {"id":"b","content":{"text":"Egg (buried in sand)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Hatchling"},"isCorrect":false},
+        {"id":"d","content":{"text":"Juvenile turtle"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Juvenile turtle\" comes \"Adult sea turtle\" in a sea turtle's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a5c70e268fddd27f",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the stages of a dog's life cycle in order."},
+      "items": [
+        {"id":"a","content":{"text":"Newborn puppy"},"correctPosition":0},
+        {"id":"b","content":{"text":"Puppy"},"correctPosition":1},
+        {"id":"c","content":{"text":"Adolescent dog"},"correctPosition":2},
+        {"id":"d","content":{"text":"Adult dog"},"correctPosition":3}
+      ],
+      "explanation": {"text":"A dog's life cycle goes: Newborn puppy → Puppy → Adolescent dog → Adult dog."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e35c8ceab425312d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the FIRST stage of a dog's life cycle?"},
+      "options": [
+        {"id":"a","content":{"text":"Adolescent dog"},"isCorrect":false},
+        {"id":"b","content":{"text":"Puppy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Newborn puppy"},"isCorrect":true},
+        {"id":"d","content":{"text":"Adult dog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A dog's life begins as a(n) newborn puppy."},
+      "difficultyTier": "easy",
+      "tags": ["life-cycles","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ecda6af779c0a44f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a dog's life cycle, what comes right after the \"Newborn puppy\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Newborn puppy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Puppy"},"isCorrect":true},
+        {"id":"c","content":{"text":"Adolescent dog"},"isCorrect":false},
+        {"id":"d","content":{"text":"Adult dog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Newborn puppy\" comes \"Puppy\" in a dog's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f292e6f49799f9bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a dog's life cycle, what comes right after the \"Puppy\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Newborn puppy"},"isCorrect":false},
+        {"id":"b","content":{"text":"Adolescent dog"},"isCorrect":true},
+        {"id":"c","content":{"text":"Puppy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Adult dog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Puppy\" comes \"Adolescent dog\" in a dog's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_91b6f8b81e267126",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a dog's life cycle, what comes right after the \"Adolescent dog\" stage?"},
+      "options": [
+        {"id":"a","content":{"text":"Adult dog"},"isCorrect":true},
+        {"id":"b","content":{"text":"Newborn puppy"},"isCorrect":false},
+        {"id":"c","content":{"text":"Puppy"},"isCorrect":false},
+        {"id":"d","content":{"text":"Adolescent dog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After \"Adolescent dog\" comes \"Adult dog\" in a dog's life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","order","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_120e10c3bf326775",
+      "questionType": "true_false",
+      "prompt": {"text":"All animals go through the exact same life cycle stages."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — different animals have different life cycles. For example, a butterfly goes through a chrysalis stage, but a chicken does not."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4146ddf0c7978785",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A life cycle is:"},
+      "options": [
+        {"id":"a","content":{"text":"How a living thing finds food and water each day"},"isCorrect":false},
+        {"id":"b","content":{"text":"The stages a living thing goes through as it grows"},"isCorrect":true},
+        {"id":"c","content":{"text":"The adult stage of an animal"},"isCorrect":false},
+        {"id":"d","content":{"text":"How long an animal lives"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A life cycle describes the stages an organism passes through during its life."},
+      "difficultyTier": "medium",
+      "tags": ["life-cycles","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

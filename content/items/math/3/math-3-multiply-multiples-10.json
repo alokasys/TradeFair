@@ -1,0 +1,71 @@
+{
+  "skillId": "math-3-multiply-multiples-10",
+  "subject": "math",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_ad22a1dd9fa35643",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"6 × 70 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"420"},"isCorrect":true},
+        {"id":"b","content":{"text":"360"},"isCorrect":false},
+        {"id":"c","content":{"text":"480"},"isCorrect":false},
+        {"id":"d","content":{"text":"76"},"isCorrect":false}
+      ],
+      "explanation": {"text":"6 × 70 = 6 × 7 tens = 42 tens = 420."},
+      "difficultyTier": "easy",
+      "tags": ["multiplication","multiples-of-10"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_69ee3575596f0ecf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"8 × 40 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"320"},"isCorrect":true},
+        {"id":"b","content":{"text":"360"},"isCorrect":false},
+        {"id":"c","content":{"text":"420"},"isCorrect":false},
+        {"id":"d","content":{"text":"48"},"isCorrect":false}
+      ],
+      "explanation": {"text":"8 × 40 = 8 × 4 tens = 32 tens = 320."},
+      "difficultyTier": "easy",
+      "tags": ["multiplication","multiples-of-10"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_05129daf5ed27290",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"9 × 30 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"210"},"isCorrect":false},
+        {"id":"b","content":{"text":"270"},"isCorrect":true},
+        {"id":"c","content":{"text":"300"},"isCorrect":false},
+        {"id":"d","content":{"text":"390"},"isCorrect":false}
+      ],
+      "explanation": {"text":"9 × 30 = 9 × 3 tens = 27 tens = 270."},
+      "difficultyTier": "medium",
+      "tags": ["multiplication","multiples-of-10"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_788634d9afe8951d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A store has 5 shelves with 60 cans on each shelf. How many cans in total?"},
+      "options": [
+        {"id":"a","content":{"text":"65"},"isCorrect":false},
+        {"id":"b","content":{"text":"300"},"isCorrect":true},
+        {"id":"c","content":{"text":"350"},"isCorrect":false},
+        {"id":"d","content":{"text":"560"},"isCorrect":false}
+      ],
+      "explanation": {"text":"5 × 60 = 5 × 6 tens = 30 tens = 300."},
+      "difficultyTier": "medium",
+      "tags": ["multiplication","word-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

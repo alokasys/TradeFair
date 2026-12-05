@@ -1,0 +1,1943 @@
+{
+  "skillId": "ela-K-rhyming",
+  "subject": "ela",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_9cd5514b7a8ab2ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"cat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dog"},"isCorrect":false},
+        {"id":"b","content":{"text":"run"},"isCorrect":false},
+        {"id":"c","content":{"text":"hat"},"isCorrect":true},
+        {"id":"d","content":{"text":"sit"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Hat\" and \"cat\" both end with the -at sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_fc841f1aaf8333d8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"fun"},"isCorrect":false},
+        {"id":"b","content":{"text":"run"},"isCorrect":false},
+        {"id":"c","content":{"text":"bun"},"isCorrect":false},
+        {"id":"d","content":{"text":"sit"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Fun\", \"run\", and \"bun\" all rhyme with \"sun\" (they end in -un). \"Sit\" does not rhyme."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_ce658734c834e36f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair rhymes?"},
+      "options": [
+        {"id":"a","content":{"text":"cat / dog"},"isCorrect":false},
+        {"id":"b","content":{"text":"hot / hat"},"isCorrect":false},
+        {"id":"c","content":{"text":"big / red"},"isCorrect":false},
+        {"id":"d","content":{"text":"run / sun"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Run\" and \"sun\" both end in the -un sound, so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_69a0d6836ddd930b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"hat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bun"},"isCorrect":false},
+        {"id":"b","content":{"text":"big"},"isCorrect":false},
+        {"id":"c","content":{"text":"den"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cat\" and \"hat\" both end with the \"-at\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_714c0f986c34d908",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"bat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bell"},"isCorrect":false},
+        {"id":"b","content":{"text":"fog"},"isCorrect":false},
+        {"id":"c","content":{"text":"pin"},"isCorrect":false},
+        {"id":"d","content":{"text":"cat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"cat\" and \"bat\" both end with the \"-at\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bff5784e1e2ecd2c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"mat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cat"},"isCorrect":true},
+        {"id":"b","content":{"text":"mug"},"isCorrect":false},
+        {"id":"c","content":{"text":"top"},"isCorrect":false},
+        {"id":"d","content":{"text":"rake"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" and \"mat\" both end with the \"-at\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f65c70a94bbebd68",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"cat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hat"},"isCorrect":false},
+        {"id":"b","content":{"text":"cat"},"isCorrect":false},
+        {"id":"c","content":{"text":"den"},"isCorrect":true},
+        {"id":"d","content":{"text":"bat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\", \"hat\", \"bat\" all rhyme with \"cat\" (they end in \"-at\"). \"den\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3514ee950850ded1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"cat / hat\", \"pin / tail\", \"top / gray\", or \"bun / pick\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cat / hat"},"isCorrect":true},
+        {"id":"b","content":{"text":"pin / tail"},"isCorrect":false},
+        {"id":"c","content":{"text":"top / gray"},"isCorrect":false},
+        {"id":"d","content":{"text":"bun / pick"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cat\" and \"hat\" both end in \"-at\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b600a1dcf3ace6a9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"can\"?"},
+      "options": [
+        {"id":"a","content":{"text":"top"},"isCorrect":false},
+        {"id":"b","content":{"text":"man"},"isCorrect":true},
+        {"id":"c","content":{"text":"rake"},"isCorrect":false},
+        {"id":"d","content":{"text":"pick"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"man\" and \"can\" both end with the \"-an\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a2bdcc32543c24f9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"man\"?"},
+      "options": [
+        {"id":"a","content":{"text":"can"},"isCorrect":true},
+        {"id":"b","content":{"text":"bun"},"isCorrect":false},
+        {"id":"c","content":{"text":"tail"},"isCorrect":false},
+        {"id":"d","content":{"text":"sock"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"can\" and \"man\" both end with the \"-an\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4a87b1fd0158f499",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"pan\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bell"},"isCorrect":false},
+        {"id":"b","content":{"text":"can"},"isCorrect":true},
+        {"id":"c","content":{"text":"gray"},"isCorrect":false},
+        {"id":"d","content":{"text":"sing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"can\" and \"pan\" both end with the \"-an\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d8d50c285f14ec87",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"fan\"?"},
+      "options": [
+        {"id":"a","content":{"text":"rake"},"isCorrect":false},
+        {"id":"b","content":{"text":"can"},"isCorrect":true},
+        {"id":"c","content":{"text":"pick"},"isCorrect":false},
+        {"id":"d","content":{"text":"wink"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"can\" and \"fan\" both end with the \"-an\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e0017e911ab17c19",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"can\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pan"},"isCorrect":false},
+        {"id":"b","content":{"text":"can"},"isCorrect":false},
+        {"id":"c","content":{"text":"man"},"isCorrect":false},
+        {"id":"d","content":{"text":"tail"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"can\", \"man\", \"pan\" all rhyme with \"can\" (they end in \"-an\"). \"tail\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fb91d72cbdaac18f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"can / man\", \"gray / store\", \"pick / slice\", or \"sock / cow\"?"},
+      "options": [
+        {"id":"a","content":{"text":"can / man"},"isCorrect":true},
+        {"id":"b","content":{"text":"gray / store"},"isCorrect":false},
+        {"id":"c","content":{"text":"pick / slice"},"isCorrect":false},
+        {"id":"d","content":{"text":"sock / cow"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"can\" and \"man\" both end in \"-an\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_925ec03c9bc4eafe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"pig\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pick"},"isCorrect":false},
+        {"id":"b","content":{"text":"big"},"isCorrect":true},
+        {"id":"c","content":{"text":"wink"},"isCorrect":false},
+        {"id":"d","content":{"text":"cow"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"big\" and \"pig\" both end with the \"-ig\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a64fb2d5276bd47f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"big\"?"},
+      "options": [
+        {"id":"a","content":{"text":"store"},"isCorrect":false},
+        {"id":"b","content":{"text":"sock"},"isCorrect":false},
+        {"id":"c","content":{"text":"pig"},"isCorrect":true},
+        {"id":"d","content":{"text":"mat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pig\" and \"big\" both end with the \"-ig\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f7ef1c69cd160aee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"dig\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pig"},"isCorrect":true},
+        {"id":"b","content":{"text":"sing"},"isCorrect":false},
+        {"id":"c","content":{"text":"slice"},"isCorrect":false},
+        {"id":"d","content":{"text":"tan"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pig\" and \"dig\" both end with the \"-ig\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9f30fe62712e4c94",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"fig\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cow"},"isCorrect":false},
+        {"id":"b","content":{"text":"wink"},"isCorrect":false},
+        {"id":"c","content":{"text":"pig"},"isCorrect":true},
+        {"id":"d","content":{"text":"log"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pig\" and \"fig\" both end with the \"-ig\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_33c18161c4e3bab2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"pig\"?"},
+      "options": [
+        {"id":"a","content":{"text":"big"},"isCorrect":false},
+        {"id":"b","content":{"text":"pig"},"isCorrect":false},
+        {"id":"c","content":{"text":"store"},"isCorrect":true},
+        {"id":"d","content":{"text":"dig"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pig\", \"big\", \"dig\" all rhyme with \"pig\" (they end in \"-ig\"). \"store\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8219a06615f37fcb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"pig / big\", \"slice / tug\", \"cow / men\", or \"mat / bin\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cow / men"},"isCorrect":false},
+        {"id":"b","content":{"text":"slice / tug"},"isCorrect":false},
+        {"id":"c","content":{"text":"pig / big"},"isCorrect":true},
+        {"id":"d","content":{"text":"mat / bin"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pig\" and \"big\" both end in \"-ig\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b3afd3392a3fdb9d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"dog\"?"},
+      "options": [
+        {"id":"a","content":{"text":"log"},"isCorrect":true},
+        {"id":"b","content":{"text":"cow"},"isCorrect":false},
+        {"id":"c","content":{"text":"fig"},"isCorrect":false},
+        {"id":"d","content":{"text":"bin"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"log\" and \"dog\" both end with the \"-og\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8bd489021273254a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"log\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dog"},"isCorrect":true},
+        {"id":"b","content":{"text":"mat"},"isCorrect":false},
+        {"id":"c","content":{"text":"tug"},"isCorrect":false},
+        {"id":"d","content":{"text":"hop"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"dog\" and \"log\" both end with the \"-og\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c1193c67756b315b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"fog\"?"},
+      "options": [
+        {"id":"a","content":{"text":"men"},"isCorrect":false},
+        {"id":"b","content":{"text":"tan"},"isCorrect":false},
+        {"id":"c","content":{"text":"dog"},"isCorrect":true},
+        {"id":"d","content":{"text":"fun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"dog\" and \"fog\" both end with the \"-og\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0d2bd2ba6211dc2e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"jog\"?"},
+      "options": [
+        {"id":"a","content":{"text":"fig"},"isCorrect":false},
+        {"id":"b","content":{"text":"dog"},"isCorrect":true},
+        {"id":"c","content":{"text":"bin"},"isCorrect":false},
+        {"id":"d","content":{"text":"well"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"dog\" and \"jog\" both end with the \"-og\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e74ab28420f0384a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"dog\"?"},
+      "options": [
+        {"id":"a","content":{"text":"fog"},"isCorrect":false},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"log"},"isCorrect":false},
+        {"id":"d","content":{"text":"tug"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"dog\", \"log\", \"fog\" all rhyme with \"dog\" (they end in \"-og\"). \"tug\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_18749173980bd4f7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"dog / log\", \"men / bake\", \"bin / rail\", or \"hop / day\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dog / log"},"isCorrect":true},
+        {"id":"b","content":{"text":"men / bake"},"isCorrect":false},
+        {"id":"c","content":{"text":"bin / rail"},"isCorrect":false},
+        {"id":"d","content":{"text":"hop / day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"dog\" and \"log\" both end in \"-og\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bd0223736dce8e03",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"bug\"?"},
+      "options": [
+        {"id":"a","content":{"text":"day"},"isCorrect":false},
+        {"id":"b","content":{"text":"bin"},"isCorrect":false},
+        {"id":"c","content":{"text":"well"},"isCorrect":false},
+        {"id":"d","content":{"text":"rug"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"rug\" and \"bug\" both end with the \"-ug\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0b4172921ba4ef2c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"rug\"?"},
+      "options": [
+        {"id":"a","content":{"text":"kick"},"isCorrect":false},
+        {"id":"b","content":{"text":"hop"},"isCorrect":false},
+        {"id":"c","content":{"text":"bake"},"isCorrect":false},
+        {"id":"d","content":{"text":"bug"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"bug\" and \"rug\" both end with the \"-ug\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0ca730ef1d00f11b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"hug\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bug"},"isCorrect":true},
+        {"id":"b","content":{"text":"fun"},"isCorrect":false},
+        {"id":"c","content":{"text":"rail"},"isCorrect":false},
+        {"id":"d","content":{"text":"lock"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bug\" and \"hug\" both end with the \"-ug\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fe65f2edde69961b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"mug\"?"},
+      "options": [
+        {"id":"a","content":{"text":"well"},"isCorrect":false},
+        {"id":"b","content":{"text":"bug"},"isCorrect":true},
+        {"id":"c","content":{"text":"day"},"isCorrect":false},
+        {"id":"d","content":{"text":"wing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bug\" and \"mug\" both end with the \"-ug\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_48c38208d1f1ef59",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"bug\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bug"},"isCorrect":false},
+        {"id":"b","content":{"text":"bake"},"isCorrect":true},
+        {"id":"c","content":{"text":"rug"},"isCorrect":false},
+        {"id":"d","content":{"text":"hug"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bug\", \"rug\", \"hug\" all rhyme with \"bug\" (they end in \"-ug\"). \"bake\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_665109140495f777",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"bug / rug\", \"rail / think\", \"day / snore\", or \"kick / nice\"?"},
+      "options": [
+        {"id":"a","content":{"text":"kick / nice"},"isCorrect":false},
+        {"id":"b","content":{"text":"rail / think"},"isCorrect":false},
+        {"id":"c","content":{"text":"day / snore"},"isCorrect":false},
+        {"id":"d","content":{"text":"bug / rug"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"bug\" and \"rug\" both end in \"-ug\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_914c852de7443f80",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"hen\"?"},
+      "options": [
+        {"id":"a","content":{"text":"day"},"isCorrect":false},
+        {"id":"b","content":{"text":"pen"},"isCorrect":true},
+        {"id":"c","content":{"text":"wing"},"isCorrect":false},
+        {"id":"d","content":{"text":"nice"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pen\" and \"hen\" both end with the \"-en\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_619ff6e014b1c152",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"pen\"?"},
+      "options": [
+        {"id":"a","content":{"text":"think"},"isCorrect":false},
+        {"id":"b","content":{"text":"kick"},"isCorrect":false},
+        {"id":"c","content":{"text":"hen"},"isCorrect":true},
+        {"id":"d","content":{"text":"how"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hen\" and \"pen\" both end with the \"-en\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_059ec4b464c46f71",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"ten\"?"},
+      "options": [
+        {"id":"a","content":{"text":"fat"},"isCorrect":false},
+        {"id":"b","content":{"text":"lock"},"isCorrect":false},
+        {"id":"c","content":{"text":"snore"},"isCorrect":false},
+        {"id":"d","content":{"text":"hen"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"hen\" and \"ten\" both end with the \"-en\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0a052cae0fa34707",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"men\"?"},
+      "options": [
+        {"id":"a","content":{"text":"ran"},"isCorrect":false},
+        {"id":"b","content":{"text":"wing"},"isCorrect":false},
+        {"id":"c","content":{"text":"nice"},"isCorrect":false},
+        {"id":"d","content":{"text":"hen"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"hen\" and \"men\" both end with the \"-en\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7df6ce2d85161746",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"hen\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hen"},"isCorrect":false},
+        {"id":"b","content":{"text":"think"},"isCorrect":true},
+        {"id":"c","content":{"text":"pen"},"isCorrect":false},
+        {"id":"d","content":{"text":"ten"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hen\", \"pen\", \"ten\" all rhyme with \"hen\" (they end in \"-en\"). \"think\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aefa969fa0f48e11",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"hen / pen\", \"snore / wig\", \"nice / log\", or \"how / bug\"?"},
+      "options": [
+        {"id":"a","content":{"text":"snore / wig"},"isCorrect":false},
+        {"id":"b","content":{"text":"hen / pen"},"isCorrect":true},
+        {"id":"c","content":{"text":"nice / log"},"isCorrect":false},
+        {"id":"d","content":{"text":"how / bug"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hen\" and \"pen\" both end in \"-en\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2dee865da9e5173c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"pin\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bug"},"isCorrect":false},
+        {"id":"b","content":{"text":"nice"},"isCorrect":false},
+        {"id":"c","content":{"text":"ran"},"isCorrect":false},
+        {"id":"d","content":{"text":"win"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"win\" and \"pin\" both end with the \"-in\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_be38939b13a58434",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"win\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pin"},"isCorrect":true},
+        {"id":"b","content":{"text":"how"},"isCorrect":false},
+        {"id":"c","content":{"text":"wig"},"isCorrect":false},
+        {"id":"d","content":{"text":"men"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pin\" and \"win\" both end with the \"-in\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5b839a8dc9ed0cc8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"fin\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cop"},"isCorrect":false},
+        {"id":"b","content":{"text":"fat"},"isCorrect":false},
+        {"id":"c","content":{"text":"log"},"isCorrect":false},
+        {"id":"d","content":{"text":"pin"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"pin\" and \"fin\" both end with the \"-in\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f06d2b23b3e121c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"tin\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bug"},"isCorrect":false},
+        {"id":"b","content":{"text":"ran"},"isCorrect":false},
+        {"id":"c","content":{"text":"pin"},"isCorrect":true},
+        {"id":"d","content":{"text":"run"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pin\" and \"tin\" both end with the \"-in\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_12546af312b67755",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"pin\"?"},
+      "options": [
+        {"id":"a","content":{"text":"fin"},"isCorrect":false},
+        {"id":"b","content":{"text":"pin"},"isCorrect":false},
+        {"id":"c","content":{"text":"win"},"isCorrect":false},
+        {"id":"d","content":{"text":"wig"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"pin\", \"win\", \"fin\" all rhyme with \"pin\" (they end in \"-in\"). \"wig\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d39d2246aef1b64a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"pin / win\", \"log / tell\", \"bug / take\", or \"men / nail\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bug / take"},"isCorrect":false},
+        {"id":"b","content":{"text":"log / tell"},"isCorrect":false},
+        {"id":"c","content":{"text":"pin / win"},"isCorrect":true},
+        {"id":"d","content":{"text":"men / nail"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pin\" and \"win\" both end in \"-in\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9dbc082a0bb163d3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"hop\"?"},
+      "options": [
+        {"id":"a","content":{"text":"run"},"isCorrect":false},
+        {"id":"b","content":{"text":"bug"},"isCorrect":false},
+        {"id":"c","content":{"text":"top"},"isCorrect":true},
+        {"id":"d","content":{"text":"nail"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"top\" and \"hop\" both end with the \"-op\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2e89775e3954136e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"top\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hop"},"isCorrect":true},
+        {"id":"b","content":{"text":"men"},"isCorrect":false},
+        {"id":"c","content":{"text":"tell"},"isCorrect":false},
+        {"id":"d","content":{"text":"play"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hop\" and \"top\" both end with the \"-op\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_45d951a040e02225",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"pop\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bin"},"isCorrect":false},
+        {"id":"b","content":{"text":"hop"},"isCorrect":true},
+        {"id":"c","content":{"text":"take"},"isCorrect":false},
+        {"id":"d","content":{"text":"lick"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hop\" and \"pop\" both end with the \"-op\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_15773d3e8c513f1b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"mop\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hop"},"isCorrect":true},
+        {"id":"b","content":{"text":"run"},"isCorrect":false},
+        {"id":"c","content":{"text":"nail"},"isCorrect":false},
+        {"id":"d","content":{"text":"dock"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hop\" and \"mop\" both end with the \"-op\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_db936e3104e7e0e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"hop\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pop"},"isCorrect":false},
+        {"id":"b","content":{"text":"hop"},"isCorrect":false},
+        {"id":"c","content":{"text":"top"},"isCorrect":false},
+        {"id":"d","content":{"text":"tell"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"hop\", \"top\", \"pop\" all rhyme with \"hop\" (they end in \"-op\"). \"tell\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_92be3fa1e75cb5bc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"hop / top\", \"take / swing\", \"nail / drink\", or \"play / more\"?"},
+      "options": [
+        {"id":"a","content":{"text":"take / swing"},"isCorrect":false},
+        {"id":"b","content":{"text":"hop / top"},"isCorrect":true},
+        {"id":"c","content":{"text":"nail / drink"},"isCorrect":false},
+        {"id":"d","content":{"text":"play / more"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"hop\" and \"top\" both end in \"-op\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4aa0daa5a324a3ce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"more"},"isCorrect":false},
+        {"id":"b","content":{"text":"nail"},"isCorrect":false},
+        {"id":"c","content":{"text":"dock"},"isCorrect":false},
+        {"id":"d","content":{"text":"run"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"run\" and \"sun\" both end with the \"-un\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8d9674cae25b9305",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"run\"?"},
+      "options": [
+        {"id":"a","content":{"text":"rice"},"isCorrect":false},
+        {"id":"b","content":{"text":"play"},"isCorrect":false},
+        {"id":"c","content":{"text":"swing"},"isCorrect":false},
+        {"id":"d","content":{"text":"sun"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"sun\" and \"run\" both end with the \"-un\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e269ae206e7743dc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"fun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"lick"},"isCorrect":false},
+        {"id":"b","content":{"text":"sun"},"isCorrect":true},
+        {"id":"c","content":{"text":"drink"},"isCorrect":false},
+        {"id":"d","content":{"text":"now"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"sun\" and \"fun\" both end with the \"-un\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9018a2dbc4af10f5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"bun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hat"},"isCorrect":false},
+        {"id":"b","content":{"text":"dock"},"isCorrect":false},
+        {"id":"c","content":{"text":"more"},"isCorrect":false},
+        {"id":"d","content":{"text":"sun"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"sun\" and \"bun\" both end with the \"-un\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6a2714aa8574b043",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"sun / run\", \"drink / pan\", \"more / jig\", or \"rice / dog\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sun / run"},"isCorrect":true},
+        {"id":"b","content":{"text":"drink / pan"},"isCorrect":false},
+        {"id":"c","content":{"text":"more / jig"},"isCorrect":false},
+        {"id":"d","content":{"text":"rice / dog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"sun\" and \"run\" both end in \"-un\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ccaeee3cb946e6b8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"bell\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hat"},"isCorrect":false},
+        {"id":"b","content":{"text":"more"},"isCorrect":false},
+        {"id":"c","content":{"text":"sell"},"isCorrect":true},
+        {"id":"d","content":{"text":"dog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"sell\" and \"bell\" both end with the \"-ell\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b76e306157796eda",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"sell\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pan"},"isCorrect":false},
+        {"id":"b","content":{"text":"rice"},"isCorrect":false},
+        {"id":"c","content":{"text":"bell"},"isCorrect":true},
+        {"id":"d","content":{"text":"rug"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bell\" and \"sell\" both end with the \"-ell\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f80f5c87b4e16f74",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"tell\"?"},
+      "options": [
+        {"id":"a","content":{"text":"jig"},"isCorrect":false},
+        {"id":"b","content":{"text":"now"},"isCorrect":false},
+        {"id":"c","content":{"text":"bell"},"isCorrect":true},
+        {"id":"d","content":{"text":"ten"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bell\" and \"tell\" both end with the \"-ell\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_78eee887c514089d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"well\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hat"},"isCorrect":false},
+        {"id":"b","content":{"text":"bell"},"isCorrect":true},
+        {"id":"c","content":{"text":"dog"},"isCorrect":false},
+        {"id":"d","content":{"text":"tin"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bell\" and \"well\" both end with the \"-ell\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b9c6d174593ed000",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"bell\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pan"},"isCorrect":true},
+        {"id":"b","content":{"text":"bell"},"isCorrect":false},
+        {"id":"c","content":{"text":"sell"},"isCorrect":false},
+        {"id":"d","content":{"text":"tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bell\", \"sell\", \"tell\" all rhyme with \"bell\" (they end in \"-ell\"). \"pan\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c6b4fa535ca6e136",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"bell / sell\", \"jig / cop\", \"dog / run\", or \"rug / cake\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dog / run"},"isCorrect":false},
+        {"id":"b","content":{"text":"jig / cop"},"isCorrect":false},
+        {"id":"c","content":{"text":"bell / sell"},"isCorrect":true},
+        {"id":"d","content":{"text":"rug / cake"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"bell\" and \"sell\" both end in \"-ell\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_239d009c2fba4c7a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"cake\"?"},
+      "options": [
+        {"id":"a","content":{"text":"lake"},"isCorrect":true},
+        {"id":"b","content":{"text":"dog"},"isCorrect":false},
+        {"id":"c","content":{"text":"tin"},"isCorrect":false},
+        {"id":"d","content":{"text":"tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"lake\" and \"cake\" both end with the \"-ake\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d6c91b074d15d28d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"lake\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cake"},"isCorrect":true},
+        {"id":"b","content":{"text":"rug"},"isCorrect":false},
+        {"id":"c","content":{"text":"cop"},"isCorrect":false},
+        {"id":"d","content":{"text":"mail"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cake\" and \"lake\" both end with the \"-ake\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_86c48e0bc3cd9cab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"make\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cake"},"isCorrect":true},
+        {"id":"b","content":{"text":"ten"},"isCorrect":false},
+        {"id":"c","content":{"text":"run"},"isCorrect":false},
+        {"id":"d","content":{"text":"say"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cake\" and \"make\" both end with the \"-ake\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0afd8ca80dfc9a38",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"rake\"?"},
+      "options": [
+        {"id":"a","content":{"text":"tin"},"isCorrect":false},
+        {"id":"b","content":{"text":"cake"},"isCorrect":true},
+        {"id":"c","content":{"text":"tell"},"isCorrect":false},
+        {"id":"d","content":{"text":"sick"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cake\" and \"rake\" both end with the \"-ake\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_38303d852dcf5d17",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"cake\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cop"},"isCorrect":true},
+        {"id":"b","content":{"text":"cake"},"isCorrect":false},
+        {"id":"c","content":{"text":"lake"},"isCorrect":false},
+        {"id":"d","content":{"text":"make"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cake\", \"lake\", \"make\" all rhyme with \"cake\" (they end in \"-ake\"). \"cop\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_484d8d793a28f20b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"cake / lake\", \"run / clock\", \"tell / thing\", or \"mail / pink\"?"},
+      "options": [
+        {"id":"a","content":{"text":"tell / thing"},"isCorrect":false},
+        {"id":"b","content":{"text":"run / clock"},"isCorrect":false},
+        {"id":"c","content":{"text":"cake / lake"},"isCorrect":true},
+        {"id":"d","content":{"text":"mail / pink"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cake\" and \"lake\" both end in \"-ake\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f63a6a3ded6eecf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"nail\"?"},
+      "options": [
+        {"id":"a","content":{"text":"tell"},"isCorrect":false},
+        {"id":"b","content":{"text":"mail"},"isCorrect":true},
+        {"id":"c","content":{"text":"sick"},"isCorrect":false},
+        {"id":"d","content":{"text":"pink"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"mail\" and \"nail\" both end with the \"-ail\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b1dd43ef3e6fb65b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"mail\"?"},
+      "options": [
+        {"id":"a","content":{"text":"nail"},"isCorrect":true},
+        {"id":"b","content":{"text":"lake"},"isCorrect":false},
+        {"id":"c","content":{"text":"clock"},"isCorrect":false},
+        {"id":"d","content":{"text":"core"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"nail\" and \"mail\" both end with the \"-ail\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9f4de1ee31baf9b0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"pail\"?"},
+      "options": [
+        {"id":"a","content":{"text":"say"},"isCorrect":false},
+        {"id":"b","content":{"text":"nail"},"isCorrect":true},
+        {"id":"c","content":{"text":"thing"},"isCorrect":false},
+        {"id":"d","content":{"text":"ice"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"nail\" and \"pail\" both end with the \"-ail\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7c243e32755240fd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"sail\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pink"},"isCorrect":false},
+        {"id":"b","content":{"text":"sick"},"isCorrect":false},
+        {"id":"c","content":{"text":"nail"},"isCorrect":true},
+        {"id":"d","content":{"text":"wow"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"nail\" and \"sail\" both end with the \"-ail\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_05ab5a310da329a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"nail\"?"},
+      "options": [
+        {"id":"a","content":{"text":"mail"},"isCorrect":false},
+        {"id":"b","content":{"text":"nail"},"isCorrect":false},
+        {"id":"c","content":{"text":"clock"},"isCorrect":true},
+        {"id":"d","content":{"text":"pail"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"nail\", \"mail\", \"pail\" all rhyme with \"nail\" (they end in \"-ail\"). \"clock\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2e230bfecfd0d1f0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"nail / mail\", \"thing / rat\", \"pink / can\", or \"core / pig\"?"},
+      "options": [
+        {"id":"a","content":{"text":"thing / rat"},"isCorrect":false},
+        {"id":"b","content":{"text":"nail / mail"},"isCorrect":true},
+        {"id":"c","content":{"text":"pink / can"},"isCorrect":false},
+        {"id":"d","content":{"text":"core / pig"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"nail\" and \"mail\" both end in \"-ail\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_72f76bf15b54ee1c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"day\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pig"},"isCorrect":false},
+        {"id":"b","content":{"text":"pink"},"isCorrect":false},
+        {"id":"c","content":{"text":"wow"},"isCorrect":false},
+        {"id":"d","content":{"text":"play"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"play\" and \"day\" both end with the \"-ay\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_efe519d15dc82739",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"play\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hog"},"isCorrect":false},
+        {"id":"b","content":{"text":"core"},"isCorrect":false},
+        {"id":"c","content":{"text":"rat"},"isCorrect":false},
+        {"id":"d","content":{"text":"day"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"day\" and \"play\" both end with the \"-ay\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2ba260a7857aadc7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"say\"?"},
+      "options": [
+        {"id":"a","content":{"text":"ice"},"isCorrect":false},
+        {"id":"b","content":{"text":"day"},"isCorrect":true},
+        {"id":"c","content":{"text":"can"},"isCorrect":false},
+        {"id":"d","content":{"text":"hug"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"day\" and \"say\" both end with the \"-ay\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_973612cebaf625d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"way\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pig"},"isCorrect":false},
+        {"id":"b","content":{"text":"wow"},"isCorrect":false},
+        {"id":"c","content":{"text":"day"},"isCorrect":true},
+        {"id":"d","content":{"text":"pen"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"day\" and \"way\" both end with the \"-ay\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9f031e26ae2b3264",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"day\"?"},
+      "options": [
+        {"id":"a","content":{"text":"say"},"isCorrect":false},
+        {"id":"b","content":{"text":"day"},"isCorrect":false},
+        {"id":"c","content":{"text":"play"},"isCorrect":false},
+        {"id":"d","content":{"text":"rat"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"day\", \"play\", \"say\" all rhyme with \"day\" (they end in \"-ay\"). \"rat\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1cdf59da0482e520",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"day / play\", \"can / fin\", \"pig / mop\", or \"hog / sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hog / sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"can / fin"},"isCorrect":false},
+        {"id":"c","content":{"text":"pig / mop"},"isCorrect":false},
+        {"id":"d","content":{"text":"day / play"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"day\" and \"play\" both end in \"-ay\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c285ddd86d85acf2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"pick\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"pig"},"isCorrect":false},
+        {"id":"c","content":{"text":"pen"},"isCorrect":false},
+        {"id":"d","content":{"text":"kick"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"kick\" and \"pick\" both end with the \"-ick\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_29d733f522478e41",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"kick\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pick"},"isCorrect":true},
+        {"id":"b","content":{"text":"hog"},"isCorrect":false},
+        {"id":"c","content":{"text":"fin"},"isCorrect":false},
+        {"id":"d","content":{"text":"sell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pick\" and \"kick\" both end with the \"-ick\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4af72cad7a121e67",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"lick\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pick"},"isCorrect":true},
+        {"id":"b","content":{"text":"hug"},"isCorrect":false},
+        {"id":"c","content":{"text":"mop"},"isCorrect":false},
+        {"id":"d","content":{"text":"make"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pick\" and \"lick\" both end with the \"-ick\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7b9cda7fffcaf561",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"sick\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sail"},"isCorrect":false},
+        {"id":"b","content":{"text":"pen"},"isCorrect":false},
+        {"id":"c","content":{"text":"sun"},"isCorrect":false},
+        {"id":"d","content":{"text":"pick"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"pick\" and \"sick\" both end with the \"-ick\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_962b503f4815c55e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"pick\"?"},
+      "options": [
+        {"id":"a","content":{"text":"lick"},"isCorrect":false},
+        {"id":"b","content":{"text":"pick"},"isCorrect":false},
+        {"id":"c","content":{"text":"kick"},"isCorrect":false},
+        {"id":"d","content":{"text":"fin"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"pick\", \"kick\", \"lick\" all rhyme with \"pick\" (they end in \"-ick\"). \"fin\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_186b82b2a04b2ff4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"pick / kick\", \"mop / hay\", \"sun / block\", or \"sell / ring\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sun / block"},"isCorrect":false},
+        {"id":"b","content":{"text":"mop / hay"},"isCorrect":false},
+        {"id":"c","content":{"text":"pick / kick"},"isCorrect":true},
+        {"id":"d","content":{"text":"sell / ring"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pick\" and \"kick\" both end in \"-ick\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bd15939577d51e73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"rock\"?"},
+      "options": [
+        {"id":"a","content":{"text":"ring"},"isCorrect":false},
+        {"id":"b","content":{"text":"sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"sail"},"isCorrect":false},
+        {"id":"d","content":{"text":"sock"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"sock\" and \"rock\" both end with the \"-ock\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c4148b5e9088325d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"sock\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sell"},"isCorrect":false},
+        {"id":"b","content":{"text":"rock"},"isCorrect":true},
+        {"id":"c","content":{"text":"hay"},"isCorrect":false},
+        {"id":"d","content":{"text":"sink"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"rock\" and \"sock\" both end with the \"-ock\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6505e231b311c1b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"lock\"?"},
+      "options": [
+        {"id":"a","content":{"text":"make"},"isCorrect":false},
+        {"id":"b","content":{"text":"rock"},"isCorrect":true},
+        {"id":"c","content":{"text":"brick"},"isCorrect":false},
+        {"id":"d","content":{"text":"door"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"rock\" and \"lock\" both end with the \"-ock\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9f3402cf91e24cbb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"dock\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sail"},"isCorrect":false},
+        {"id":"b","content":{"text":"rock"},"isCorrect":true},
+        {"id":"c","content":{"text":"ring"},"isCorrect":false},
+        {"id":"d","content":{"text":"mice"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"rock\" and \"dock\" both end with the \"-ock\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_48a2bda06b8fbe1f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"rock\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sock"},"isCorrect":false},
+        {"id":"b","content":{"text":"rock"},"isCorrect":false},
+        {"id":"c","content":{"text":"hay"},"isCorrect":true},
+        {"id":"d","content":{"text":"lock"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"rock\", \"sock\", \"lock\" all rhyme with \"rock\" (they end in \"-ock\"). \"hay\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9f9654cd9f3edfad",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"rock / sock\", \"brick / plow\", \"ring / pat\", or \"sink / van\"?"},
+      "options": [
+        {"id":"a","content":{"text":"rock / sock"},"isCorrect":true},
+        {"id":"b","content":{"text":"brick / plow"},"isCorrect":false},
+        {"id":"c","content":{"text":"ring / pat"},"isCorrect":false},
+        {"id":"d","content":{"text":"sink / van"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"rock\" and \"sock\" both end in \"-ock\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1e3e7c48bdc86ecc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"ring\"?"},
+      "options": [
+        {"id":"a","content":{"text":"mice"},"isCorrect":false},
+        {"id":"b","content":{"text":"rock"},"isCorrect":false},
+        {"id":"c","content":{"text":"king"},"isCorrect":true},
+        {"id":"d","content":{"text":"van"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"king\" and \"ring\" both end with the \"-ing\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_19e0a36e5c2e6512",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"king\"?"},
+      "options": [
+        {"id":"a","content":{"text":"big"},"isCorrect":false},
+        {"id":"b","content":{"text":"sink"},"isCorrect":false},
+        {"id":"c","content":{"text":"plow"},"isCorrect":false},
+        {"id":"d","content":{"text":"ring"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"ring\" and \"king\" both end with the \"-ing\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1df99a3f2bd94f02",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"sing\"?"},
+      "options": [
+        {"id":"a","content":{"text":"ring"},"isCorrect":true},
+        {"id":"b","content":{"text":"door"},"isCorrect":false},
+        {"id":"c","content":{"text":"pat"},"isCorrect":false},
+        {"id":"d","content":{"text":"jog"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"ring\" and \"sing\" both end with the \"-ing\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f376bf0a3432d138",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"wing\"?"},
+      "options": [
+        {"id":"a","content":{"text":"mice"},"isCorrect":false},
+        {"id":"b","content":{"text":"ring"},"isCorrect":true},
+        {"id":"c","content":{"text":"van"},"isCorrect":false},
+        {"id":"d","content":{"text":"mug"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"ring\" and \"wing\" both end with the \"-ing\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8c37090f026dd3fe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"ring\"?"},
+      "options": [
+        {"id":"a","content":{"text":"king"},"isCorrect":false},
+        {"id":"b","content":{"text":"ring"},"isCorrect":false},
+        {"id":"c","content":{"text":"plow"},"isCorrect":true},
+        {"id":"d","content":{"text":"sing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"ring\", \"king\", \"sing\" all rhyme with \"ring\" (they end in \"-ing\"). \"plow\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b11dc3325f002319",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"ring / king\", \"pat / hen\", \"van / win\", or \"big / pop\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pat / hen"},"isCorrect":false},
+        {"id":"b","content":{"text":"ring / king"},"isCorrect":true},
+        {"id":"c","content":{"text":"van / win"},"isCorrect":false},
+        {"id":"d","content":{"text":"big / pop"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"ring\" and \"king\" both end in \"-ing\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e3a3d06d65a85582",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"pink\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sink"},"isCorrect":true},
+        {"id":"b","content":{"text":"van"},"isCorrect":false},
+        {"id":"c","content":{"text":"mug"},"isCorrect":false},
+        {"id":"d","content":{"text":"pop"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"sink\" and \"pink\" both end with the \"-ink\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ca274b3f0adbcc93",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"sink\"?"},
+      "options": [
+        {"id":"a","content":{"text":"bun"},"isCorrect":false},
+        {"id":"b","content":{"text":"big"},"isCorrect":false},
+        {"id":"c","content":{"text":"hen"},"isCorrect":false},
+        {"id":"d","content":{"text":"pink"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"pink\" and \"sink\" both end with the \"-ink\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_402601da0461eca9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"link\"?"},
+      "options": [
+        {"id":"a","content":{"text":"jog"},"isCorrect":false},
+        {"id":"b","content":{"text":"pink"},"isCorrect":true},
+        {"id":"c","content":{"text":"win"},"isCorrect":false},
+        {"id":"d","content":{"text":"bell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pink\" and \"link\" both end with the \"-ink\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3eaf37a755937bd1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"wink\"?"},
+      "options": [
+        {"id":"a","content":{"text":"mug"},"isCorrect":false},
+        {"id":"b","content":{"text":"pink"},"isCorrect":true},
+        {"id":"c","content":{"text":"pop"},"isCorrect":false},
+        {"id":"d","content":{"text":"rake"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pink\" and \"wink\" both end with the \"-ink\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_faa9b94387b73bb8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"pink\"?"},
+      "options": [
+        {"id":"a","content":{"text":"hen"},"isCorrect":true},
+        {"id":"b","content":{"text":"pink"},"isCorrect":false},
+        {"id":"c","content":{"text":"sink"},"isCorrect":false},
+        {"id":"d","content":{"text":"link"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pink\", \"sink\", \"link\" all rhyme with \"pink\" (they end in \"-ink\"). \"hen\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_337b859f1e1aa348",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"pink / sink\", \"win / tail\", \"pop / gray\", or \"bun / pick\"?"},
+      "options": [
+        {"id":"a","content":{"text":"win / tail"},"isCorrect":false},
+        {"id":"b","content":{"text":"pink / sink"},"isCorrect":true},
+        {"id":"c","content":{"text":"pop / gray"},"isCorrect":false},
+        {"id":"d","content":{"text":"bun / pick"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"pink\" and \"sink\" both end in \"-ink\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_42156ba51244e9aa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"more\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pop"},"isCorrect":false},
+        {"id":"b","content":{"text":"core"},"isCorrect":true},
+        {"id":"c","content":{"text":"rake"},"isCorrect":false},
+        {"id":"d","content":{"text":"pick"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"core\" and \"more\" both end with the \"-ore\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_354e52d7218849ec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"core\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sock"},"isCorrect":false},
+        {"id":"b","content":{"text":"bun"},"isCorrect":false},
+        {"id":"c","content":{"text":"tail"},"isCorrect":false},
+        {"id":"d","content":{"text":"more"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"more\" and \"core\" both end with the \"-ore\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8c2eb5bac5a36e09",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"door\"?"},
+      "options": [
+        {"id":"a","content":{"text":"gray"},"isCorrect":false},
+        {"id":"b","content":{"text":"bell"},"isCorrect":false},
+        {"id":"c","content":{"text":"more"},"isCorrect":true},
+        {"id":"d","content":{"text":"sing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"more\" and \"door\" both end with the \"-ore\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_31acd0de0c0277e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"floor\"?"},
+      "options": [
+        {"id":"a","content":{"text":"wink"},"isCorrect":false},
+        {"id":"b","content":{"text":"rake"},"isCorrect":false},
+        {"id":"c","content":{"text":"pick"},"isCorrect":false},
+        {"id":"d","content":{"text":"more"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"more\" and \"floor\" both end with the \"-ore\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_33384f540266a104",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"more\"?"},
+      "options": [
+        {"id":"a","content":{"text":"core"},"isCorrect":false},
+        {"id":"b","content":{"text":"more"},"isCorrect":false},
+        {"id":"c","content":{"text":"tail"},"isCorrect":true},
+        {"id":"d","content":{"text":"door"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"more\", \"core\", \"door\" all rhyme with \"more\" (they end in \"-ore\"). \"tail\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_40387118daaeff19",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"more / core\", \"gray / dice\", \"pick / brow\", or \"sock / bat\"?"},
+      "options": [
+        {"id":"a","content":{"text":"gray / dice"},"isCorrect":false},
+        {"id":"b","content":{"text":"more / core"},"isCorrect":true},
+        {"id":"c","content":{"text":"pick / brow"},"isCorrect":false},
+        {"id":"d","content":{"text":"sock / bat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"more\" and \"core\" both end in \"-ore\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cd3d2419d1e877fe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"nice\"?"},
+      "options": [
+        {"id":"a","content":{"text":"pick"},"isCorrect":false},
+        {"id":"b","content":{"text":"rice"},"isCorrect":true},
+        {"id":"c","content":{"text":"wink"},"isCorrect":false},
+        {"id":"d","content":{"text":"bat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"rice\" and \"nice\" both end with the \"-ice\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bde3c39c5bce1eb7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"rice\"?"},
+      "options": [
+        {"id":"a","content":{"text":"nice"},"isCorrect":true},
+        {"id":"b","content":{"text":"sock"},"isCorrect":false},
+        {"id":"c","content":{"text":"store"},"isCorrect":false},
+        {"id":"d","content":{"text":"fan"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"nice\" and \"rice\" both end with the \"-ice\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b278bdbf00066e29",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"ice\"?"},
+      "options": [
+        {"id":"a","content":{"text":"sing"},"isCorrect":false},
+        {"id":"b","content":{"text":"nice"},"isCorrect":true},
+        {"id":"c","content":{"text":"brow"},"isCorrect":false},
+        {"id":"d","content":{"text":"dig"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"nice\" and \"ice\" both end with the \"-ice\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fa47c6f7bb671b9f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"mice\"?"},
+      "options": [
+        {"id":"a","content":{"text":"fog"},"isCorrect":false},
+        {"id":"b","content":{"text":"wink"},"isCorrect":false},
+        {"id":"c","content":{"text":"bat"},"isCorrect":false},
+        {"id":"d","content":{"text":"nice"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"nice\" and \"mice\" both end with the \"-ice\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_70fcb4d1c43de510",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"nice\"?"},
+      "options": [
+        {"id":"a","content":{"text":"store"},"isCorrect":true},
+        {"id":"b","content":{"text":"nice"},"isCorrect":false},
+        {"id":"c","content":{"text":"rice"},"isCorrect":false},
+        {"id":"d","content":{"text":"ice"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"nice\", \"rice\", \"ice\" all rhyme with \"nice\" (they end in \"-ice\"). \"store\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_421f1517ed938c59",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"nice / rice\", \"brow / tug\", \"bat / den\", or \"fan / pin\"?"},
+      "options": [
+        {"id":"a","content":{"text":"fan / pin"},"isCorrect":false},
+        {"id":"b","content":{"text":"brow / tug"},"isCorrect":false},
+        {"id":"c","content":{"text":"bat / den"},"isCorrect":false},
+        {"id":"d","content":{"text":"nice / rice"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"nice\" and \"rice\" both end in \"-ice\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1802b8036f079130",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"cow\"?"},
+      "options": [
+        {"id":"a","content":{"text":"how"},"isCorrect":true},
+        {"id":"b","content":{"text":"bat"},"isCorrect":false},
+        {"id":"c","content":{"text":"fog"},"isCorrect":false},
+        {"id":"d","content":{"text":"pin"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"how\" and \"cow\" both end with the \"-ow\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cb8c203dd48262f9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"how\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cow"},"isCorrect":true},
+        {"id":"b","content":{"text":"fan"},"isCorrect":false},
+        {"id":"c","content":{"text":"tug"},"isCorrect":false},
+        {"id":"d","content":{"text":"top"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cow\" and \"how\" both end with the \"-ow\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_59bbe02c6037b3b6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"now\"?"},
+      "options": [
+        {"id":"a","content":{"text":"dig"},"isCorrect":false},
+        {"id":"b","content":{"text":"cow"},"isCorrect":true},
+        {"id":"c","content":{"text":"den"},"isCorrect":false},
+        {"id":"d","content":{"text":"fun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cow\" and \"now\" both end with the \"-ow\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3622ddcb4afb994c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word rhymes with \"wow\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cow"},"isCorrect":true},
+        {"id":"b","content":{"text":"fog"},"isCorrect":false},
+        {"id":"c","content":{"text":"pin"},"isCorrect":false},
+        {"id":"d","content":{"text":"well"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cow\" and \"wow\" both end with the \"-ow\" sound, so they rhyme."},
+      "difficultyTier": "easy",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_887d24b9660d43c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which word does NOT rhyme with \"cow\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cow"},"isCorrect":false},
+        {"id":"b","content":{"text":"tug"},"isCorrect":true},
+        {"id":"c","content":{"text":"how"},"isCorrect":false},
+        {"id":"d","content":{"text":"now"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cow\", \"how\", \"now\" all rhyme with \"cow\" (they end in \"-ow\"). \"tug\" does not."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f88e2ce08d13be39",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pair of words rhymes: \"cow / how\", \"den / bake\", \"pin / rail\", or \"top / day\"?"},
+      "options": [
+        {"id":"a","content":{"text":"cow / how"},"isCorrect":true},
+        {"id":"b","content":{"text":"den / bake"},"isCorrect":false},
+        {"id":"c","content":{"text":"pin / rail"},"isCorrect":false},
+        {"id":"d","content":{"text":"top / day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"cow\" and \"how\" both end in \"-ow\", so they rhyme. The other pairs do not share an ending sound."},
+      "difficultyTier": "medium",
+      "tags": ["rhyming","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

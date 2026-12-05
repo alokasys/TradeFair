@@ -1,0 +1,503 @@
+{
+  "skillId": "ss-2-historical-figures",
+  "subject": "social_studies",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_347db28e126ca734",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Who was the first President of the United States?"},
+      "options": [
+        {"id":"a","content":{"text":"Abraham Lincoln"},"isCorrect":false},
+        {"id":"b","content":{"text":"Thomas Jefferson"},"isCorrect":false},
+        {"id":"c","content":{"text":"George Washington"},"isCorrect":true},
+        {"id":"d","content":{"text":"Benjamin Franklin"},"isCorrect":false}
+      ],
+      "explanation": {"text":"George Washington was the first President of the United States, serving from 1789 to 1797."},
+      "difficultyTier": "easy",
+      "tags": ["historical-figures","presidents"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_74d2d722951d5712",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Martin Luther King Jr. is famous for:"},
+      "options": [
+        {"id":"a","content":{"text":"Inventing the telephone"},"isCorrect":false},
+        {"id":"b","content":{"text":"Being the first to fly an airplane"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fighting for equal rights for all people"},"isCorrect":true},
+        {"id":"d","content":{"text":"Writing the Constitution"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Martin Luther King Jr. was a civil rights leader who peacefully fought for equal rights and justice for African Americans."},
+      "difficultyTier": "easy",
+      "tags": ["historical-figures","civil-rights"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3a85e05366ec3a7a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Abraham Lincoln is known for:"},
+      "options": [
+        {"id":"a","content":{"text":"Sailing to America in 1492"},"isCorrect":false},
+        {"id":"b","content":{"text":"Writing the Declaration of Independence"},"isCorrect":false},
+        {"id":"c","content":{"text":"Leading the nation through the Civil War"},"isCorrect":true},
+        {"id":"d","content":{"text":"Being the first U.S. president"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Abraham Lincoln was the 16th president who led the U.S. during the Civil War and issued the Emancipation Proclamation."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","presidents"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_9fc360f9fc44281b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"George Washington is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"was the first President of the United States, serving from 1789 to 1797"},"isCorrect":true},
+        {"id":"b","content":{"text":"was the 16th president who led the U.S. during the Civil War and helped end slavery"},"isCorrect":false},
+        {"id":"c","content":{"text":"was a civil rights leader who peacefully fought for equal rights and justice for African Americans"},"isCorrect":false},
+        {"id":"d","content":{"text":"helped spark the civil rights movement by refusing to give up her bus seat to a white passenger"},"isCorrect":false}
+      ],
+      "explanation": {"text":"George Washington was the first President of the United States, serving from 1789 to 1797."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2e76e4946eb24042",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure was the first President of the United States, serving from 1789 to 1797?"},
+      "options": [
+        {"id":"a","content":{"text":"Susan B. Anthony"},"isCorrect":false},
+        {"id":"b","content":{"text":"Martin Luther King Jr."},"isCorrect":false},
+        {"id":"c","content":{"text":"Rosa Parks"},"isCorrect":false},
+        {"id":"d","content":{"text":"George Washington"},"isCorrect":true}
+      ],
+      "explanation": {"text":"George Washington was the first President of the United States, serving from 1789 to 1797."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_92aa57e7647aa2bf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Abraham Lincoln is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"was the 16th president who led the U.S. during the Civil War and helped end slavery"},"isCorrect":true},
+        {"id":"b","content":{"text":"was a civil rights leader who peacefully fought for equal rights and justice for African Americans"},"isCorrect":false},
+        {"id":"c","content":{"text":"helped spark the civil rights movement by refusing to give up her bus seat to a white passenger"},"isCorrect":false},
+        {"id":"d","content":{"text":"fought for women's right to vote in the United States"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Abraham Lincoln was the 16th president who led the U.S. during the Civil War and helped end slavery."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cb7e98335fe6fd60",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure was the 16th president who led the U.S. during the Civil War and helped end slavery?"},
+      "options": [
+        {"id":"a","content":{"text":"Abraham Lincoln"},"isCorrect":true},
+        {"id":"b","content":{"text":"Rosa Parks"},"isCorrect":false},
+        {"id":"c","content":{"text":"Susan B. Anthony"},"isCorrect":false},
+        {"id":"d","content":{"text":"Benjamin Franklin"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Abraham Lincoln was the 16th president who led the U.S. during the Civil War and helped end slavery."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8254ae3ce8b10091",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Martin Luther King Jr. is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"helped spark the civil rights movement by refusing to give up her bus seat to a white passenger"},"isCorrect":false},
+        {"id":"b","content":{"text":"was a civil rights leader who peacefully fought for equal rights and justice for African Americans"},"isCorrect":true},
+        {"id":"c","content":{"text":"fought for women's right to vote in the United States"},"isCorrect":false},
+        {"id":"d","content":{"text":"was an inventor and statesman who helped write the U.S. Constitution"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Martin Luther King Jr. was a civil rights leader who peacefully fought for equal rights and justice for African Americans."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8ecb6b0a2b9c2af2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure was a civil rights leader who peacefully fought for equal rights and justice for African Americans?"},
+      "options": [
+        {"id":"a","content":{"text":"Martin Luther King Jr."},"isCorrect":true},
+        {"id":"b","content":{"text":"Susan B. Anthony"},"isCorrect":false},
+        {"id":"c","content":{"text":"Benjamin Franklin"},"isCorrect":false},
+        {"id":"d","content":{"text":"Thomas Jefferson"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Martin Luther King Jr. was a civil rights leader who peacefully fought for equal rights and justice for African Americans."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f01c9fe511d1c2e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Rosa Parks is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"was an inventor and statesman who helped write the U.S. Constitution"},"isCorrect":false},
+        {"id":"b","content":{"text":"fought for women's right to vote in the United States"},"isCorrect":false},
+        {"id":"c","content":{"text":"helped spark the civil rights movement by refusing to give up her bus seat to a white passenger"},"isCorrect":true},
+        {"id":"d","content":{"text":"wrote the Declaration of Independence and later became the 3rd U.S. president"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Rosa Parks helped spark the civil rights movement by refusing to give up her bus seat to a white passenger."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3186a13771740c87",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure helped spark the civil rights movement by refusing to give up her bus seat to a white passenger?"},
+      "options": [
+        {"id":"a","content":{"text":"Harriet Tubman"},"isCorrect":false},
+        {"id":"b","content":{"text":"Benjamin Franklin"},"isCorrect":false},
+        {"id":"c","content":{"text":"Thomas Jefferson"},"isCorrect":false},
+        {"id":"d","content":{"text":"Rosa Parks"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Rosa Parks helped spark the civil rights movement by refusing to give up her bus seat to a white passenger."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c8ac88f918402a85",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Susan B. Anthony is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"helped many enslaved people escape to freedom using the Underground Railroad"},"isCorrect":false},
+        {"id":"b","content":{"text":"was an inventor and statesman who helped write the U.S. Constitution"},"isCorrect":false},
+        {"id":"c","content":{"text":"wrote the Declaration of Independence and later became the 3rd U.S. president"},"isCorrect":false},
+        {"id":"d","content":{"text":"fought for women's right to vote in the United States"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Susan B. Anthony fought for women's right to vote in the United States."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ee46f74c8ce2b138",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure fought for women's right to vote in the United States?"},
+      "options": [
+        {"id":"a","content":{"text":"Susan B. Anthony"},"isCorrect":true},
+        {"id":"b","content":{"text":"Thomas Jefferson"},"isCorrect":false},
+        {"id":"c","content":{"text":"Harriet Tubman"},"isCorrect":false},
+        {"id":"d","content":{"text":"Neil Armstrong"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Susan B. Anthony fought for women's right to vote in the United States."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2b481b0aeb2011e9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Benjamin Franklin is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"was the first person to walk on the Moon, in 1969"},"isCorrect":false},
+        {"id":"b","content":{"text":"wrote the Declaration of Independence and later became the 3rd U.S. president"},"isCorrect":false},
+        {"id":"c","content":{"text":"helped many enslaved people escape to freedom using the Underground Railroad"},"isCorrect":false},
+        {"id":"d","content":{"text":"was an inventor and statesman who helped write the U.S. Constitution"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Benjamin Franklin was an inventor and statesman who helped write the U.S. Constitution."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d3b797503e6f7010",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure was an inventor and statesman who helped write the U.S. Constitution?"},
+      "options": [
+        {"id":"a","content":{"text":"Harriet Tubman"},"isCorrect":false},
+        {"id":"b","content":{"text":"Benjamin Franklin"},"isCorrect":true},
+        {"id":"c","content":{"text":"Neil Armstrong"},"isCorrect":false},
+        {"id":"d","content":{"text":"Amelia Earhart"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Benjamin Franklin was an inventor and statesman who helped write the U.S. Constitution."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_61eec9986b98c65a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Thomas Jefferson is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"wrote the Declaration of Independence and later became the 3rd U.S. president"},"isCorrect":true},
+        {"id":"b","content":{"text":"helped many enslaved people escape to freedom using the Underground Railroad"},"isCorrect":false},
+        {"id":"c","content":{"text":"was the first person to walk on the Moon, in 1969"},"isCorrect":false},
+        {"id":"d","content":{"text":"was a pioneering pilot and the first woman to fly solo across the Atlantic Ocean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Thomas Jefferson wrote the Declaration of Independence and later became the 3rd U.S. president."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0c569bbfae3384eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure wrote the Declaration of Independence and later became the 3rd U.S. president?"},
+      "options": [
+        {"id":"a","content":{"text":"Thomas Jefferson"},"isCorrect":true},
+        {"id":"b","content":{"text":"Neil Armstrong"},"isCorrect":false},
+        {"id":"c","content":{"text":"Amelia Earhart"},"isCorrect":false},
+        {"id":"d","content":{"text":"Christopher Columbus"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Thomas Jefferson wrote the Declaration of Independence and later became the 3rd U.S. president."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6313008ec120e226",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Harriet Tubman is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"led a famous 1492 voyage across the Atlantic Ocean that connected Europe with the Americas"},"isCorrect":false},
+        {"id":"b","content":{"text":"was the first person to walk on the Moon, in 1969"},"isCorrect":false},
+        {"id":"c","content":{"text":"was a pioneering pilot and the first woman to fly solo across the Atlantic Ocean"},"isCorrect":false},
+        {"id":"d","content":{"text":"helped many enslaved people escape to freedom using the Underground Railroad"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Harriet Tubman helped many enslaved people escape to freedom using the Underground Railroad."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_591f218b6c44eae6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure helped many enslaved people escape to freedom using the Underground Railroad?"},
+      "options": [
+        {"id":"a","content":{"text":"Christopher Columbus"},"isCorrect":false},
+        {"id":"b","content":{"text":"Amelia Earhart"},"isCorrect":false},
+        {"id":"c","content":{"text":"Harriet Tubman"},"isCorrect":true},
+        {"id":"d","content":{"text":"Helen Keller"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Harriet Tubman helped many enslaved people escape to freedom using the Underground Railroad."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9e3683516c5533dc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Neil Armstrong is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"was the first person to walk on the Moon, in 1969"},"isCorrect":true},
+        {"id":"b","content":{"text":"was a pioneering pilot and the first woman to fly solo across the Atlantic Ocean"},"isCorrect":false},
+        {"id":"c","content":{"text":"led a famous 1492 voyage across the Atlantic Ocean that connected Europe with the Americas"},"isCorrect":false},
+        {"id":"d","content":{"text":"overcame being both deaf and blind to become a famous author and advocate for people with disabilities"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Neil Armstrong was the first person to walk on the Moon, in 1969."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_414f7e6da65508c0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure was the first person to walk on the Moon, in 1969?"},
+      "options": [
+        {"id":"a","content":{"text":"Cesar Chavez"},"isCorrect":false},
+        {"id":"b","content":{"text":"Christopher Columbus"},"isCorrect":false},
+        {"id":"c","content":{"text":"Helen Keller"},"isCorrect":false},
+        {"id":"d","content":{"text":"Neil Armstrong"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Neil Armstrong was the first person to walk on the Moon, in 1969."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c9730551772fbe24",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Amelia Earhart is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"overcame being both deaf and blind to become a famous author and advocate for people with disabilities"},"isCorrect":false},
+        {"id":"b","content":{"text":"led a famous 1492 voyage across the Atlantic Ocean that connected Europe with the Americas"},"isCorrect":false},
+        {"id":"c","content":{"text":"was a pioneering pilot and the first woman to fly solo across the Atlantic Ocean"},"isCorrect":true},
+        {"id":"d","content":{"text":"worked to improve rights and fair treatment for farm workers in the United States"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Amelia Earhart was a pioneering pilot and the first woman to fly solo across the Atlantic Ocean."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d7f1d563ee6a17b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure was a pioneering pilot and the first woman to fly solo across the Atlantic Ocean?"},
+      "options": [
+        {"id":"a","content":{"text":"Cesar Chavez"},"isCorrect":false},
+        {"id":"b","content":{"text":"Helen Keller"},"isCorrect":false},
+        {"id":"c","content":{"text":"Amelia Earhart"},"isCorrect":true},
+        {"id":"d","content":{"text":"Sacagawea"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Amelia Earhart was a pioneering pilot and the first woman to fly solo across the Atlantic Ocean."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_540588a54397669c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Christopher Columbus is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"overcame being both deaf and blind to become a famous author and advocate for people with disabilities"},"isCorrect":false},
+        {"id":"b","content":{"text":"led a famous 1492 voyage across the Atlantic Ocean that connected Europe with the Americas"},"isCorrect":true},
+        {"id":"c","content":{"text":"worked to improve rights and fair treatment for farm workers in the United States"},"isCorrect":false},
+        {"id":"d","content":{"text":"served as a guide and interpreter for the Lewis and Clark expedition exploring the western United States"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Christopher Columbus led a famous 1492 voyage across the Atlantic Ocean that connected Europe with the Americas."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8dd5dd8c56926f6d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure led a famous 1492 voyage across the Atlantic Ocean that connected Europe with the Americas?"},
+      "options": [
+        {"id":"a","content":{"text":"Sacagawea"},"isCorrect":false},
+        {"id":"b","content":{"text":"Cesar Chavez"},"isCorrect":false},
+        {"id":"c","content":{"text":"Christopher Columbus"},"isCorrect":true},
+        {"id":"d","content":{"text":"George Washington"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Christopher Columbus led a famous 1492 voyage across the Atlantic Ocean that connected Europe with the Americas."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6bb4d25fb2ce837e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Helen Keller is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"served as a guide and interpreter for the Lewis and Clark expedition exploring the western United States"},"isCorrect":false},
+        {"id":"b","content":{"text":"worked to improve rights and fair treatment for farm workers in the United States"},"isCorrect":false},
+        {"id":"c","content":{"text":"overcame being both deaf and blind to become a famous author and advocate for people with disabilities"},"isCorrect":true},
+        {"id":"d","content":{"text":"was the first President of the United States, serving from 1789 to 1797"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Helen Keller overcame being both deaf and blind to become a famous author and advocate for people with disabilities."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9e863832934e6333",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure overcame being both deaf and blind to become a famous author and advocate for people with disabilities?"},
+      "options": [
+        {"id":"a","content":{"text":"Helen Keller"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sacagawea"},"isCorrect":false},
+        {"id":"c","content":{"text":"George Washington"},"isCorrect":false},
+        {"id":"d","content":{"text":"Abraham Lincoln"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Helen Keller overcame being both deaf and blind to become a famous author and advocate for people with disabilities."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5c9fe22cf099817d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Cesar Chavez is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"was the 16th president who led the U.S. during the Civil War and helped end slavery"},"isCorrect":false},
+        {"id":"b","content":{"text":"served as a guide and interpreter for the Lewis and Clark expedition exploring the western United States"},"isCorrect":false},
+        {"id":"c","content":{"text":"was the first President of the United States, serving from 1789 to 1797"},"isCorrect":false},
+        {"id":"d","content":{"text":"worked to improve rights and fair treatment for farm workers in the United States"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Cesar Chavez worked to improve rights and fair treatment for farm workers in the United States."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_60290445ed0b0556",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure worked to improve rights and fair treatment for farm workers in the United States?"},
+      "options": [
+        {"id":"a","content":{"text":"Martin Luther King Jr."},"isCorrect":false},
+        {"id":"b","content":{"text":"George Washington"},"isCorrect":false},
+        {"id":"c","content":{"text":"Abraham Lincoln"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cesar Chavez"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Cesar Chavez worked to improve rights and fair treatment for farm workers in the United States."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_06a45007aefa11bb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sacagawea is known because they:"},
+      "options": [
+        {"id":"a","content":{"text":"served as a guide and interpreter for the Lewis and Clark expedition exploring the western United States"},"isCorrect":true},
+        {"id":"b","content":{"text":"was the first President of the United States, serving from 1789 to 1797"},"isCorrect":false},
+        {"id":"c","content":{"text":"was the 16th president who led the U.S. during the Civil War and helped end slavery"},"isCorrect":false},
+        {"id":"d","content":{"text":"was a civil rights leader who peacefully fought for equal rights and justice for African Americans"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sacagawea served as a guide and interpreter for the Lewis and Clark expedition exploring the western United States."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f48ab26d8f922e9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which historical figure served as a guide and interpreter for the Lewis and Clark expedition exploring the western United States?"},
+      "options": [
+        {"id":"a","content":{"text":"Rosa Parks"},"isCorrect":false},
+        {"id":"b","content":{"text":"Abraham Lincoln"},"isCorrect":false},
+        {"id":"c","content":{"text":"Martin Luther King Jr."},"isCorrect":false},
+        {"id":"d","content":{"text":"Sacagawea"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Sacagawea served as a guide and interpreter for the Lewis and Clark expedition exploring the western United States."},
+      "difficultyTier": "medium",
+      "tags": ["historical-figures","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

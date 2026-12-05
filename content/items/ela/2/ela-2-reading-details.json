@@ -1,0 +1,487 @@
+{
+  "skillId": "ela-2-reading-details",
+  "subject": "ela",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_95aeee8772a58dc1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A text says: \"Bears sleep through winter to save energy.\" What is a KEY DETAIL?"},
+      "options": [
+        {"id":"a","content":{"text":"Bears are big animals with thick fur."},"isCorrect":false},
+        {"id":"b","content":{"text":"Bears sleep in winter to save energy."},"isCorrect":true},
+        {"id":"c","content":{"text":"Bears live in forests and mountains."},"isCorrect":false},
+        {"id":"d","content":{"text":"Bears eat honey, berries, and fish."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A key detail comes from the text itself, and this text tells one thing: bears sleep through winter to save energy."},
+      "difficultyTier": "medium",
+      "tags": ["reading-comprehension","key-details"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_76144dcd0b12a440",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which question asks about a KEY DETAIL in a text?"},
+      "options": [
+        {"id":"a","content":{"text":"Do you like this story?"},"isCorrect":false},
+        {"id":"b","content":{"text":"What is the text mostly about?"},"isCorrect":true},
+        {"id":"c","content":{"text":"What did the author do on Monday?"},"isCorrect":false},
+        {"id":"d","content":{"text":"What color is the author's hair?"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"What is the text mostly about?\" asks for a key detail or main idea directly from the text."},
+      "difficultyTier": "medium",
+      "tags": ["reading-comprehension","key-details"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_20415591eb86f5f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Maya has a pet turtle named Shelly. Shelly lives in a tank with rocks and clean water. Maya feeds Shelly lettuce every morning. Shelly is 3 years old.\" What is the name of Maya's turtle?"},
+      "options": [
+        {"id":"a","content":{"text":"Rocky"},"isCorrect":false},
+        {"id":"b","content":{"text":"Maya"},"isCorrect":false},
+        {"id":"c","content":{"text":"Shelly"},"isCorrect":true},
+        {"id":"d","content":{"text":"Spot"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: Shelly."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_27fb4a38427125dd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Maya has a pet turtle named Shelly. Shelly lives in a tank with rocks and clean water. Maya feeds Shelly lettuce every morning. Shelly is 3 years old.\" What does Maya feed Shelly?"},
+      "options": [
+        {"id":"a","content":{"text":"Lettuce"},"isCorrect":true},
+        {"id":"b","content":{"text":"Fish food"},"isCorrect":false},
+        {"id":"c","content":{"text":"Bread"},"isCorrect":false},
+        {"id":"d","content":{"text":"Seeds"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: Lettuce."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e2062530127e801d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Maya has a pet turtle named Shelly. Shelly lives in a tank with rocks and clean water. Maya feeds Shelly lettuce every morning. Shelly is 3 years old.\" How old is Shelly?"},
+      "options": [
+        {"id":"a","content":{"text":"10 years old"},"isCorrect":false},
+        {"id":"b","content":{"text":"1 year old"},"isCorrect":false},
+        {"id":"c","content":{"text":"5 years old"},"isCorrect":false},
+        {"id":"d","content":{"text":"3 years old"},"isCorrect":true}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: 3 years old."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e9684a20031b9d8a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Maya has a pet turtle named Shelly. Shelly lives in a tank with rocks and clean water. Maya feeds Shelly lettuce every morning. Shelly is 3 years old.\" When does Maya feed Shelly?"},
+      "options": [
+        {"id":"a","content":{"text":"On weekends"},"isCorrect":false},
+        {"id":"b","content":{"text":"Every night"},"isCorrect":false},
+        {"id":"c","content":{"text":"Once a week"},"isCorrect":false},
+        {"id":"d","content":{"text":"Every morning"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passage says Maya feeds Shelly lettuce every morning."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_963f682c204af179",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Jacob and his dad planted a vegetable garden in the backyard. They planted tomatoes, carrots, and peppers. Jacob waters the garden every afternoon. After two months, the tomatoes were ready to pick.\" Who helped Jacob plant the garden?"},
+      "options": [
+        {"id":"a","content":{"text":"His teacher"},"isCorrect":false},
+        {"id":"b","content":{"text":"His dad"},"isCorrect":true},
+        {"id":"c","content":{"text":"His neighbor"},"isCorrect":false},
+        {"id":"d","content":{"text":"His sister"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: His dad."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_552fe3e14545d5bf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Jacob and his dad planted a vegetable garden in the backyard. They planted tomatoes, carrots, and peppers. Jacob waters the garden every afternoon. After two months, the tomatoes were ready to pick.\" Which vegetables did they plant?"},
+      "options": [
+        {"id":"a","content":{"text":"Pumpkins, squash, and corn"},"isCorrect":false},
+        {"id":"b","content":{"text":"Corn, beans, and lettuce"},"isCorrect":false},
+        {"id":"c","content":{"text":"Potatoes, onions, and peas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Tomatoes, carrots, and peppers"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The second sentence lists what they planted: tomatoes, carrots, and peppers."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e1f5c689aa3b3cb7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Jacob and his dad planted a vegetable garden in the backyard. They planted tomatoes, carrots, and peppers. Jacob waters the garden every afternoon. After two months, the tomatoes were ready to pick.\" When does Jacob water the garden?"},
+      "options": [
+        {"id":"a","content":{"text":"Every morning"},"isCorrect":false},
+        {"id":"b","content":{"text":"Every afternoon"},"isCorrect":true},
+        {"id":"c","content":{"text":"Once a month"},"isCorrect":false},
+        {"id":"d","content":{"text":"When it rains"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage says Jacob waters the garden every afternoon."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8c380241e51a4335",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Jacob and his dad planted a vegetable garden in the backyard. They planted tomatoes, carrots, and peppers. Jacob waters the garden every afternoon. After two months, the tomatoes were ready to pick.\" How long until the tomatoes were ready?"},
+      "options": [
+        {"id":"a","content":{"text":"One year"},"isCorrect":false},
+        {"id":"b","content":{"text":"One week"},"isCorrect":false},
+        {"id":"c","content":{"text":"Two months"},"isCorrect":true},
+        {"id":"d","content":{"text":"Two days"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: Two months."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_20a37b015079a138",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The class took a field trip to the aquarium on Friday. They saw sharks, jellyfish, and sea turtles. Their favorite part was watching the dolphin show. They rode the bus back to school at 2 o’clock.\" Where did the class go on their field trip?"},
+      "options": [
+        {"id":"a","content":{"text":"The aquarium"},"isCorrect":true},
+        {"id":"b","content":{"text":"The zoo"},"isCorrect":false},
+        {"id":"c","content":{"text":"The museum"},"isCorrect":false},
+        {"id":"d","content":{"text":"The park"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: The aquarium."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_19f22437ae9874f4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The class took a field trip to the aquarium on Friday. They saw sharks, jellyfish, and sea turtles. Their favorite part was watching the dolphin show. They rode the bus back to school at 2 o’clock.\" What day did they go?"},
+      "options": [
+        {"id":"a","content":{"text":"Saturday"},"isCorrect":false},
+        {"id":"b","content":{"text":"Monday"},"isCorrect":false},
+        {"id":"c","content":{"text":"Friday"},"isCorrect":true},
+        {"id":"d","content":{"text":"Wednesday"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: Friday."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1bb876121a0054b5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The class took a field trip to the aquarium on Friday. They saw sharks, jellyfish, and sea turtles. Their favorite part was watching the dolphin show. They rode the bus back to school at 2 o’clock.\" What was their favorite part of the trip?"},
+      "options": [
+        {"id":"a","content":{"text":"The bus ride"},"isCorrect":false},
+        {"id":"b","content":{"text":"Feeding the sharks"},"isCorrect":false},
+        {"id":"c","content":{"text":"The gift shop"},"isCorrect":false},
+        {"id":"d","content":{"text":"The dolphin show"},"isCorrect":true}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: The dolphin show."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6afaf9cf5ac34963",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The class took a field trip to the aquarium on Friday. They saw sharks, jellyfish, and sea turtles. Their favorite part was watching the dolphin show. They rode the bus back to school at 2 o’clock.\" What time did they ride the bus back to school?"},
+      "options": [
+        {"id":"a","content":{"text":"2 o’clock"},"isCorrect":true},
+        {"id":"b","content":{"text":"9 o’clock"},"isCorrect":false},
+        {"id":"c","content":{"text":"12 o’clock"},"isCorrect":false},
+        {"id":"d","content":{"text":"5 o’clock"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: 2 o’clock."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c68b1d6e396d8785",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Grandma Rosa bakes bread every Sunday morning. She uses flour, water, yeast, and a pinch of salt. The whole house smells like fresh bread while it bakes. She always shares a warm slice with her grandchildren.\" Who bakes the bread?"},
+      "options": [
+        {"id":"a","content":{"text":"Maya"},"isCorrect":false},
+        {"id":"b","content":{"text":"Grandma Rosa"},"isCorrect":true},
+        {"id":"c","content":{"text":"The neighbor"},"isCorrect":false},
+        {"id":"d","content":{"text":"A baker at the store"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: Grandma Rosa."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c802b5ad98658185",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Grandma Rosa bakes bread every Sunday morning. She uses flour, water, yeast, and a pinch of salt. The whole house smells like fresh bread while it bakes. She always shares a warm slice with her grandchildren.\" What day does she bake bread?"},
+      "options": [
+        {"id":"a","content":{"text":"Saturday evening"},"isCorrect":false},
+        {"id":"b","content":{"text":"Friday night"},"isCorrect":false},
+        {"id":"c","content":{"text":"Monday afternoon"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sunday morning"},"isCorrect":true}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: Sunday morning."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5c0d0b5e656b8050",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Grandma Rosa bakes bread every Sunday morning. She uses flour, water, yeast, and a pinch of salt. The whole house smells like fresh bread while it bakes. She always shares a warm slice with her grandchildren.\" Name one ingredient she uses."},
+      "options": [
+        {"id":"a","content":{"text":"Yeast"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sugar"},"isCorrect":false},
+        {"id":"c","content":{"text":"Butter"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cinnamon"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage lists flour, water, yeast, and a pinch of salt. Yeast is the one choice from that list."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7e4376faa33ab918",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Grandma Rosa bakes bread every Sunday morning. She uses flour, water, yeast, and a pinch of salt. The whole house smells like fresh bread while it bakes. She always shares a warm slice with her grandchildren.\" Who does she share bread with?"},
+      "options": [
+        {"id":"a","content":{"text":"Nobody — she keeps it all"},"isCorrect":false},
+        {"id":"b","content":{"text":"Her coworkers"},"isCorrect":false},
+        {"id":"c","content":{"text":"The mail carrier"},"isCorrect":false},
+        {"id":"d","content":{"text":"Her grandchildren"},"isCorrect":true}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: Her grandchildren."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bb7b8f06dbfe3fbc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The firefighters practiced a fire drill at the station on Tuesday. They put on their heavy gear in under two minutes. Captain Lee timed the whole team. Afterward, everyone checked their equipment carefully.\" Where did the fire drill happen?"},
+      "options": [
+        {"id":"a","content":{"text":"At a house fire"},"isCorrect":false},
+        {"id":"b","content":{"text":"At a school"},"isCorrect":false},
+        {"id":"c","content":{"text":"At the fire station"},"isCorrect":true},
+        {"id":"d","content":{"text":"At the park"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: At the fire station."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9f4b106c3c0026ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The firefighters practiced a fire drill at the station on Tuesday. They put on their heavy gear in under two minutes. Captain Lee timed the whole team. Afterward, everyone checked their equipment carefully.\" What day was the drill?"},
+      "options": [
+        {"id":"a","content":{"text":"Saturday"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sunday"},"isCorrect":false},
+        {"id":"c","content":{"text":"Thursday"},"isCorrect":false},
+        {"id":"d","content":{"text":"Tuesday"},"isCorrect":true}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: Tuesday."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d7b541e87caad5c1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The firefighters practiced a fire drill at the station on Tuesday. They put on their heavy gear in under two minutes. Captain Lee timed the whole team. Afterward, everyone checked their equipment carefully.\" How fast did they put on their gear?"},
+      "options": [
+        {"id":"a","content":{"text":"One hour"},"isCorrect":false},
+        {"id":"b","content":{"text":"Ten minutes"},"isCorrect":false},
+        {"id":"c","content":{"text":"Thirty seconds"},"isCorrect":false},
+        {"id":"d","content":{"text":"Under two minutes"},"isCorrect":true}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: Under two minutes."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b32da619ac09b28e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The firefighters practiced a fire drill at the station on Tuesday. They put on their heavy gear in under two minutes. Captain Lee timed the whole team. Afterward, everyone checked their equipment carefully.\" Who timed the team?"},
+      "options": [
+        {"id":"a","content":{"text":"A reporter"},"isCorrect":false},
+        {"id":"b","content":{"text":"The mayor"},"isCorrect":false},
+        {"id":"c","content":{"text":"Captain Lee"},"isCorrect":true},
+        {"id":"d","content":{"text":"Nobody timed them"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: Captain Lee."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_be1a5253276e6a51",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Every winter, the Chen family goes ice skating at the park on Saturdays. Mom always brings a thermos of hot cocoa. Last Saturday, Mia's little brother skated without falling for the very first time.\" What do the Chens do every winter?"},
+      "options": [
+        {"id":"a","content":{"text":"Stay inside and drink cocoa"},"isCorrect":false},
+        {"id":"b","content":{"text":"Go sledding down a big hill"},"isCorrect":false},
+        {"id":"c","content":{"text":"Build a snowman in the yard"},"isCorrect":false},
+        {"id":"d","content":{"text":"Go ice skating at the park"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The first sentence says the Chens go ice skating at the park on Saturdays every winter."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e1b14d6d634e405e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Every winter, the Chen family goes ice skating at the park on Saturdays. Mom always brings a thermos of hot cocoa. Last Saturday, Mia's little brother skated without falling for the very first time.\" What does Mom always bring?"},
+      "options": [
+        {"id":"a","content":{"text":"A bag of sandwiches"},"isCorrect":false},
+        {"id":"b","content":{"text":"A thermos of hot cocoa"},"isCorrect":true},
+        {"id":"c","content":{"text":"A camera for photos"},"isCorrect":false},
+        {"id":"d","content":{"text":"A pair of extra mittens"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage says Mom always brings a thermos of hot cocoa."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3712d90ec395dbc5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Every winter, the Chen family goes ice skating at the park on Saturdays. Mom always brings a thermos of hot cocoa. Last Saturday, Mia's little brother skated without falling for the very first time.\" What happened last Saturday?"},
+      "options": [
+        {"id":"a","content":{"text":"The park closed early because the ice was too thin"},"isCorrect":false},
+        {"id":"b","content":{"text":"Mia's brother skated without falling for the first time"},"isCorrect":true},
+        {"id":"c","content":{"text":"It snowed so hard that the family went home early"},"isCorrect":false},
+        {"id":"d","content":{"text":"Mia's little brother fell and hurt his knee"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The last sentence says that last Saturday, Mia's little brother skated without falling for the very first time."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cff9781c06ee685d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Every winter, the Chen family goes ice skating at the park on Saturdays. Mom always brings a thermos of hot cocoa. Last Saturday, Mia's little brother skated without falling for the very first time.\" When do the Chens go ice skating?"},
+      "options": [
+        {"id":"a","content":{"text":"Fridays"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sundays"},"isCorrect":false},
+        {"id":"c","content":{"text":"Saturdays"},"isCorrect":true},
+        {"id":"d","content":{"text":"Every day"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: Saturdays."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_84b4ee79f44d7227",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"A beekeeper named Mr. Alvarez checks his beehives every Thursday. He wears a special suit and veil to stay safe. In the fall, he collects honey and shares jars with his neighbors.\" What is Mr. Alvarez's job in this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Beekeeper"},"isCorrect":true},
+        {"id":"b","content":{"text":"Farmer"},"isCorrect":false},
+        {"id":"c","content":{"text":"Teacher"},"isCorrect":false},
+        {"id":"d","content":{"text":"Mail carrier"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: Beekeeper."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c3005350e82e875d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"A beekeeper named Mr. Alvarez checks his beehives every Thursday. He wears a special suit and veil to stay safe. In the fall, he collects honey and shares jars with his neighbors.\" When does he check his hives?"},
+      "options": [
+        {"id":"a","content":{"text":"Every weekend"},"isCorrect":false},
+        {"id":"b","content":{"text":"Every Monday"},"isCorrect":false},
+        {"id":"c","content":{"text":"Once a year"},"isCorrect":false},
+        {"id":"d","content":{"text":"Every Thursday"},"isCorrect":true}
+      ],
+      "explanation": {"text":"According to the passage, the answer is: Every Thursday."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_591e72c342e5c1b3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"A beekeeper named Mr. Alvarez checks his beehives every Thursday. He wears a special suit and veil to stay safe. In the fall, he collects honey and shares jars with his neighbors.\" What does he wear to stay safe?"},
+      "options": [
+        {"id":"a","content":{"text":"Thick gloves and boots"},"isCorrect":false},
+        {"id":"b","content":{"text":"A raincoat and hat"},"isCorrect":false},
+        {"id":"c","content":{"text":"A special suit and veil"},"isCorrect":true},
+        {"id":"d","content":{"text":"A helmet and goggles"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage says he wears a special suit and veil to stay safe."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_35831d3cc63780dc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"A beekeeper named Mr. Alvarez checks his beehives every Thursday. He wears a special suit and veil to stay safe. In the fall, he collects honey and shares jars with his neighbors.\" What does he do with the honey in fall?"},
+      "options": [
+        {"id":"a","content":{"text":"Shares jars with his neighbors"},"isCorrect":true},
+        {"id":"b","content":{"text":"Sells the jars at a market"},"isCorrect":false},
+        {"id":"c","content":{"text":"Gives it to the bees to eat"},"isCorrect":false},
+        {"id":"d","content":{"text":"Saves it for the winter"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The last sentence says that in the fall he collects honey and shares jars with his neighbors."},
+      "difficultyTier": "medium",
+      "tags": ["reading-details","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

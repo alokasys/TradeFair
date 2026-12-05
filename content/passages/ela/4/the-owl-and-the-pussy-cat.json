@@ -1,0 +1,113 @@
+{
+  "id": "the-owl-and-the-pussy-cat",
+  "skillId": "ela-4-reading-literature",
+  "subject": "ela",
+  "gradeLevel": "4",
+  "title": "The Owl and the Pussy-Cat",
+  "kind": "poem",
+  "attribution": "A poem by Edward Lear (1871)",
+  "source": {"type":"public-domain","author":"Edward Lear","work":"Nonsense Songs, Stories, Botany, and Alphabets (first published 1871)","published":1871,"url":"https://www.gutenberg.org/ebooks/13647","note":"The stanza numbers the book printed (I, II, III) are left out."},
+  "paragraphs": [
+    "The Owl and the Pussy-Cat went to sea\nIn a beautiful pea-green boat:\nThey took some honey, and plenty of money\nWrapped up in a five-pound note.\nThe Owl looked up to the stars above,\nAnd sang to a small guitar,\n\"O lovely Pussy, O Pussy, my love,\nWhat a beautiful Pussy you are,\nYou are,\nYou are!\nWhat a beautiful Pussy you are!\"",
+    "Pussy said to the Owl, \"You elegant fowl,\nHow charmingly sweet you sing!\nOh! let us be married; too long we have tarried:\nBut what shall we do for a ring?\"\nThey sailed away, for a year and a day,\nTo the land where the bong-tree grows;\nAnd there in a wood a Piggy-wig stood,\nWith a ring at the end of his nose,\nHis nose,\nHis nose,\nWith a ring at the end of his nose.",
+    "\"Dear Pig, are you willing to sell for one shilling\nYour ring?\" Said the Piggy, \"I will.\"\nSo they took it away, and were married next day\nBy the Turkey who lives on the hill.\nThey dined on mince and slices of quince,\nWhich they ate with a runcible spoon;\nAnd hand in hand, on the edge of the sand,\nThey danced by the light of the moon,\nThe moon,\nThe moon,\nThey danced by the light of the moon."
+  ],
+  "items": [
+    {
+      "id": "q_6a591069f0aa125c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do the Owl and the Pussy-Cat need before they can be married?"},
+      "options": [
+        {"id":"a","content":{"text":"a boat"},"isCorrect":false},
+        {"id":"b","content":{"text":"a guitar"},"isCorrect":false},
+        {"id":"c","content":{"text":"a spoon"},"isCorrect":false},
+        {"id":"d","content":{"text":"a ring"},"isCorrect":true}
+      ],
+      "explanation": {"text":"In stanza 2 Pussy asks, \"But what shall we do for a ring?\" In stanza 3 they buy one from the Pig."},
+      "difficultyTier": "easy",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.1"],
+      "dok": 1,
+      "hint": {"text":"Read the end of Pussy's speech in stanza 2."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a05e17ba1f427930",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the events of the poem in order."},
+      "items": [
+        {"id":"a","content":{"text":"They sail away in a pea-green boat."},"correctPosition":0},
+        {"id":"b","content":{"text":"They find a Pig with a ring on his nose."},"correctPosition":1},
+        {"id":"c","content":{"text":"They buy the ring for one shilling."},"correctPosition":2},
+        {"id":"d","content":{"text":"The Turkey marries them."},"correctPosition":3},
+        {"id":"e","content":{"text":"They dance by the light of the moon."},"correctPosition":4}
+      ],
+      "explanation": {"text":"Stanza 1 sets out to sea, stanza 2 finds the Pig with the ring, and stanza 3 buys the ring, has the wedding and ends with the dance."},
+      "difficultyTier": "medium",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.2"],
+      "dok": 2,
+      "hint": {"text":"Each stanza moves the trip along."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_91ad1ae10d475432",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The poem says they ate \"with a runcible spoon.\" What kind of word is \"runcible\"?"},
+      "options": [
+        {"id":"a","content":{"text":"a word for a silver spoon"},"isCorrect":false},
+        {"id":"b","content":{"text":"a made-up word that sounds fun"},"isCorrect":true},
+        {"id":"c","content":{"text":"a word for a very large spoon"},"isCorrect":false},
+        {"id":"d","content":{"text":"a word the Pig taught them"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Edward Lear wrote nonsense poems and made up words such as \"runcible\" and the \"bong-tree.\" The word has no meaning except the fun of its sound."},
+      "difficultyTier": "medium",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.4"],
+      "dok": 2,
+      "hint": {"text":"Is there anything else in the poem that is pure nonsense?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a0ab08a03e25318f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Each stanza ends by repeating words, such as \"His nose, / His nose.\" What does this repetition add?"},
+      "options": [
+        {"id":"a","content":{"text":"new facts about where they sailed"},"isCorrect":false},
+        {"id":"b","content":{"text":"the names of all the characters"},"isCorrect":false},
+        {"id":"c","content":{"text":"a sing-song rhythm, like the end of a song"},"isCorrect":true},
+        {"id":"d","content":{"text":"a change from rhyme to plain prose"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Repeating the last words gives each stanza the same bouncy ending, the way a song repeats its last line."},
+      "difficultyTier": "hard",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.5"],
+      "dok": 2,
+      "hint": {"text":"Read one ending aloud."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9199051b497b67f9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How is this poem different from a story told in prose?"},
+      "options": [
+        {"id":"a","content":{"text":"It is written in stanzas with rhyme and rhythm."},"isCorrect":true},
+        {"id":"b","content":{"text":"It has a list of characters and stage directions."},"isCorrect":false},
+        {"id":"c","content":{"text":"It is divided into numbered paragraphs."},"isCorrect":false},
+        {"id":"d","content":{"text":"It tells about real events and true facts."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A poem is built from lines and stanzas. This one rhymes (\"boat\" and \"note\") and has a beat. Prose is written in sentences and paragraphs."},
+      "difficultyTier": "hard",
+      "tags": ["reading-literature"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RL.4.5"],
+      "dok": 2,
+      "hint": {"text":"How are the words set out on the page?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

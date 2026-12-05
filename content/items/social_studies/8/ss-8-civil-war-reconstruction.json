@@ -1,0 +1,103 @@
+{
+  "skillId": "ss-8-civil-war-reconstruction",
+  "subject": "social_studies",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_40e5ffe62785f864",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A primary cause of the Civil War was:"},
+      "options": [
+        {"id":"a","content":{"text":"A disagreement over which language to speak"},"isCorrect":false},
+        {"id":"b","content":{"text":"Slavery, especially its spread into new territories"},"isCorrect":true},
+        {"id":"c","content":{"text":"A trade dispute with Britain"},"isCorrect":false},
+        {"id":"d","content":{"text":"A dispute over the national anthem"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Conflict over slavery, and especially whether it could spread into Western territories, split North and South and led to secession."},
+      "difficultyTier": "hard",
+      "tags": ["civil-war-reconstruction","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_971388af48b267c4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Reconstruction (1865-1877) refers to the period of:"},
+      "options": [
+        {"id":"a","content":{"text":"Rebuilding after the Revolutionary War"},"isCorrect":false},
+        {"id":"b","content":{"text":"Rebuilding the South after the Civil War"},"isCorrect":true},
+        {"id":"c","content":{"text":"Building the transcontinental railroad"},"isCorrect":false},
+        {"id":"d","content":{"text":"The original founding of the colonies"},"isCorrect":false}
+      ],
+      "explanation": {"text":"During Reconstruction the nation rebuilt the South and tried to secure citizenship and rights for formerly enslaved people."},
+      "difficultyTier": "hard",
+      "tags": ["civil-war-reconstruction","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b53a887a1ad5be1f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The 13th Amendment to the Constitution:"},
+      "options": [
+        {"id":"a","content":{"text":"Ended the Revolutionary War"},"isCorrect":false},
+        {"id":"b","content":{"text":"Gave women the right to vote"},"isCorrect":false},
+        {"id":"c","content":{"text":"Abolished slavery in the United States"},"isCorrect":true},
+        {"id":"d","content":{"text":"Created the Senate and the House"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ratified in 1865, the 13th Amendment ended slavery throughout the United States."},
+      "difficultyTier": "hard",
+      "tags": ["civil-war-reconstruction","standard"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_514e7bbb24b32919",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The 14th Amendment granted:"},
+      "options": [
+        {"id":"a","content":{"text":"Citizenship and equal protection of the laws"},"isCorrect":true},
+        {"id":"b","content":{"text":"The right to keep and bear arms"},"isCorrect":false},
+        {"id":"c","content":{"text":"Voting rights for men over 21"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nothing new — it repeated the 1st Amendment"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The 14th Amendment (1868) made everyone born in the U.S., including formerly enslaved people, a citizen with equal protection of the laws."},
+      "difficultyTier": "hard",
+      "tags": ["civil-war-reconstruction","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_28c8afc825b6476e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The 15th Amendment specifically addressed:"},
+      "options": [
+        {"id":"a","content":{"text":"Voting rights regardless of race"},"isCorrect":true},
+        {"id":"b","content":{"text":"Granting women the right to vote"},"isCorrect":false},
+        {"id":"c","content":{"text":"Abolishing slavery everywhere"},"isCorrect":false},
+        {"id":"d","content":{"text":"Creating the federal income tax"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The 15th Amendment (1870) barred denying the vote because of race, giving Black men the right to vote."},
+      "difficultyTier": "hard",
+      "tags": ["civil-war-reconstruction","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d87dd5307c94aaab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"After Reconstruction ended, many Southern states passed \"Jim Crow\" laws, which:"},
+      "options": [
+        {"id":"a","content":{"text":"Guaranteed full equal rights for all citizens"},"isCorrect":false},
+        {"id":"b","content":{"text":"Enforced segregation and limited Black Americans' rights"},"isCorrect":true},
+        {"id":"c","content":{"text":"Had no effect on daily life"},"isCorrect":false},
+        {"id":"d","content":{"text":"Applied in Northern states but not Southern"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Jim Crow laws segregated schools, transport, and public places, and used poll taxes and literacy tests to keep Black Americans from voting."},
+      "difficultyTier": "hard",
+      "tags": ["civil-war-reconstruction","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

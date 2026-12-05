@@ -1,0 +1,1077 @@
+{
+  "skillId": "ela-1-sentence-features",
+  "subject": "ela",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_85389a27f0b87638",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Sam has a hat. It is red.\" What is the first word of the second sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"hat"},"isCorrect":false},
+        {"id":"b","content":{"text":"is"},"isCorrect":false},
+        {"id":"c","content":{"text":"It"},"isCorrect":true},
+        {"id":"d","content":{"text":"Sam"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first sentence ends with the period after \"hat\". The next word, \"It\", starts the second sentence and has a capital letter."},
+      "difficultyTier": "easy",
+      "tags": ["first-word"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Find the end mark of the first sentence. The next word starts the second one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_72323c3bc617fef5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"We go to the park. Mom comes too.\" What is the first word of the second sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"park"},"isCorrect":false},
+        {"id":"b","content":{"text":"We"},"isCorrect":false},
+        {"id":"c","content":{"text":"Mom"},"isCorrect":true},
+        {"id":"d","content":{"text":"comes"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The period after \"park\" ends the first sentence, so \"Mom\" is the first word of the second one."},
+      "difficultyTier": "easy",
+      "tags": ["first-word"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Find the end mark of the first sentence. The next word starts the second one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b172651800f8fe28",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"I like apples. Red ones are best.\" What is the first word of the second sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"Red"},"isCorrect":true},
+        {"id":"b","content":{"text":"apples"},"isCorrect":false},
+        {"id":"c","content":{"text":"I"},"isCorrect":false},
+        {"id":"d","content":{"text":"best"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The period after \"apples\" ends the first sentence. \"Red\" starts the second sentence, so it has a capital R."},
+      "difficultyTier": "easy",
+      "tags": ["first-word"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Find the end mark of the first sentence. The next word starts the second one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d73264adf9706431",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The sun is up. Birds sing in the trees.\" What is the first word of the second sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"up"},"isCorrect":false},
+        {"id":"b","content":{"text":"Birds"},"isCorrect":true},
+        {"id":"c","content":{"text":"sing"},"isCorrect":false},
+        {"id":"d","content":{"text":"The"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first sentence ends after \"up\". \"Birds\" begins the second sentence."},
+      "difficultyTier": "easy",
+      "tags": ["first-word"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Find the end mark of the first sentence. The next word starts the second one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f6b0d34faf6f2938",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Look at the moon. It is big and round.\" What is the first word of the second sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"It"},"isCorrect":true},
+        {"id":"b","content":{"text":"moon"},"isCorrect":false},
+        {"id":"c","content":{"text":"Look"},"isCorrect":false},
+        {"id":"d","content":{"text":"big"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The period after \"moon\" ends the first sentence, so \"It\" is the first word of the second."},
+      "difficultyTier": "medium",
+      "tags": ["first-word"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Find the end mark of the first sentence. The next word starts the second one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9bbe08a56ffc05fe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"My bike is new. Dad got it for me.\" What is the first word of the second sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"new"},"isCorrect":false},
+        {"id":"b","content":{"text":"Dad"},"isCorrect":true},
+        {"id":"c","content":{"text":"My"},"isCorrect":false},
+        {"id":"d","content":{"text":"got"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first sentence ends with the period after \"new\". \"Dad\" begins the second sentence."},
+      "difficultyTier": "medium",
+      "tags": ["first-word"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Find the end mark of the first sentence. The next word starts the second one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a2c0f5ba457161ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Kim likes red. Jon likes blue.\" What is the first word of the second sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"Jon"},"isCorrect":true},
+        {"id":"b","content":{"text":"Kim"},"isCorrect":false},
+        {"id":"c","content":{"text":"red"},"isCorrect":false},
+        {"id":"d","content":{"text":"blue"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first sentence ends after \"red\". Kim and Jon both have capitals because they are names, but Jon is the one that comes after the period."},
+      "difficultyTier": "hard",
+      "tags": ["first-word"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Find the end mark of the first sentence. The next word starts the second one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9a3ce62ec9c5be57",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"It is cold. Put on your hat.\" What is the first word of the second sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"cold"},"isCorrect":false},
+        {"id":"b","content":{"text":"Put"},"isCorrect":true},
+        {"id":"c","content":{"text":"It"},"isCorrect":false},
+        {"id":"d","content":{"text":"hat"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The period after \"cold\" ends the first sentence. \"Put\" starts the second sentence."},
+      "difficultyTier": "easy",
+      "tags": ["first-word"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Find the end mark of the first sentence. The next word starts the second one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e4844b1d9a58d45d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Can you swim? I can swim fast.\" How does the first sentence end?"},
+      "options": [
+        {"id":"a","content":{"text":"a period"},"isCorrect":false},
+        {"id":"b","content":{"text":"a comma"},"isCorrect":false},
+        {"id":"c","content":{"text":"an exclamation point"},"isCorrect":false},
+        {"id":"d","content":{"text":"a question mark"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The first sentence asks something, so it ends with a question mark."},
+      "difficultyTier": "easy",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Look at the mark right after the last word of the first sentence."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d426e1bfb17bcc0e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Wow! That is a big fish.\" How does the first sentence end?"},
+      "options": [
+        {"id":"a","content":{"text":"a period"},"isCorrect":false},
+        {"id":"b","content":{"text":"a question mark"},"isCorrect":false},
+        {"id":"c","content":{"text":"an exclamation point"},"isCorrect":true},
+        {"id":"d","content":{"text":"a comma"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Wow!\" shows surprise, so it ends with an exclamation point."},
+      "difficultyTier": "easy",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Look at the mark right after the last word of the first sentence."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2191c1d520db7d62",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The bus is late. We will wait.\" How does the first sentence end?"},
+      "options": [
+        {"id":"a","content":{"text":"a period"},"isCorrect":true},
+        {"id":"b","content":{"text":"a question mark"},"isCorrect":false},
+        {"id":"c","content":{"text":"an exclamation point"},"isCorrect":false},
+        {"id":"d","content":{"text":"a comma"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first sentence tells something, and it ends with a period."},
+      "difficultyTier": "easy",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Look at the mark right after the last word of the first sentence."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4cf3be5988b6787a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"What a big cake! Let's eat it.\" How does the first sentence end?"},
+      "options": [
+        {"id":"a","content":{"text":"an exclamation point"},"isCorrect":true},
+        {"id":"b","content":{"text":"a period"},"isCorrect":false},
+        {"id":"c","content":{"text":"a question mark"},"isCorrect":false},
+        {"id":"d","content":{"text":"a comma"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"What a big cake!\" shows excitement, so it ends with an exclamation point."},
+      "difficultyTier": "medium",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Look at the mark right after the last word of the first sentence."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a9b473b1a5c3ceec",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Is it lunch time? I am hungry.\" How does the first sentence end?"},
+      "options": [
+        {"id":"a","content":{"text":"a period"},"isCorrect":false},
+        {"id":"b","content":{"text":"a question mark"},"isCorrect":true},
+        {"id":"c","content":{"text":"an exclamation point"},"isCorrect":false},
+        {"id":"d","content":{"text":"a comma"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Is it lunch time?\" asks something, so it ends with a question mark."},
+      "difficultyTier": "medium",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Look at the mark right after the last word of the first sentence."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_077748267057d758",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What tells you that a sentence is over?"},
+      "options": [
+        {"id":"a","content":{"text":"a capital letter"},"isCorrect":false},
+        {"id":"b","content":{"text":"an end mark, like a period"},"isCorrect":true},
+        {"id":"c","content":{"text":"a space between words"},"isCorrect":false},
+        {"id":"d","content":{"text":"a word with many letters"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sentence is over when you reach its end mark: a period, a question mark or an exclamation point."},
+      "difficultyTier": "easy",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Look at the very end of any sentence. What is there?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_697d466bbf725b55",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What tells you that a new sentence is starting?"},
+      "options": [
+        {"id":"a","content":{"text":"a comma in the middle of a line"},"isCorrect":false},
+        {"id":"b","content":{"text":"a capital letter after an end mark"},"isCorrect":true},
+        {"id":"c","content":{"text":"a word that has many letters"},"isCorrect":false},
+        {"id":"d","content":{"text":"a space between two words"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A new sentence starts with a capital letter, right after the end mark of the sentence before it."},
+      "difficultyTier": "medium",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Look at the first letter of any sentence."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_8a7c1cd2bdeb7683",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which mark does NOT end a sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"a period"},"isCorrect":false},
+        {"id":"b","content":{"text":"a question mark"},"isCorrect":false},
+        {"id":"c","content":{"text":"an exclamation point"},"isCorrect":false},
+        {"id":"d","content":{"text":"a comma"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A comma goes inside a sentence, for a short pause. Periods, question marks and exclamation points end sentences."},
+      "difficultyTier": "medium",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Which mark do you find in the middle of sentences?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1057c3d100ded14e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does this sentence end with a question mark? \"Where is my hat?\""},
+      "options": [
+        {"id":"a","content":{"text":"It tells something."},"isCorrect":false},
+        {"id":"b","content":{"text":"It asks something."},"isCorrect":true},
+        {"id":"c","content":{"text":"It shows strong feeling."},"isCorrect":false},
+        {"id":"d","content":{"text":"It is very short."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Where is my hat?\" asks something, and a sentence that asks ends with a question mark."},
+      "difficultyTier": "easy",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Is the sentence telling, asking or shouting?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e4387cbd8ae17376",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does this sentence end with an exclamation point? \"Look out!\""},
+      "options": [
+        {"id":"a","content":{"text":"It asks something."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is the first sentence."},"isCorrect":false},
+        {"id":"c","content":{"text":"It shows strong feeling."},"isCorrect":true},
+        {"id":"d","content":{"text":"It tells a fact."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Look out!\" is a warning said with strong feeling, so it ends with an exclamation point."},
+      "difficultyTier": "medium",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"How would you say \"Look out!\" out loud?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bcb8c9299fe44e05",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap all the marks that can end a sentence."},
+      "options": [
+        {"id":"a","content":{"text":"space"},"isCorrect":false},
+        {"id":"b","content":{"text":"period"},"isCorrect":true},
+        {"id":"c","content":{"text":"question mark"},"isCorrect":true},
+        {"id":"d","content":{"text":"exclamation point"},"isCorrect":true},
+        {"id":"e","content":{"text":"comma"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Periods, question marks and exclamation points end sentences. A comma is a pause inside a sentence, and a space goes between words."},
+      "difficultyTier": "hard",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Which marks come at the very end of sentences?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e6e5da7bd9feeb2d",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many words are in this sentence? \"The dog ran.\""},
+      "answer": {"acceptedValues":["3","three"],"displayAnswer":"3"},
+      "explanation": {"text":"There are three words: The, dog, ran. Each space shows where a word ends."},
+      "difficultyTier": "easy",
+      "tags": ["count-words"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Point to each word. The spaces show where one word ends."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_edcb14b53fdb60d0",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many words are in this sentence? \"I see a big red bus.\""},
+      "answer": {"acceptedValues":["6","six"],"displayAnswer":"6"},
+      "explanation": {"text":"There are six words: I, see, a, big, red, bus. \"I\" and \"a\" are words even though they have one letter."},
+      "difficultyTier": "medium",
+      "tags": ["count-words"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Point to each word. The spaces show where one word ends."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0cda14592cbbd4cf",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many words are in this sentence? \"We like to play.\""},
+      "answer": {"acceptedValues":["4","four"],"displayAnswer":"4"},
+      "explanation": {"text":"There are four words: We, like, to, play."},
+      "difficultyTier": "easy",
+      "tags": ["count-words"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Point to each word. The spaces show where one word ends."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ad3890438f854507",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many words are in this sentence? \"Sam and Pam sat on a mat.\""},
+      "answer": {"acceptedValues":["7","seven"],"displayAnswer":"7"},
+      "explanation": {"text":"There are seven words: Sam, and, Pam, sat, on, a, mat."},
+      "difficultyTier": "medium",
+      "tags": ["count-words"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Point to each word. The spaces show where one word ends."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ce80dbc41fe2d881",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many words are in this sentence? \"Can you see it?\""},
+      "answer": {"acceptedValues":["4","four"],"displayAnswer":"4"},
+      "explanation": {"text":"There are four words: Can, you, see, it. The question mark is not a word."},
+      "difficultyTier": "easy",
+      "tags": ["count-words"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Point to each word. The spaces show where one word ends."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_db298c2381f7b03f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many words are in this sentence? \"Mom made a cake for my birthday.\""},
+      "answer": {"acceptedValues":["7","seven"],"displayAnswer":"7"},
+      "explanation": {"text":"There are seven words: Mom, made, a, cake, for, my, birthday. Birthday is one long word."},
+      "difficultyTier": "hard",
+      "tags": ["count-words"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Point to each word. The spaces show where one word ends."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cd22e98e52f61421",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many words are in this sentence? \"It is fun to read books.\""},
+      "answer": {"acceptedValues":["6","six"],"displayAnswer":"6"},
+      "explanation": {"text":"There are six words: It, is, fun, to, read, books."},
+      "difficultyTier": "easy",
+      "tags": ["count-words"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Point to each word. The spaces show where one word ends."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d9518a8553d86d18",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many words are in this sentence? \"The little bird sang a song.\""},
+      "answer": {"acceptedValues":["6","six"],"displayAnswer":"6"},
+      "explanation": {"text":"There are six words: The, little, bird, sang, a, song."},
+      "difficultyTier": "medium",
+      "tags": ["count-words"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Point to each word. The spaces show where one word ends."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3dd1210fe89a40d9",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many words are in this sentence? \"Please pass me the red crayon.\""},
+      "answer": {"acceptedValues":["6","six"],"displayAnswer":"6"},
+      "explanation": {"text":"There are six words: Please, pass, me, the, red, crayon."},
+      "difficultyTier": "medium",
+      "tags": ["count-words"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Point to each word. The spaces show where one word ends."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d9553ce83a1c8004",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many words are in \"My cat is fat.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"10"},"isCorrect":false},
+        {"id":"c","content":{"text":"4"},"isCorrect":true},
+        {"id":"d","content":{"text":"5"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There are four words: My, cat, is, fat. There are 10 letters, but words are counted by the spaces between them."},
+      "difficultyTier": "medium",
+      "tags": ["count-words"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Count the words, not the letters."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5052bdc156237fe3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many words are in \"The frog can jump.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"5"},"isCorrect":false},
+        {"id":"b","content":{"text":"14"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":false},
+        {"id":"d","content":{"text":"4"},"isCorrect":true}
+      ],
+      "explanation": {"text":"There are four words: The, frog, can, jump. There are 14 letters, but you count words, not letters."},
+      "difficultyTier": "easy",
+      "tags": ["count-words"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Point to each word and count."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_85bb7028d462d8ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What shows where one word ends and the next word begins?"},
+      "options": [
+        {"id":"a","content":{"text":"a capital letter"},"isCorrect":false},
+        {"id":"b","content":{"text":"a space"},"isCorrect":true},
+        {"id":"c","content":{"text":"a period"},"isCorrect":false},
+        {"id":"d","content":{"text":"a comma"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A space is left between words, so you can see where each one ends."},
+      "difficultyTier": "easy",
+      "tags": ["count-words"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 1,
+      "hint": {"text":"Look between any two words in a sentence."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f9335f506071400f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many sentences are here? \"Ben has a dog. The dog is big. It likes to run.\""},
+      "answer": {"acceptedValues":["3","three"],"displayAnswer":"3"},
+      "explanation": {"text":"Each sentence starts with a capital letter and ends with a period. There are three periods, so there are three sentences."},
+      "difficultyTier": "easy",
+      "tags": ["count-sentences"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Count the end marks: periods, question marks and exclamation points."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2b756c1f5c6177b7",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many sentences are here? \"I can hop. I can skip.\""},
+      "answer": {"acceptedValues":["2","two"],"displayAnswer":"2"},
+      "explanation": {"text":"There are two end marks, so there are two sentences: \"I can hop.\" and \"I can skip.\""},
+      "difficultyTier": "easy",
+      "tags": ["count-sentences"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Count the end marks: periods, question marks and exclamation points."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_685352843a9d043c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sentences are here? \"The sky is gray. It might rain. Get your coat! Do you have a hat?\""},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"2"},"isCorrect":false},
+        {"id":"c","content":{"text":"5"},"isCorrect":false},
+        {"id":"d","content":{"text":"4"},"isCorrect":true}
+      ],
+      "explanation": {"text":"There are four end marks: two periods, an exclamation point and a question mark. Each one ends a sentence."},
+      "difficultyTier": "medium",
+      "tags": ["count-sentences"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Count every end mark, not just the periods."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f653d854daa525b4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sentences are here? \"Tim and I went to the zoo. We saw a lion.\""},
+      "options": [
+        {"id":"a","content":{"text":"3"},"isCorrect":false},
+        {"id":"b","content":{"text":"1"},"isCorrect":false},
+        {"id":"c","content":{"text":"4"},"isCorrect":false},
+        {"id":"d","content":{"text":"2"},"isCorrect":true}
+      ],
+      "explanation": {"text":"There are two end marks, so two sentences. \"I\" has a capital because it always does, not because a new sentence starts there."},
+      "difficultyTier": "hard",
+      "tags": ["count-sentences"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Count the end marks. Does every capital letter start a sentence?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d147eed5022fd55c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sentences are here? \"Ana lives in Texas. She has a cat named Max.\""},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":false},
+        {"id":"c","content":{"text":"2"},"isCorrect":true},
+        {"id":"d","content":{"text":"1"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There are two periods, so two sentences. Ana, Texas and Max have capitals because they are names, not because new sentences start there."},
+      "difficultyTier": "hard",
+      "tags": ["count-sentences"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Count the end marks. Names have capitals too."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b07382f722862ac3",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many sentences are here? \"Look! A bird is in the tree. It is blue.\""},
+      "answer": {"acceptedValues":["3","three"],"displayAnswer":"3"},
+      "explanation": {"text":"\"Look!\" is a short sentence of its own. With the two periods, that makes three end marks and three sentences."},
+      "difficultyTier": "hard",
+      "tags": ["count-sentences"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Count the end marks: periods, question marks and exclamation points."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_71bebfca0b7e4fc5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sentences are here? \"We ran fast, and we won the race.\""},
+      "options": [
+        {"id":"a","content":{"text":"1"},"isCorrect":true},
+        {"id":"b","content":{"text":"2"},"isCorrect":false},
+        {"id":"c","content":{"text":"3"},"isCorrect":false},
+        {"id":"d","content":{"text":"0"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There is only one end mark, the period at the very end, so it is one sentence. A comma does not end a sentence."},
+      "difficultyTier": "hard",
+      "tags": ["count-sentences"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Is the comma an end mark?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_61f72070bbef2674",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many sentences are here? \"Do you like pizza? I do. It is my favorite food.\""},
+      "answer": {"acceptedValues":["3","three"],"displayAnswer":"3"},
+      "explanation": {"text":"There are three end marks: a question mark and two periods. \"I do.\" is a short sentence."},
+      "difficultyTier": "medium",
+      "tags": ["count-sentences"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Count the end marks: periods, question marks and exclamation points."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b33931fdebfd416f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sentences are here? \"Mr. Lee is my teacher. He is kind.\""},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":true},
+        {"id":"b","content":{"text":"3"},"isCorrect":false},
+        {"id":"c","content":{"text":"1"},"isCorrect":false},
+        {"id":"d","content":{"text":"4"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There are two sentences. The period in \"Mr.\" is part of the name, not the end of a sentence: the next word, Lee, is still part of the same sentence."},
+      "difficultyTier": "hard",
+      "tags": ["count-sentences"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Look at the period after \"Mr\". Does a new sentence start after it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1bd7ba18d851da62",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many sentences are here? \"I lost my hat. Have you seen it? It is blue.\""},
+      "answer": {"acceptedValues":["3","three"],"displayAnswer":"3"},
+      "explanation": {"text":"There are three end marks, a period, a question mark and another period, so there are three sentences."},
+      "difficultyTier": "medium",
+      "tags": ["count-sentences"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Count the end marks: periods, question marks and exclamation points."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5465310b0eb8b9ca",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many sentences are here? \"Grandma and I bake bread on Sundays.\""},
+      "options": [
+        {"id":"a","content":{"text":"2"},"isCorrect":false},
+        {"id":"b","content":{"text":"3"},"isCorrect":false},
+        {"id":"c","content":{"text":"4"},"isCorrect":false},
+        {"id":"d","content":{"text":"1"},"isCorrect":true}
+      ],
+      "explanation": {"text":"There is one end mark, so it is one sentence. Grandma, I and Sundays have capitals for other reasons."},
+      "difficultyTier": "hard",
+      "tags": ["count-sentences"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Count the end marks, not the capital letters."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6f6deba5a0061514",
+      "questionType": "fill_blank",
+      "prompt": {"text":"How many sentences are here? \"Stop! The light is red. Wait here.\""},
+      "answer": {"acceptedValues":["3","three"],"displayAnswer":"3"},
+      "explanation": {"text":"\"Stop!\", \"The light is red.\" and \"Wait here.\" each end with a mark, so there are three sentences."},
+      "difficultyTier": "medium",
+      "tags": ["count-sentences"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Count the end marks: periods, question marks and exclamation points."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_76b3c164a84b181f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The cat sat on the mat it was soft.\" Two sentences are run together. Where should the first one end?"},
+      "options": [
+        {"id":"a","content":{"text":"after \"cat\""},"isCorrect":false},
+        {"id":"b","content":{"text":"after \"mat\""},"isCorrect":true},
+        {"id":"c","content":{"text":"after \"sat\""},"isCorrect":false},
+        {"id":"d","content":{"text":"after \"was\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first idea is \"The cat sat on the mat.\" A new idea starts with \"it was soft\", so the period goes after \"mat\" and \"It\" gets a capital."},
+      "difficultyTier": "hard",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Read it out loud. Where does one idea stop and a new one start?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9da2c024c95fc5db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"We went to the park we played on the swings.\" Two sentences are run together. Where should the first one end?"},
+      "options": [
+        {"id":"a","content":{"text":"after \"went\""},"isCorrect":false},
+        {"id":"b","content":{"text":"after \"played\""},"isCorrect":false},
+        {"id":"c","content":{"text":"after \"park\""},"isCorrect":true},
+        {"id":"d","content":{"text":"after \"the\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first sentence is \"We went to the park.\" The second starts with \"We played on the swings.\""},
+      "difficultyTier": "hard",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Read it out loud. Where does one idea stop and a new one start?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f80895807a368896",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"I have a pet fish his name is Bubbles.\" Two sentences are run together. Where should the first one end?"},
+      "options": [
+        {"id":"a","content":{"text":"after \"have\""},"isCorrect":false},
+        {"id":"b","content":{"text":"after \"pet\""},"isCorrect":false},
+        {"id":"c","content":{"text":"after \"name\""},"isCorrect":false},
+        {"id":"d","content":{"text":"after \"fish\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"The first sentence is \"I have a pet fish.\" Then a new sentence starts: \"His name is Bubbles.\""},
+      "difficultyTier": "hard",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Read it out loud. Where does one idea stop and a new one start?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a120a9606fb80d1b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The rain stopped the sun came out.\" Two sentences are run together. Where should the first one end?"},
+      "options": [
+        {"id":"a","content":{"text":"after \"rain\""},"isCorrect":false},
+        {"id":"b","content":{"text":"after \"sun\""},"isCorrect":false},
+        {"id":"c","content":{"text":"after \"stopped\""},"isCorrect":true},
+        {"id":"d","content":{"text":"after \"came\""},"isCorrect":false}
+      ],
+      "explanation": {"text":"Two things happened: \"The rain stopped.\" and \"The sun came out.\" The first sentence ends after \"stopped\"."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Read it out loud. Where does one idea stop and a new one start?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5f3495c6464ee9ee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"My sister is five she goes to school.\" Two sentences are run together. Where should the first one end?"},
+      "options": [
+        {"id":"a","content":{"text":"after \"sister\""},"isCorrect":false},
+        {"id":"b","content":{"text":"after \"goes\""},"isCorrect":false},
+        {"id":"c","content":{"text":"after \"is\""},"isCorrect":false},
+        {"id":"d","content":{"text":"after \"five\""},"isCorrect":true}
+      ],
+      "explanation": {"text":"The first sentence is \"My sister is five.\" The next one is \"She goes to school.\""},
+      "difficultyTier": "medium",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Read it out loud. Where does one idea stop and a new one start?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f6a493d280328b19",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one has every part a sentence needs: a capital at the start, words that make sense, and an end mark?"},
+      "options": [
+        {"id":"a","content":{"text":"the bird can sing."},"isCorrect":false},
+        {"id":"b","content":{"text":"The bird can sing"},"isCorrect":false},
+        {"id":"c","content":{"text":"The bird can sing."},"isCorrect":true},
+        {"id":"d","content":{"text":"The bird sing can."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"The bird can sing.\" starts with a capital, makes sense and ends with a period. Each other one is missing a part."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Check all three parts in each one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_86b8c30c0566c1a9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which one is written as a whole sentence with all its parts?"},
+      "options": [
+        {"id":"a","content":{"text":"My mom drives a van."},"isCorrect":true},
+        {"id":"b","content":{"text":"my mom drives a van."},"isCorrect":false},
+        {"id":"c","content":{"text":"My mom drives a van"},"isCorrect":false},
+        {"id":"d","content":{"text":"My mom drives a van,"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"My mom drives a van.\" has a capital at the start and a period at the end. A comma doesn't end a sentence."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Check the first letter and the last mark."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ea14dae9a21b4c6c",
+      "questionType": "multi_select",
+      "prompt": {"text":"Tap each one that is a whole sentence, with a capital at the start and an end mark."},
+      "options": [
+        {"id":"a","content":{"text":"Is it time to go"},"isCorrect":false},
+        {"id":"b","content":{"text":"Is it time to go?"},"isCorrect":true},
+        {"id":"c","content":{"text":"we ate lunch."},"isCorrect":false},
+        {"id":"d","content":{"text":"the big red"},"isCorrect":false},
+        {"id":"e","content":{"text":"We ate lunch."},"isCorrect":true}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"\"We ate lunch.\" and \"Is it time to go?\" each start with a capital and end with a mark. The others are missing a capital, an end mark, or both."},
+      "difficultyTier": "hard",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Check the first letter and the last mark of each one."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e6c5596c25800503",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the job of the capital letter at the start of a sentence?"},
+      "options": [
+        {"id":"a","content":{"text":"It shows the sentence is a question."},"isCorrect":false},
+        {"id":"b","content":{"text":"It shows the word is long."},"isCorrect":false},
+        {"id":"c","content":{"text":"It shows where the sentence ends."},"isCorrect":false},
+        {"id":"d","content":{"text":"It shows where the sentence begins."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A capital letter at the start shows where a new sentence begins. The end mark shows where it stops."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Where in the sentence is this capital letter?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b4c45578c9521d98",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the job of the period in \"I am six.\"?"},
+      "options": [
+        {"id":"a","content":{"text":"It shows the sentence is over."},"isCorrect":true},
+        {"id":"b","content":{"text":"It shows the sentence asks something."},"isCorrect":false},
+        {"id":"c","content":{"text":"It shows the word six is a number."},"isCorrect":false},
+        {"id":"d","content":{"text":"It shows a new word is starting."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A period ends a telling sentence, so it shows that \"I am six.\" is over."},
+      "difficultyTier": "easy",
+      "tags": ["end-marks"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Where is the period?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f75cc1874530ac34",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The fox ran. it hid in a log.\" What is wrong?"},
+      "options": [
+        {"id":"a","content":{"text":"The second sentence should start with a capital I."},"isCorrect":true},
+        {"id":"b","content":{"text":"The first sentence needs a question mark."},"isCorrect":false},
+        {"id":"c","content":{"text":"Fox should start with a capital F."},"isCorrect":false},
+        {"id":"d","content":{"text":"There should be no period after ran."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A new sentence starts after the period, so \"it\" should be \"It\", with a capital."},
+      "difficultyTier": "hard",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Look at the first word of the second sentence."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_66e6b8baaee3b877",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"We went home It was late.\" What is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"a capital on went"},"isCorrect":false},
+        {"id":"b","content":{"text":"a comma after We"},"isCorrect":false},
+        {"id":"c","content":{"text":"a question mark at the end"},"isCorrect":false},
+        {"id":"d","content":{"text":"a period after home"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"We went home.\" is one sentence and \"It was late.\" is another. The first one needs a period after \"home\"."},
+      "difficultyTier": "hard",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Find where the second sentence starts."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_43365c3ec1590e08",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"the duck swims in the pond.\" What should be fixed?"},
+      "options": [
+        {"id":"a","content":{"text":"Duck needs a capital D."},"isCorrect":false},
+        {"id":"b","content":{"text":"The first word needs a capital T."},"isCorrect":true},
+        {"id":"c","content":{"text":"The period should be a comma."},"isCorrect":false},
+        {"id":"d","content":{"text":"Pond needs a capital P."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every sentence starts with a capital letter, so \"the\" should be \"The\"."},
+      "difficultyTier": "easy",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Look at the very first letter."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6ab6307e196aeb75",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Where is the cat.\" What should be fixed?"},
+      "options": [
+        {"id":"a","content":{"text":"The first word needs a small w."},"isCorrect":false},
+        {"id":"b","content":{"text":"Cat needs a capital C."},"isCorrect":false},
+        {"id":"c","content":{"text":"The period should be a question mark."},"isCorrect":true},
+        {"id":"d","content":{"text":"Add a comma after is."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Where is the cat\" asks something, so it should end with a question mark, not a period."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Does the sentence tell or ask?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a0750d9d8dddd7be",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order to make a question: you, Can, me?, see"},
+      "items": [
+        {"id":"a","content":{"text":"Can"},"correctPosition":0},
+        {"id":"b","content":{"text":"you"},"correctPosition":1},
+        {"id":"c","content":{"text":"see"},"correctPosition":2},
+        {"id":"d","content":{"text":"me?"},"correctPosition":3}
+      ],
+      "explanation": {"text":"The question is \"Can you see me?\" \"Can\" has the capital, so it comes first, and \"me?\" has the question mark, so it comes last."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Which word has a capital letter? Which word has the end mark?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4b815fc850940436",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order to make a question: hat?, is, Where, my"},
+      "items": [
+        {"id":"a","content":{"text":"Where"},"correctPosition":0},
+        {"id":"b","content":{"text":"is"},"correctPosition":1},
+        {"id":"c","content":{"text":"my"},"correctPosition":2},
+        {"id":"d","content":{"text":"hat?"},"correctPosition":3}
+      ],
+      "explanation": {"text":"The question is \"Where is my hat?\" It starts with the capital W and ends with the question mark."},
+      "difficultyTier": "medium",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Which word has a capital letter? Which word has the end mark?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_15b886e1fb4f914d",
+      "questionType": "ordering",
+      "prompt": {"text":"Put the words in order to make a sentence: read, We, books., like, to"},
+      "items": [
+        {"id":"a","content":{"text":"We"},"correctPosition":0},
+        {"id":"b","content":{"text":"like"},"correctPosition":1},
+        {"id":"c","content":{"text":"to"},"correctPosition":2},
+        {"id":"d","content":{"text":"read"},"correctPosition":3},
+        {"id":"e","content":{"text":"books."},"correctPosition":4}
+      ],
+      "explanation": {"text":"The sentence is \"We like to read books.\" It starts with the capital W and ends with \"books.\" and its period."},
+      "difficultyTier": "hard",
+      "tags": ["sentence-parts"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["CCSS.ELA-LITERACY.RF.1.1.A"],
+      "dok": 2,
+      "hint": {"text":"Start with the capital letter and end with the period."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

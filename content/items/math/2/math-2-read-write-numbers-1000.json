@@ -1,0 +1,71 @@
+{
+  "skillId": "math-2-read-write-numbers-1000",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_0e75815b0d2d7999",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which numeral is \"four hundred seventy-two\"?"},
+      "options": [
+        {"id":"a","content":{"text":"47"},"isCorrect":false},
+        {"id":"b","content":{"text":"472"},"isCorrect":true},
+        {"id":"c","content":{"text":"4072"},"isCorrect":false},
+        {"id":"d","content":{"text":"4720"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Four hundred seventy-two\" is written as 472."},
+      "difficultyTier": "easy",
+      "tags": ["place-value","number-names"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b1992528ba985348",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Write 800 + 30 + 6 as a single number."},
+      "options": [
+        {"id":"a","content":{"text":"836"},"isCorrect":true},
+        {"id":"b","content":{"text":"863"},"isCorrect":false},
+        {"id":"c","content":{"text":"8036"},"isCorrect":false},
+        {"id":"d","content":{"text":"8306"},"isCorrect":false}
+      ],
+      "explanation": {"text":"800 + 30 + 6 = 836. This is the expanded form of 836."},
+      "difficultyTier": "medium",
+      "tags": ["place-value","expanded-form"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_d8c23106395ff157",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How do you write 905 in expanded form?"},
+      "options": [
+        {"id":"a","content":{"text":"9 + 0 + 5"},"isCorrect":false},
+        {"id":"b","content":{"text":"90 + 5"},"isCorrect":false},
+        {"id":"c","content":{"text":"900 + 5"},"isCorrect":false},
+        {"id":"d","content":{"text":"900 + 0 + 5"},"isCorrect":true}
+      ],
+      "explanation": {"text":"905 has 9 hundreds, 0 tens, and 5 ones: 900 + 0 + 5."},
+      "difficultyTier": "hard",
+      "tags": ["place-value","expanded-form"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_c99161b1e61113e5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the word form of 650?"},
+      "options": [
+        {"id":"a","content":{"text":"Sixty-five"},"isCorrect":false},
+        {"id":"b","content":{"text":"Six hundred five"},"isCorrect":false},
+        {"id":"c","content":{"text":"Six hundred fifty"},"isCorrect":true},
+        {"id":"d","content":{"text":"Six thousand fifty"},"isCorrect":false}
+      ],
+      "explanation": {"text":"650 is read as \"six hundred fifty.\""},
+      "difficultyTier": "medium",
+      "tags": ["place-value","number-names"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

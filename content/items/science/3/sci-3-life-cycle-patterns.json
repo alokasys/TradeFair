@@ -1,0 +1,957 @@
+{
+  "skillId": "sci-3-life-cycle-patterns",
+  "subject": "science",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_9b5c201374e0b874",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which four things happen in the life cycle of every plant and animal?"},
+      "options": [
+        {"id":"a","content":{"text":"hatching, flying, swimming and digging"},"isCorrect":false},
+        {"id":"b","content":{"text":"birth, growth, reproduction and death"},"isCorrect":true},
+        {"id":"c","content":{"text":"sprouting, blooming, buzzing and hiding"},"isCorrect":false},
+        {"id":"d","content":{"text":"eating, sleeping, running and jumping"},"isCorrect":false}
+      ],
+      "explanation": {"text":"All living things are born (or sprout), grow, reproduce and die, even though their life cycles look different."},
+      "difficultyTier": "easy",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"Think of what happens to every living thing, from a bean to a bear."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4b3dc811c67190c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does \"reproduce\" mean?"},
+      "options": [
+        {"id":"a","content":{"text":"to make new living things of the same kind"},"isCorrect":true},
+        {"id":"b","content":{"text":"to grow bigger and stronger each year"},"isCorrect":false},
+        {"id":"c","content":{"text":"to change color with the seasons"},"isCorrect":false},
+        {"id":"d","content":{"text":"to move to a new home far away"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Reproducing means making offspring, like seeds, eggs or babies."},
+      "difficultyTier": "easy",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"It is how a life cycle starts over."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_824cf9301ab847a2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is it called a life \"cycle\"?"},
+      "options": [
+        {"id":"a","content":{"text":"It happens just once and then stops forever."},"isCorrect":false},
+        {"id":"b","content":{"text":"The stages repeat as young grow and reproduce."},"isCorrect":true},
+        {"id":"c","content":{"text":"It is shaped like the wheel of a bicycle."},"isCorrect":false},
+        {"id":"d","content":{"text":"Every animal in it rides around on a bike."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cycle repeats. Adults reproduce, their young grow into adults, and the pattern starts again."},
+      "difficultyTier": "medium",
+      "tags": ["model"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"What does a cycle do?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_5d85244e049d0d76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A frog, a bean plant and a human all have life cycles. What is the same about them?"},
+      "options": [
+        {"id":"a","content":{"text":"They all hatch from eggs laid in water."},"isCorrect":false},
+        {"id":"b","content":{"text":"They are all born, grow, reproduce and die."},"isCorrect":true},
+        {"id":"c","content":{"text":"They all grow from seeds planted in soil."},"isCorrect":false},
+        {"id":"d","content":{"text":"They all go through a pupa stage as young."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Their stages look different, but all have birth, growth, reproduction and death."},
+      "difficultyTier": "medium",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Look for what is true of all three."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1cf81e463173db2b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A frog, a bean plant and a human all have life cycles. What is different about them?"},
+      "options": [
+        {"id":"a","content":{"text":"how they start and how they change as they grow"},"isCorrect":true},
+        {"id":"b","content":{"text":"whether they ever grow during their lives"},"isCorrect":false},
+        {"id":"c","content":{"text":"whether they make new living things"},"isCorrect":false},
+        {"id":"d","content":{"text":"whether they are living or not living"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A frog starts as an egg and changes shape; a bean starts as a seed; a human is born live and grows."},
+      "difficultyTier": "hard",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"They all grow and reproduce. What else is there?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_507f8d813c2a021e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which living thing starts its life cycle as a seed? 🌱"},
+      "options": [
+        {"id":"a","content":{"text":"a frog"},"isCorrect":false},
+        {"id":"b","content":{"text":"a robin"},"isCorrect":false},
+        {"id":"c","content":{"text":"a dog"},"isCorrect":false},
+        {"id":"d","content":{"text":"a sunflower"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Flowering plants start as seeds."},
+      "difficultyTier": "easy",
+      "tags": ["plants"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"Which one is a plant?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_789ffdfc4c671c9d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which animal is born live instead of hatching from an egg?"},
+      "options": [
+        {"id":"a","content":{"text":"a chicken"},"isCorrect":false},
+        {"id":"b","content":{"text":"a turtle"},"isCorrect":false},
+        {"id":"c","content":{"text":"a frog"},"isCorrect":false},
+        {"id":"d","content":{"text":"a horse"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Horses are mammals, which are born live. Chickens, turtles and frogs hatch from eggs."},
+      "difficultyTier": "easy",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"Which one is a mammal?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f9e3c985a236456a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How is a butterfly's life cycle different from a dog's?"},
+      "options": [
+        {"id":"a","content":{"text":"A butterfly is born live and drinks milk."},"isCorrect":false},
+        {"id":"b","content":{"text":"A dog changes form completely as it grows."},"isCorrect":false},
+        {"id":"c","content":{"text":"A dog goes through a chrysalis stage."},"isCorrect":false},
+        {"id":"d","content":{"text":"A butterfly changes form completely as it grows."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Butterflies go from egg to caterpillar to chrysalis to adult. Puppies just grow bigger."},
+      "difficultyTier": "medium",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Does a puppy look like a small dog?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9982a73366780d7d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a plant's life cycle, what does a flower do?"},
+      "options": [
+        {"id":"a","content":{"text":"makes seeds for new plants"},"isCorrect":true},
+        {"id":"b","content":{"text":"soaks up water from the soil"},"isCorrect":false},
+        {"id":"c","content":{"text":"holds the plant up straight"},"isCorrect":false},
+        {"id":"d","content":{"text":"makes the roots grow longer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Flowers are where seeds are made. Seeds grow into new plants."},
+      "difficultyTier": "easy",
+      "tags": ["plants"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"Which part leads to new plants?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_72f301a71bd1b17c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What does it mean when a seed germinates?"},
+      "options": [
+        {"id":"a","content":{"text":"It dries up and blows away."},"isCorrect":false},
+        {"id":"b","content":{"text":"It turns into a flower."},"isCorrect":false},
+        {"id":"c","content":{"text":"It makes more seeds."},"isCorrect":false},
+        {"id":"d","content":{"text":"It starts to sprout and grow."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Germination is when a seed starts to grow a root and a shoot."},
+      "difficultyTier": "easy",
+      "tags": ["plants"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"It is the first sign of a new plant."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2ffc4fcc09cfd113",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A mayfly lives about one day as an adult. A tortoise can live over 100 years. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Life cycles can be very different lengths."},"isCorrect":true},
+        {"id":"b","content":{"text":"All life cycles last the same length."},"isCorrect":false},
+        {"id":"c","content":{"text":"Mayflies live longer than tortoises."},"isCorrect":false},
+        {"id":"d","content":{"text":"Tortoises do not reproduce."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Life cycles share the same stages, but how long they take differs a lot."},
+      "difficultyTier": "medium",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Compare one day and 100 years."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_73619725e3ab6990",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A model shows a circle with arrows: seed → sprout → adult plant → flower → fruit with seeds → back to seed. What do the arrows show?"},
+      "options": [
+        {"id":"a","content":{"text":"the order of the stages and that they repeat"},"isCorrect":true},
+        {"id":"b","content":{"text":"how big the plant is at each stage"},"isCorrect":false},
+        {"id":"c","content":{"text":"how much water the plant needs"},"isCorrect":false},
+        {"id":"d","content":{"text":"the color of the plant at each stage"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Arrows in a cycle model show what comes next, and the circle shows the stages repeat."},
+      "difficultyTier": "medium",
+      "tags": ["model"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Where does the last arrow point?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7f8926fd3ef25d5b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a model of a chicken's life cycle, which stage should come right after \"adult hen lays eggs\"?"},
+      "options": [
+        {"id":"a","content":{"text":"chick"},"isCorrect":false},
+        {"id":"b","content":{"text":"young chicken"},"isCorrect":false},
+        {"id":"c","content":{"text":"old hen"},"isCorrect":false},
+        {"id":"d","content":{"text":"egg"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The hen lays an egg, and that egg starts the cycle again."},
+      "difficultyTier": "easy",
+      "tags": ["model"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"What does a hen lay?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_23c1ee77ddf15283",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which stage is in every life cycle, for plants and animals alike?"},
+      "options": [
+        {"id":"a","content":{"text":"tadpole"},"isCorrect":false},
+        {"id":"b","content":{"text":"chrysalis"},"isCorrect":false},
+        {"id":"c","content":{"text":"growth"},"isCorrect":true},
+        {"id":"d","content":{"text":"seed"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every living thing grows. Tadpoles, chrysalises and seeds belong only to some life cycles."},
+      "difficultyTier": "medium",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Which stage do all living things have?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a141cf430670daf3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens in a life cycle if living things never reproduce?"},
+      "options": [
+        {"id":"a","content":{"text":"The adults all go on living forever instead."},"isCorrect":false},
+        {"id":"b","content":{"text":"No new young are made, so the cycle stops."},"isCorrect":true},
+        {"id":"c","content":{"text":"The young all grow up much faster than before."},"isCorrect":false},
+        {"id":"d","content":{"text":"The cycle repeats more quickly than before."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Reproduction makes the next generation. Without it, there would be no young to keep the cycle going."},
+      "difficultyTier": "hard",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Where do the young come from?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b6789165176d01f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A salmon hatches from an egg in a river, swims to the ocean to grow, and returns to the river to lay eggs. What part of the cycle happens back in the river?"},
+      "options": [
+        {"id":"a","content":{"text":"growth at sea"},"isCorrect":false},
+        {"id":"b","content":{"text":"birth in the sea"},"isCorrect":false},
+        {"id":"c","content":{"text":"reproduction"},"isCorrect":true},
+        {"id":"d","content":{"text":"death in the ocean"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The adult salmon returns to the river to lay eggs, which is reproduction."},
+      "difficultyTier": "hard",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"What do the salmon do when they return?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_68cf148d09509180",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An apple tree grows from a seed, grows for years, makes flowers and apples, and eventually dies. Which part is reproduction?"},
+      "options": [
+        {"id":"a","content":{"text":"making flowers and apples with seeds"},"isCorrect":true},
+        {"id":"b","content":{"text":"growing taller and wider for years"},"isCorrect":false},
+        {"id":"c","content":{"text":"sprouting out of the seed"},"isCorrect":false},
+        {"id":"d","content":{"text":"losing its leaves in the fall"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Flowers and fruit make seeds, which grow into new apple trees."},
+      "difficultyTier": "medium",
+      "tags": ["plants"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Which part makes new trees?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_92a40745c904bc7e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which life cycle has a stage where the young lives in water and breathes with gills?"},
+      "options": [
+        {"id":"a","content":{"text":"a robin's"},"isCorrect":false},
+        {"id":"b","content":{"text":"a frog's"},"isCorrect":true},
+        {"id":"c","content":{"text":"a dog's"},"isCorrect":false},
+        {"id":"d","content":{"text":"a bean's"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Tadpoles live in water and breathe with gills before turning into frogs."},
+      "difficultyTier": "easy",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"Which young animal swims like a fish?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c793c1a7cd992a38",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How is a human's life cycle like a dog's?"},
+      "options": [
+        {"id":"a","content":{"text":"Both hatch from eggs laid in a nest."},"isCorrect":false},
+        {"id":"b","content":{"text":"Both change into a whole new form."},"isCorrect":false},
+        {"id":"c","content":{"text":"Both start out as a seed in soil."},"isCorrect":false},
+        {"id":"d","content":{"text":"Both are born live and grow into adults."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Humans and dogs are mammals: born live, they grow, reproduce and die."},
+      "difficultyTier": "medium",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Are humans and dogs born or hatched?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_78153c761c6944eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do sea turtles lay many eggs at once?"},
+      "options": [
+        {"id":"a","content":{"text":"Every hatchling survives, so they need more space."},"isCorrect":false},
+        {"id":"b","content":{"text":"Sea turtles cannot count how many they lay."},"isCorrect":false},
+        {"id":"c","content":{"text":"Most hatchlings die, so many eggs help some survive."},"isCorrect":true},
+        {"id":"d","content":{"text":"The eggs grow into one big turtle together."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Many baby turtles are eaten or lost. Laying many eggs means some survive to reproduce."},
+      "difficultyTier": "hard",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 3,
+      "hint": {"text":"What happens to many baby sea turtles?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_702d1837b3f88871",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a stage in a butterfly's life cycle but not in a human's?"},
+      "options": [
+        {"id":"a","content":{"text":"birth"},"isCorrect":false},
+        {"id":"b","content":{"text":"growth"},"isCorrect":false},
+        {"id":"c","content":{"text":"adult"},"isCorrect":false},
+        {"id":"d","content":{"text":"pupa"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Butterflies have a pupa (chrysalis) stage. Humans do not."},
+      "difficultyTier": "medium",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"Which stage happens inside a chrysalis?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_50b3a0ec83ccd856",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is a stage that a robin and a human both have?"},
+      "options": [
+        {"id":"a","content":{"text":"adult"},"isCorrect":true},
+        {"id":"b","content":{"text":"egg in a nest"},"isCorrect":false},
+        {"id":"c","content":{"text":"chrysalis"},"isCorrect":false},
+        {"id":"d","content":{"text":"tadpole"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Both grow into adults that can reproduce."},
+      "difficultyTier": "medium",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"What do both grow into?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3e194a83f95c5795",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which stages happen in every plant's and animal's life cycle? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"birth or sprouting"},"isCorrect":true},
+        {"id":"b","content":{"text":"reproduction"},"isCorrect":true},
+        {"id":"c","content":{"text":"a chrysalis stage"},"isCorrect":false},
+        {"id":"d","content":{"text":"growth"},"isCorrect":true},
+        {"id":"e","content":{"text":"a tadpole stage"},"isCorrect":false},
+        {"id":"f","content":{"text":"death"},"isCorrect":true}
+      ],
+      "minCorrect": 4,
+      "explanation": {"text":"All life cycles include birth, growth, reproduction and death. Chrysalis and tadpole stages are special to some animals."},
+      "difficultyTier": "medium",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Which happen to everything alive?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_29058f79c55de36f",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which living things hatch from eggs? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a whale"},"isCorrect":false},
+        {"id":"b","content":{"text":"a sea turtle"},"isCorrect":true},
+        {"id":"c","content":{"text":"a frog"},"isCorrect":true},
+        {"id":"d","content":{"text":"a chicken"},"isCorrect":true},
+        {"id":"e","content":{"text":"a horse"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Chickens, turtles and frogs hatch from eggs. Horses and whales are born live."},
+      "difficultyTier": "medium",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"Which ones are not mammals?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c42a7ccd60b9ff98",
+      "questionType": "matching",
+      "prompt": {"text":"Match each living thing with how its life cycle starts."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"bean plant"},"rightId":"r0","rightContent":{"text":"seed"}},
+        {"leftId":"l1","leftContent":{"text":"frog"},"rightId":"r1","rightContent":{"text":"egg in water"}},
+        {"leftId":"l2","leftContent":{"text":"horse"},"rightId":"r2","rightContent":{"text":"born live"}},
+        {"leftId":"l3","leftContent":{"text":"butterfly"},"rightId":"r3","rightContent":{"text":"egg on a leaf"}}
+      ],
+      "explanation": {"text":"Life cycles start in different ways: seeds, eggs or live birth."},
+      "difficultyTier": "medium",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"How does each one begin?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_139229ceef9ef581",
+      "questionType": "matching",
+      "prompt": {"text":"Match each stage with what happens in it."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"birth"},"rightId":"r0","rightContent":{"text":"a new living thing begins"}},
+        {"leftId":"l1","leftContent":{"text":"growth"},"rightId":"r1","rightContent":{"text":"it gets bigger and changes"}},
+        {"leftId":"l2","leftContent":{"text":"reproduction"},"rightId":"r2","rightContent":{"text":"it makes young"}},
+        {"leftId":"l3","leftContent":{"text":"death"},"rightId":"r3","rightContent":{"text":"its life ends"}}
+      ],
+      "explanation": {"text":"These four stages happen in every life cycle."},
+      "difficultyTier": "easy",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"Think about each word's meaning."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e657db606f37a084",
+      "questionType": "matching",
+      "prompt": {"text":"Match each young with the adult it becomes."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"tadpole"},"rightId":"r0","rightContent":{"text":"frog"}},
+        {"leftId":"l1","leftContent":{"text":"caterpillar"},"rightId":"r1","rightContent":{"text":"butterfly"}},
+        {"leftId":"l2","leftContent":{"text":"seedling"},"rightId":"r2","rightContent":{"text":"oak tree"}},
+        {"leftId":"l3","leftContent":{"text":"foal"},"rightId":"r3","rightContent":{"text":"horse"}}
+      ],
+      "explanation": {"text":"Young living things grow into adults of the same kind, sometimes changing form along the way."},
+      "difficultyTier": "easy",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"Which adult does each young grow into?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1f5f5c8094af1be0",
+      "questionType": "ordering",
+      "prompt": {"text":"Put a bean plant's life cycle in order."},
+      "items": [
+        {"id":"a","content":{"text":"A bean seed is planted."},"correctPosition":0},
+        {"id":"b","content":{"text":"It germinates and sprouts."},"correctPosition":1},
+        {"id":"c","content":{"text":"It grows leaves and flowers."},"correctPosition":2},
+        {"id":"d","content":{"text":"Pods with new seeds form."},"correctPosition":3}
+      ],
+      "explanation": {"text":"A seed sprouts, grows into a plant with flowers, and the flowers make pods with new seeds."},
+      "difficultyTier": "medium",
+      "tags": ["plants"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"What has to happen before flowers can form?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_924b84b4226d6e2e",
+      "questionType": "ordering",
+      "prompt": {"text":"Put a human's life cycle in order."},
+      "items": [
+        {"id":"a","content":{"text":"baby"},"correctPosition":0},
+        {"id":"b","content":{"text":"child"},"correctPosition":1},
+        {"id":"c","content":{"text":"teenager"},"correctPosition":2},
+        {"id":"d","content":{"text":"adult"},"correctPosition":3}
+      ],
+      "explanation": {"text":"People are born as babies, grow into children and teenagers, and become adults who can have children."},
+      "difficultyTier": "easy",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"Who is youngest?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a96a9782441146b5",
+      "questionType": "ordering",
+      "prompt": {"text":"Put an apple tree's life cycle in order."},
+      "items": [
+        {"id":"a","content":{"text":"apple seed"},"correctPosition":0},
+        {"id":"b","content":{"text":"small seedling"},"correctPosition":1},
+        {"id":"c","content":{"text":"young tree"},"correctPosition":2},
+        {"id":"d","content":{"text":"tree with flowers and apples"},"correctPosition":3}
+      ],
+      "explanation": {"text":"An apple seed sprouts into a seedling, grows into a tree, then makes flowers and apples with new seeds."},
+      "difficultyTier": "medium",
+      "tags": ["plants"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Which stage comes from the seed?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_03e2969e79b2c9de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A class models a frog's life cycle with drawings in a circle. Which stage should come right before \"adult frog\"?"},
+      "options": [
+        {"id":"a","content":{"text":"frog eggs"},"isCorrect":false},
+        {"id":"b","content":{"text":"tadpole without legs"},"isCorrect":false},
+        {"id":"c","content":{"text":"young frog with a tail"},"isCorrect":true},
+        {"id":"d","content":{"text":"adult frog lays eggs"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A tadpole grows legs and becomes a young frog with a tail, which then loses its tail to become an adult."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"What does a tadpole turn into just before it is grown?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6d45e1e9f9e152ce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why is a circle a better model for a life cycle than a straight line?"},
+      "options": [
+        {"id":"a","content":{"text":"A circle is a nicer shape to draw."},"isCorrect":false},
+        {"id":"b","content":{"text":"The last stage leads back to the first."},"isCorrect":true},
+        {"id":"c","content":{"text":"A life cycle happens just one time."},"isCorrect":false},
+        {"id":"d","content":{"text":"Living things move in circles."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Adults make young that start the cycle over, so the end connects back to the start."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 3,
+      "hint": {"text":"What happens after the adult reproduces?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b734ec0a24191ac9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which living thing changes the most in form during its life cycle?"},
+      "options": [
+        {"id":"a","content":{"text":"a dog"},"isCorrect":false},
+        {"id":"b","content":{"text":"a butterfly"},"isCorrect":true},
+        {"id":"c","content":{"text":"a horse"},"isCorrect":false},
+        {"id":"d","content":{"text":"a human"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A butterfly goes from egg to crawling caterpillar to chrysalis to winged adult."},
+      "difficultyTier": "easy",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"Which one looks very different as a baby and an adult?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_bb1a5ba5b209f780",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"An elephant carries her calf for almost two years before it is born. Elephants can live 60 years.\" What does this tell you about the elephant's life cycle?"},
+      "options": [
+        {"id":"a","content":{"text":"It is long, and birth takes a long time."},"isCorrect":true},
+        {"id":"b","content":{"text":"It is short, and birth is very fast."},"isCorrect":false},
+        {"id":"c","content":{"text":"It starts from a seed in the soil."},"isCorrect":false},
+        {"id":"d","content":{"text":"It includes a chrysalis stage."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Two years before birth and 60 years of life make a long life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Read both numbers."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_dd40a9e4b4a82460",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"A bean plant can grow from a seed to a plant with new seeds in about 10 weeks.\" What can you say about this life cycle?"},
+      "options": [
+        {"id":"a","content":{"text":"It lasts about 100 years."},"isCorrect":false},
+        {"id":"b","content":{"text":"It is fairly short."},"isCorrect":true},
+        {"id":"c","content":{"text":"It has no reproduction."},"isCorrect":false},
+        {"id":"d","content":{"text":"It starts with a baby."},"isCorrect":false}
+      ],
+      "explanation": {"text":"10 weeks from seed to seed is a short life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["plants"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"How long is 10 weeks?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ed82978ee9f79199",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"A Pacific salmon lays eggs once and dies soon after.\" Which stage comes right after reproduction for this salmon?"},
+      "options": [
+        {"id":"a","content":{"text":"birth"},"isCorrect":false},
+        {"id":"b","content":{"text":"growth"},"isCorrect":false},
+        {"id":"c","content":{"text":"a second spawning"},"isCorrect":false},
+        {"id":"d","content":{"text":"death"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The text says the salmon dies soon after laying eggs."},
+      "difficultyTier": "medium",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"What does the text say happens after it lays eggs?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_9ec06511d9678918",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Liz says, \"All animals have the same life cycle.\" Which example shows she is wrong?"},
+      "options": [
+        {"id":"a","content":{"text":"Frogs have a tadpole stage, but dogs do not."},"isCorrect":true},
+        {"id":"b","content":{"text":"Frogs and dogs both grow bigger over time."},"isCorrect":false},
+        {"id":"c","content":{"text":"Frogs and dogs both make new young ones."},"isCorrect":false},
+        {"id":"d","content":{"text":"Frogs and dogs both die at some point."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The tadpole stage shows frog and dog life cycles are different."},
+      "difficultyTier": "hard",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 3,
+      "hint": {"text":"Find a difference."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_14fde770426571cf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ben says, \"Plants don't have life cycles.\" Which fact shows he is wrong?"},
+      "options": [
+        {"id":"a","content":{"text":"A seed grows into a plant that makes new seeds."},"isCorrect":true},
+        {"id":"b","content":{"text":"Plants are green and have leaves on stems."},"isCorrect":false},
+        {"id":"c","content":{"text":"Plants stay in one place for their whole life."},"isCorrect":false},
+        {"id":"d","content":{"text":"Plants need sunlight and water to stay alive."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Seed → plant → new seeds is a life cycle."},
+      "difficultyTier": "hard",
+      "tags": ["plants"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 3,
+      "hint": {"text":"Find a fact that shows a cycle."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b1ce95e3bdc6f198",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A ladybug and a grasshopper are both insects. How are their life cycles different?"},
+      "options": [
+        {"id":"a","content":{"text":"A grasshopper has a pupa stage; a ladybug does not."},"isCorrect":false},
+        {"id":"b","content":{"text":"Both have the same stages in the same order."},"isCorrect":false},
+        {"id":"c","content":{"text":"A ladybug has a pupa stage; a grasshopper does not."},"isCorrect":true},
+        {"id":"d","content":{"text":"Neither one ever lays any eggs."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ladybugs go through complete metamorphosis with a pupa. Grasshoppers hatch as nymphs that grow into adults."},
+      "difficultyTier": "hard",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Which one forms a pupa?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_208f6b5275fc367a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is the best evidence that a mouse has a life cycle?"},
+      "options": [
+        {"id":"a","content":{"text":"Mice like to eat seeds and grain in fields."},"isCorrect":false},
+        {"id":"b","content":{"text":"Mice are small animals that have long tails."},"isCorrect":false},
+        {"id":"c","content":{"text":"Baby mice grow up and have their own babies."},"isCorrect":true},
+        {"id":"d","content":{"text":"Mice live in fields, barns and people's houses."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Growing up and having young shows birth, growth and reproduction."},
+      "difficultyTier": "hard",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 3,
+      "hint": {"text":"Look for stages, not just facts about mice."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_c28cad9e75530b73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An emperor penguin lays one egg. Both parents care for the chick until it can swim and catch fish. Which stage is \"until it can swim and catch fish\"?"},
+      "options": [
+        {"id":"a","content":{"text":"birth"},"isCorrect":false},
+        {"id":"b","content":{"text":"reproduction"},"isCorrect":false},
+        {"id":"c","content":{"text":"growth"},"isCorrect":true},
+        {"id":"d","content":{"text":"death"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The chick getting bigger and learning to catch fish is the growth stage."},
+      "difficultyTier": "medium",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"What is the chick doing while its parents care for it?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3a32549ad94d69db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which stage is missing from this model of a sunflower's life cycle: seed → sprout → ? → flower makes seeds?"},
+      "options": [
+        {"id":"a","content":{"text":"egg laid on a leaf"},"isCorrect":false},
+        {"id":"b","content":{"text":"tadpole in a pond"},"isCorrect":false},
+        {"id":"c","content":{"text":"young plant growing taller"},"isCorrect":true},
+        {"id":"d","content":{"text":"chrysalis on a twig"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Between sprout and flower, the sunflower grows into a taller young plant."},
+      "difficultyTier": "medium",
+      "tags": ["model"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Sunflowers are plants."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7b328355b32dd429",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which stage is missing from this model of a butterfly's life cycle: egg → caterpillar → ? → adult butterfly?"},
+      "options": [
+        {"id":"a","content":{"text":"chrysalis"},"isCorrect":true},
+        {"id":"b","content":{"text":"tadpole"},"isCorrect":false},
+        {"id":"c","content":{"text":"seed"},"isCorrect":false},
+        {"id":"d","content":{"text":"nymph"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A caterpillar forms a chrysalis (pupa) and turns into a butterfly inside it."},
+      "difficultyTier": "easy",
+      "tags": ["model"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"Where does the caterpillar change?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d2441b507d8c4c83",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are some animals' life cycles called \"metamorphosis\"?"},
+      "options": [
+        {"id":"a","content":{"text":"They stay the same shape their whole life."},"isCorrect":false},
+        {"id":"b","content":{"text":"They grow from seeds in the ground."},"isCorrect":false},
+        {"id":"c","content":{"text":"They are born as adults right away."},"isCorrect":false},
+        {"id":"d","content":{"text":"Their bodies change form as they grow."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Metamorphosis means a big change in body form, like a tadpole becoming a frog."},
+      "difficultyTier": "medium",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"Think of caterpillars and tadpoles."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_41b9db574d4d02bf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two classes raised plants from seeds. Class A's beans made new seeds in 10 weeks. Class B's oak acorn was still a small seedling after a year. What does this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Oak trees do not reproduce at all, ever."},"isCorrect":false},
+        {"id":"b","content":{"text":"Plant life cycles can take very different times."},"isCorrect":true},
+        {"id":"c","content":{"text":"Bean plants live much longer than oak trees."},"isCorrect":false},
+        {"id":"d","content":{"text":"The oak acorn was not a living seed."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Beans finish their cycle in weeks. Oaks take many years to grow big enough to make acorns."},
+      "difficultyTier": "hard",
+      "tags": ["plants"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 3,
+      "hint": {"text":"Compare 10 weeks and a year."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0295753378011a89",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What do frog eggs, chicken eggs and bean seeds have in common?"},
+      "options": [
+        {"id":"a","content":{"text":"Each one needs to stay in water."},"isCorrect":false},
+        {"id":"b","content":{"text":"Each one comes from a mammal."},"isCorrect":false},
+        {"id":"c","content":{"text":"Each can grow into a new living thing."},"isCorrect":true},
+        {"id":"d","content":{"text":"Each one is the adult stage."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Eggs and seeds are the start of a new life cycle."},
+      "difficultyTier": "medium",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"What can each one become?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d17d47f29b6060e6",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Fill in the blank: When living things make new young of the same kind, it is called ____."},
+      "answer": {"acceptedValues":["reproduction","reproducing"],"displayAnswer":"reproduction"},
+      "explanation": {"text":"Reproduction makes new living things and keeps the cycle going."},
+      "difficultyTier": "medium",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 1,
+      "hint": {"text":"It starts with \"re.\""},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4ff403d83c73505b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does the death of an old tree not end the life cycle of trees in a forest?"},
+      "options": [
+        {"id":"a","content":{"text":"The old tree comes back to life in the spring."},"isCorrect":false},
+        {"id":"b","content":{"text":"The tree already made seeds that grew new trees."},"isCorrect":true},
+        {"id":"c","content":{"text":"Trees do not die in forests at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"Dead trees turn into baby trees."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before dying, the tree reproduced. Its seeds keep the cycle going."},
+      "difficultyTier": "hard",
+      "tags": ["common-stages"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"What did the tree make before it died?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_66536d40200ed321",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a life cycle model, a student drew \"adult\" with no arrow leading out of it. What is missing?"},
+      "options": [
+        {"id":"a","content":{"text":"an arrow to an even bigger adult"},"isCorrect":false},
+        {"id":"b","content":{"text":"a picture of the animal's food"},"isCorrect":false},
+        {"id":"c","content":{"text":"a label with the animal's name"},"isCorrect":false},
+        {"id":"d","content":{"text":"an arrow to reproduction and new young"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Adults reproduce, so the model needs an arrow back to the start."},
+      "difficultyTier": "hard",
+      "tags": ["model"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 3,
+      "hint": {"text":"What do adults do in a life cycle?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f6c8e0d067272cbf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which life cycle has the shortest time from birth to adult?"},
+      "options": [
+        {"id":"a","content":{"text":"a human, about 18 years"},"isCorrect":false},
+        {"id":"b","content":{"text":"an elephant, about 15 years"},"isCorrect":false},
+        {"id":"c","content":{"text":"a fruit fly, about 10 days"},"isCorrect":true},
+        {"id":"d","content":{"text":"an oak tree, about 20 years"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Fruit flies grow up in about 10 days, much faster than the others."},
+      "difficultyTier": "medium",
+      "tags": ["diverse-cycles"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.3-LS1-1"],
+      "dok": 2,
+      "hint": {"text":"Compare the times."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

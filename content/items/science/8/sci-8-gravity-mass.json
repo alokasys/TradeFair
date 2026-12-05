@@ -1,0 +1,979 @@
+{
+  "skillId": "sci-8-gravity-mass",
+  "subject": "science",
+  "gradeLevel": "8",
+  "items": [
+    {
+      "id": "q_6c2ff1bae53c7c43",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What kind of force does gravity exert between two objects?"},
+      "options": [
+        {"id":"a","content":{"text":"a push that moves them apart"},"isCorrect":false},
+        {"id":"b","content":{"text":"a push or a pull, depending on their color"},"isCorrect":false},
+        {"id":"c","content":{"text":"a pull that draws them toward each other"},"isCorrect":true},
+        {"id":"d","content":{"text":"a force that acts between magnets alone"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity is attractive: it pulls objects toward each other, never apart."},
+      "difficultyTier": "easy",
+      "tags": ["attractive"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Think about which way a dropped ball moves."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6b16cd887036ce3b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which objects pull on each other by gravity?"},
+      "options": [
+        {"id":"a","content":{"text":"any two objects that have mass"},"isCorrect":true},
+        {"id":"b","content":{"text":"just objects that are touching"},"isCorrect":false},
+        {"id":"c","content":{"text":"just objects made of metal"},"isCorrect":false},
+        {"id":"d","content":{"text":"just planets and stars"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every object with mass attracts every other object with mass, though the pull between small things is tiny."},
+      "difficultyTier": "easy",
+      "tags": ["attractive"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Does gravity care what an object is made of?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_1d31d75fc70c187a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You and a pencil on your desk pull on each other by gravity. Why don't you see the pencil slide toward you?"},
+      "options": [
+        {"id":"a","content":{"text":"There is no gravity between people and pencils."},"isCorrect":false},
+        {"id":"b","content":{"text":"The pull is real but far too weak to notice."},"isCorrect":true},
+        {"id":"c","content":{"text":"Your gravity pushes the pencil away from you."},"isCorrect":false},
+        {"id":"d","content":{"text":"The desk blocks all gravity from reaching it."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity between small masses is extremely weak. Friction with the desk is far stronger than the pull between you and the pencil."},
+      "difficultyTier": "medium",
+      "tags": ["attractive"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"How big are the two masses?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6bd1f01300a04ed5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In 1798, Henry Cavendish hung small lead balls near large lead balls and saw the small balls move slightly toward the large ones. What did this show?"},
+      "options": [
+        {"id":"a","content":{"text":"Lead balls repel each other when they are close."},"isCorrect":false},
+        {"id":"b","content":{"text":"Ordinary objects attract each other by gravity."},"isCorrect":true},
+        {"id":"c","content":{"text":"Lead is magnetic, so it pulls on other lead."},"isCorrect":false},
+        {"id":"d","content":{"text":"Air currents push small objects toward big ones."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cavendish's careful experiment showed gravity acting between objects small enough to fit in a room. Lead isn't magnetic."},
+      "difficultyTier": "medium",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Which force pulls masses together?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0f78d57369ba0dc9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Masses compared with Earth: Mercury 0.06, Mars 0.11, Venus 0.82 and Jupiter 318. A spacecraft passes each planet at the same distance. Which planet pulls hardest on it?"},
+      "options": [
+        {"id":"a","content":{"text":"Venus"},"isCorrect":false},
+        {"id":"b","content":{"text":"Jupiter"},"isCorrect":true},
+        {"id":"c","content":{"text":"Mars"},"isCorrect":false},
+        {"id":"d","content":{"text":"Mercury"},"isCorrect":false}
+      ],
+      "explanation": {"text":"At the same distance, the planet with the most mass pulls hardest, and Jupiter has by far the most."},
+      "difficultyTier": "easy",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Find the largest mass."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_db5429f39a3f366a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A spacecraft passes 100,000 km from Jupiter and, on another trip, 100,000 km from Saturn. Jupiter has about 318 Earth masses and Saturn about 95. Where is the pull on the spacecraft stronger?"},
+      "options": [
+        {"id":"a","content":{"text":"near Saturn, which has less mass"},"isCorrect":false},
+        {"id":"b","content":{"text":"the same, since the distance matches"},"isCorrect":false},
+        {"id":"c","content":{"text":"near neither, since craft have no mass"},"isCorrect":false},
+        {"id":"d","content":{"text":"near Jupiter, which has more mass"},"isCorrect":true}
+      ],
+      "explanation": {"text":"With the distance the same, the pull depends on mass, so Jupiter pulls harder."},
+      "difficultyTier": "medium",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"What is the same in both trips, and what is different?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7b73fc5b3ea423ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two moons orbit the same planet at the same distance. Moon A has twice the mass of Moon B. Which statement about the planet's pull is true?"},
+      "options": [
+        {"id":"a","content":{"text":"The planet pulls harder on Moon B."},"isCorrect":false},
+        {"id":"b","content":{"text":"The planet pulls harder on Moon A."},"isCorrect":true},
+        {"id":"c","content":{"text":"The planet pulls equally on both moons."},"isCorrect":false},
+        {"id":"d","content":{"text":"The planet doesn't pull on either moon."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The pull depends on the masses of both objects, so the moon with more mass feels a stronger pull."},
+      "difficultyTier": "hard",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"The planet and distance are the same. What differs?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_74bff696397c084e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A space probe flies away from Earth. What happens to Earth's gravitational pull on the probe?"},
+      "options": [
+        {"id":"a","content":{"text":"It gets stronger as the distance grows."},"isCorrect":false},
+        {"id":"b","content":{"text":"It gets weaker as the distance grows."},"isCorrect":true},
+        {"id":"c","content":{"text":"It stays the same at every distance."},"isCorrect":false},
+        {"id":"d","content":{"text":"It vanishes as soon as the probe leaves the air."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity weakens with distance, but it never suddenly switches off."},
+      "difficultyTier": "medium",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Does distance make a pull stronger or weaker?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_42cadffe10c5bf90",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The International Space Station orbits about 400 km above Earth, where Earth's gravity is still about 90 percent as strong as at the surface. Why do astronauts float inside?"},
+      "options": [
+        {"id":"a","content":{"text":"There is no gravity at all at that height above Earth."},"isCorrect":false},
+        {"id":"b","content":{"text":"The station's walls block Earth's gravity from inside."},"isCorrect":false},
+        {"id":"c","content":{"text":"The Moon's gravity cancels Earth's pull at that height."},"isCorrect":false},
+        {"id":"d","content":{"text":"They and the station are falling around Earth together."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Gravity is still strong there. The station and everyone in it fall toward Earth together while moving sideways fast enough to keep missing it."},
+      "difficultyTier": "hard",
+      "tags": ["orbits-tides"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Gravity is still about 90 percent as strong. So why float?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_fcaac9531d80341d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Surface gravity compared with Earth's: Moon 0.17, Mars 0.38 and Jupiter 2.5. A scale reads 50 on Earth. Where would it read about 125?"},
+      "options": [
+        {"id":"a","content":{"text":"Mars"},"isCorrect":false},
+        {"id":"b","content":{"text":"the Moon"},"isCorrect":false},
+        {"id":"c","content":{"text":"Earth"},"isCorrect":false},
+        {"id":"d","content":{"text":"Jupiter"},"isCorrect":true}
+      ],
+      "explanation": {"text":"50 × 2.5 = 125, so the scale would read about 125 on Jupiter."},
+      "difficultyTier": "medium",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Multiply 50 by each number."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0ac4fa8e2ef9ad7a",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Mars's surface gravity is about 0.38 times Earth's. An object that weighs 100 newtons on Earth would weigh about how many newtons on Mars?"},
+      "answer": {"acceptedValues":["38","38 N","38 newtons"],"displayAnswer":"38"},
+      "explanation": {"text":"100 × 0.38 = 38 newtons."},
+      "difficultyTier": "medium",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Multiply the weight by 0.38."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6eb748cc49a36b52",
+      "questionType": "fill_blank",
+      "prompt": {"text":"The Moon's surface gravity is about one-sixth of Earth's. A rover that weighs 1,200 newtons on Earth weighs about how many newtons on the Moon?"},
+      "answer": {"acceptedValues":["200","200 N","200 newtons"],"displayAnswer":"200"},
+      "explanation": {"text":"1,200 ÷ 6 = 200 newtons."},
+      "difficultyTier": "medium",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Divide by 6."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f21747081cf9e2ab",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An astronaut has a mass of 70 kg on Earth. What is the astronaut's mass on the Moon?"},
+      "options": [
+        {"id":"a","content":{"text":"about 12 kg"},"isCorrect":false},
+        {"id":"b","content":{"text":"0 kg"},"isCorrect":false},
+        {"id":"c","content":{"text":"about 420 kg"},"isCorrect":false},
+        {"id":"d","content":{"text":"70 kg"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Mass is the amount of matter, which doesn't change from place to place. The astronaut's weight, the pull of gravity, would be about a sixth as much."},
+      "difficultyTier": "hard",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Is mass the same thing as weight?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d364bc8277658027",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Saturn has about 95 times Earth's mass, but gravity at its cloud tops is about 1.1 times Earth's. What else must affect how strong gravity is there?"},
+      "options": [
+        {"id":"a","content":{"text":"the color of the clouds high in Saturn's sky"},"isCorrect":false},
+        {"id":"b","content":{"text":"the number of rings that circle around Saturn"},"isCorrect":false},
+        {"id":"c","content":{"text":"the distance from Saturn's center to its cloud tops"},"isCorrect":true},
+        {"id":"d","content":{"text":"how fast Saturn travels in its orbit of the Sun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Saturn is huge, so its cloud tops are far from its center. Greater distance weakens the pull, offsetting much of the extra mass."},
+      "difficultyTier": "hard",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 3,
+      "hint": {"text":"Besides mass, what changes the strength of gravity?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_518cd70f73526d30",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ocean tides rise and fall about twice a day as Earth turns. What mainly causes them?"},
+      "options": [
+        {"id":"a","content":{"text":"winds blowing across the oceans every day"},"isCorrect":false},
+        {"id":"b","content":{"text":"Earth's magnetic field pulling on the water"},"isCorrect":false},
+        {"id":"c","content":{"text":"large groups of fish swimming together"},"isCorrect":false},
+        {"id":"d","content":{"text":"the Moon's gravity pulling on Earth's oceans"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Moon's gravity pulls on the oceans, raising bulges of water that Earth turns through each day. The Sun adds a smaller pull."},
+      "difficultyTier": "easy",
+      "tags": ["orbits-tides"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Which nearby object pulls on Earth's water?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0ff5348afc6d98e0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Tides are highest when the Sun, Earth and Moon line up. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"The Sun's pull cancels out the Moon's."},"isCorrect":false},
+        {"id":"b","content":{"text":"The Moon blocks the Sun's gravity."},"isCorrect":false},
+        {"id":"c","content":{"text":"The Sun's and Moon's pulls add together."},"isCorrect":true},
+        {"id":"d","content":{"text":"Earth stops spinning for a day."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lined up, the Sun and Moon pull in the same direction, so their effects combine into bigger tides."},
+      "difficultyTier": "medium",
+      "tags": ["orbits-tides"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"What happens when two pulls point the same way?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_2aca08b5c097aade",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Sun has about 27 million times the Moon's mass, yet the Moon affects Earth's tides about twice as much. What explains this?"},
+      "options": [
+        {"id":"a","content":{"text":"The Moon is much closer to Earth."},"isCorrect":true},
+        {"id":"b","content":{"text":"The Moon has more mass than the Sun."},"isCorrect":false},
+        {"id":"c","content":{"text":"The Sun has no gravity on Earth."},"isCorrect":false},
+        {"id":"d","content":{"text":"The Moon is made of heavier rock."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Distance matters too. The Moon is about 400 times closer than the Sun, which more than makes up for its small mass when it comes to tides."},
+      "difficultyTier": "hard",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 3,
+      "hint": {"text":"Mass isn't the only thing that sets a pull."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_f4cd7598ca9b7eb1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If the Sun's gravity suddenly vanished, what would Earth do?"},
+      "options": [
+        {"id":"a","content":{"text":"move off in a straight line into space"},"isCorrect":true},
+        {"id":"b","content":{"text":"fall straight into the Sun"},"isCorrect":false},
+        {"id":"c","content":{"text":"stop moving and stay in place"},"isCorrect":false},
+        {"id":"d","content":{"text":"keep circling the Sun as before"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Sun's pull keeps bending Earth's path into an orbit. Without it, Earth would carry on in a straight line."},
+      "difficultyTier": "medium",
+      "tags": ["orbits-tides"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"What keeps Earth's path curved?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_165f9dbd73805349",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Sun has about 1,000 times as much mass as Jupiter. Why do the planets orbit the Sun rather than Jupiter?"},
+      "options": [
+        {"id":"a","content":{"text":"Jupiter pushes the planets away from itself."},"isCorrect":false},
+        {"id":"b","content":{"text":"The Sun's far greater mass gives it a stronger pull."},"isCorrect":true},
+        {"id":"c","content":{"text":"Heat attracts planets, and the Sun is hottest."},"isCorrect":false},
+        {"id":"d","content":{"text":"The Sun is a magnet and the planets are iron."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The pull of gravity grows with mass, and the Sun holds almost all the mass in the solar system."},
+      "difficultyTier": "medium",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Which object has more mass?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_eebcfb9f0ac1830a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Io is the closest of Jupiter's four large moons and orbits it in about 1.8 days. Callisto is the farthest and takes about 16.7 days. Which claim do the data support?"},
+      "options": [
+        {"id":"a","content":{"text":"Moons farther from Jupiter take less time to orbit it."},"isCorrect":false},
+        {"id":"b","content":{"text":"Each of Jupiter's moons takes the same time to orbit."},"isCorrect":false},
+        {"id":"c","content":{"text":"Moons farther from Jupiter take longer to orbit it."},"isCorrect":true},
+        {"id":"d","content":{"text":"Callisto is closer to Jupiter than Io is."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The farthest moon takes much longer, partly because Jupiter's pull is weaker out there and its path is longer."},
+      "difficultyTier": "medium",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Compare the closest and farthest moons."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_b208c30ead8ad7c8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Scientists discover a planet and watch a moon orbit it. Why does the moon's motion help them find the planet's mass?"},
+      "options": [
+        {"id":"a","content":{"text":"The moon's color reveals how much mass the planet has."},"isCorrect":false},
+        {"id":"b","content":{"text":"Moons orbit at one speed around every planet there is."},"isCorrect":false},
+        {"id":"c","content":{"text":"A moon has the same mass as the planet it orbits."},"isCorrect":false},
+        {"id":"d","content":{"text":"The planet's pull, set by its mass, controls the moon's speed."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A planet with more mass pulls harder, so a moon at a given distance must move faster to stay in orbit. Measuring the orbit reveals the mass."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 3,
+      "hint": {"text":"What sets how hard a planet pulls?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_56d79a310c796110",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When you jump, Earth pulls you down. Do you also pull on Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"No, small objects can't pull on planets."},"isCorrect":false},
+        {"id":"b","content":{"text":"No, Earth pulls you but nothing pulls back."},"isCorrect":false},
+        {"id":"c","content":{"text":"Yes, and Earth moves as far as you do."},"isCorrect":false},
+        {"id":"d","content":{"text":"Yes, but Earth's huge mass means it barely moves."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Gravity is an interaction: you pull Earth as hard as it pulls you. Earth's enormous mass means the effect on it is far too small to notice."},
+      "difficultyTier": "hard",
+      "tags": ["attractive"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Gravity acts between both objects."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0524f8d16b4a9d19",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which observations are evidence that gravity pulls objects together? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"A compass needle points north."},"isCorrect":false},
+        {"id":"b","content":{"text":"A magnet picks up a paper clip."},"isCorrect":false},
+        {"id":"c","content":{"text":"Rain falls toward the ground."},"isCorrect":true},
+        {"id":"d","content":{"text":"Ocean tides rise and fall with the Moon."},"isCorrect":true},
+        {"id":"e","content":{"text":"The Moon stays in orbit around Earth."},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Falling rain, the Moon's orbit and tides all show gravity's pull. Magnets and compasses show magnetic forces."},
+      "difficultyTier": "medium",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Which ones involve masses pulling on each other?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_877303bfb5c864a6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A comet speeds up as it gets close to the Sun and slows down as it moves away. What does this suggest?"},
+      "options": [
+        {"id":"a","content":{"text":"The Sun pushes the comet away when it is close."},"isCorrect":false},
+        {"id":"b","content":{"text":"The comet's mass grows as it nears the Sun."},"isCorrect":false},
+        {"id":"c","content":{"text":"Gravity is the same at every distance from the Sun."},"isCorrect":false},
+        {"id":"d","content":{"text":"The Sun's pull is stronger when the comet is closer."},"isCorrect":true}
+      ],
+      "explanation": {"text":"A stronger pull near the Sun speeds the comet up. Farther out, the weaker pull lets it slow down."},
+      "difficultyTier": "medium",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"What changes as the comet moves in and out?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_21db615ca891032a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Moons' masses compared with Earth's Moon: Ganymede 2.0, Titan 1.8 and Europa 0.65. If each were the same distance from a spacecraft, which would pull on it the least?"},
+      "options": [
+        {"id":"a","content":{"text":"Europa"},"isCorrect":true},
+        {"id":"b","content":{"text":"Ganymede"},"isCorrect":false},
+        {"id":"c","content":{"text":"Titan"},"isCorrect":false},
+        {"id":"d","content":{"text":"They would all pull the same."},"isCorrect":false}
+      ],
+      "explanation": {"text":"At equal distances, the moon with the least mass, Europa, pulls the least."},
+      "difficultyTier": "easy",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Find the smallest mass."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_0ffc3dfce5308177",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"About 4.6 billion years ago, a huge cloud of gas and dust pulled together to form the Sun and planets. Which force pulled it together?"},
+      "options": [
+        {"id":"a","content":{"text":"gravity"},"isCorrect":true},
+        {"id":"b","content":{"text":"magnetism"},"isCorrect":false},
+        {"id":"c","content":{"text":"friction"},"isCorrect":false},
+        {"id":"d","content":{"text":"air pressure"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Every bit of gas and dust attracted every other bit, and the cloud slowly collapsed into the Sun and planets."},
+      "difficultyTier": "easy",
+      "tags": ["attractive"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Think of the pull that every bit of matter has on every other bit."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_387fe28022735bc3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why does Earth keep its atmosphere instead of losing it to space?"},
+      "options": [
+        {"id":"a","content":{"text":"Earth's gravity pulls the air toward the planet."},"isCorrect":true},
+        {"id":"b","content":{"text":"The Moon holds the air in place around Earth."},"isCorrect":false},
+        {"id":"c","content":{"text":"A hard shell high above Earth keeps the air in."},"isCorrect":false},
+        {"id":"d","content":{"text":"The air is lighter than space, so it can't rise."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Air has mass, so Earth's gravity holds it close to the planet."},
+      "difficultyTier": "medium",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Does air have mass?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_212fb1b66bc67f81",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The Moon has about 1/80 of Earth's mass and almost no atmosphere. Which explanation fits these data?"},
+      "options": [
+        {"id":"a","content":{"text":"It has too much gravity for gases to stay."},"isCorrect":false},
+        {"id":"b","content":{"text":"Its rocks soak up any gases that reach them."},"isCorrect":false},
+        {"id":"c","content":{"text":"Its weaker gravity couldn't hold on to gases."},"isCorrect":true},
+        {"id":"d","content":{"text":"The Sun's light pulls gases toward the Moon."},"isCorrect":false}
+      ],
+      "explanation": {"text":"With so little mass, the Moon's pull is weak, and gas molecules escape into space."},
+      "difficultyTier": "hard",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Less mass means what kind of pull?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_6427cae782d074e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two identical bowling balls are 1 meter apart. If they are moved to 2 meters apart, what happens to the gravitational pull between them?"},
+      "options": [
+        {"id":"a","content":{"text":"It gets stronger."},"isCorrect":false},
+        {"id":"b","content":{"text":"It stays the same."},"isCorrect":false},
+        {"id":"c","content":{"text":"It changes to a push."},"isCorrect":false},
+        {"id":"d","content":{"text":"It gets weaker."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Gravity weakens as objects get farther apart."},
+      "difficultyTier": "easy",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Does more distance help or hurt the pull?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_7bdc8a82da81600e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two balls attract each other by gravity. One is replaced with a ball of twice the mass, at the same distance. What happens to the pull between them?"},
+      "options": [
+        {"id":"a","content":{"text":"It gets weaker."},"isCorrect":false},
+        {"id":"b","content":{"text":"It gets stronger."},"isCorrect":true},
+        {"id":"c","content":{"text":"It stays the same."},"isCorrect":false},
+        {"id":"d","content":{"text":"It turns into a push."},"isCorrect":false}
+      ],
+      "explanation": {"text":"More mass means a stronger gravitational pull."},
+      "difficultyTier": "easy",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"What changed: the distance or the mass?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ae453f1c0419a112",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A simulation shows the pull between two objects at the same distance: 1 kg and 1 kg give 1 unit; 2 kg and 1 kg give 2 units; 4 kg and 1 kg give 4 units. Which claim does this support?"},
+      "options": [
+        {"id":"a","content":{"text":"The pull grows as an object's mass grows."},"isCorrect":true},
+        {"id":"b","content":{"text":"The pull shrinks as an object's mass grows."},"isCorrect":false},
+        {"id":"c","content":{"text":"The pull doesn't depend on mass at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"The pull depends on distance alone."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Doubling one mass doubled the pull, and quadrupling it quadrupled the pull."},
+      "difficultyTier": "medium",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Look at how the units change as the mass changes."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_cdcf7880c59e9def",
+      "questionType": "fill_blank",
+      "prompt": {"text":"In a simulation, two objects pull on each other with 6 units of force. One object's mass is tripled, and the distance stays the same. How many units of force is the pull now?"},
+      "answer": {"acceptedValues":["18","18 units"],"displayAnswer":"18"},
+      "explanation": {"text":"In the simulation the pull grows in step with each mass, so tripling one mass triples the pull: 6 × 3 = 18 units."},
+      "difficultyTier": "hard",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"What happens to the pull when one mass is multiplied?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_249a31b9aa8af515",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Gravity at Jupiter's cloud tops is about 2.5 times Earth's. How would a backpack that feels heavy on Earth feel there?"},
+      "options": [
+        {"id":"a","content":{"text":"about the same as on Earth"},"isCorrect":false},
+        {"id":"b","content":{"text":"about two and a half times as heavy"},"isCorrect":true},
+        {"id":"c","content":{"text":"lighter than it does on Earth"},"isCorrect":false},
+        {"id":"d","content":{"text":"weightless, as in orbit"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Weight is the pull of gravity, so 2.5 times the gravity means 2.5 times the weight."},
+      "difficultyTier": "easy",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Weight follows the pull of gravity."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_aa8ce84388707dc8",
+      "questionType": "ordering",
+      "prompt": {"text":"Using the data, put these from weakest to strongest surface gravity (compared with Earth): Mars 0.38, Moon 0.17, Earth 1.0, Jupiter 2.5."},
+      "items": [
+        {"id":"a","content":{"text":"Moon"},"correctPosition":0},
+        {"id":"b","content":{"text":"Mars"},"correctPosition":1},
+        {"id":"c","content":{"text":"Earth"},"correctPosition":2},
+        {"id":"d","content":{"text":"Jupiter"},"correctPosition":3}
+      ],
+      "explanation": {"text":"From smallest to largest: 0.17, 0.38, 1.0, 2.5."},
+      "difficultyTier": "easy",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Start with the smallest number."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_d560d911fe4fc3ea",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Spacecraft heading for the outer planets often swing close to Jupiter to pick up speed. What makes this work?"},
+      "options": [
+        {"id":"a","content":{"text":"Jupiter's strong gravity pulls on the craft as it passes."},"isCorrect":true},
+        {"id":"b","content":{"text":"Jupiter's winds blow the craft along on its way."},"isCorrect":false},
+        {"id":"c","content":{"text":"Jupiter's rings bounce the craft forward like a ball."},"isCorrect":false},
+        {"id":"d","content":{"text":"Jupiter pushes away anything that comes too near."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Jupiter's huge mass pulls the craft in and swings it around, sending it off faster in a new direction."},
+      "difficultyTier": "medium",
+      "tags": ["orbits-tides"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Which property makes Jupiter's pull so strong?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a004e87d312a43be",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Earth's gravity pulls on the Moon. Why doesn't the Moon crash into Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"Earth's gravity doesn't reach as far as the Moon."},"isCorrect":false},
+        {"id":"b","content":{"text":"It moves sideways fast enough to keep missing Earth."},"isCorrect":true},
+        {"id":"c","content":{"text":"The Moon's gravity pushes Earth away from it."},"isCorrect":false},
+        {"id":"d","content":{"text":"The Sun holds the Moon in place far from Earth."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Moon is falling toward Earth all the time, but its sideways speed carries it around instead of down."},
+      "difficultyTier": "hard",
+      "tags": ["orbits-tides"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Think of a ball thrown sideways very, very fast."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3ef3ba6f27f5f1b8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The stars in the Milky Way circle the galaxy's center instead of drifting apart. What holds them together?"},
+      "options": [
+        {"id":"a","content":{"text":"magnetism acting between all the stars in the galaxy"},"isCorrect":false},
+        {"id":"b","content":{"text":"the pull between the stars and other matter in the galaxy"},"isCorrect":true},
+        {"id":"c","content":{"text":"friction from the gas that fills the space between stars"},"isCorrect":false},
+        {"id":"d","content":{"text":"light from the center pushing all the stars inward"},"isCorrect":false}
+      ],
+      "explanation": {"text":"All the mass in the galaxy attracts all the rest, holding hundreds of billions of stars together."},
+      "difficultyTier": "medium",
+      "tags": ["attractive"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Which force acts between masses across huge distances?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_659cf0043a3db0ac",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Large moons and planets are round, but small asteroids are often lumpy, like potatoes. Which explanation fits?"},
+      "options": [
+        {"id":"a","content":{"text":"Small asteroids spin too slowly to become round."},"isCorrect":false},
+        {"id":"b","content":{"text":"Solar wind polishes the big objects into balls."},"isCorrect":false},
+        {"id":"c","content":{"text":"Big objects have enough gravity to pull themselves round."},"isCorrect":true},
+        {"id":"d","content":{"text":"Small asteroids are made of softer rock."},"isCorrect":false}
+      ],
+      "explanation": {"text":"A large mass pulls all its material toward its center, squeezing it into a ball. A small asteroid's pull is too weak to do that."},
+      "difficultyTier": "hard",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 3,
+      "hint": {"text":"What does an object's own mass do to its shape?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_a08e3d61d979436d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"An astronaut stands on a mountaintop and later at sea level. Where is Earth's pull on the astronaut slightly weaker?"},
+      "options": [
+        {"id":"a","content":{"text":"on the mountaintop, farther from Earth's center"},"isCorrect":true},
+        {"id":"b","content":{"text":"at sea level, closer to Earth's center"},"isCorrect":false},
+        {"id":"c","content":{"text":"the same in both of these places"},"isCorrect":false},
+        {"id":"d","content":{"text":"nowhere, since mountains block gravity"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The mountaintop is a few kilometers farther from Earth's center, so the pull there is very slightly weaker."},
+      "difficultyTier": "hard",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Where is the astronaut farther from Earth's center?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_10aff789202a46ce",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student claims, \"Gravity acts between planets but not between small objects.\" Which evidence argues against this claim?"},
+      "options": [
+        {"id":"a","content":{"text":"Small lead balls in a lab pull toward big ones."},"isCorrect":true},
+        {"id":"b","content":{"text":"Planets move around the Sun in nearly round paths."},"isCorrect":false},
+        {"id":"c","content":{"text":"A dropped rock falls toward the ground below."},"isCorrect":false},
+        {"id":"d","content":{"text":"Astronauts float inside their orbiting station."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Lab experiments with lead balls show gravity between small objects. The other examples all involve a planet or the Sun."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 3,
+      "hint": {"text":"Which example involves no planet or star?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_36901b68667f6e49",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Earth pulls on the Moon. What does the Moon do to Earth?"},
+      "options": [
+        {"id":"a","content":{"text":"pushes Earth away"},"isCorrect":false},
+        {"id":"b","content":{"text":"has no effect on Earth"},"isCorrect":false},
+        {"id":"c","content":{"text":"pulls on Earth too"},"isCorrect":true},
+        {"id":"d","content":{"text":"pulls on the Sun alone"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity works both ways: the Moon pulls on Earth, which is why it can raise tides."},
+      "difficultyTier": "easy",
+      "tags": ["attractive"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Is gravity one-way or two-way?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ea80a0b50a7b2841",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which factors change the strength of the gravitational pull between two objects? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"the distance between them"},"isCorrect":true},
+        {"id":"b","content":{"text":"the mass of the first object"},"isCorrect":true},
+        {"id":"c","content":{"text":"the temperature of the objects"},"isCorrect":false},
+        {"id":"d","content":{"text":"the mass of the second object"},"isCorrect":true},
+        {"id":"e","content":{"text":"the colors of the objects"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"The pull depends on both masses and on how far apart they are, not on color or temperature."},
+      "difficultyTier": "medium",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Think about mass and distance."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3c24cbf509d4d93d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Planet X is the same size as Earth but has twice its mass. How would gravity at its surface compare with Earth's?"},
+      "options": [
+        {"id":"a","content":{"text":"weaker than on Earth"},"isCorrect":false},
+        {"id":"b","content":{"text":"the same as on Earth"},"isCorrect":false},
+        {"id":"c","content":{"text":"zero, as it's a new planet"},"isCorrect":false},
+        {"id":"d","content":{"text":"stronger than on Earth"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Same size means the same distance to the center, so more mass gives a stronger pull."},
+      "difficultyTier": "medium",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"What is the same, and what changed?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_ef09af91cddc5884",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Planet Y has the same mass as Earth but is much wider. How would gravity at its surface compare with Earth's?"},
+      "options": [
+        {"id":"a","content":{"text":"stronger, because a wider planet has more ground"},"isCorrect":false},
+        {"id":"b","content":{"text":"the same, because its mass is the same as Earth's"},"isCorrect":false},
+        {"id":"c","content":{"text":"weaker, because its surface is farther from its center"},"isCorrect":true},
+        {"id":"d","content":{"text":"zero, because its surface is too far from its center"},"isCorrect":false}
+      ],
+      "explanation": {"text":"With the same mass, standing farther from the center means a weaker pull."},
+      "difficultyTier": "hard",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 3,
+      "hint": {"text":"The mass is the same. What about the distance to the center?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_4a6b8793521f4ff4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"On the Moon, an astronaut dropped a hammer and a feather at the same time, and they hit the ground together. Why did they fall together?"},
+      "options": [
+        {"id":"a","content":{"text":"The Moon's gravity pulls harder on lighter things."},"isCorrect":false},
+        {"id":"b","content":{"text":"The hammer and feather had the same mass."},"isCorrect":false},
+        {"id":"c","content":{"text":"There is no gravity on the Moon to pull them."},"isCorrect":false},
+        {"id":"d","content":{"text":"With no air to slow the feather, gravity sped both up equally."},"isCorrect":true}
+      ],
+      "explanation": {"text":"Gravity speeds up all falling objects at the same rate. On Earth, air slows the feather, but the Moon has no air."},
+      "difficultyTier": "medium",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"What slows a feather down on Earth?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_209943e2ed55b26e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In 1846, astronomers saw Uranus being pulled slightly off its expected path. They predicted an unseen planet, and soon found Neptune. What did they assume?"},
+      "options": [
+        {"id":"a","content":{"text":"Uranus was pushing itself off its own path."},"isCorrect":false},
+        {"id":"b","content":{"text":"Comets were blowing Uranus off course."},"isCorrect":false},
+        {"id":"c","content":{"text":"An unseen object with mass was tugging on Uranus."},"isCorrect":true},
+        {"id":"d","content":{"text":"Uranus's moons were steering the planet."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Only something with mass could pull on Uranus by gravity. They worked out where it had to be, and Neptune was there."},
+      "difficultyTier": "hard",
+      "tags": ["evidence"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 3,
+      "hint": {"text":"What can pull on a planet from far away?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_3c906f675ccf330f",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Jupiter has about 318 times Earth's mass, and Saturn has about 95 times. About how many times as much mass does Jupiter have as Saturn, to the nearest whole number?"},
+      "answer": {"acceptedValues":["3","three","about 3"],"displayAnswer":"3"},
+      "explanation": {"text":"318 ÷ 95 is about 3.3, which rounds to 3."},
+      "difficultyTier": "medium",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Divide the two masses."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e0dfabe95a208c3b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A team plans to land a probe on a small asteroid with very little mass. Why must the probe touch down gently?"},
+      "options": [
+        {"id":"a","content":{"text":"The asteroid's strong pull would crush a fast probe."},"isCorrect":false},
+        {"id":"b","content":{"text":"The asteroid's weak pull could let a bouncing probe drift away."},"isCorrect":true},
+        {"id":"c","content":{"text":"Asteroids repel objects that land on them too fast."},"isCorrect":false},
+        {"id":"d","content":{"text":"A small asteroid has no gravity of any kind at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"With so little mass, the asteroid barely pulls on the probe. A hard landing could bounce it off into space."},
+      "difficultyTier": "hard",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 3,
+      "hint": {"text":"How strong is the pull of a small mass?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_46463ff5b6fb8eb1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student drops a ball. The ball falls toward Earth instead of Earth rising to meet the ball. Why?"},
+      "options": [
+        {"id":"a","content":{"text":"Earth pulls the ball, but the ball doesn't pull Earth."},"isCorrect":false},
+        {"id":"b","content":{"text":"The ball is pushed down by the air above it."},"isCorrect":false},
+        {"id":"c","content":{"text":"Earth's huge mass means its motion is far too small to notice."},"isCorrect":true},
+        {"id":"d","content":{"text":"Earth is fixed in place and can't move at all."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The pulls are equal, but the same pull barely moves something as massive as Earth."},
+      "difficultyTier": "medium",
+      "tags": ["attractive"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Both objects pull. Which one is harder to move?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e65bdfb2cbed356c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which force keeps the planets moving in orbits around the Sun?"},
+      "options": [
+        {"id":"a","content":{"text":"gravity"},"isCorrect":true},
+        {"id":"b","content":{"text":"magnetism"},"isCorrect":false},
+        {"id":"c","content":{"text":"friction"},"isCorrect":false},
+        {"id":"d","content":{"text":"electric charge"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The Sun's pull bends each planet's path into an orbit."},
+      "difficultyTier": "easy",
+      "tags": ["orbits-tides"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Which force acts between any two masses?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_e4aa67d757c52b94",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two objects move closer together. What happens to the gravitational pull between them?"},
+      "options": [
+        {"id":"a","content":{"text":"It gets stronger."},"isCorrect":true},
+        {"id":"b","content":{"text":"It gets weaker."},"isCorrect":false},
+        {"id":"c","content":{"text":"It stays the same."},"isCorrect":false},
+        {"id":"d","content":{"text":"It turns into a push."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gravity is stronger when objects are closer together."},
+      "difficultyTier": "easy",
+      "tags": ["distance"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 1,
+      "hint": {"text":"Does less distance help or hurt the pull?"},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    },
+    {
+      "id": "q_148829329e724c7b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which pulls on you harder by gravity: Earth, or a classmate sitting next to you?"},
+      "options": [
+        {"id":"a","content":{"text":"the classmate, because they are closer"},"isCorrect":false},
+        {"id":"b","content":{"text":"both pull on you exactly the same"},"isCorrect":false},
+        {"id":"c","content":{"text":"Earth, because it has far more mass"},"isCorrect":true},
+        {"id":"d","content":{"text":"neither one pulls on you at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Your classmate is closer, but Earth's mass is so enormous that its pull is far stronger."},
+      "difficultyTier": "easy",
+      "tags": ["mass"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.MS-PS2-4"],
+      "dok": 2,
+      "hint": {"text":"Compare the two masses."},
+      "provenance": {"source":"hand-written","author":"mindmesh-ca","aiAssisted":true}
+    }
+  ]
+}

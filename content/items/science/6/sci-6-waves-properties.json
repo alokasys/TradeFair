@@ -1,0 +1,149 @@
+{
+  "skillId": "sci-6-waves-properties",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_174258cd34587668",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the \"wavelength\" of a wave?"},
+      "options": [
+        {"id":"a","content":{"text":"how fast the wave travels through the air"},"isCorrect":false},
+        {"id":"b","content":{"text":"the height of a wave, related to how much energy it carries"},"isCorrect":false},
+        {"id":"c","content":{"text":"how many waves pass a point in a given amount of time"},"isCorrect":false},
+        {"id":"d","content":{"text":"the distance from one wave crest to the next"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Wavelength is the distance between one point on a wave and the same point on the next wave."},
+      "difficultyTier": "medium",
+      "tags": ["waves","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_72bdb42a0c612a68",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the \"amplitude\" of a wave?"},
+      "options": [
+        {"id":"a","content":{"text":"The color of the wave"},"isCorrect":false},
+        {"id":"b","content":{"text":"how many waves pass a point in a given amount of time"},"isCorrect":false},
+        {"id":"c","content":{"text":"the highest point of a wave"},"isCorrect":false},
+        {"id":"d","content":{"text":"the height of a wave, related to how much energy it carries"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Amplitude is the height of a wave, related to how much energy it carries."},
+      "difficultyTier": "medium",
+      "tags": ["waves","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fa035bf1cffef050",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the \"frequency\" of a wave?"},
+      "options": [
+        {"id":"a","content":{"text":"how far apart the wave crests are"},"isCorrect":false},
+        {"id":"b","content":{"text":"how tall the wave is from its middle"},"isCorrect":false},
+        {"id":"c","content":{"text":"how fast the wave moves forward"},"isCorrect":false},
+        {"id":"d","content":{"text":"how many waves pass a point each second"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Frequency is how many waves pass a point in a given amount of time."},
+      "difficultyTier": "medium",
+      "tags": ["waves","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7a58d65759d97779",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the \"crest\" of a wave?"},
+      "options": [
+        {"id":"a","content":{"text":"the material a wave travels through, like air, water, or a solid"},"isCorrect":false},
+        {"id":"b","content":{"text":"the lowest point of a wave"},"isCorrect":false},
+        {"id":"c","content":{"text":"the highest point of a wave"},"isCorrect":true},
+        {"id":"d","content":{"text":"The color of the wave"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Crest is the highest point of a wave."},
+      "difficultyTier": "medium",
+      "tags": ["waves","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_84ac1ffd5c0623c7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the \"trough\" of a wave?"},
+      "options": [
+        {"id":"a","content":{"text":"the lowest point of a wave"},"isCorrect":true},
+        {"id":"b","content":{"text":"the material a wave travels through, like air, water, or a solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"the distance between one point on a wave and the same point on the next wave"},"isCorrect":false},
+        {"id":"d","content":{"text":"The color of the wave"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Trough is the lowest point of a wave."},
+      "difficultyTier": "medium",
+      "tags": ["waves","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_40669dca5f782aa7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the \"medium\" of a wave?"},
+      "options": [
+        {"id":"a","content":{"text":"the height of a wave, related to how much energy it carries"},"isCorrect":false},
+        {"id":"b","content":{"text":"the distance between one point on a wave and the same point on the next wave"},"isCorrect":false},
+        {"id":"c","content":{"text":"the material a wave travels through, like air, water, or a solid"},"isCorrect":true},
+        {"id":"d","content":{"text":"The color of the wave"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Medium is the material a wave travels through, like air, water, or a solid."},
+      "difficultyTier": "medium",
+      "tags": ["waves","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9fd901cc6b6943a8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A louder sound generally has a:"},
+      "options": [
+        {"id":"a","content":{"text":"Longer wavelength"},"isCorrect":false},
+        {"id":"b","content":{"text":"Smaller amplitude"},"isCorrect":false},
+        {"id":"c","content":{"text":"Larger amplitude"},"isCorrect":true},
+        {"id":"d","content":{"text":"No amplitude at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Louder sounds carry more energy, which corresponds to a larger amplitude."},
+      "difficultyTier": "medium",
+      "tags": ["waves","sound","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2d4b0cc823662341",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A higher-pitched sound generally has a:"},
+      "options": [
+        {"id":"a","content":{"text":"Lower frequency"},"isCorrect":false},
+        {"id":"b","content":{"text":"Higher frequency"},"isCorrect":true},
+        {"id":"c","content":{"text":"Larger amplitude"},"isCorrect":false},
+        {"id":"d","content":{"text":"No frequency at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Higher pitch corresponds to higher frequency — more wave cycles per second."},
+      "difficultyTier": "medium",
+      "tags": ["waves","sound","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_56d1a8052fa3b72b",
+      "questionType": "true_false",
+      "prompt": {"text":"Light and sound are both types of waves, but they travel differently — sound needs a medium (like air), while light can travel through empty space."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — sound waves need a medium to travel through, but light waves can travel through the vacuum of space."},
+      "difficultyTier": "hard",
+      "tags": ["waves","advanced"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

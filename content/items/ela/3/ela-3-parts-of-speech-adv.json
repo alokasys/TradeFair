@@ -1,0 +1,567 @@
+{
+  "skillId": "ela-3-parts-of-speech-adv",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_964b4e7b900c0617",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is an ADVERB in: \"She ran quickly to school.\""},
+      "options": [
+        {"id":"a","content":{"text":"She"},"isCorrect":false},
+        {"id":"b","content":{"text":"ran"},"isCorrect":false},
+        {"id":"c","content":{"text":"quickly"},"isCorrect":true},
+        {"id":"d","content":{"text":"school"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An adverb modifies a verb. \"Quickly\" tells HOW she ran."},
+      "difficultyTier": "medium",
+      "tags": ["parts-of-speech","adverbs"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_201d911ba232621d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What type of noun is \"happiness\"?"},
+      "options": [
+        {"id":"a","content":{"text":"proper noun"},"isCorrect":false},
+        {"id":"b","content":{"text":"common noun"},"isCorrect":false},
+        {"id":"c","content":{"text":"abstract noun"},"isCorrect":true},
+        {"id":"d","content":{"text":"collective noun"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Happiness\" is an abstract noun — it names an idea or feeling you cannot touch or see."},
+      "difficultyTier": "hard",
+      "tags": ["parts-of-speech","nouns","abstract"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_98405518247d0ef1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a PRONOUN (replaces a noun): \"she\", \"quickly\", \"yesterday\", or \"often\"?"},
+      "options": [
+        {"id":"a","content":{"text":"often"},"isCorrect":false},
+        {"id":"b","content":{"text":"quickly"},"isCorrect":false},
+        {"id":"c","content":{"text":"yesterday"},"isCorrect":false},
+        {"id":"d","content":{"text":"she"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"she\" is a pronoun — it takes the place of a noun."},
+      "difficultyTier": "easy",
+      "tags": ["pronouns","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_240c8692af300fbc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a PRONOUN (replaces a noun): \"he\", \"quietly\", \"carefully\", or \"outside\"?"},
+      "options": [
+        {"id":"a","content":{"text":"outside"},"isCorrect":false},
+        {"id":"b","content":{"text":"quietly"},"isCorrect":false},
+        {"id":"c","content":{"text":"carefully"},"isCorrect":false},
+        {"id":"d","content":{"text":"he"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"he\" is a pronoun — it takes the place of a noun."},
+      "difficultyTier": "easy",
+      "tags": ["pronouns","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_266b93eec3e0aed7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a PRONOUN (replaces a noun): \"they\", \"quickly\", \"yesterday\", or \"often\"?"},
+      "options": [
+        {"id":"a","content":{"text":"yesterday"},"isCorrect":false},
+        {"id":"b","content":{"text":"quickly"},"isCorrect":false},
+        {"id":"c","content":{"text":"they"},"isCorrect":true},
+        {"id":"d","content":{"text":"often"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"they\" is a pronoun — it takes the place of a noun."},
+      "difficultyTier": "easy",
+      "tags": ["pronouns","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bc266873f2feead3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a PRONOUN (replaces a noun): \"it\", \"quietly\", \"carefully\", or \"outside\"?"},
+      "options": [
+        {"id":"a","content":{"text":"outside"},"isCorrect":false},
+        {"id":"b","content":{"text":"quietly"},"isCorrect":false},
+        {"id":"c","content":{"text":"carefully"},"isCorrect":false},
+        {"id":"d","content":{"text":"it"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"it\" is a pronoun — it takes the place of a noun."},
+      "difficultyTier": "medium",
+      "tags": ["pronouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_23a4f030ef9c20e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a PRONOUN (replaces a noun): \"we\", \"quickly\", \"yesterday\", or \"often\"?"},
+      "options": [
+        {"id":"a","content":{"text":"quickly"},"isCorrect":false},
+        {"id":"b","content":{"text":"we"},"isCorrect":true},
+        {"id":"c","content":{"text":"yesterday"},"isCorrect":false},
+        {"id":"d","content":{"text":"often"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"we\" is a pronoun — it takes the place of a noun."},
+      "difficultyTier": "medium",
+      "tags": ["pronouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a057f37da1f19255",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a PRONOUN (replaces a noun): \"I\", \"quietly\", \"carefully\", or \"outside\"?"},
+      "options": [
+        {"id":"a","content":{"text":"quietly"},"isCorrect":false},
+        {"id":"b","content":{"text":"I"},"isCorrect":true},
+        {"id":"c","content":{"text":"carefully"},"isCorrect":false},
+        {"id":"d","content":{"text":"outside"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"I\" is a pronoun — it takes the place of a noun."},
+      "difficultyTier": "medium",
+      "tags": ["pronouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c4566addfcc350df",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a PRONOUN (replaces a noun): \"you\", \"quickly\", \"yesterday\", or \"often\"?"},
+      "options": [
+        {"id":"a","content":{"text":"quickly"},"isCorrect":false},
+        {"id":"b","content":{"text":"you"},"isCorrect":true},
+        {"id":"c","content":{"text":"yesterday"},"isCorrect":false},
+        {"id":"d","content":{"text":"often"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"you\" is a pronoun — it takes the place of a noun."},
+      "difficultyTier": "medium",
+      "tags": ["pronouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_31482f81504165cb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a PRONOUN (replaces a noun): \"them\", \"quietly\", \"carefully\", or \"outside\"?"},
+      "options": [
+        {"id":"a","content":{"text":"outside"},"isCorrect":false},
+        {"id":"b","content":{"text":"quietly"},"isCorrect":false},
+        {"id":"c","content":{"text":"carefully"},"isCorrect":false},
+        {"id":"d","content":{"text":"them"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"them\" is a pronoun — it takes the place of a noun."},
+      "difficultyTier": "medium",
+      "tags": ["pronouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2beb00de315607af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a PRONOUN (replaces a noun): \"us\", \"quickly\", \"yesterday\", or \"often\"?"},
+      "options": [
+        {"id":"a","content":{"text":"often"},"isCorrect":false},
+        {"id":"b","content":{"text":"quickly"},"isCorrect":false},
+        {"id":"c","content":{"text":"yesterday"},"isCorrect":false},
+        {"id":"d","content":{"text":"us"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"us\" is a pronoun — it takes the place of a noun."},
+      "difficultyTier": "medium",
+      "tags": ["pronouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_303b8619be223c91",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a PRONOUN (replaces a noun): \"him\", \"quietly\", \"carefully\", or \"outside\"?"},
+      "options": [
+        {"id":"a","content":{"text":"outside"},"isCorrect":false},
+        {"id":"b","content":{"text":"quietly"},"isCorrect":false},
+        {"id":"c","content":{"text":"carefully"},"isCorrect":false},
+        {"id":"d","content":{"text":"him"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"him\" is a pronoun — it takes the place of a noun."},
+      "difficultyTier": "medium",
+      "tags": ["pronouns","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_39fa3155ca4b953d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is an ADVERB (describes a verb, adjective, or another adverb): \"quickly\", \"she\", \"they\", or \"we\"?"},
+      "options": [
+        {"id":"a","content":{"text":"they"},"isCorrect":false},
+        {"id":"b","content":{"text":"she"},"isCorrect":false},
+        {"id":"c","content":{"text":"quickly"},"isCorrect":true},
+        {"id":"d","content":{"text":"we"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"quickly\" is an adverb."},
+      "difficultyTier": "easy",
+      "tags": ["adverbs","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4722c03df6151307",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is an ADVERB (describes a verb, adjective, or another adverb): \"quietly\", \"he\", \"it\", or \"I\"?"},
+      "options": [
+        {"id":"a","content":{"text":"quietly"},"isCorrect":true},
+        {"id":"b","content":{"text":"he"},"isCorrect":false},
+        {"id":"c","content":{"text":"it"},"isCorrect":false},
+        {"id":"d","content":{"text":"I"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"quietly\" is an adverb."},
+      "difficultyTier": "easy",
+      "tags": ["adverbs","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ba34fa6130bd608e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is an ADVERB (describes a verb, adjective, or another adverb): \"yesterday\", \"she\", \"they\", or \"we\"?"},
+      "options": [
+        {"id":"a","content":{"text":"they"},"isCorrect":false},
+        {"id":"b","content":{"text":"she"},"isCorrect":false},
+        {"id":"c","content":{"text":"yesterday"},"isCorrect":true},
+        {"id":"d","content":{"text":"we"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"yesterday\" is an adverb."},
+      "difficultyTier": "easy",
+      "tags": ["adverbs","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_35bf46d856e9c989",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is an ADVERB (describes a verb, adjective, or another adverb): \"carefully\", \"he\", \"it\", or \"I\"?"},
+      "options": [
+        {"id":"a","content":{"text":"it"},"isCorrect":false},
+        {"id":"b","content":{"text":"he"},"isCorrect":false},
+        {"id":"c","content":{"text":"carefully"},"isCorrect":true},
+        {"id":"d","content":{"text":"I"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"carefully\" is an adverb."},
+      "difficultyTier": "medium",
+      "tags": ["adverbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_514fff635c251bbc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is an ADVERB (describes a verb, adjective, or another adverb): \"often\", \"she\", \"they\", or \"we\"?"},
+      "options": [
+        {"id":"a","content":{"text":"often"},"isCorrect":true},
+        {"id":"b","content":{"text":"she"},"isCorrect":false},
+        {"id":"c","content":{"text":"they"},"isCorrect":false},
+        {"id":"d","content":{"text":"we"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"often\" is an adverb."},
+      "difficultyTier": "medium",
+      "tags": ["adverbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c65b09fc866934de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is an ADVERB (describes a verb, adjective, or another adverb): \"outside\", \"he\", \"it\", or \"I\"?"},
+      "options": [
+        {"id":"a","content":{"text":"I"},"isCorrect":false},
+        {"id":"b","content":{"text":"he"},"isCorrect":false},
+        {"id":"c","content":{"text":"it"},"isCorrect":false},
+        {"id":"d","content":{"text":"outside"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"outside\" is an adverb."},
+      "difficultyTier": "medium",
+      "tags": ["adverbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6114724bd17e38b6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is an ADVERB (describes a verb, adjective, or another adverb): \"loudly\", \"she\", \"they\", or \"we\"?"},
+      "options": [
+        {"id":"a","content":{"text":"she"},"isCorrect":false},
+        {"id":"b","content":{"text":"loudly"},"isCorrect":true},
+        {"id":"c","content":{"text":"they"},"isCorrect":false},
+        {"id":"d","content":{"text":"we"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"loudly\" is an adverb."},
+      "difficultyTier": "medium",
+      "tags": ["adverbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d4dc9ef5c55a63e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is an ADVERB (describes a verb, adjective, or another adverb): \"soon\", \"he\", \"it\", or \"I\"?"},
+      "options": [
+        {"id":"a","content":{"text":"it"},"isCorrect":false},
+        {"id":"b","content":{"text":"he"},"isCorrect":false},
+        {"id":"c","content":{"text":"soon"},"isCorrect":true},
+        {"id":"d","content":{"text":"I"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"soon\" is an adverb."},
+      "difficultyTier": "medium",
+      "tags": ["adverbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9a36d8bcffc148e8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is an ADVERB (describes a verb, adjective, or another adverb): \"never\", \"she\", \"they\", or \"we\"?"},
+      "options": [
+        {"id":"a","content":{"text":"we"},"isCorrect":false},
+        {"id":"b","content":{"text":"she"},"isCorrect":false},
+        {"id":"c","content":{"text":"they"},"isCorrect":false},
+        {"id":"d","content":{"text":"never"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"never\" is an adverb."},
+      "difficultyTier": "medium",
+      "tags": ["adverbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_64d7e9e0677c3e4e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is an ADVERB (describes a verb, adjective, or another adverb): \"gently\", \"he\", \"it\", or \"I\"?"},
+      "options": [
+        {"id":"a","content":{"text":"it"},"isCorrect":false},
+        {"id":"b","content":{"text":"he"},"isCorrect":false},
+        {"id":"c","content":{"text":"gently"},"isCorrect":true},
+        {"id":"d","content":{"text":"I"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"gently\" is an adverb."},
+      "difficultyTier": "medium",
+      "tags": ["adverbs","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1e9eaf8a44ac4f71",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a CONJUNCTION (joins words or sentences): \"and\", \"she\", \"they\", or \"we\"?"},
+      "options": [
+        {"id":"a","content":{"text":"they"},"isCorrect":false},
+        {"id":"b","content":{"text":"she"},"isCorrect":false},
+        {"id":"c","content":{"text":"and"},"isCorrect":true},
+        {"id":"d","content":{"text":"we"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"and\" is a conjunction."},
+      "difficultyTier": "easy",
+      "tags": ["conjunctions","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3a42f29fee53ef1f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a CONJUNCTION (joins words or sentences): \"but\", \"he\", \"it\", or \"I\"?"},
+      "options": [
+        {"id":"a","content":{"text":"I"},"isCorrect":false},
+        {"id":"b","content":{"text":"he"},"isCorrect":false},
+        {"id":"c","content":{"text":"it"},"isCorrect":false},
+        {"id":"d","content":{"text":"but"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"but\" is a conjunction."},
+      "difficultyTier": "easy",
+      "tags": ["conjunctions","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7da11e342e5992fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a CONJUNCTION (joins words or sentences): \"or\", \"she\", \"they\", or \"we\"?"},
+      "options": [
+        {"id":"a","content":{"text":"she"},"isCorrect":false},
+        {"id":"b","content":{"text":"or"},"isCorrect":true},
+        {"id":"c","content":{"text":"they"},"isCorrect":false},
+        {"id":"d","content":{"text":"we"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"or\" is a conjunction."},
+      "difficultyTier": "easy",
+      "tags": ["conjunctions","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9fd9408f308d3c38",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a CONJUNCTION (joins words or sentences): \"because\", \"he\", \"it\", or \"I\"?"},
+      "options": [
+        {"id":"a","content":{"text":"because"},"isCorrect":true},
+        {"id":"b","content":{"text":"he"},"isCorrect":false},
+        {"id":"c","content":{"text":"it"},"isCorrect":false},
+        {"id":"d","content":{"text":"I"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"because\" is a conjunction."},
+      "difficultyTier": "medium",
+      "tags": ["conjunctions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_52e9d2cabd4460fd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a CONJUNCTION (joins words or sentences): \"so\", \"she\", \"they\", or \"we\"?"},
+      "options": [
+        {"id":"a","content":{"text":"she"},"isCorrect":false},
+        {"id":"b","content":{"text":"so"},"isCorrect":true},
+        {"id":"c","content":{"text":"they"},"isCorrect":false},
+        {"id":"d","content":{"text":"we"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"so\" is a conjunction."},
+      "difficultyTier": "medium",
+      "tags": ["conjunctions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f693a244b86cfa4e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a CONJUNCTION (joins words or sentences): \"although\", \"he\", \"it\", or \"I\"?"},
+      "options": [
+        {"id":"a","content":{"text":"although"},"isCorrect":true},
+        {"id":"b","content":{"text":"he"},"isCorrect":false},
+        {"id":"c","content":{"text":"it"},"isCorrect":false},
+        {"id":"d","content":{"text":"I"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"although\" is a conjunction."},
+      "difficultyTier": "medium",
+      "tags": ["conjunctions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b3e6bc3f41743c3a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a CONJUNCTION (joins words or sentences): \"unless\", \"she\", \"they\", or \"we\"?"},
+      "options": [
+        {"id":"a","content":{"text":"unless"},"isCorrect":true},
+        {"id":"b","content":{"text":"she"},"isCorrect":false},
+        {"id":"c","content":{"text":"they"},"isCorrect":false},
+        {"id":"d","content":{"text":"we"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"unless\" is a conjunction."},
+      "difficultyTier": "medium",
+      "tags": ["conjunctions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_32ea945cdf7f3c73",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a CONJUNCTION (joins words or sentences): \"while\", \"he\", \"it\", or \"I\"?"},
+      "options": [
+        {"id":"a","content":{"text":"I"},"isCorrect":false},
+        {"id":"b","content":{"text":"he"},"isCorrect":false},
+        {"id":"c","content":{"text":"it"},"isCorrect":false},
+        {"id":"d","content":{"text":"while"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"while\" is a conjunction."},
+      "difficultyTier": "medium",
+      "tags": ["conjunctions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_12e8b8482fef0a7e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a CONJUNCTION (joins words or sentences): \"since\", \"she\", \"they\", or \"we\"?"},
+      "options": [
+        {"id":"a","content":{"text":"since"},"isCorrect":true},
+        {"id":"b","content":{"text":"she"},"isCorrect":false},
+        {"id":"c","content":{"text":"they"},"isCorrect":false},
+        {"id":"d","content":{"text":"we"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"since\" is a conjunction."},
+      "difficultyTier": "medium",
+      "tags": ["conjunctions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_593f0b9eee12fe57",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these words is a CONJUNCTION (joins words or sentences): \"yet\", \"he\", \"it\", or \"I\"?"},
+      "options": [
+        {"id":"a","content":{"text":"he"},"isCorrect":false},
+        {"id":"b","content":{"text":"yet"},"isCorrect":true},
+        {"id":"c","content":{"text":"it"},"isCorrect":false},
+        {"id":"d","content":{"text":"I"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"yet\" is a conjunction."},
+      "difficultyTier": "medium",
+      "tags": ["conjunctions","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3e0a0e057062b65d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a pronoun?"},
+      "options": [
+        {"id":"a","content":{"text":"A word that describes a noun"},"isCorrect":false},
+        {"id":"b","content":{"text":"A word that describes a verb"},"isCorrect":false},
+        {"id":"c","content":{"text":"A word that joins words or ideas"},"isCorrect":false},
+        {"id":"d","content":{"text":"A word that takes the place of a noun"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A pronoun takes the place of a noun. In \"Mia ran, and she won,\" the word she stands for Mia."},
+      "difficultyTier": "medium",
+      "tags": ["pronouns","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3b41ed8f91cc93c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is an adverb?"},
+      "options": [
+        {"id":"a","content":{"text":"A word that takes the place of a noun"},"isCorrect":false},
+        {"id":"b","content":{"text":"A word that describes a verb, adjective, or adverb"},"isCorrect":true},
+        {"id":"c","content":{"text":"A word that joins words or ideas"},"isCorrect":false},
+        {"id":"d","content":{"text":"A word that names a person, place, or thing"},"isCorrect":false}
+      ],
+      "explanation": {"text":"An adverb tells how, when, or where. In \"The turtle moved slowly,\" slowly describes the verb moved."},
+      "difficultyTier": "medium",
+      "tags": ["adverbs","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_16a725e417016294",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a conjunction?"},
+      "options": [
+        {"id":"a","content":{"text":"A word that takes the place of a noun"},"isCorrect":false},
+        {"id":"b","content":{"text":"A word that joins words or ideas"},"isCorrect":true},
+        {"id":"c","content":{"text":"A word that describes a verb"},"isCorrect":false},
+        {"id":"d","content":{"text":"A word that shows an action"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A conjunction joins words or ideas, like and, but, and or: \"I wanted to play, but it rained.\""},
+      "difficultyTier": "medium",
+      "tags": ["conjunctions","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

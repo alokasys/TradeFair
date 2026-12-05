@@ -1,0 +1,197 @@
+{
+  "skillId": "sci-6-scientific-method",
+  "subject": "science",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_7367d89daf57a3fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"hypothesis\" in a scientific investigation?"},
+      "options": [
+        {"id":"a","content":{"text":"a testable prediction or educated guess about what will happen"},"isCorrect":true},
+        {"id":"b","content":{"text":"any factor in an experiment that can change or be changed"},"isCorrect":false},
+        {"id":"c","content":{"text":"the factor a scientist deliberately changes in an experiment"},"isCorrect":false},
+        {"id":"d","content":{"text":"the factor that is measured and may change because of the independent variable"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A hypothesis is a testable prediction or educated guess about what will happen."},
+      "difficultyTier": "medium",
+      "tags": ["scientific-method","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6007b029beac461d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"variable\" in a scientific investigation?"},
+      "options": [
+        {"id":"a","content":{"text":"the factor that is measured and may change because of the independent variable"},"isCorrect":false},
+        {"id":"b","content":{"text":"the factor a scientist deliberately changes in an experiment"},"isCorrect":false},
+        {"id":"c","content":{"text":"any factor in an experiment that can change or be changed"},"isCorrect":true},
+        {"id":"d","content":{"text":"the group in an experiment that does not receive the treatment being tested, used for comparison"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A variable is any factor in an experiment that can change or be changed."},
+      "difficultyTier": "medium",
+      "tags": ["scientific-method","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e081938b57fe59c3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"independent variable\" in a scientific investigation?"},
+      "options": [
+        {"id":"a","content":{"text":"a summary of what the data shows and whether it supports the hypothesis"},"isCorrect":false},
+        {"id":"b","content":{"text":"the factor that is measured and may change because of the independent variable"},"isCorrect":false},
+        {"id":"c","content":{"text":"the group in an experiment that does not receive the treatment being tested, used for comparison"},"isCorrect":false},
+        {"id":"d","content":{"text":"the factor a scientist deliberately changes in an experiment"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A independent variable is the factor a scientist deliberately changes in an experiment."},
+      "difficultyTier": "medium",
+      "tags": ["scientific-method","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_51b124489fe6f3d2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"dependent variable\" in a scientific investigation?"},
+      "options": [
+        {"id":"a","content":{"text":"the factor that is measured and may change because of the independent variable"},"isCorrect":true},
+        {"id":"b","content":{"text":"the group in an experiment that does not receive the treatment being tested, used for comparison"},"isCorrect":false},
+        {"id":"c","content":{"text":"a summary of what the data shows and whether it supports the hypothesis"},"isCorrect":false},
+        {"id":"d","content":{"text":"a factor in an experiment that is deliberately kept the same for every trial"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A dependent variable is the factor that is measured and may change because of the independent variable."},
+      "difficultyTier": "medium",
+      "tags": ["scientific-method","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ace8b19b2b52bf28",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"control group\" in a scientific investigation?"},
+      "options": [
+        {"id":"a","content":{"text":"a factor in an experiment that is deliberately kept the same for every trial"},"isCorrect":false},
+        {"id":"b","content":{"text":"a summary of what the data shows and whether it supports the hypothesis"},"isCorrect":false},
+        {"id":"c","content":{"text":"the group that does not get the treatment, used for comparison"},"isCorrect":true},
+        {"id":"d","content":{"text":"the facts, measurements, or observations collected during an experiment"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A control group is the group in an experiment that does not receive the treatment being tested, used for comparison."},
+      "difficultyTier": "medium",
+      "tags": ["scientific-method","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_309711db8ac15954",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"conclusion\" in a scientific investigation?"},
+      "options": [
+        {"id":"a","content":{"text":"a factor in an experiment that is deliberately kept the same for every trial"},"isCorrect":false},
+        {"id":"b","content":{"text":"a summary of what the data shows and whether it supports the hypothesis"},"isCorrect":true},
+        {"id":"c","content":{"text":"the facts, measurements, or observations collected during an experiment"},"isCorrect":false},
+        {"id":"d","content":{"text":"when other scientists check and evaluate a study before it is accepted as reliable"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A conclusion is a summary of what the data shows and whether it supports the hypothesis."},
+      "difficultyTier": "medium",
+      "tags": ["scientific-method","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0dbc1c09a05c8715",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"constant\" in a scientific investigation?"},
+      "options": [
+        {"id":"a","content":{"text":"when other scientists check and evaluate a study before it is accepted as reliable"},"isCorrect":false},
+        {"id":"b","content":{"text":"the facts, measurements, or observations collected during an experiment"},"isCorrect":false},
+        {"id":"c","content":{"text":"a factor in an experiment that is deliberately kept the same for every trial"},"isCorrect":true},
+        {"id":"d","content":{"text":"a testable prediction or educated guess about what will happen"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A constant is a factor in an experiment that is deliberately kept the same for every trial."},
+      "difficultyTier": "medium",
+      "tags": ["scientific-method","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8f6c8cf355f9ce43",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"data\" in a scientific investigation?"},
+      "options": [
+        {"id":"a","content":{"text":"when other scientists check and evaluate a study before it is accepted as reliable"},"isCorrect":false},
+        {"id":"b","content":{"text":"the facts, measurements, or observations collected during an experiment"},"isCorrect":true},
+        {"id":"c","content":{"text":"a testable prediction or educated guess about what will happen"},"isCorrect":false},
+        {"id":"d","content":{"text":"any factor in an experiment that can change or be changed"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A data is the facts, measurements, or observations collected during an experiment."},
+      "difficultyTier": "medium",
+      "tags": ["scientific-method","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ac567e93c5ce30a8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is a \"peer review\" in a scientific investigation?"},
+      "options": [
+        {"id":"a","content":{"text":"a testable prediction or educated guess about what will happen"},"isCorrect":false},
+        {"id":"b","content":{"text":"when other scientists check a study before it is trusted"},"isCorrect":true},
+        {"id":"c","content":{"text":"any factor in an experiment that can change or be changed"},"isCorrect":false},
+        {"id":"d","content":{"text":"the factor a scientist deliberately changes in an experiment"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A peer review is when other scientists check and evaluate a study before it is accepted as reliable."},
+      "difficultyTier": "medium",
+      "tags": ["scientific-method","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6cd46c6445b186ae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In an experiment testing whether sunlight affects plant growth, the AMOUNT OF SUNLIGHT each plant gets is the:"},
+      "options": [
+        {"id":"a","content":{"text":"Independent variable"},"isCorrect":true},
+        {"id":"b","content":{"text":"Dependent variable"},"isCorrect":false},
+        {"id":"c","content":{"text":"Control group"},"isCorrect":false},
+        {"id":"d","content":{"text":"Conclusion"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The independent variable is what the scientist deliberately changes — here, the amount of sunlight."},
+      "difficultyTier": "hard",
+      "tags": ["scientific-method","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aa683f6420c2aa4c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In the same experiment, the HEIGHT OF THE PLANTS after several weeks is the:"},
+      "options": [
+        {"id":"a","content":{"text":"Independent variable"},"isCorrect":false},
+        {"id":"b","content":{"text":"Dependent variable"},"isCorrect":true},
+        {"id":"c","content":{"text":"Control group"},"isCorrect":false},
+        {"id":"d","content":{"text":"Hypothesis"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The dependent variable is what is measured and depends on the independent variable — here, plant height."},
+      "difficultyTier": "hard",
+      "tags": ["scientific-method","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d867bc5e7cb81e22",
+      "questionType": "true_false",
+      "prompt": {"text":"A good experiment changes only one variable at a time so scientists can tell what caused the result."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — changing just one variable at a time lets scientists draw clear conclusions about cause and effect."},
+      "difficultyTier": "medium",
+      "tags": ["scientific-method","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "skillId": "ela-3-main-idea-details",
+  "subject": "ela",
+  "gradeLevel": "3",
+  "items": [
+    {
+      "id": "q_581160b8523d94ae",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What is the difference between a MAIN IDEA and a DETAIL?"},
+      "options": [
+        {"id":"a","content":{"text":"They are the same thing"},"isCorrect":false},
+        {"id":"b","content":{"text":"Main idea = what the text is mostly about; detail = supports the main idea"},"isCorrect":true},
+        {"id":"c","content":{"text":"Detail = what text is mostly about; main idea = supports it"},"isCorrect":false},
+        {"id":"d","content":{"text":"Main idea is the first sentence; detail is the last sentence"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The main idea is the central point. Details are facts or examples that support it."},
+      "difficultyTier": "medium",
+      "tags": ["reading-comprehension","main-idea"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_a1ec8456ed000797",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Text: \"Dogs make great pets. They are loyal, playful, and loving. Many families have dogs.\" The main idea is:"},
+      "options": [
+        {"id":"a","content":{"text":"Dogs can be playful."},"isCorrect":false},
+        {"id":"b","content":{"text":"Dogs are loyal animals."},"isCorrect":false},
+        {"id":"c","content":{"text":"Dogs make great pets."},"isCorrect":true},
+        {"id":"d","content":{"text":"Many families have dogs."},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Dogs make great pets\" is what the whole passage is about. The other sentences are supporting details."},
+      "difficultyTier": "easy",
+      "tags": ["reading-comprehension","main-idea"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f0058364a1a4f418",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Bees are important for growing many of the foods we eat. As bees travel from flower to flower collecting nectar, pollen sticks to their legs and bodies. This pollen rubs off on the next flower, helping plants make seeds and fruit. Without bees, many fruits and vegetables would be much harder to grow.\" What is the MAIN IDEA of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Bees can sting, so people should stay away from flowers"},"isCorrect":false},
+        {"id":"b","content":{"text":"Bees collect nectar so that they can make honey for winter"},"isCorrect":false},
+        {"id":"c","content":{"text":"Bees help plants make fruits and vegetables by carrying pollen"},"isCorrect":true},
+        {"id":"d","content":{"text":"Flowers make their own seeds without help from insects"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each sentence explains part of how bees carry pollen between flowers, which helps plants grow the fruits and vegetables we eat."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_172d47d44b3fbd53",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Bees are important for growing many of the foods we eat. As bees travel from flower to flower collecting nectar, pollen sticks to their legs and bodies. This pollen rubs off on the next flower, helping plants make seeds and fruit. Without bees, many fruits and vegetables would be much harder to grow.\" What sticks to a bee’s legs and body as it visits flowers?"},
+      "options": [
+        {"id":"a","content":{"text":"Water"},"isCorrect":false},
+        {"id":"b","content":{"text":"Honey"},"isCorrect":false},
+        {"id":"c","content":{"text":"Pollen"},"isCorrect":true},
+        {"id":"d","content":{"text":"Seeds"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage: Pollen."},
+      "difficultyTier": "medium",
+      "tags": ["supporting-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_02a334cebc7c66af",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Bees are important for growing many of the foods we eat. As bees travel from flower to flower collecting nectar, pollen sticks to their legs and bodies. This pollen rubs off on the next flower, helping plants make seeds and fruit. Without bees, many fruits and vegetables would be much harder to grow.\" What does pollen help plants make?"},
+      "options": [
+        {"id":"a","content":{"text":"Roots"},"isCorrect":false},
+        {"id":"b","content":{"text":"Honey"},"isCorrect":false},
+        {"id":"c","content":{"text":"Leaves and stems"},"isCorrect":false},
+        {"id":"d","content":{"text":"Seeds and fruit"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passage says the pollen helps plants make seeds and fruit."},
+      "difficultyTier": "medium",
+      "tags": ["supporting-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aecabcee8b2e29c1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The Great Wall of China was built over many centuries to protect against invasions. It stretches thousands of miles across mountains, deserts, and grasslands. Millions of workers helped build it using stone, brick, and other local materials. Today, it is one of the most famous landmarks in the world.\" What is the MAIN IDEA of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Nobody knows why or when the Great Wall was built"},"isCorrect":false},
+        {"id":"b","content":{"text":"The Great Wall was built by a few workers in a single year"},"isCorrect":false},
+        {"id":"c","content":{"text":"The Great Wall is a small wall that surrounds one city"},"isCorrect":false},
+        {"id":"d","content":{"text":"The Great Wall is a huge, old wall built over centuries for protection"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passage tells why the wall was built, how big it is, who built it, and how famous it is today: all about a huge, historic structure."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e8698a78c8ebc7fd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The Great Wall of China was built over many centuries to protect against invasions. It stretches thousands of miles across mountains, deserts, and grasslands. Millions of workers helped build it using stone, brick, and other local materials. Today, it is one of the most famous landmarks in the world.\" Why was the Great Wall of China originally built?"},
+      "options": [
+        {"id":"a","content":{"text":"To keep farm animals inside"},"isCorrect":false},
+        {"id":"b","content":{"text":"To decorate the mountains"},"isCorrect":false},
+        {"id":"c","content":{"text":"To protect against invasions"},"isCorrect":true},
+        {"id":"d","content":{"text":"To mark a road for travelers"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The first sentence says the wall was built over many centuries to protect against invasions."},
+      "difficultyTier": "medium",
+      "tags": ["supporting-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7500d6b00dcbf655",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"The Great Wall of China was built over many centuries to protect against invasions. It stretches thousands of miles across mountains, deserts, and grasslands. Millions of workers helped build it using stone, brick, and other local materials. Today, it is one of the most famous landmarks in the world.\" What materials were used to build the Great Wall?"},
+      "options": [
+        {"id":"a","content":{"text":"Steel beams, concrete, and iron bars"},"isCorrect":false},
+        {"id":"b","content":{"text":"Wood from faraway forests"},"isCorrect":false},
+        {"id":"c","content":{"text":"Glass, plastic, and metal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Stone, brick, and other local materials"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The third sentence says the workers used stone, brick, and other local materials."},
+      "difficultyTier": "medium",
+      "tags": ["supporting-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_63776e29dd78c5a0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Recycling helps protect the environment in several ways. When paper, plastic, and metal are recycled, they can be turned into new products instead of being thrown away. This saves natural resources, like trees and oil, and reduces the amount of trash sent to landfills. Many communities now offer curbside recycling to make it easier for people to participate.\" What is the MAIN IDEA of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Throwing things away is better for the planet than recycling"},"isCorrect":false},
+        {"id":"b","content":{"text":"Curbside recycling is offered in many communities"},"isCorrect":false},
+        {"id":"c","content":{"text":"Recycling works for glass but not for paper or plastic"},"isCorrect":false},
+        {"id":"d","content":{"text":"Recycling protects the environment by saving resources and cutting waste"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The first sentence states the main idea, and the rest explains how: recycling turns old things into new products, saves trees and oil, and cuts landfill trash."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f2b394d30ef67c12",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Recycling helps protect the environment in several ways. When paper, plastic, and metal are recycled, they can be turned into new products instead of being thrown away. This saves natural resources, like trees and oil, and reduces the amount of trash sent to landfills. Many communities now offer curbside recycling to make it easier for people to participate.\" What happens to recycled paper, plastic, and metal?"},
+      "options": [
+        {"id":"a","content":{"text":"Nothing happens to them"},"isCorrect":false},
+        {"id":"b","content":{"text":"They are burned immediately"},"isCorrect":false},
+        {"id":"c","content":{"text":"They are buried deeper underground"},"isCorrect":false},
+        {"id":"d","content":{"text":"They can be turned into new products"},"isCorrect":true}
+      ],
+      "explanation": {"text":"According to the passage: They can be turned into new products."},
+      "difficultyTier": "medium",
+      "tags": ["supporting-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6a2f00e0b9725705",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Recycling helps protect the environment in several ways. When paper, plastic, and metal are recycled, they can be turned into new products instead of being thrown away. This saves natural resources, like trees and oil, and reduces the amount of trash sent to landfills. Many communities now offer curbside recycling to make it easier for people to participate.\" What do many communities offer to make recycling easier?"},
+      "options": [
+        {"id":"a","content":{"text":"Free trash bags"},"isCorrect":false},
+        {"id":"b","content":{"text":"Curbside recycling"},"isCorrect":true},
+        {"id":"c","content":{"text":"Nothing at all"},"isCorrect":false},
+        {"id":"d","content":{"text":"A recycling tax"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The last sentence says many communities offer curbside recycling to make it easier."},
+      "difficultyTier": "medium",
+      "tags": ["supporting-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_442ce5398f002e2c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Octopuses are remarkably intelligent animals. They can solve simple puzzles, open jars to reach food, and even use coconut shells as tools for shelter. Scientists have been surprised by how quickly octopuses learn, especially since they are invertebrates with no backbone.\" What is the MAIN IDEA of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Octopuses have backbones, just like mammals"},"isCorrect":false},
+        {"id":"b","content":{"text":"Octopuses learn new things more slowly than fish"},"isCorrect":false},
+        {"id":"c","content":{"text":"Octopuses are the simplest and slowest animals in the ocean"},"isCorrect":false},
+        {"id":"d","content":{"text":"Octopuses are smart animals that solve problems and use tools"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Every detail (solving puzzles, opening jars, using shells as shelter, learning quickly) shows how intelligent octopuses are."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_15291a84eebb8637",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Octopuses are remarkably intelligent animals. They can solve simple puzzles, open jars to reach food, and even use coconut shells as tools for shelter. Scientists have been surprised by how quickly octopuses learn, especially since they are invertebrates with no backbone.\" What can octopuses use as a tool for shelter?"},
+      "options": [
+        {"id":"a","content":{"text":"Glass bottles"},"isCorrect":false},
+        {"id":"b","content":{"text":"Seaweed baskets"},"isCorrect":false},
+        {"id":"c","content":{"text":"Fishing nets"},"isCorrect":false},
+        {"id":"d","content":{"text":"Coconut shells"},"isCorrect":true}
+      ],
+      "explanation": {"text":"According to the passage: Coconut shells."},
+      "difficultyTier": "medium",
+      "tags": ["supporting-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cc2cd0769d0aaee1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Octopuses are remarkably intelligent animals. They can solve simple puzzles, open jars to reach food, and even use coconut shells as tools for shelter. Scientists have been surprised by how quickly octopuses learn, especially since they are invertebrates with no backbone.\" What kind of animal is an octopus, in terms of having a backbone?"},
+      "options": [
+        {"id":"a","content":{"text":"A type of insect"},"isCorrect":false},
+        {"id":"b","content":{"text":"A vertebrate with a strong backbone"},"isCorrect":false},
+        {"id":"c","content":{"text":"An invertebrate (no backbone)"},"isCorrect":true},
+        {"id":"d","content":{"text":"A type of bird"},"isCorrect":false}
+      ],
+      "explanation": {"text":"According to the passage: An invertebrate (no backbone)."},
+      "difficultyTier": "medium",
+      "tags": ["supporting-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e9cdab5aef1a5630",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Volunteering gives people a chance to help their community while learning new skills. Students who volunteer at food banks, animal shelters, or parks often say it helps them feel more connected to the people around them. Many schools now encourage students to complete volunteer hours before graduating.\" What is the MAIN IDEA of this passage?"},
+      "options": [
+        {"id":"a","content":{"text":"Volunteering is illegal for students"},"isCorrect":false},
+        {"id":"b","content":{"text":"Volunteering helps the volunteer but not the community"},"isCorrect":false},
+        {"id":"c","content":{"text":"Schools discourage students from volunteering"},"isCorrect":false},
+        {"id":"d","content":{"text":"Volunteering helps both the community and the volunteers themselves"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The passage says volunteers help their community and also learn skills and feel more connected, so it helps both."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4df0c2470786fb4c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Volunteering gives people a chance to help their community while learning new skills. Students who volunteer at food banks, animal shelters, or parks often say it helps them feel more connected to the people around them. Many schools now encourage students to complete volunteer hours before graduating.\" Name one place mentioned where students might volunteer."},
+      "options": [
+        {"id":"a","content":{"text":"A shopping mall"},"isCorrect":false},
+        {"id":"b","content":{"text":"A movie theater"},"isCorrect":false},
+        {"id":"c","content":{"text":"An animal shelter"},"isCorrect":true},
+        {"id":"d","content":{"text":"A video game store"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The passage names food banks, animal shelters, and parks. An animal shelter is the one in the choices."},
+      "difficultyTier": "medium",
+      "tags": ["supporting-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0f38c46d4c977d60",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Read: \"Volunteering gives people a chance to help their community while learning new skills. Students who volunteer at food banks, animal shelters, or parks often say it helps them feel more connected to the people around them. Many schools now encourage students to complete volunteer hours before graduating.\" What do many schools now encourage students to complete?"},
+      "options": [
+        {"id":"a","content":{"text":"Volunteer hours before graduating"},"isCorrect":true},
+        {"id":"b","content":{"text":"Extra homework over the summer"},"isCorrect":false},
+        {"id":"c","content":{"text":"A part-time job after school"},"isCorrect":false},
+        {"id":"d","content":{"text":"A driving test before graduating"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The last sentence says many schools encourage students to complete volunteer hours before graduating."},
+      "difficultyTier": "medium",
+      "tags": ["supporting-details","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_448ecf4b4b5a7275",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The main idea of a passage is:"},
+      "options": [
+        {"id":"a","content":{"text":"The title written at the top of the passage"},"isCorrect":false},
+        {"id":"b","content":{"text":"The first sentence of every passage"},"isCorrect":false},
+        {"id":"c","content":{"text":"An interesting detail from the middle"},"isCorrect":false},
+        {"id":"d","content":{"text":"The most important point of the whole passage"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The main idea is the central point the whole passage is about; supporting details give more information about it."},
+      "difficultyTier": "medium",
+      "tags": ["main-idea","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_423deda10a584a2d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Supporting details in a passage:"},
+      "options": [
+        {"id":"a","content":{"text":"Appear in the last sentence of a passage"},"isCorrect":false},
+        {"id":"b","content":{"text":"Argue against the main idea"},"isCorrect":false},
+        {"id":"c","content":{"text":"Tell about a different topic"},"isCorrect":false},
+        {"id":"d","content":{"text":"Explain or back up the main idea"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Supporting details provide specific facts, examples, or explanations that back up the main idea."},
+      "difficultyTier": "medium",
+      "tags": ["supporting-details","vocabulary","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

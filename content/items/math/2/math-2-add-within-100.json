@@ -1,0 +1,55 @@
+{
+  "skillId": "math-2-add-within-100",
+  "subject": "math",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_e51a73d58b4707cc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"34 + 25 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"58"},"isCorrect":false},
+        {"id":"b","content":{"text":"59"},"isCorrect":true},
+        {"id":"c","content":{"text":"60"},"isCorrect":false},
+        {"id":"d","content":{"text":"61"},"isCorrect":false}
+      ],
+      "explanation": {"text":"34 + 25: add the tens (30 + 20 = 50) then the ones (4 + 5 = 9). 50 + 9 = 59."},
+      "difficultyTier": "medium",
+      "tags": ["addition","within-100","place-value"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_0cf3dfe17544e16b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"47 + 36 = ?"},
+      "options": [
+        {"id":"a","content":{"text":"73"},"isCorrect":false},
+        {"id":"b","content":{"text":"82"},"isCorrect":false},
+        {"id":"c","content":{"text":"83"},"isCorrect":true},
+        {"id":"d","content":{"text":"84"},"isCorrect":false}
+      ],
+      "explanation": {"text":"47 + 36: 40 + 30 = 70, 7 + 6 = 13. 70 + 13 = 83."},
+      "difficultyTier": "hard",
+      "tags": ["addition","within-100","regrouping"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3fc1276cf02c1a47",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"There are 28 boys and 35 girls in the gym. How many students total?"},
+      "options": [
+        {"id":"a","content":{"text":"53"},"isCorrect":false},
+        {"id":"b","content":{"text":"63"},"isCorrect":true},
+        {"id":"c","content":{"text":"64"},"isCorrect":false},
+        {"id":"d","content":{"text":"65"},"isCorrect":false}
+      ],
+      "explanation": {"text":"28 + 35 = 63. 20 + 30 = 50, 8 + 5 = 13. 50 + 13 = 63."},
+      "difficultyTier": "hard",
+      "tags": ["addition","word-problem"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

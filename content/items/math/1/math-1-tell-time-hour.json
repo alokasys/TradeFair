@@ -1,0 +1,127 @@
+{
+  "skillId": "math-1-tell-time-hour",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_d4430f1ade8603e7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"If the short hand points to 3 and the long hand points to 12, what time is it?"},
+      "options": [
+        {"id":"a","content":{"text":"12:03"},"isCorrect":false},
+        {"id":"b","content":{"text":"3:00"},"isCorrect":true},
+        {"id":"c","content":{"text":"12:00"},"isCorrect":false},
+        {"id":"d","content":{"text":"3:12"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the long hand (minute hand) is on 12, it is exactly on the hour. The short hand shows 3, so it is 3:00."},
+      "difficultyTier": "easy",
+      "tags": ["time","analog-clock"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_1ec82a816f4ec2ad",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What time does a clock show when both hands point to 12?"},
+      "options": [
+        {"id":"a","content":{"text":"12:12"},"isCorrect":false},
+        {"id":"b","content":{"text":"6:00"},"isCorrect":false},
+        {"id":"c","content":{"text":"12:00"},"isCorrect":true},
+        {"id":"d","content":{"text":"0:00"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When both hands point to 12, it is 12 o'clock (12:00)."},
+      "difficultyTier": "easy",
+      "tags": ["time","analog-clock"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e851a9cdcec1bd25",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"School starts at 8 o'clock. What does the clock look like?"},
+      "options": [
+        {"id":"a","content":{"text":"Short hand on 8, long hand on 12"},"isCorrect":true},
+        {"id":"b","content":{"text":"Short hand on 12, long hand on 8"},"isCorrect":false},
+        {"id":"c","content":{"text":"Both hands on 8"},"isCorrect":false},
+        {"id":"d","content":{"text":"Short hand on 6, long hand on 8"},"isCorrect":false}
+      ],
+      "explanation": {"text":"At 8 o'clock, the minute hand (long) is on 12 and the hour hand (short) is on 8."},
+      "difficultyTier": "medium",
+      "tags": ["time","analog-clock"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_b04de0388a97ef47",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The short hand (hour hand) points to 5 and the long hand (minute hand) points to 12. What time is it?"},
+      "options": [
+        {"id":"a","content":{"text":"5:12"},"isCorrect":false},
+        {"id":"b","content":{"text":"12:05"},"isCorrect":false},
+        {"id":"c","content":{"text":"5:00"},"isCorrect":true},
+        {"id":"d","content":{"text":"12:00"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the minute hand is on 12, it is exactly on the hour. The hour hand on 5 means it is 5:00."},
+      "difficultyTier": "easy",
+      "tags": ["time","analog-clock"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_8822847142579129",
+      "questionType": "true_false",
+      "prompt": {"text":"When the minute hand points to 12, the time is always exactly on the hour (like 1:00 or 7:00)."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! The minute hand on 12 means 0 minutes have passed, so it is exactly on the hour."},
+      "difficultyTier": "medium",
+      "tags": ["time","analog-clock"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_53fbf709c76fb9aa",
+      "questionType": "matching",
+      "prompt": {"text":"Match each clock description to the time it shows."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"Hour hand on 2, minute hand on 12"},"rightId":"r0","rightContent":{"text":"2:00"}},
+        {"leftId":"l1","leftContent":{"text":"Hour hand on 9, minute hand on 12"},"rightId":"r1","rightContent":{"text":"9:00"}},
+        {"leftId":"l2","leftContent":{"text":"Hour hand on 11, minute hand on 12"},"rightId":"r2","rightContent":{"text":"11:00"}}
+      ],
+      "explanation": {"text":"Whenever the minute hand points to 12, the time is exactly the hour shown by the hour hand."},
+      "difficultyTier": "medium",
+      "tags": ["time","analog-clock"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6acb0f010948c8c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"The hour hand is between 3 and 4, and the minute hand points to 6. What time is it?"},
+      "options": [
+        {"id":"a","content":{"text":"3:06"},"isCorrect":false},
+        {"id":"b","content":{"text":"3:30"},"isCorrect":true},
+        {"id":"c","content":{"text":"4:30"},"isCorrect":false},
+        {"id":"d","content":{"text":"6:30"},"isCorrect":false}
+      ],
+      "explanation": {"text":"When the minute hand points to 6, half an hour (30 minutes) has passed. The hour hand between 3 and 4 means it is 3:30."},
+      "difficultyTier": "medium",
+      "tags": ["time","analog-clock","half-hour"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_4680f954e1de9846",
+      "questionType": "fill_blank",
+      "prompt": {"text":"If the minute hand points to 6, how many minutes past the hour is it?"},
+      "answer": {"acceptedValues":["30"],"displayAnswer":"30"},
+      "explanation": {"text":"The minute hand on 6 means 30 minutes have passed — halfway around the clock."},
+      "difficultyTier": "medium",
+      "tags": ["time","analog-clock","half-hour"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

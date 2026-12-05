@@ -1,0 +1,96 @@
+{
+  "skillId": "math-1-measure-length",
+  "subject": "math",
+  "gradeLevel": "1",
+  "items": [
+    {
+      "id": "q_3a11febbaeb1f3fa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A pencil is 6 paperclips long. A crayon is 4 paperclips long. Which is longer?"},
+      "options": [
+        {"id":"a","content":{"text":"The pencil"},"isCorrect":true},
+        {"id":"b","content":{"text":"The crayon"},"isCorrect":false},
+        {"id":"c","content":{"text":"They are the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cannot tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"6 paperclips is more than 4 paperclips, so the pencil is longer."},
+      "difficultyTier": "easy",
+      "tags": ["measurement","length","compare"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_13c4c60e4c460705",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A book is measured using small blocks placed end to end, and it takes exactly 8 blocks to span the book. How long is the book?"},
+      "options": [
+        {"id":"a","content":{"text":"6 blocks"},"isCorrect":false},
+        {"id":"b","content":{"text":"7 blocks"},"isCorrect":false},
+        {"id":"c","content":{"text":"8 blocks"},"isCorrect":true},
+        {"id":"d","content":{"text":"9 blocks"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The book is 8 blocks long — that is how many same-size blocks it took to span its length."},
+      "difficultyTier": "easy",
+      "tags": ["measurement","length"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_479dcc7eb52287d7",
+      "questionType": "true_false",
+      "prompt": {"text":"To measure length accurately, the units you line up end to end should all be the same size."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! If the units are different sizes, the measurement will not be accurate or easy to compare."},
+      "difficultyTier": "medium",
+      "tags": ["measurement","length"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_0b98236d65af6201",
+      "questionType": "fill_blank",
+      "prompt": {"text":"A table is 5 hand-spans long. If you measure it again with the same size hand-spans, the table will still be ___ hand-spans long."},
+      "answer": {"acceptedValues":["5"],"displayAnswer":"5"},
+      "explanation": {"text":"The length of the table does not change, so measuring it the same way gives the same number: 5."},
+      "difficultyTier": "medium",
+      "tags": ["measurement","length"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5e92bbbd7015111d",
+      "questionType": "ordering",
+      "prompt": {"text":"Order these objects from shortest to longest: a crayon (3 paperclips), a pencil (7 paperclips), a ruler (12 paperclips)."},
+      "items": [
+        {"id":"a","content":{"text":"crayon (3 paperclips)"},"correctPosition":0},
+        {"id":"b","content":{"text":"pencil (7 paperclips)"},"correctPosition":1},
+        {"id":"c","content":{"text":"ruler (12 paperclips)"},"correctPosition":2}
+      ],
+      "explanation": {"text":"3 paperclips < 7 paperclips < 12 paperclips, so the order is crayon, pencil, ruler."},
+      "difficultyTier": "medium",
+      "tags": ["measurement","length","ordering"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_f54481f0a10d6c56",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these are good units to use when measuring the length of your desk? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"Paperclips"},"isCorrect":true},
+        {"id":"b","content":{"text":"Minutes"},"isCorrect":false},
+        {"id":"c","content":{"text":"Blocks"},"isCorrect":true},
+        {"id":"d","content":{"text":"Cups"},"isCorrect":false}
+      ],
+      "minCorrect": 2,
+      "explanation": {"text":"Paperclips and blocks can be lined up end to end to measure length. (Minutes measure time, and cups measure volume — not length.)"},
+      "difficultyTier": "medium",
+      "tags": ["measurement","length","units"],
+      "irt": {"a":1,"b":0,"c":0},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

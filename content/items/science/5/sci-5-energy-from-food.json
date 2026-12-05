@@ -1,0 +1,944 @@
+{
+  "skillId": "sci-5-energy-from-food",
+  "subject": "science",
+  "gradeLevel": "5",
+  "items": [
+    {
+      "id": "q_9d81e108d2b2dfdf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where does a green plant get the energy it uses to make its food?"},
+      "options": [
+        {"id":"a","content":{"text":"the soil"},"isCorrect":false},
+        {"id":"b","content":{"text":"rainwater"},"isCorrect":false},
+        {"id":"c","content":{"text":"the wind"},"isCorrect":false},
+        {"id":"d","content":{"text":"sunlight"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Green plants capture energy from sunlight and store it in the food they make."},
+      "hint": {"text":"Plants grow toward it."},
+      "difficultyTier": "easy",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0ff4d52368c03513",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Plants use energy from sunlight to turn water and carbon dioxide from the air into what?"},
+      "options": [
+        {"id":"a","content":{"text":"sugar, their food"},"isCorrect":true},
+        {"id":"b","content":{"text":"rocks, their seeds"},"isCorrect":false},
+        {"id":"c","content":{"text":"salt, their minerals"},"isCorrect":false},
+        {"id":"d","content":{"text":"soil, their roots"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Plants make sugar from water and carbon dioxide. The sugar stores the Sun's energy as food."},
+      "hint": {"text":"What do plants make that stores energy?"},
+      "difficultyTier": "easy",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1b29724a5f4d9a5e",
+      "questionType": "fill_blank",
+      "prompt": {"text":"Green plants use energy from the ____ to make their own food."},
+      "answer": {"acceptedValues":["Sun","sunlight","sunshine"],"displayAnswer":"Sun"},
+      "explanation": {"text":"Plants capture the Sun's energy and store it in the sugar they make."},
+      "hint": {"text":"It rises every morning."},
+      "difficultyTier": "easy",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4cd84effddbf9e2c",
+      "questionType": "true_false",
+      "prompt": {"text":"Plants get the energy in their food from the soil."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Plants take water and minerals from the soil, but the energy in their food comes from sunlight."},
+      "hint": {"text":"What do plants need light for?"},
+      "difficultyTier": "easy",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b93adadd68896a51",
+      "questionType": "true_false",
+      "prompt": {"text":"Animals can make their own food from sunlight, just as green plants do."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Animals can't make food from sunlight. They get energy by eating plants or other animals."},
+      "hint": {"text":"Why do animals need to eat?"},
+      "difficultyTier": "easy",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_675fd6b637e0d4fe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these is a producer, a living thing that makes its own food?"},
+      "options": [
+        {"id":"a","content":{"text":"a sunflower"},"isCorrect":true},
+        {"id":"b","content":{"text":"a squirrel"},"isCorrect":false},
+        {"id":"c","content":{"text":"a mushroom"},"isCorrect":false},
+        {"id":"d","content":{"text":"a hawk"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A sunflower is a green plant, so it makes its own food using sunlight. The others get energy from food."},
+      "hint": {"text":"Which one uses sunlight to make food?"},
+      "difficultyTier": "easy",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c2dcd6e5ec0f6340",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Where is the energy that a plant captures from sunlight stored?"},
+      "options": [
+        {"id":"a","content":{"text":"in the water it holds in its stem"},"isCorrect":false},
+        {"id":"b","content":{"text":"in the air spaces around its roots"},"isCorrect":false},
+        {"id":"c","content":{"text":"in the soil that it grows in"},"isCorrect":false},
+        {"id":"d","content":{"text":"in the sugar and other food it makes"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The plant stores the Sun's energy in sugar, which it uses to grow or saves in its roots, seeds and fruit."},
+      "hint": {"text":"What does the plant make with that energy?"},
+      "difficultyTier": "medium",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_91f3f54ca1a97481",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are green plants called \"producers\"?"},
+      "options": [
+        {"id":"a","content":{"text":"They make food for animals by eating smaller plants."},"isCorrect":false},
+        {"id":"b","content":{"text":"They make the soil richer by growing roots in it."},"isCorrect":false},
+        {"id":"c","content":{"text":"They make the rain that falls on forests and fields."},"isCorrect":false},
+        {"id":"d","content":{"text":"They make their own food using energy from sunlight."},"isCorrect":true}
+      ],
+      "explanation": {"text":"To produce means to make. Plants make their own food, which is how the Sun's energy enters a food chain."},
+      "hint": {"text":"What does \"produce\" mean?"},
+      "difficultyTier": "easy",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_df489e41b776cd33",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why are animals called \"consumers\"?"},
+      "options": [
+        {"id":"a","content":{"text":"They store sunlight in their fur to stay warm."},"isCorrect":false},
+        {"id":"b","content":{"text":"They eat plants or other animals to get energy."},"isCorrect":true},
+        {"id":"c","content":{"text":"They make their own food from sunlight and air."},"isCorrect":false},
+        {"id":"d","content":{"text":"They break down rocks to make new soil for plants."},"isCorrect":false}
+      ],
+      "explanation": {"text":"To consume means to eat or use up. Animals can't make food, so they get energy by eating."},
+      "hint": {"text":"What does \"consume\" mean?"},
+      "difficultyTier": "medium",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_60bf6bc3a8e27967",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which of these make their own food using energy from sunlight? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"grass"},"isCorrect":true},
+        {"id":"b","content":{"text":"a mushroom"},"isCorrect":false},
+        {"id":"c","content":{"text":"a spider"},"isCorrect":false},
+        {"id":"d","content":{"text":"a cow"},"isCorrect":false},
+        {"id":"e","content":{"text":"an apple tree"},"isCorrect":true},
+        {"id":"f","content":{"text":"seaweed"},"isCorrect":true}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Grass, trees and seaweed capture sunlight to make food. Mushrooms break down dead things, and cows and spiders eat other living things."},
+      "hint": {"text":"Which ones are green and grow toward light?"},
+      "difficultyTier": "easy",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":-1,"c":0},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_aa326cc4aad47a91",
+      "questionType": "true_false",
+      "prompt": {"text":"Mushrooms are plants that make their food from sunlight."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Mushrooms are fungi, not plants. They get energy by breaking down dead plants and animals."},
+      "hint": {"text":"Do mushrooms need sunlight to grow?"},
+      "difficultyTier": "medium",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_90055d53c0496ec7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A seed is planted in a dark closet. It grows a short, pale stem and then dies. Where did the energy for that first growth come from?"},
+      "options": [
+        {"id":"a","content":{"text":"the water that was poured onto the soil"},"isCorrect":false},
+        {"id":"b","content":{"text":"heat from the soil in the pot it was in"},"isCorrect":false},
+        {"id":"c","content":{"text":"food stored inside the seed by its parent plant"},"isCorrect":true},
+        {"id":"d","content":{"text":"light that leaked in under the closet door"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Seeds carry stored food made by the parent plant from sunlight. Once that runs out, the young plant needs light to make more."},
+      "hint": {"text":"What is packed inside a seed besides the tiny plant?"},
+      "difficultyTier": "hard",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bdc02999f9490be2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ocean algae make food from sunlight. Tiny animals eat the algae, and small fish eat the tiny animals. Which living thing in this chain captures energy from the Sun?"},
+      "options": [
+        {"id":"a","content":{"text":"none of them"},"isCorrect":false},
+        {"id":"b","content":{"text":"the algae"},"isCorrect":true},
+        {"id":"c","content":{"text":"the small fish"},"isCorrect":false},
+        {"id":"d","content":{"text":"the tiny animals"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Algae, like plants, capture sunlight and make food. The animals get that energy by eating."},
+      "hint": {"text":"Which one makes its own food?"},
+      "difficultyTier": "medium",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_d033bf27badf78db",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A rabbit eats clover. Where did the energy in the clover first come from?"},
+      "options": [
+        {"id":"a","content":{"text":"the Sun"},"isCorrect":true},
+        {"id":"b","content":{"text":"the rabbit"},"isCorrect":false},
+        {"id":"c","content":{"text":"the rain"},"isCorrect":false},
+        {"id":"d","content":{"text":"the soil"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The clover captured energy from sunlight and stored it in its leaves. The rabbit gets that energy by eating them."},
+      "hint": {"text":"Where do plants get their energy?"},
+      "difficultyTier": "easy",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_bc2a166333da58ee",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A hawk eats a snake that ate a mouse that ate seeds. Where did the energy in the hawk's meal first come from?"},
+      "options": [
+        {"id":"a","content":{"text":"the mouse"},"isCorrect":false},
+        {"id":"b","content":{"text":"the snake"},"isCorrect":false},
+        {"id":"c","content":{"text":"the Sun"},"isCorrect":true},
+        {"id":"d","content":{"text":"the seeds' soil"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The seeds' parent plant captured sunlight. That energy passed to the mouse, the snake and then the hawk."},
+      "hint": {"text":"Trace the chain back to its start."},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_77596730fb0cd17a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which shows the path of energy that lets a deer run?"},
+      "options": [
+        {"id":"a","content":{"text":"deer → grass → Sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sun → grass → deer"},"isCorrect":true},
+        {"id":"c","content":{"text":"water → deer → grass"},"isCorrect":false},
+        {"id":"d","content":{"text":"soil → grass → deer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The grass captures the Sun's energy, and the deer gets it by eating the grass. Its muscles then use it to run."},
+      "hint": {"text":"Where does the energy start?"},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2cd957531a42cb0c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"You eat a hamburger. Which shows where the energy in the beef came from?"},
+      "options": [
+        {"id":"a","content":{"text":"grass → Sun → cow → you"},"isCorrect":false},
+        {"id":"b","content":{"text":"cow → grass → Sun → you"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sun → grass → cow → you"},"isCorrect":true},
+        {"id":"d","content":{"text":"soil → cow → grass → you"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The grass captured sunlight, the cow ate the grass, and you ate the beef. All that energy began as sunlight."},
+      "hint": {"text":"What did the cow eat, and where did that get its energy?"},
+      "difficultyTier": "hard",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4178c6e02f4407a8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which food chain is drawn correctly, with arrows showing which way energy moves?"},
+      "options": [
+        {"id":"a","content":{"text":"lion → zebra → grass → Sun"},"isCorrect":false},
+        {"id":"b","content":{"text":"Sun → lion → zebra → grass"},"isCorrect":false},
+        {"id":"c","content":{"text":"Sun → grass → zebra → lion"},"isCorrect":true},
+        {"id":"d","content":{"text":"grass → Sun → zebra → lion"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Energy moves from the Sun to the grass, to the zebra that eats the grass, to the lion that eats the zebra."},
+      "hint": {"text":"Arrows point from the food to the eater."},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_92910c328216126b",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these in order to show how energy from the Sun reaches a fox."},
+      "items": [
+        {"id":"a","content":{"text":"Sunlight shines on a field of grass."},"correctPosition":0},
+        {"id":"b","content":{"text":"The grass stores energy in the food it makes."},"correctPosition":1},
+        {"id":"c","content":{"text":"A rabbit eats the grass."},"correctPosition":2},
+        {"id":"d","content":{"text":"A fox eats the rabbit."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Energy flows from the Sun to the grass, from the grass to the rabbit, and from the rabbit to the fox."},
+      "hint": {"text":"Start with the Sun."},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_eda028367c29deb1",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these in order to show how energy from the Sun lets you ride a bike."},
+      "items": [
+        {"id":"a","content":{"text":"Sunlight reaches a wheat field."},"correctPosition":0},
+        {"id":"b","content":{"text":"The wheat plants store energy in their grain."},"correctPosition":1},
+        {"id":"c","content":{"text":"You eat bread made from the wheat."},"correctPosition":2},
+        {"id":"d","content":{"text":"Your muscles use that energy to pedal."},"correctPosition":3}
+      ],
+      "explanation": {"text":"The Sun's energy is stored in the wheat, passed to you in the bread, and used by your muscles."},
+      "hint": {"text":"Where did the energy in the bread come from?"},
+      "difficultyTier": "hard",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_2aaa33080f2afc5d",
+      "questionType": "ordering",
+      "prompt": {"text":"Put these in order to show how energy moves through a pond."},
+      "items": [
+        {"id":"a","content":{"text":"Sunlight shines on the pond."},"correctPosition":0},
+        {"id":"b","content":{"text":"Algae use the light to make food."},"correctPosition":1},
+        {"id":"c","content":{"text":"A minnow eats the algae."},"correctPosition":2},
+        {"id":"d","content":{"text":"A heron eats the minnow."},"correctPosition":3}
+      ],
+      "explanation": {"text":"Algae capture sunlight. The minnow gets energy by eating algae, and the heron gets it by eating the minnow."},
+      "hint": {"text":"Which living thing captures the light?"},
+      "difficultyTier": "hard",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":1,"c":0},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_f3ff4708ee426f47",
+      "questionType": "true_false",
+      "prompt": {"text":"A cow gets energy from the grass it eats, and the grass got that energy from the Sun."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Grass captures energy from sunlight, and the cow gets it by eating the grass."},
+      "hint": {"text":"What does grass need to make food?"},
+      "difficultyTier": "easy",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_5383320fb9a9c8ee",
+      "questionType": "true_false",
+      "prompt": {"text":"A lion eats meat, not plants, but the energy in its food still came from the Sun."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The animals the lion eats got their energy from plants, and the plants captured it from sunlight."},
+      "hint": {"text":"What did the lion's prey eat?"},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_c3aa622a5627efcb",
+      "questionType": "true_false",
+      "prompt": {"text":"In a food chain, an arrow from grass to a rabbit means the rabbit eats the grass."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Arrows in a food chain point the way energy moves: from the food to the animal that eats it."},
+      "hint": {"text":"Which way does the energy go?"},
+      "difficultyTier": "hard",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_78b6464b2cc96f2e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A model shows arrows from the Sun to grass, from grass to a grasshopper, and from the grasshopper to a frog. What do the arrows stand for?"},
+      "options": [
+        {"id":"a","content":{"text":"the direction each of the animals likes to move"},"isCorrect":false},
+        {"id":"b","content":{"text":"the energy moving from one thing to the next"},"isCorrect":true},
+        {"id":"c","content":{"text":"which living thing is the biggest of the group"},"isCorrect":false},
+        {"id":"d","content":{"text":"which living thing is hunted by the one before it"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Each arrow shows energy passing along, from the Sun to the grass and from each food to the animal that eats it."},
+      "hint": {"text":"What passes from the grass to the grasshopper?"},
+      "difficultyTier": "hard",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_4d80cf5badd01f9f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In a model of energy flow, a student draws an arrow from a fox to the Sun. What is wrong with the arrow?"},
+      "options": [
+        {"id":"a","content":{"text":"Foxes are too small to send any energy to the Sun at all."},"isCorrect":false},
+        {"id":"b","content":{"text":"Nothing is wrong, since every arrow can point either way."},"isCorrect":false},
+        {"id":"c","content":{"text":"The arrow should go from the fox to the grass that it eats."},"isCorrect":false},
+        {"id":"d","content":{"text":"Energy flows from the Sun to living things, not back to it."},"isCorrect":true}
+      ],
+      "explanation": {"text":"The Sun is where the energy starts. Arrows point away from the Sun toward the plants and animals that receive it."},
+      "hint": {"text":"Where does the energy start?"},
+      "difficultyTier": "hard",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_06d01c8639dc78f3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A mushroom grows on a fallen log. Where did the energy in the mushroom first come from?"},
+      "options": [
+        {"id":"a","content":{"text":"the soil underneath the log on the forest floor"},"isCorrect":false},
+        {"id":"b","content":{"text":"the moonlight that shone on the log at night"},"isCorrect":false},
+        {"id":"c","content":{"text":"the rain that soaked into the log after it fell"},"isCorrect":false},
+        {"id":"d","content":{"text":"the Sun, stored in the tree's wood before it fell"},"isCorrect":true}
+      ],
+      "explanation": {"text":"The tree captured sunlight and stored the energy in its wood. The mushroom gets that energy by breaking down the dead wood."},
+      "hint": {"text":"What made the wood in the first place?"},
+      "difficultyTier": "hard",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_82e680fe54ad42d6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student says, \"The energy in my breakfast cereal came from the soil on the farm.\" How would you correct the student?"},
+      "options": [
+        {"id":"a","content":{"text":"The wheat captured energy from sunlight and stored it in the grain."},"isCorrect":true},
+        {"id":"b","content":{"text":"The student is right, because plants eat the soil."},"isCorrect":false},
+        {"id":"c","content":{"text":"The energy in cereal comes from the milk poured over it."},"isCorrect":false},
+        {"id":"d","content":{"text":"The factory adds the energy when it bakes the cereal."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Soil gives plants water and minerals, but the energy in the grain came from sunlight captured by the wheat."},
+      "hint": {"text":"Where do plants get their energy?"},
+      "difficultyTier": "hard",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3dabf46eaba12221",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A cat eats cat food made from fish. Where did the energy in the fish first come from?"},
+      "options": [
+        {"id":"a","content":{"text":"the waves that pushed the fish along"},"isCorrect":false},
+        {"id":"b","content":{"text":"the cat food factory that cooked the fish"},"isCorrect":false},
+        {"id":"c","content":{"text":"the salt that is dissolved in seawater"},"isCorrect":false},
+        {"id":"d","content":{"text":"the Sun, captured by algae in the ocean"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Ocean food chains start with algae that capture sunlight. The fish got energy from what it ate, which traces back to algae."},
+      "hint": {"text":"What starts an ocean food chain?"},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_8ca6aff85820d050",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What happens to the energy in a leaf when a caterpillar eats it?"},
+      "options": [
+        {"id":"a","content":{"text":"Some of it goes into the caterpillar's growth and movement."},"isCorrect":true},
+        {"id":"b","content":{"text":"It vanishes from the world the moment the leaf is eaten."},"isCorrect":false},
+        {"id":"c","content":{"text":"It goes straight back up into the Sun when the leaf is eaten."},"isCorrect":false},
+        {"id":"d","content":{"text":"It turns into bright sunlight inside the caterpillar's body."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The caterpillar uses energy from the leaf to grow, move and live. Energy passes along; it doesn't vanish."},
+      "hint": {"text":"What does the caterpillar need energy for?"},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_26d9e778c89718dc",
+      "questionType": "matching",
+      "prompt": {"text":"Match each living thing with where it gets its energy."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"an oak tree"},"rightId":"r0","rightContent":{"text":"sunlight"}},
+        {"leftId":"l1","leftContent":{"text":"a deer"},"rightId":"r1","rightContent":{"text":"eating plants"}},
+        {"leftId":"l2","leftContent":{"text":"a wolf"},"rightId":"r2","rightContent":{"text":"eating other animals"}},
+        {"leftId":"l3","leftContent":{"text":"a mushroom"},"rightId":"r3","rightContent":{"text":"breaking down dead things"}}
+      ],
+      "explanation": {"text":"Plants capture sunlight. Plant-eaters and meat-eaters get energy from food, and mushrooms get it from dead material."},
+      "hint": {"text":"Which one makes its own food?"},
+      "difficultyTier": "medium",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_0237d39b256a89aa",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student puts one bean plant in a sunny window and another in a dark cupboard for two weeks. Which plant will have made more food?"},
+      "options": [
+        {"id":"a","content":{"text":"the plant in the cupboard, because darkness helps plants rest"},"isCorrect":false},
+        {"id":"b","content":{"text":"neither one, because plants make food from the soil instead"},"isCorrect":false},
+        {"id":"c","content":{"text":"both the same, because they got the same water and soil"},"isCorrect":false},
+        {"id":"d","content":{"text":"the plant in the window, because it had light to make food"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Plants need light to make food. The plant in the dark can't capture energy, so it makes little or none."},
+      "hint": {"text":"What do plants need to make food?"},
+      "difficultyTier": "medium",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b20e302b248041bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which part of a corn plant that people eat holds energy the plant stored from sunlight?"},
+      "options": [
+        {"id":"a","content":{"text":"the kernels"},"isCorrect":true},
+        {"id":"b","content":{"text":"the soil around it"},"isCorrect":false},
+        {"id":"c","content":{"text":"the roots underground"},"isCorrect":false},
+        {"id":"d","content":{"text":"the rain on its leaves"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Corn kernels are seeds packed with stored food. That food holds energy the plant captured from sunlight."},
+      "hint": {"text":"Which part do you eat on the cob?"},
+      "difficultyTier": "easy",
+      "tags": ["plants-capture-energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_240d8058125269e4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A chicken that eats grain lays an egg. Where did the energy stored in the egg first come from?"},
+      "options": [
+        {"id":"a","content":{"text":"the shell of the egg, which soaks up energy from the air"},"isCorrect":false},
+        {"id":"b","content":{"text":"the Sun, captured by the grain plants the chicken ate"},"isCorrect":true},
+        {"id":"c","content":{"text":"the chicken's feathers, which trap heat from its coop"},"isCorrect":false},
+        {"id":"d","content":{"text":"the water the chicken drinks from its bowl each morning"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The grain plants captured sunlight. The chicken ate the grain and used some of that energy to make the egg."},
+      "hint": {"text":"What did the chicken eat, and where did that get its energy?"},
+      "difficultyTier": "hard",
+      "tags": ["energy-flow"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_aa43fbb6cbbccc1e",
+      "questionType": "multi_select",
+      "prompt": {"text":"What do animals use the energy from their food for? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"growing"},"isCorrect":true},
+        {"id":"b","content":{"text":"keeping warm"},"isCorrect":true},
+        {"id":"c","content":{"text":"making food from sunlight"},"isCorrect":false},
+        {"id":"d","content":{"text":"healing injuries"},"isCorrect":true},
+        {"id":"e","content":{"text":"moving"},"isCorrect":true},
+        {"id":"f","content":{"text":"turning into plants"},"isCorrect":false}
+      ],
+      "minCorrect": 4,
+      "explanation": {"text":"Animals use food energy to move, grow, repair their bodies and keep warm. They can't make food from sunlight."},
+      "hint": {"text":"Think of what your body does every day."},
+      "difficultyTier": "medium",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_67c041fa9d647cca",
+      "questionType": "matching",
+      "prompt": {"text":"Match each use of food energy with an example."},
+      "pairs": [
+        {"leftId":"l0","leftContent":{"text":"growth"},"rightId":"r0","rightContent":{"text":"a puppy getting bigger"}},
+        {"leftId":"l1","leftContent":{"text":"repair"},"rightId":"r1","rightContent":{"text":"a cut on your knee healing"}},
+        {"leftId":"l2","leftContent":{"text":"motion"},"rightId":"r2","rightContent":{"text":"a horse galloping"}},
+        {"leftId":"l3","leftContent":{"text":"warmth"},"rightId":"r3","rightContent":{"text":"a bird staying warm in winter"}}
+      ],
+      "explanation": {"text":"Bodies use food energy to grow, to fix damage, to move and to keep warm."},
+      "hint": {"text":"Which example is the body fixing itself?"},
+      "difficultyTier": "medium",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_6a90abf60de14bd5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What gives a soccer player the energy to run during a game?"},
+      "options": [
+        {"id":"a","content":{"text":"the grass on the soccer field"},"isCorrect":false},
+        {"id":"b","content":{"text":"the food the player ate"},"isCorrect":true},
+        {"id":"c","content":{"text":"the cheering of the crowd"},"isCorrect":false},
+        {"id":"d","content":{"text":"the shoes the player wears"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Muscles use energy from food to move. That energy came from the Sun through plants."},
+      "hint": {"text":"What do you need before a big game?"},
+      "difficultyTier": "easy",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_3f8c0220484de435",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do you get hungry after running a long race?"},
+      "options": [
+        {"id":"a","content":{"text":"Your body used food energy to move and needs more."},"isCorrect":true},
+        {"id":"b","content":{"text":"Running makes your stomach grow bigger than before."},"isCorrect":false},
+        {"id":"c","content":{"text":"The air you breathe while running has no oxygen in it."},"isCorrect":false},
+        {"id":"d","content":{"text":"Your body makes too much energy when you run fast."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Moving uses energy. After a race your body needs food to replace it."},
+      "hint": {"text":"What did running use up?"},
+      "difficultyTier": "medium",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e4d2249d3c3f4938",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A bear eats lots of berries and fish in the fall, then sleeps through the winter. How does it stay alive without eating?"},
+      "options": [
+        {"id":"a","content":{"text":"It gets energy from sunlight that shines through its thick fur."},"isCorrect":false},
+        {"id":"b","content":{"text":"It uses energy stored in its body fat from the food it ate."},"isCorrect":true},
+        {"id":"c","content":{"text":"It doesn't use any energy at all while it sleeps in its den."},"isCorrect":false},
+        {"id":"d","content":{"text":"It makes its own food from the air it breathes in its den."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The bear stores food energy as fat in the fall and slowly uses it all winter."},
+      "hint": {"text":"Why does the bear eat so much in the fall?"},
+      "difficultyTier": "hard",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_1ea496a369cb900e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A lizard lies on a warm rock in the morning sun, but a bird stays warm even on a cold, cloudy day. How do they keep warm differently?"},
+      "options": [
+        {"id":"a","content":{"text":"The lizard takes in heat from its surroundings; the bird makes heat from food energy."},"isCorrect":true},
+        {"id":"b","content":{"text":"Both get all their body heat from the sunlight that falls on them."},"isCorrect":false},
+        {"id":"c","content":{"text":"Both stay warm because their bodies don't lose any heat at all."},"isCorrect":false},
+        {"id":"d","content":{"text":"The lizard makes heat from its food; the bird takes in heat from the warm rocks."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Birds and mammals use food energy to keep their bodies warm. Lizards warm up by taking in heat from the Sun and warm surfaces."},
+      "hint": {"text":"Which animal can stay warm on a cloudy day?"},
+      "difficultyTier": "hard",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a87fd89fe4b56219",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which is an example of an animal using food energy to repair its body?"},
+      "options": [
+        {"id":"a","content":{"text":"a lizard running from a hungry hawk"},"isCorrect":false},
+        {"id":"b","content":{"text":"a lizard sitting still in the shade"},"isCorrect":false},
+        {"id":"c","content":{"text":"a lizard growing back a lost tail"},"isCorrect":true},
+        {"id":"d","content":{"text":"a lizard warming itself on a rock"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Regrowing a tail rebuilds a damaged body, which takes energy from food. Running uses energy too, but for motion, not repair."},
+      "hint": {"text":"Which one fixes something that was lost?"},
+      "difficultyTier": "medium",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_dc2e78faabd7d1dd",
+      "questionType": "multi_select",
+      "prompt": {"text":"Which are examples of growth that uses food energy? Select all that apply."},
+      "options": [
+        {"id":"a","content":{"text":"a balloon getting bigger as you blow into it"},"isCorrect":false},
+        {"id":"b","content":{"text":"a tadpole growing legs"},"isCorrect":true},
+        {"id":"c","content":{"text":"a kitten getting bigger"},"isCorrect":true},
+        {"id":"d","content":{"text":"a child getting taller"},"isCorrect":true},
+        {"id":"e","content":{"text":"a wool sock shrinking in the dryer"},"isCorrect":false}
+      ],
+      "minCorrect": 3,
+      "explanation": {"text":"Living things use food energy to grow. A sock and a balloon aren't alive, so their changes don't use food energy."},
+      "hint": {"text":"Which ones are alive?"},
+      "difficultyTier": "medium",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":0,"c":0},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_b2999c45637e4539",
+      "questionType": "true_false",
+      "prompt": {"text":"When muscles use food energy to move, some of that energy becomes heat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Working muscles give off heat, which is why you feel warm during exercise."},
+      "hint": {"text":"How do you feel after running?"},
+      "difficultyTier": "medium",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_09874be3df0a8491",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do you feel warm after running hard?"},
+      "options": [
+        {"id":"a","content":{"text":"Running pulls heat down from the Sun into your body."},"isCorrect":false},
+        {"id":"b","content":{"text":"The wind blows warm air onto your skin as you run."},"isCorrect":false},
+        {"id":"c","content":{"text":"Your muscles turn some food energy into heat as they work."},"isCorrect":true},
+        {"id":"d","content":{"text":"The ground warms your feet each time they touch it."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Muscles use food energy to move, and some of it turns into heat that warms your body."},
+      "hint": {"text":"Where does your body get its energy?"},
+      "difficultyTier": "medium",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_95b4bc5b700f524e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Two hamsters are the same size. One runs on its wheel for hours; the other sleeps most of the day. Which needs more food, and why?"},
+      "options": [
+        {"id":"a","content":{"text":"neither one, because hamsters get energy from light"},"isCorrect":false},
+        {"id":"b","content":{"text":"the sleeper, because sleeping uses more energy"},"isCorrect":false},
+        {"id":"c","content":{"text":"both the same, because their sizes are the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"the runner, because moving uses more energy"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Moving uses energy, so the active hamster burns more food energy and needs to eat more."},
+      "hint": {"text":"Which hamster is using more energy?"},
+      "difficultyTier": "hard",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_af4499e727340f30",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do animals that live in very cold places, like polar bears, need to eat a lot?"},
+      "options": [
+        {"id":"a","content":{"text":"Cold air has no oxygen, so they need extra food to breathe."},"isCorrect":false},
+        {"id":"b","content":{"text":"They use a lot of food energy to keep their bodies warm."},"isCorrect":true},
+        {"id":"c","content":{"text":"They hardly move, so their food energy builds up inside them."},"isCorrect":false},
+        {"id":"d","content":{"text":"Ice and snow make their stomachs bigger every winter."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Keeping warm in the cold takes lots of energy. Polar bears eat fatty seals to get it."},
+      "hint": {"text":"What does keeping warm take?"},
+      "difficultyTier": "medium",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_633547ed0735059a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Why do animals need to eat?"},
+      "options": [
+        {"id":"a","content":{"text":"They eat to get rid of extra energy that their bodies don't need."},"isCorrect":false},
+        {"id":"b","content":{"text":"They need to eat so that plants will have more room to grow."},"isCorrect":false},
+        {"id":"c","content":{"text":"They can't make food from sunlight, so they get energy by eating."},"isCorrect":true},
+        {"id":"d","content":{"text":"They need to eat so that their bodies can make their own sunlight."},"isCorrect":false}
+      ],
+      "explanation": {"text":"Plants make food from sunlight, but animals can't. Eating is how animals get the energy they need."},
+      "hint": {"text":"Can a dog make its own food?"},
+      "difficultyTier": "easy",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_e84b3011e1eba07e",
+      "questionType": "true_false",
+      "prompt": {"text":"All the energy you use to think, move and grow can be traced back to the Sun."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Your food came from plants, or from animals that ate plants, and plants captured their energy from sunlight."},
+      "hint": {"text":"Trace your lunch back to its start."},
+      "difficultyTier": "hard",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":1,"c":0.5},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_a999020dc5257101",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A student models energy flow with three boxes: Sun, Grass, Sheep. The sheep box has two arrows leaving it, labeled \"growing wool\" and \"walking.\" What does the model show?"},
+      "options": [
+        {"id":"a","content":{"text":"The sheep sends its energy back to the grass when it walks."},"isCorrect":false},
+        {"id":"b","content":{"text":"The sheep makes new energy by growing its wool and walking."},"isCorrect":false},
+        {"id":"c","content":{"text":"The sheep uses energy that came from the Sun for growing and moving."},"isCorrect":true},
+        {"id":"d","content":{"text":"The sheep gets its energy from wool, not from what it eats."},"isCorrect":false}
+      ],
+      "explanation": {"text":"The model shows energy moving from the Sun to the grass to the sheep, which then uses it to grow and move."},
+      "hint": {"text":"Follow the arrows from the Sun."},
+      "difficultyTier": "hard",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 2,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    },
+    {
+      "id": "q_365bcb9ec18c7c9b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which of these gets its energy by eating other living things?"},
+      "options": [
+        {"id":"a","content":{"text":"a frog"},"isCorrect":true},
+        {"id":"b","content":{"text":"a blade of grass"},"isCorrect":false},
+        {"id":"c","content":{"text":"a fern"},"isCorrect":false},
+        {"id":"d","content":{"text":"a pine tree"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Frogs eat insects. Trees, grass and ferns make their own food from sunlight."},
+      "hint": {"text":"Which one is an animal?"},
+      "difficultyTier": "easy",
+      "tags": ["using-food-energy"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "standards": ["NGSS.5-PS3-1"],
+      "dok": 1,
+      "provenance": {"source":"hand-written","author":"mindmesh-51","aiAssisted":true}
+    }
+  ]
+}

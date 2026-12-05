@@ -1,0 +1,103 @@
+{
+  "skillId": "ela-6-argument-writing",
+  "subject": "ela",
+  "gradeLevel": "6",
+  "items": [
+    {
+      "id": "q_a290ae609f7b434c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"In argument writing, a \"claim\" is:"},
+      "options": [
+        {"id":"a","content":{"text":"The title of the essay"},"isCorrect":false},
+        {"id":"b","content":{"text":"A fact nobody could ever disagree with"},"isCorrect":false},
+        {"id":"c","content":{"text":"The position the writer argues for"},"isCorrect":true},
+        {"id":"d","content":{"text":"A question with no answer"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A claim states the writer’s position, which they then support with reasons and evidence."},
+      "difficultyTier": "medium",
+      "tags": ["argument-writing","standard"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c45ad6e9811d2141",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Strong reasons in an argument should:"},
+      "options": [
+        {"id":"a","content":{"text":"Be about a different topic"},"isCorrect":false},
+        {"id":"b","content":{"text":"Logically support the claim"},"isCorrect":true},
+        {"id":"c","content":{"text":"Rely on the writer’s feelings"},"isCorrect":false},
+        {"id":"d","content":{"text":"Argue against the claim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Reasons should logically connect to and support the claim being made."},
+      "difficultyTier": "medium",
+      "tags": ["argument-writing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_350917e94b43474a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Evidence in an argument essay might include:"},
+      "options": [
+        {"id":"a","content":{"text":"Facts, statistics, or expert quotations"},"isCorrect":true},
+        {"id":"b","content":{"text":"Stories that are unrelated to the claim"},"isCorrect":false},
+        {"id":"c","content":{"text":"The writer’s guesses and feelings"},"isCorrect":false},
+        {"id":"d","content":{"text":"Nothing — evidence is optional"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Good evidence — facts, statistics, examples, or expert opinions — makes an argument more convincing."},
+      "difficultyTier": "medium",
+      "tags": ["argument-writing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cc901f35ec9b6929",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A counterclaim in an argument essay is:"},
+      "options": [
+        {"id":"a","content":{"text":"A second claim that agrees with the first"},"isCorrect":false},
+        {"id":"b","content":{"text":"An opposing view the writer responds to"},"isCorrect":true},
+        {"id":"c","content":{"text":"Something good essays leave out"},"isCorrect":false},
+        {"id":"d","content":{"text":"A reason that supports the claim"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Acknowledging a counterclaim (an opposing view) and responding to it can make an argument stronger and more credible."},
+      "difficultyTier": "hard",
+      "tags": ["argument-writing","advanced"],
+      "irt": {"a":1,"b":1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2247aa16a1006053",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"A strong concluding statement in an argument essay should:"},
+      "options": [
+        {"id":"a","content":{"text":"Simply repeat the first sentence word-for-word"},"isCorrect":false},
+        {"id":"b","content":{"text":"Introduce a brand-new, unrelated topic"},"isCorrect":false},
+        {"id":"c","content":{"text":"Restate the claim and sum up the evidence"},"isCorrect":true},
+        {"id":"d","content":{"text":"Apologize for the writer’s own argument"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A good conclusion reinforces the claim and reminds the reader why the evidence presented supports it."},
+      "difficultyTier": "medium",
+      "tags": ["argument-writing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_15b7f20996721805",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Transition words like \"however,\" \"therefore,\" and \"for example\" help argument writing by:"},
+      "options": [
+        {"id":"a","content":{"text":"Showing how one idea connects to the next"},"isCorrect":true},
+        {"id":"b","content":{"text":"Making the essay longer with no real purpose"},"isCorrect":false},
+        {"id":"c","content":{"text":"Confusing the reader on purpose"},"isCorrect":false},
+        {"id":"d","content":{"text":"Replacing the need for evidence"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Transitions clarify the logical relationships between ideas, making an argument easier to follow."},
+      "difficultyTier": "medium",
+      "tags": ["argument-writing","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

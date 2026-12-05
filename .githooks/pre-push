@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Nothing that would turn CI red reaches GitHub: runs the same checks CI runs.
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+
+# The checks run on the working tree, so it has to match what's being pushed.
+# Docs and agent config can't change a check's result, and another agent's
+# session may be editing its own config, so those don't count.
+dirty=$(git status --porcelain --untracked-files=no | cut -c4- | grep -vE '(\.md$|^docs/|^\.qwen/|^\.claude/)' || true)
+if [ -n "$dirty" ]; then
+  echo "pre-push: these tracked files have uncommitted changes, so the checks wouldn't test what you're pushing:" >&2
+  sed 's/^/  /' <<<"$dirty" >&2
+  echo "pre-push: commit or stash them first." >&2
+  exit 1
+fi
+
+bash scripts/ci-local.sh
+
+echo "pre-push: reminder: the full Playwright suite must pass before committing (CLAUDE.md, Testing)."

@@ -1,0 +1,569 @@
+{
+  "skillId": "sci-2-states-of-matter",
+  "subject": "science",
+  "gradeLevel": "2",
+  "items": [
+    {
+      "id": "q_97b6874c093aa6e3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Ice is water in which state of matter?"},
+      "options": [
+        {"id":"a","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"b","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Solid"},"isCorrect":true},
+        {"id":"d","content":{"text":"Plasma"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Ice is the solid form of water. It has a definite shape."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_978da6c495cdf750",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"When water is heated to 100°C, it becomes:"},
+      "options": [
+        {"id":"a","content":{"text":"Ice (frozen water)"},"isCorrect":false},
+        {"id":"b","content":{"text":"Snow (ice crystals)"},"isCorrect":false},
+        {"id":"c","content":{"text":"Steam (water vapor)"},"isCorrect":true},
+        {"id":"d","content":{"text":"Frost on a window"},"isCorrect":false}
+      ],
+      "explanation": {"text":"At 100°C (boiling point), liquid water turns into water vapor (steam), a gas."},
+      "difficultyTier": "medium",
+      "tags": ["states-of-matter","changes"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_47775be97ee12243",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which state of matter has NO definite shape or volume?"},
+      "options": [
+        {"id":"a","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"b","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":true},
+        {"id":"d","content":{"text":"All of them"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gas has no definite shape or volume — it expands to fill any container."},
+      "difficultyTier": "medium",
+      "tags": ["states-of-matter"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_e1d4c3e17469f4eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which state of matter has a fixed shape and takes up a certain amount of space?"},
+      "options": [
+        {"id":"a","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":true},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Solid has a fixed shape and takes up a certain amount of space."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_cf53a9c0695e50fc",
+      "questionType": "true_false",
+      "prompt": {"text":"Examples of a solid include ice, rock, wood, and a book."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — ice, rock, wood, and a book are all solids."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a7b07c4b6e844b68",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which state of matter takes the shape of its container but keeps the same amount of space (volume)?"},
+      "options": [
+        {"id":"a","content":{"text":"Not a state of matter at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Liquid"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Liquid takes the shape of its container but keeps the same amount of space (volume)."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_27955a6e5643d027",
+      "questionType": "true_false",
+      "prompt": {"text":"Examples of a liquid include water, juice, and milk."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — water, juice, and milk are all liquids."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4d73161c2c9b387a",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which state of matter has no fixed shape and spreads out to fill its container?"},
+      "options": [
+        {"id":"a","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":true},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Gas has no fixed shape and spreads out to fill its container."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5299b369fc04dfb0",
+      "questionType": "true_false",
+      "prompt": {"text":"Examples of a gas include air, steam, and helium."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — air, steam, and helium are all gass."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_07d7c58df162198f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a ice cube?"},
+      "options": [
+        {"id":"a","content":{"text":"Not a state of matter at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Solid"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A ice cube is a solid."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a0230474eb5b559b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a glass of water?"},
+      "options": [
+        {"id":"a","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Liquid"},"isCorrect":true},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A glass of water is a liquid."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c4f13ce128510f87",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a steam from a kettle?"},
+      "options": [
+        {"id":"a","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"b","content":{"text":"Gas"},"isCorrect":true},
+        {"id":"c","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A steam from a kettle is a gas."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_debbe02c136c126c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a rock?"},
+      "options": [
+        {"id":"a","content":{"text":"Solid"},"isCorrect":true},
+        {"id":"b","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A rock is a solid."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a046a257b440d0b8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a cup of juice?"},
+      "options": [
+        {"id":"a","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Liquid"},"isCorrect":true},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A cup of juice is a liquid."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_22f12b10173f3240",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a the air we breathe?"},
+      "options": [
+        {"id":"a","content":{"text":"Gas"},"isCorrect":true},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A the air we breathe is a gas."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_26afdbb3e4c76ede",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a wooden chair?"},
+      "options": [
+        {"id":"a","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":true},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A wooden chair is a solid."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_74304a0b4ab0e74f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a glass of milk?"},
+      "options": [
+        {"id":"a","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Liquid"},"isCorrect":true},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A glass of milk is a liquid."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_88e3e6585c0412a9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a balloon filled with helium?"},
+      "options": [
+        {"id":"a","content":{"text":"Not a state of matter at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"d","content":{"text":"Gas"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A balloon filled with helium is a gas."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_47a4d1fbff591a0c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a brick?"},
+      "options": [
+        {"id":"a","content":{"text":"Solid"},"isCorrect":true},
+        {"id":"b","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A brick is a solid."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_70c4ae3c1b3195ff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a wooden pencil?"},
+      "options": [
+        {"id":"a","content":{"text":"Not a state of matter at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Solid"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A wooden pencil is a solid."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8e2f883c7c567b28",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a bowl of soup?"},
+      "options": [
+        {"id":"a","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"b","content":{"text":"Liquid"},"isCorrect":true},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A bowl of soup is a liquid."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a8926a27135dac76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a bubble from a bubble wand?"},
+      "options": [
+        {"id":"a","content":{"text":"Gas"},"isCorrect":true},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A bubble from a bubble wand is a gas."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_58a2ddef9036fccb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a metal spoon?"},
+      "options": [
+        {"id":"a","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":true},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A metal spoon is a solid."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_434ed956dceefcb9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a puddle of rain water?"},
+      "options": [
+        {"id":"a","content":{"text":"Not a state of matter at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Liquid"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A puddle of rain water is a liquid."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_923e72a8a1af9709",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a smoke from a candle?"},
+      "options": [
+        {"id":"a","content":{"text":"Not a state of matter at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"d","content":{"text":"Gas"},"isCorrect":true}
+      ],
+      "explanation": {"text":"A smoke from a candle is a gas."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3bf2ce4e3602abcc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a plastic toy?"},
+      "options": [
+        {"id":"a","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"b","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Solid"},"isCorrect":true},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A plastic toy is a solid."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1b961e8205be86b2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a melted butter?"},
+      "options": [
+        {"id":"a","content":{"text":"Liquid"},"isCorrect":true},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A melted butter is a liquid."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_125f049877e2f822",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"What state of matter is a carbon dioxide bubbles in soda?"},
+      "options": [
+        {"id":"a","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":true},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"A carbon dioxide bubbles in soda is a gas."},
+      "difficultyTier": "easy",
+      "tags": ["states-of-matter","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aa8da704cd8f9592",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Melting changes matter from a solid into a:"},
+      "options": [
+        {"id":"a","content":{"text":"Liquid"},"isCorrect":true},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Melting turns a solid into a liquid, caused by heat."},
+      "difficultyTier": "medium",
+      "tags": ["states-of-matter","changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fe6b9a43c4c89d5e",
+      "questionType": "true_false",
+      "prompt": {"text":"Melting is caused by heat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — melting (solid to liquid) happens because of heat."},
+      "difficultyTier": "medium",
+      "tags": ["states-of-matter","changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9ed4fb514cd42469",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Freezing changes matter from a liquid into a:"},
+      "options": [
+        {"id":"a","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"b","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Solid"},"isCorrect":true},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Freezing turns a liquid into a solid, caused by cold."},
+      "difficultyTier": "medium",
+      "tags": ["states-of-matter","changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4f842c253a5b8dc4",
+      "questionType": "true_false",
+      "prompt": {"text":"Freezing is caused by cold."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — freezing (liquid to solid) happens because of cold."},
+      "difficultyTier": "medium",
+      "tags": ["states-of-matter","changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1fdeed67f602dff1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Evaporation changes matter from a liquid into a:"},
+      "options": [
+        {"id":"a","content":{"text":"Not a state of matter at all"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Liquid"},"isCorrect":false},
+        {"id":"d","content":{"text":"Gas"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Evaporation turns a liquid into a gas, caused by heat."},
+      "difficultyTier": "medium",
+      "tags": ["states-of-matter","changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_84fb7a4e1d839794",
+      "questionType": "true_false",
+      "prompt": {"text":"Evaporation is caused by heat."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — evaporation (liquid to gas) happens because of heat."},
+      "difficultyTier": "medium",
+      "tags": ["states-of-matter","changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9ffb8fdc87cd8178",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Condensation changes matter from a gas into a:"},
+      "options": [
+        {"id":"a","content":{"text":"Gas"},"isCorrect":false},
+        {"id":"b","content":{"text":"Solid"},"isCorrect":false},
+        {"id":"c","content":{"text":"Liquid"},"isCorrect":true},
+        {"id":"d","content":{"text":"Not a state of matter at all"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Condensation turns a gas into a liquid, caused by cooling."},
+      "difficultyTier": "medium",
+      "tags": ["states-of-matter","changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bcdf450b767c6091",
+      "questionType": "true_false",
+      "prompt": {"text":"Condensation is caused by cooling."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — condensation (gas to liquid) happens because of cooling."},
+      "difficultyTier": "medium",
+      "tags": ["states-of-matter","changes","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}

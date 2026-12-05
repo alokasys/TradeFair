@@ -1,0 +1,69 @@
+{
+  "skillId": "math-K-compare-numbers",
+  "subject": "math",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_44033fe5d011f5c0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which group has MORE? Group A: 🐱🐱🐱  Group B: 🐱🐱"},
+      "options": [
+        {"id":"a","content":{"text":"Group A"},"isCorrect":true},
+        {"id":"b","content":{"text":"Group B"},"isCorrect":false},
+        {"id":"c","content":{"text":"They are equal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cannot tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Group A has 3 cats and Group B has 2 cats. 3 is greater than 2, so Group A has more."},
+      "difficultyTier": "easy",
+      "tags": ["compare","visual"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5ec6ecf5e06a03f1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which number is greater: 4 or 7?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"7"},"isCorrect":true},
+        {"id":"c","content":{"text":"They are equal"},"isCorrect":false},
+        {"id":"d","content":{"text":"Neither"},"isCorrect":false}
+      ],
+      "explanation": {"text":"7 is greater than 4. On a number line, 7 comes after 4."},
+      "difficultyTier": "easy",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_fda0c128fb655111",
+      "questionType": "true_false",
+      "prompt": {"text":"5 is greater than 3."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes! 5 is greater than 3. When we count, 5 comes after 3."},
+      "difficultyTier": "easy",
+      "tags": ["compare"],
+      "irt": {"a":1,"b":-1,"c":0.5},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_5c31aba04e81336e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Sam has 6 crayons. Mia has 8 crayons. Who has fewer crayons?"},
+      "options": [
+        {"id":"a","content":{"text":"Sam"},"isCorrect":true},
+        {"id":"b","content":{"text":"Mia"},"isCorrect":false},
+        {"id":"c","content":{"text":"They have the same"},"isCorrect":false},
+        {"id":"d","content":{"text":"Cannot tell"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Sam has 6 and Mia has 8. 6 is less than 8, so Sam has fewer crayons."},
+      "difficultyTier": "medium",
+      "tags": ["compare","word-problem"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    }
+  ]
+}

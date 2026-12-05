@@ -1,0 +1,1651 @@
+{
+  "skillId": "ela-K-letter-recognition",
+  "subject": "ela",
+  "gradeLevel": "K",
+  "items": [
+    {
+      "id": "q_392731fb3677f70b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes after D in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"C"},"isCorrect":false},
+        {"id":"b","content":{"text":"E"},"isCorrect":true},
+        {"id":"c","content":{"text":"F"},"isCorrect":false},
+        {"id":"d","content":{"text":"B"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After D comes E. The alphabet goes: A, B, C, D, E..."},
+      "difficultyTier": "easy",
+      "tags": ["alphabet","letters"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_3dd2ce172707f0de",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"cat\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"A"},"isCorrect":false},
+        {"id":"b","content":{"text":"B"},"isCorrect":false},
+        {"id":"c","content":{"text":"C"},"isCorrect":true},
+        {"id":"d","content":{"text":"D"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Cat starts with the letter C."},
+      "difficultyTier": "easy",
+      "tags": ["letters","initial-sounds"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_19cc62e8f2decf97",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many vowels are in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"4"},"isCorrect":false},
+        {"id":"b","content":{"text":"5"},"isCorrect":true},
+        {"id":"c","content":{"text":"6"},"isCorrect":false},
+        {"id":"d","content":{"text":"7"},"isCorrect":false}
+      ],
+      "explanation": {"text":"There are 5 vowels: A, E, I, O, U."},
+      "difficultyTier": "medium",
+      "tags": ["vowels","alphabet"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_6a386a5f0ff52c01",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter makes the sound at the start of \"sun\"?"},
+      "options": [
+        {"id":"a","content":{"text":"C"},"isCorrect":false},
+        {"id":"b","content":{"text":"S"},"isCorrect":true},
+        {"id":"c","content":{"text":"Z"},"isCorrect":false},
+        {"id":"d","content":{"text":"Sh"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The word \"sun\" starts with the letter S, which makes the /s/ sound."},
+      "difficultyTier": "easy",
+      "tags": ["letters","phonics"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed.ts"}
+    },
+    {
+      "id": "q_cdf4a7051f223d4b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"apple\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"A"},"isCorrect":true},
+        {"id":"b","content":{"text":"B"},"isCorrect":false},
+        {"id":"c","content":{"text":"C"},"isCorrect":false},
+        {"id":"d","content":{"text":"D"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Apple\" starts with the letter A."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_269f32026560cfdb",
+      "questionType": "true_false",
+      "prompt": {"text":"A is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — A, E, I, O, and U are the 5 vowels."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0ec3c1e136feb6a4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"ball\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"D"},"isCorrect":false},
+        {"id":"b","content":{"text":"C"},"isCorrect":false},
+        {"id":"c","content":{"text":"B"},"isCorrect":true},
+        {"id":"d","content":{"text":"E"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Ball\" starts with the letter B."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fb7cbd94662f9389",
+      "questionType": "true_false",
+      "prompt": {"text":"B is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — B is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1b9e349229e20038",
+      "questionType": "true_false",
+      "prompt": {"text":"C is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — C is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1a7d915b023eafd2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"dog\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"G"},"isCorrect":false},
+        {"id":"b","content":{"text":"E"},"isCorrect":false},
+        {"id":"c","content":{"text":"F"},"isCorrect":false},
+        {"id":"d","content":{"text":"D"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Dog\" starts with the letter D."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d3276c6b92dba14a",
+      "questionType": "true_false",
+      "prompt": {"text":"D is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — D is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1847055eeb2826c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"elephant\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"G"},"isCorrect":false},
+        {"id":"b","content":{"text":"F"},"isCorrect":false},
+        {"id":"c","content":{"text":"E"},"isCorrect":true},
+        {"id":"d","content":{"text":"H"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Elephant\" starts with the letter E."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6b8af8b182236d23",
+      "questionType": "true_false",
+      "prompt": {"text":"E is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — A, E, I, O, and U are the 5 vowels."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a3dfe13037e68120",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"fish\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"I"},"isCorrect":false},
+        {"id":"b","content":{"text":"G"},"isCorrect":false},
+        {"id":"c","content":{"text":"H"},"isCorrect":false},
+        {"id":"d","content":{"text":"F"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Fish\" starts with the letter F."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_61ebdec4b3619cdb",
+      "questionType": "true_false",
+      "prompt": {"text":"F is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — F is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f45e97f95736c094",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"goat\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"I"},"isCorrect":false},
+        {"id":"b","content":{"text":"H"},"isCorrect":false},
+        {"id":"c","content":{"text":"G"},"isCorrect":true},
+        {"id":"d","content":{"text":"J"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Goat\" starts with the letter G."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_26017530a7319e48",
+      "questionType": "true_false",
+      "prompt": {"text":"G is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — G is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_79365679e462dc9d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"hat\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"K"},"isCorrect":false},
+        {"id":"b","content":{"text":"I"},"isCorrect":false},
+        {"id":"c","content":{"text":"J"},"isCorrect":false},
+        {"id":"d","content":{"text":"H"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Hat\" starts with the letter H."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3d383eb97b323e3e",
+      "questionType": "true_false",
+      "prompt": {"text":"H is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — H is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_586a50862235108e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"ice cream\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"L"},"isCorrect":false},
+        {"id":"b","content":{"text":"J"},"isCorrect":false},
+        {"id":"c","content":{"text":"K"},"isCorrect":false},
+        {"id":"d","content":{"text":"I"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Ice cream\" starts with the letter I."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b316349440172606",
+      "questionType": "true_false",
+      "prompt": {"text":"I is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — A, E, I, O, and U are the 5 vowels."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6b18a3ea1a8d324e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"jump rope\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"M"},"isCorrect":false},
+        {"id":"b","content":{"text":"K"},"isCorrect":false},
+        {"id":"c","content":{"text":"L"},"isCorrect":false},
+        {"id":"d","content":{"text":"J"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Jump rope\" starts with the letter J."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0bfc7a36e01a3031",
+      "questionType": "true_false",
+      "prompt": {"text":"J is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — J is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ebf88f23b7ec8ca8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"kite\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"L"},"isCorrect":false},
+        {"id":"b","content":{"text":"K"},"isCorrect":true},
+        {"id":"c","content":{"text":"M"},"isCorrect":false},
+        {"id":"d","content":{"text":"N"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Kite\" starts with the letter K."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fd8ea1841c34d474",
+      "questionType": "true_false",
+      "prompt": {"text":"K is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — K is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_7afef9a6e981cea4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"lion\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"M"},"isCorrect":false},
+        {"id":"b","content":{"text":"L"},"isCorrect":true},
+        {"id":"c","content":{"text":"N"},"isCorrect":false},
+        {"id":"d","content":{"text":"O"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Lion\" starts with the letter L."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_732d26ce00ce9878",
+      "questionType": "true_false",
+      "prompt": {"text":"L is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — L is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_52c176447a55d2cf",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"moon\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"P"},"isCorrect":false},
+        {"id":"b","content":{"text":"N"},"isCorrect":false},
+        {"id":"c","content":{"text":"O"},"isCorrect":false},
+        {"id":"d","content":{"text":"M"},"isCorrect":true}
+      ],
+      "explanation": {"text":"\"Moon\" starts with the letter M."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2c986eab9a98a0d9",
+      "questionType": "true_false",
+      "prompt": {"text":"M is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — M is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1813aacae147efc2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"nest\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"N"},"isCorrect":true},
+        {"id":"b","content":{"text":"O"},"isCorrect":false},
+        {"id":"c","content":{"text":"P"},"isCorrect":false},
+        {"id":"d","content":{"text":"Q"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Nest\" starts with the letter N."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9356bbc7d2ae31af",
+      "questionType": "true_false",
+      "prompt": {"text":"N is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — N is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_57d8eb995d66ca4f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"owl\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"O"},"isCorrect":true},
+        {"id":"b","content":{"text":"P"},"isCorrect":false},
+        {"id":"c","content":{"text":"Q"},"isCorrect":false},
+        {"id":"d","content":{"text":"R"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Owl\" starts with the letter O."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_caf3036e5638456a",
+      "questionType": "true_false",
+      "prompt": {"text":"O is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — A, E, I, O, and U are the 5 vowels."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c0c38c6cea1d7829",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"pig\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"R"},"isCorrect":false},
+        {"id":"b","content":{"text":"Q"},"isCorrect":false},
+        {"id":"c","content":{"text":"P"},"isCorrect":true},
+        {"id":"d","content":{"text":"S"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Pig\" starts with the letter P."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_15bbf395bb2259f9",
+      "questionType": "true_false",
+      "prompt": {"text":"P is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — P is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_230944c57b9fcf18",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"queen\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"Q"},"isCorrect":true},
+        {"id":"b","content":{"text":"R"},"isCorrect":false},
+        {"id":"c","content":{"text":"S"},"isCorrect":false},
+        {"id":"d","content":{"text":"T"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Queen\" starts with the letter Q."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aca34913d9cb4f71",
+      "questionType": "true_false",
+      "prompt": {"text":"Q is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — Q is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_67c17d13600b678e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"rabbit\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"T"},"isCorrect":false},
+        {"id":"b","content":{"text":"S"},"isCorrect":false},
+        {"id":"c","content":{"text":"R"},"isCorrect":true},
+        {"id":"d","content":{"text":"U"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Rabbit\" starts with the letter R."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_2d362b73da8ed1bd",
+      "questionType": "true_false",
+      "prompt": {"text":"R is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — R is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c9109c5e9036da9c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"sun\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"U"},"isCorrect":false},
+        {"id":"b","content":{"text":"T"},"isCorrect":false},
+        {"id":"c","content":{"text":"S"},"isCorrect":true},
+        {"id":"d","content":{"text":"V"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Sun\" starts with the letter S."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f1a8177eb1f9bf9",
+      "questionType": "true_false",
+      "prompt": {"text":"S is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — S is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_407d01e89dbc9e76",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"tiger\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"V"},"isCorrect":false},
+        {"id":"b","content":{"text":"U"},"isCorrect":false},
+        {"id":"c","content":{"text":"T"},"isCorrect":true},
+        {"id":"d","content":{"text":"W"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Tiger\" starts with the letter T."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ce0430d49ff72bc4",
+      "questionType": "true_false",
+      "prompt": {"text":"T is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — T is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_45c3602d0038de84",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"umbrella\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"V"},"isCorrect":false},
+        {"id":"b","content":{"text":"U"},"isCorrect":true},
+        {"id":"c","content":{"text":"W"},"isCorrect":false},
+        {"id":"d","content":{"text":"X"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Umbrella\" starts with the letter U."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d52d59f86c69e9ef",
+      "questionType": "true_false",
+      "prompt": {"text":"U is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":true},
+        {"id":"b","content":{"text":"False"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Yes — A, E, I, O, and U are the 5 vowels."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3bf77e0e57b0acc9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"van\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"W"},"isCorrect":false},
+        {"id":"b","content":{"text":"V"},"isCorrect":true},
+        {"id":"c","content":{"text":"X"},"isCorrect":false},
+        {"id":"d","content":{"text":"Y"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Van\" starts with the letter V."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bb1d4289ac62d249",
+      "questionType": "true_false",
+      "prompt": {"text":"V is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — V is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9af31dda970cd339",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"web\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"X"},"isCorrect":false},
+        {"id":"b","content":{"text":"W"},"isCorrect":true},
+        {"id":"c","content":{"text":"Y"},"isCorrect":false},
+        {"id":"d","content":{"text":"Z"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Web\" starts with the letter W."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_0135b24a84d74a19",
+      "questionType": "true_false",
+      "prompt": {"text":"W is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — W is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","standard"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_09b6fd01508ed2f8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"x-ray\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"Z"},"isCorrect":false},
+        {"id":"b","content":{"text":"Y"},"isCorrect":false},
+        {"id":"c","content":{"text":"X"},"isCorrect":true},
+        {"id":"d","content":{"text":"A"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"X-ray\" starts with the letter X."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4a341e18929b4512",
+      "questionType": "true_false",
+      "prompt": {"text":"X is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — X is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_024564446936251f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"yarn\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"Z"},"isCorrect":false},
+        {"id":"b","content":{"text":"Y"},"isCorrect":true},
+        {"id":"c","content":{"text":"A"},"isCorrect":false},
+        {"id":"d","content":{"text":"B"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Yarn\" starts with the letter Y."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_ceb2963fb3132018",
+      "questionType": "true_false",
+      "prompt": {"text":"Y is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — Y is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_66274165ad1ddf92",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter does the word \"zebra\" start with?"},
+      "options": [
+        {"id":"a","content":{"text":"Z"},"isCorrect":true},
+        {"id":"b","content":{"text":"A"},"isCorrect":false},
+        {"id":"c","content":{"text":"B"},"isCorrect":false},
+        {"id":"d","content":{"text":"C"},"isCorrect":false}
+      ],
+      "explanation": {"text":"\"Zebra\" starts with the letter Z."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_589468ab187283de",
+      "questionType": "true_false",
+      "prompt": {"text":"Z is a vowel."},
+      "options": [
+        {"id":"a","content":{"text":"True"},"isCorrect":false},
+        {"id":"b","content":{"text":"False"},"isCorrect":true}
+      ],
+      "explanation": {"text":"No — Z is a consonant, not one of the 5 vowels (A, E, I, O, U)."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","vowels","advanced"],
+      "irt": {"a":1,"b":0,"c":0.5},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3c7a6cef7cd5e8a7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after A in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"B"},"isCorrect":true},
+        {"id":"b","content":{"text":"C"},"isCorrect":false},
+        {"id":"c","content":{"text":"D"},"isCorrect":false},
+        {"id":"d","content":{"text":"E"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After A comes B."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_def081d2f0628e4b",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after B in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"D"},"isCorrect":false},
+        {"id":"b","content":{"text":"C"},"isCorrect":true},
+        {"id":"c","content":{"text":"E"},"isCorrect":false},
+        {"id":"d","content":{"text":"F"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After B comes C."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_dd9d25629142d770",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after C in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"F"},"isCorrect":false},
+        {"id":"b","content":{"text":"E"},"isCorrect":false},
+        {"id":"c","content":{"text":"D"},"isCorrect":true},
+        {"id":"d","content":{"text":"G"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After C comes D."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_e460d34939f3f8bd",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after D in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"G"},"isCorrect":false},
+        {"id":"b","content":{"text":"F"},"isCorrect":false},
+        {"id":"c","content":{"text":"E"},"isCorrect":true},
+        {"id":"d","content":{"text":"H"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After D comes E."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_9001f358a77df2c8",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after E in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"H"},"isCorrect":false},
+        {"id":"b","content":{"text":"G"},"isCorrect":false},
+        {"id":"c","content":{"text":"F"},"isCorrect":true},
+        {"id":"d","content":{"text":"I"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After E comes F."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_88aae3acdf5cd054",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after F in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"H"},"isCorrect":false},
+        {"id":"b","content":{"text":"G"},"isCorrect":true},
+        {"id":"c","content":{"text":"I"},"isCorrect":false},
+        {"id":"d","content":{"text":"J"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After F comes G."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_191698fc62f9f644",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after G in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"J"},"isCorrect":false},
+        {"id":"b","content":{"text":"I"},"isCorrect":false},
+        {"id":"c","content":{"text":"H"},"isCorrect":true},
+        {"id":"d","content":{"text":"K"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After G comes H."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_aff2f5b816ee3550",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after H in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"K"},"isCorrect":false},
+        {"id":"b","content":{"text":"J"},"isCorrect":false},
+        {"id":"c","content":{"text":"I"},"isCorrect":true},
+        {"id":"d","content":{"text":"L"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After H comes I."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_6c02ac74229fbabc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after I in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"K"},"isCorrect":false},
+        {"id":"b","content":{"text":"J"},"isCorrect":true},
+        {"id":"c","content":{"text":"L"},"isCorrect":false},
+        {"id":"d","content":{"text":"M"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After I comes J."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_773768ec9f70da75",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after J in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"N"},"isCorrect":false},
+        {"id":"b","content":{"text":"L"},"isCorrect":false},
+        {"id":"c","content":{"text":"M"},"isCorrect":false},
+        {"id":"d","content":{"text":"K"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After J comes K."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_a38200ffd5198ae7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after K in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"N"},"isCorrect":false},
+        {"id":"b","content":{"text":"M"},"isCorrect":false},
+        {"id":"c","content":{"text":"L"},"isCorrect":true},
+        {"id":"d","content":{"text":"O"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After K comes L."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_df8d8c7d86e36181",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after L in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"M"},"isCorrect":true},
+        {"id":"b","content":{"text":"N"},"isCorrect":false},
+        {"id":"c","content":{"text":"O"},"isCorrect":false},
+        {"id":"d","content":{"text":"P"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After L comes M."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_12e41d9ae6c68031",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after M in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"Q"},"isCorrect":false},
+        {"id":"b","content":{"text":"O"},"isCorrect":false},
+        {"id":"c","content":{"text":"P"},"isCorrect":false},
+        {"id":"d","content":{"text":"N"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After M comes N."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_fdf13dba695cbbde",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after N in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"P"},"isCorrect":false},
+        {"id":"b","content":{"text":"O"},"isCorrect":true},
+        {"id":"c","content":{"text":"Q"},"isCorrect":false},
+        {"id":"d","content":{"text":"R"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After N comes O."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_00781597024430c7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after O in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"P"},"isCorrect":true},
+        {"id":"b","content":{"text":"Q"},"isCorrect":false},
+        {"id":"c","content":{"text":"R"},"isCorrect":false},
+        {"id":"d","content":{"text":"S"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After O comes P."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c31338f530a098c5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after P in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"R"},"isCorrect":false},
+        {"id":"b","content":{"text":"Q"},"isCorrect":true},
+        {"id":"c","content":{"text":"S"},"isCorrect":false},
+        {"id":"d","content":{"text":"T"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After P comes Q."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_5f808defcca49b09",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after Q in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"S"},"isCorrect":false},
+        {"id":"b","content":{"text":"R"},"isCorrect":true},
+        {"id":"c","content":{"text":"T"},"isCorrect":false},
+        {"id":"d","content":{"text":"U"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After Q comes R."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1adbc13e321adfbc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after R in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"U"},"isCorrect":false},
+        {"id":"b","content":{"text":"T"},"isCorrect":false},
+        {"id":"c","content":{"text":"S"},"isCorrect":true},
+        {"id":"d","content":{"text":"V"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After R comes S."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_96340fa06cff8c26",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after S in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"U"},"isCorrect":false},
+        {"id":"b","content":{"text":"T"},"isCorrect":true},
+        {"id":"c","content":{"text":"V"},"isCorrect":false},
+        {"id":"d","content":{"text":"W"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After S comes T."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_eb324ebd9e6c3b30",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after T in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"W"},"isCorrect":false},
+        {"id":"b","content":{"text":"V"},"isCorrect":false},
+        {"id":"c","content":{"text":"U"},"isCorrect":true},
+        {"id":"d","content":{"text":"X"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After T comes U."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_db6cd44fd5e01006",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after U in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"V"},"isCorrect":true},
+        {"id":"b","content":{"text":"W"},"isCorrect":false},
+        {"id":"c","content":{"text":"X"},"isCorrect":false},
+        {"id":"d","content":{"text":"Y"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After U comes V."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f9a498be198fe81e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after V in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"Z"},"isCorrect":false},
+        {"id":"b","content":{"text":"X"},"isCorrect":false},
+        {"id":"c","content":{"text":"Y"},"isCorrect":false},
+        {"id":"d","content":{"text":"W"},"isCorrect":true}
+      ],
+      "explanation": {"text":"After V comes W."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4317c81f7ef3caff",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after W in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"Z"},"isCorrect":false},
+        {"id":"b","content":{"text":"Y"},"isCorrect":false},
+        {"id":"c","content":{"text":"X"},"isCorrect":true},
+        {"id":"d","content":{"text":"A"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After W comes X."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3d02f895480daac5",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after X in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"Z"},"isCorrect":false},
+        {"id":"b","content":{"text":"Y"},"isCorrect":true},
+        {"id":"c","content":{"text":"A"},"isCorrect":false},
+        {"id":"d","content":{"text":"B"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After X comes Y."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_33a5c35047fe77a0",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right after Y in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"B"},"isCorrect":false},
+        {"id":"b","content":{"text":"A"},"isCorrect":false},
+        {"id":"c","content":{"text":"Z"},"isCorrect":true},
+        {"id":"d","content":{"text":"C"},"isCorrect":false}
+      ],
+      "explanation": {"text":"After Y comes Z."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d1cf944c8b915afe",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before B in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"C"},"isCorrect":false},
+        {"id":"b","content":{"text":"A"},"isCorrect":true},
+        {"id":"c","content":{"text":"D"},"isCorrect":false},
+        {"id":"d","content":{"text":"E"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before B comes A."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1d306f021d7564a9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before C in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"F"},"isCorrect":false},
+        {"id":"b","content":{"text":"D"},"isCorrect":false},
+        {"id":"c","content":{"text":"E"},"isCorrect":false},
+        {"id":"d","content":{"text":"B"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Before C comes B."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d6fa29484c0bfd8f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before D in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"G"},"isCorrect":false},
+        {"id":"b","content":{"text":"E"},"isCorrect":false},
+        {"id":"c","content":{"text":"F"},"isCorrect":false},
+        {"id":"d","content":{"text":"C"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Before D comes C."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d8bfe636df9c2b58",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before E in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"F"},"isCorrect":false},
+        {"id":"b","content":{"text":"D"},"isCorrect":true},
+        {"id":"c","content":{"text":"G"},"isCorrect":false},
+        {"id":"d","content":{"text":"H"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before E comes D."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_907db57f9d42174e",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before F in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"E"},"isCorrect":true},
+        {"id":"b","content":{"text":"G"},"isCorrect":false},
+        {"id":"c","content":{"text":"H"},"isCorrect":false},
+        {"id":"d","content":{"text":"I"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before F comes E."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bbe0abb5664452c6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before G in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"H"},"isCorrect":false},
+        {"id":"b","content":{"text":"F"},"isCorrect":true},
+        {"id":"c","content":{"text":"I"},"isCorrect":false},
+        {"id":"d","content":{"text":"J"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before G comes F."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8fc8c7f52ba2d484",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before H in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"I"},"isCorrect":false},
+        {"id":"b","content":{"text":"G"},"isCorrect":true},
+        {"id":"c","content":{"text":"J"},"isCorrect":false},
+        {"id":"d","content":{"text":"K"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before H comes G."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_d7452f09b17d6b58",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before I in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"K"},"isCorrect":false},
+        {"id":"b","content":{"text":"J"},"isCorrect":false},
+        {"id":"c","content":{"text":"H"},"isCorrect":true},
+        {"id":"d","content":{"text":"L"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before I comes H."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_c15de94f6358d19d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before J in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"K"},"isCorrect":false},
+        {"id":"b","content":{"text":"I"},"isCorrect":true},
+        {"id":"c","content":{"text":"L"},"isCorrect":false},
+        {"id":"d","content":{"text":"M"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before J comes I."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_536202643de56d3c",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before K in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"N"},"isCorrect":false},
+        {"id":"b","content":{"text":"L"},"isCorrect":false},
+        {"id":"c","content":{"text":"M"},"isCorrect":false},
+        {"id":"d","content":{"text":"J"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Before K comes J."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_493ad8388a9a6a53",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before L in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"K"},"isCorrect":true},
+        {"id":"b","content":{"text":"M"},"isCorrect":false},
+        {"id":"c","content":{"text":"N"},"isCorrect":false},
+        {"id":"d","content":{"text":"O"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before L comes K."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_1f074e1f3c2f9334",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before M in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"P"},"isCorrect":false},
+        {"id":"b","content":{"text":"N"},"isCorrect":false},
+        {"id":"c","content":{"text":"O"},"isCorrect":false},
+        {"id":"d","content":{"text":"L"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Before M comes L."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_70d572c9647777eb",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before N in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"M"},"isCorrect":true},
+        {"id":"b","content":{"text":"O"},"isCorrect":false},
+        {"id":"c","content":{"text":"P"},"isCorrect":false},
+        {"id":"d","content":{"text":"Q"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before N comes M."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f1f719af1eadd4c9",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before O in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"N"},"isCorrect":true},
+        {"id":"b","content":{"text":"P"},"isCorrect":false},
+        {"id":"c","content":{"text":"Q"},"isCorrect":false},
+        {"id":"d","content":{"text":"R"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before O comes N."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_717ac6756ceb2fa1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before P in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"Q"},"isCorrect":false},
+        {"id":"b","content":{"text":"O"},"isCorrect":true},
+        {"id":"c","content":{"text":"R"},"isCorrect":false},
+        {"id":"d","content":{"text":"S"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before P comes O."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_3a48c65a39ad0d6d",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before Q in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"S"},"isCorrect":false},
+        {"id":"b","content":{"text":"R"},"isCorrect":false},
+        {"id":"c","content":{"text":"P"},"isCorrect":true},
+        {"id":"d","content":{"text":"T"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before Q comes P."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_4f022723d191ecb3",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before R in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"Q"},"isCorrect":true},
+        {"id":"b","content":{"text":"S"},"isCorrect":false},
+        {"id":"c","content":{"text":"T"},"isCorrect":false},
+        {"id":"d","content":{"text":"U"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before R comes Q."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_bc947e00058278e2",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before S in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"T"},"isCorrect":false},
+        {"id":"b","content":{"text":"R"},"isCorrect":true},
+        {"id":"c","content":{"text":"U"},"isCorrect":false},
+        {"id":"d","content":{"text":"V"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before S comes R."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_db21b2c288a2a1d4",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before T in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"W"},"isCorrect":false},
+        {"id":"b","content":{"text":"U"},"isCorrect":false},
+        {"id":"c","content":{"text":"V"},"isCorrect":false},
+        {"id":"d","content":{"text":"S"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Before T comes S."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_23e79fe3bd4877a7",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before U in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"T"},"isCorrect":true},
+        {"id":"b","content":{"text":"V"},"isCorrect":false},
+        {"id":"c","content":{"text":"W"},"isCorrect":false},
+        {"id":"d","content":{"text":"X"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before U comes T."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_f8249aa7cd0d2ab6",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before V in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"U"},"isCorrect":true},
+        {"id":"b","content":{"text":"W"},"isCorrect":false},
+        {"id":"c","content":{"text":"X"},"isCorrect":false},
+        {"id":"d","content":{"text":"Y"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before V comes U."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_b436d3a841197787",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before W in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"X"},"isCorrect":false},
+        {"id":"b","content":{"text":"V"},"isCorrect":true},
+        {"id":"c","content":{"text":"Y"},"isCorrect":false},
+        {"id":"d","content":{"text":"Z"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before W comes V."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_919b25d4efa2a2b1",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before X in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"W"},"isCorrect":true},
+        {"id":"b","content":{"text":"Y"},"isCorrect":false},
+        {"id":"c","content":{"text":"Z"},"isCorrect":false},
+        {"id":"d","content":{"text":"A"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before X comes W."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","standard"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_97727856f85037fc",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before Y in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"B"},"isCorrect":false},
+        {"id":"b","content":{"text":"Z"},"isCorrect":false},
+        {"id":"c","content":{"text":"A"},"isCorrect":false},
+        {"id":"d","content":{"text":"X"},"isCorrect":true}
+      ],
+      "explanation": {"text":"Before Y comes X."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_8c27e6cb5d6dc39f",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"Which letter comes right before Z in the alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"Y"},"isCorrect":true},
+        {"id":"b","content":{"text":"A"},"isCorrect":false},
+        {"id":"c","content":{"text":"B"},"isCorrect":false},
+        {"id":"d","content":{"text":"C"},"isCorrect":false}
+      ],
+      "explanation": {"text":"Before Z comes Y."},
+      "difficultyTier": "easy",
+      "tags": ["letter-recognition","sequence","advanced"],
+      "irt": {"a":1,"b":-1,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    },
+    {
+      "id": "q_084e117459059880",
+      "questionType": "multiple_choice",
+      "prompt": {"text":"How many letters are in the English alphabet?"},
+      "options": [
+        {"id":"a","content":{"text":"26"},"isCorrect":true},
+        {"id":"b","content":{"text":"25"},"isCorrect":false},
+        {"id":"c","content":{"text":"24"},"isCorrect":false},
+        {"id":"d","content":{"text":"27"},"isCorrect":false}
+      ],
+      "explanation": {"text":"The English alphabet has 26 letters, from A to Z."},
+      "difficultyTier": "medium",
+      "tags": ["letter-recognition","advanced"],
+      "irt": {"a":1,"b":0,"c":0.25},
+      "provenance": {"source":"seed-expansion.ts"}
+    }
+  ]
+}
